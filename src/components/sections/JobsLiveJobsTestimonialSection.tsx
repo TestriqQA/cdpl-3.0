@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import { useIsClient } from "@/hooks/useIsClient";
 import Image from "next/image";
 import { Play, Share2, X, Sparkles, Clock, Star } from "lucide-react";
 import { createPortal } from "react-dom";
@@ -231,8 +232,7 @@ function ShortsCard({
 
 /* ------------------------ Client Portal for Modal -------------------- */
 function ClientPortal({ children }: { children: React.ReactNode }) {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  const mounted = useIsClient();
   if (!mounted) return null;
   return createPortal(children, document.body);
 }

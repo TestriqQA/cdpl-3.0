@@ -1,7 +1,8 @@
 "use client";
 
 import { X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { useIsClient } from "@/hooks/useIsClient";
 import { createPortal } from "react-dom";
 import LeadForm from "./forms/ManualCourseLeadForm";
 
@@ -22,12 +23,7 @@ export default function CareerSessionModal({
     title = "Get a Free Career Session",
     subtitle
 }: CareerSessionModalProps) {
-    const [mounted, setMounted] = useState(false);
-
-    useEffect(() => {
-        setMounted(true);
-        return () => setMounted(false);
-    }, []);
+    const mounted = useIsClient();
 
     // Close on escape key
     useEffect(() => {

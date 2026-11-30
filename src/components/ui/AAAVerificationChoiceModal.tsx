@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { useIsClient } from "@/hooks/useIsClient";
 import { createPortal } from "react-dom";
 import { AlertCircle, Link as LinkIcon } from "lucide-react";
 import { Certificate } from "@/types/certificate";
@@ -20,11 +21,10 @@ export function AAAVerificationChoiceModal({
     onOfficialVerify,
     onCdplVerify,
 }: AAAVerificationChoiceModalProps) {
-    const [mounted, setMounted] = useState(false);
+    const mounted = useIsClient();
 
     useEffect(() => {
-        setMounted(true);
-        // Optional: Lock body scroll when open
+        // Lock body scroll when open
         if (isOpen) {
             document.body.style.overflow = "hidden";
         } else {
