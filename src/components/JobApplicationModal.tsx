@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { useIsClient } from "@/hooks/useIsClient";
 import { useFormErrorReset } from '@/hooks/useFormErrorReset';
 import { createPortal } from "react-dom";
 import { X, Upload, CheckCircle, AlertCircle, Loader2 } from "lucide-react";
@@ -13,8 +14,7 @@ type JobApplicationModalProps = {
 };
 
 function ModalPortal({ children }: { children: React.ReactNode }) {
-    const [mounted, setMounted] = useState(false);
-    useEffect(() => setMounted(true), []);
+    const mounted = useIsClient();
     if (!mounted) return null;
     return createPortal(children, document.body);
 }

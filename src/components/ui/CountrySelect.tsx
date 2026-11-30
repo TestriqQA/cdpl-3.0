@@ -268,7 +268,6 @@ export default function CountrySelect({
                     } ${isSelected ? 'font-semibold text-slate-900' : 'text-slate-700'}`}
                   >
                     {o.value ? (
-                      // eslint-disable-next-line @next/next/no-img-element
                       <img
                         src={`/flags/3x2/${o.value}.svg`}
                         alt=""

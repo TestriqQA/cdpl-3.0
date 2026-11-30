@@ -83,11 +83,6 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data = mockData }) 
   const { whyChooseContent } = data;
   const castData = data as any;
 
-  // ⚠️ SEO FIX (April 2026): Unique localized content to differentiate 765+ pages.
-  const testimonialsToDisplay = castData.localizedTestimonials
-    ? castData.localizedTestimonials[0] // Take the primary localized testimonial
-    : whyChooseContent?.testimonial;
-
   const marketInsight = castData.localJobMarketInsight;
   const salaryInsight = castData.localSalaryInsight;
 

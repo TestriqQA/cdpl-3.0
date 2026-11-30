@@ -64,6 +64,11 @@ function careerValidThrough(job: { _updatedAt?: string; _createdAt?: string }): 
         .slice(0, 10);
 }
 
+/** The posting's creation date (today if Sanity has none), as YYYY-MM-DD. */
+function careerDatePosted(job: { _createdAt?: string }): string {
+    return new Date(job._createdAt || Date.now()).toISOString().split('T')[0];
+}
+
 /** Is this posting still inside its rolling window? */
 function isCareerOpen(job: { _updatedAt?: string; _createdAt?: string }): boolean {
     return careerValidThrough(job) >= new Date().toISOString().slice(0, 10);
@@ -121,7 +126,7 @@ export default async function Page() {
         return generateJobPostingSchema({
             title: job.title,
             description: `${job.summary} \n\nResponsibilities:\n${job.responsibilities.join('\n')}\n\nRequirements:\n${job.requirements.join('\n')}`,
-            datePosted: new Date(job._createdAt || Date.now()).toISOString().split('T')[0],
+            datePosted: careerDatePosted(job),
             // Rolling 90-day window from the last edit, NOT a fixed far-future
             // date. These are CDPL's own roles with no fixed deadline, but a
             // posting must still expire on its own: editing the job in Studio

@@ -16,7 +16,6 @@ import {
   BUSINESS_INFO,
   STATISTICS,
   CERTIFICATIONS,
-  FEATURED_COURSES, // Import FEATURED_COURSES for Home Page schema
   getSocialMediaUrls,
   getFullUrl,
   getImageUrl,
@@ -55,7 +54,7 @@ export function formatDateToISO(dateString?: string): string {
     if (!isNaN(date.getTime())) {
       return date.toISOString().split("T")[0];
     }
-  } catch (e) {
+  } catch {
     // Fallback below
   }
 

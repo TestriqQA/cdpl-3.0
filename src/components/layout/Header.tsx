@@ -105,11 +105,10 @@ const Header = () => {
   const [isEnquireModalOpen, setIsEnquireModalOpen] = useState(false);
   const [hasEnquireModalLoaded, setHasEnquireModalLoaded] = useState(false);
 
-  useEffect(() => {
-    if (isEnquireModalOpen) {
-      setHasEnquireModalLoaded(true);
-    }
-  }, [isEnquireModalOpen]);
+  const openEnquireModal = () => {
+    setIsEnquireModalOpen(true);
+    setHasEnquireModalLoaded(true);
+  };
 
   // Mega menu state (layout unchanged)
   const [isMegaMenuOpen, setIsMegaMenuOpen] = useState(false);
@@ -402,7 +401,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden sm:flex items-center flex-shrink-0">
             <button
-              onClick={() => setIsEnquireModalOpen(true)}
+              onClick={openEnquireModal}
               className="cursor-pointer hidden lg:block text-white px-4 sm:px-5 py-2 rounded-lg bg-brand hover:bg-orange-600 transition-all duration-200 transform hover:scale-105 text-sm font-semibold shadow-md"
             >
               Free Demo
@@ -427,7 +426,7 @@ const Header = () => {
       {
         isMenuOpen && (
           <div ref={mobileMenuRef} className="lg:hidden bg-white border-t border-gray-100 max-h-[calc(100vh-73px)] overflow-y-auto shadow-xl">
-            <MobileMenuContent closeMenu={toggleMenu} openEnquire={() => { setIsEnquireModalOpen(true); }} />
+            <MobileMenuContent closeMenu={toggleMenu} openEnquire={openEnquireModal} />
           </div>
         )
       }

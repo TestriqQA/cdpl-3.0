@@ -244,12 +244,14 @@ export default function MockTestListing({ categories }: { categories: MockCatego
                 </div>
             </section>
 
-            <RegistrationModal
-                isOpen={isModalOpen}
-                onClose={() => setIsModalOpen(false)}
-                onRegister={handleRegister}
-                courseName={selected?.name || ""}
-            />
+            {isModalOpen && (
+                <RegistrationModal
+                    isOpen
+                    onClose={() => setIsModalOpen(false)}
+                    onRegister={handleRegister}
+                    courseName={selected?.name || ""}
+                />
+            )}
         </>
     );
 }

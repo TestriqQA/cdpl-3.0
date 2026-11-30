@@ -1,7 +1,8 @@
 // CLIENT COMPONENT — Live Jobs (CDPL)
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { subscribeToLocation } from "@/hooks/useLocationHash";
 import Link from "next/link";
 import { BellRing, BriefcaseBusiness, SearchX } from "lucide-react";
 import { JobsLiveJobsJobCardSection } from "./JobsLiveJobsJobCardSection";
@@ -36,6 +37,14 @@ const getTargetId = () => {
     targetId = decodeURIComponent(targetId);
   } catch { }
   return targetId;
+};
+
+// Enough rows to include the targeted job, else the first chunk.
+const initialVisibleCount = (list: Job[], targetId: string) => {
+  const idx = targetId ? list.findIndex((j) => j.id === targetId) : -1;
+  if (idx < 0) return Math.min(CHUNK_SIZE, list.length);
+  const needed = Math.ceil((idx + 1) / CHUNK_SIZE) * CHUNK_SIZE;
+  return Math.max(CHUNK_SIZE, Math.min(needed, list.length));
 };
 
 export function JobsLiveJobsJobsGridSection({
@@ -81,19 +90,14 @@ export function JobsLiveJobsJobsGridSection({
   );
   const filtered = useMemo(() => sorted.filter((j) => matchesFilters(j, filters)), [sorted, filters]);
 
-  const [visibleCount, setVisibleCount] = useState<number>(CHUNK_SIZE);
-
-  // Show enough rows to include a job targeted by #id / ?jobId=, else the first chunk.
-  useEffect(() => {
-    const targetId = getTargetId();
-    const idx = targetId ? filtered.findIndex((j) => j.id === targetId) : -1;
-    if (idx >= 0) {
-      const needed = Math.ceil((idx + 1) / CHUNK_SIZE) * CHUNK_SIZE;
-      setVisibleCount(Math.max(CHUNK_SIZE, Math.min(needed, filtered.length)));
-    } else {
-      setVisibleCount(Math.min(CHUNK_SIZE, filtered.length));
-    }
-  }, [filters, filtered]);
+  // A job targeted by #id / ?jobId= (empty during SSR and hydration).
+  const targetId = useSyncExternalStore(subscribeToLocation, getTargetId, () => "");
+  const [visibleCount, setVisibleCount] = useState(() => initialVisibleCount(filtered, targetId));
+  const [countFor, setCountFor] = useState({ filtered, targetId });
+  if (countFor.filtered !== filtered || countFor.targetId !== targetId) {
+    setCountFor({ filtered, targetId });
+    setVisibleCount(initialVisibleCount(filtered, targetId));
+  }
 
   useEffect(() => {
     const desiredId = getTargetId();

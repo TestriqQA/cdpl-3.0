@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 
 /**
  * CustomFlag - A wrapper for the country flag in PhoneInput

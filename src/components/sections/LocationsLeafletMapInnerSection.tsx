@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { MapContainer, TileLayer, Marker, Popup, useMap } from "react-leaflet";
 import type { LatLngExpression, LatLngBoundsLiteral } from "leaflet";
 import L from "leaflet";
@@ -112,7 +112,7 @@ function EnforceIndia({
         const apply = () => {
             if (!isMapReady(map)) return;
             map.setMaxBounds(lb);
-            map.options.minZoom = minZoom;
+            map.setMinZoom(minZoom);
             map.fitBounds(lb, { padding: [20, 20], maxZoom: Math.max(minZoom + 1, 5) });
         };
 
@@ -129,11 +129,7 @@ function EnforceIndia({
 
 function InvalidateOnResize() {
     const map = useMap();
-    const [isClient, setIsClient] = useState(false);
-
     useEffect(() => {
-        setIsClient(true);  // Set to true after the component is mounted in the client
-
         if (typeof window === "undefined") {
             return;
         }
@@ -173,11 +169,6 @@ function InvalidateOnResize() {
             window.removeEventListener("resize", onVisibility);
         };
     }, [map]);
-
-    // Only render the component on the client
-    if (!isClient) {
-        return null;
-    }
 
     return null;
 }

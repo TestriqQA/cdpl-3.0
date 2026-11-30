@@ -4,7 +4,7 @@ import { useMemo, useState } from "react";
 import Image from "next/image";
 
 import { PLACEMENTS as DATA } from "@/lib/placement-shared";
-import type { Placement } from "@/lib/placement-shared";
+import SectionContainer from "./SectionContainer";
 
 /** Use a type for the domain instead of a (now-unused) value array */
 type Domain = "All" | "QA";
@@ -102,12 +102,9 @@ export default function PlacementsFiltersGridSection({ contained = false }: Prop
     });
   }, [q, domain]);
 
-  const Wrapper = ({ children }: { children: React.ReactNode }) =>
-    contained ? <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div> : <>{children}</>;
-
   return (
     <section className="w-full py-10 sm:py-12">
-      <Wrapper>
+      <SectionContainer contained={contained}>
         {/* =====================================================
             do not delete: future use — FILTER BAR (commented)
         ======================================================= */}
@@ -200,7 +197,7 @@ export default function PlacementsFiltersGridSection({ contained = false }: Prop
               </div>
             )}
         </div>
-      </Wrapper>
+      </SectionContainer>
     </section>
   );
 }

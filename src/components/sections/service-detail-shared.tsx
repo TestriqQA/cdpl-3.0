@@ -2,7 +2,7 @@
 // `import * as Icons` lookup stays out of client bundles as long as this
 // module is imported from server components.
 import * as Icons from 'lucide-react';
-import type { ComponentType, ReactNode, SVGProps } from 'react';
+import { createElement, type ComponentType, type ReactNode, type SVGProps } from 'react';
 
 type LucideIcon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -10,6 +10,11 @@ type LucideIcon = ComponentType<SVGProps<SVGSVGElement>>;
 export function getServiceIcon(name: string): LucideIcon {
   const Icon = Icons[name as keyof typeof Icons];
   return (Icon as unknown as LucideIcon) ?? Icons.GraduationCap;
+}
+
+/** Renders a service's icon by name. */
+export function ServiceIcon({ name, className }: { name: string; className?: string }) {
+  return createElement(getServiceIcon(name), { className });
 }
 
 /**

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useMemo } from "react";
 import { Search, X, ChevronRight, ChevronLeft } from "lucide-react";
 import Link from "next/link";
 import { SanityPost, SanityCategory } from "@/sanity/types";
@@ -13,7 +13,6 @@ interface BlogCategoryMenuClientProps {
 const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuClientProps) => {
     const [isSearchOpen, setIsSearchOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState("");
-    const [searchResults, setSearchResults] = useState<SanityPost[]>([]);
     const [isVisible, setIsVisible] = useState(true);
     const [lastScrollY, setLastScrollY] = useState(0);
     const searchInputRef = useRef<HTMLInputElement>(null);
@@ -65,23 +64,19 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
         }
     };
 
-    // Real-time search functionality
-    useEffect(() => {
-        if (searchQuery.trim().length > 0) {
-            const filtered = allPosts.filter((post) => {
-                const searchLower = searchQuery.toLowerCase();
-                return (
-                    post.title.toLowerCase().includes(searchLower) ||
-                    post.excerpt?.toLowerCase().includes(searchLower) ||
-                    post.category?.name.toLowerCase().includes(searchLower) ||
-                    post.author?.name.toLowerCase().includes(searchLower) ||
-                    post.tags?.some(tag => tag.toLowerCase().includes(searchLower))
-                );
-            });
-            setSearchResults(filtered.slice(0, 5)); // Show top 5 results
-        } else {
-            setSearchResults([]);
-        }
+    // Real-time search: top 5 posts matching the query.
+    const searchResults = useMemo<SanityPost[]>(() => {
+        if (searchQuery.trim().length === 0) return [];
+        const searchLower = searchQuery.toLowerCase();
+        return allPosts
+            .filter((post) =>
+                post.title.toLowerCase().includes(searchLower) ||
+                post.excerpt?.toLowerCase().includes(searchLower) ||
+                post.category?.name.toLowerCase().includes(searchLower) ||
+                post.author?.name.toLowerCase().includes(searchLower) ||
+                post.tags?.some(tag => tag.toLowerCase().includes(searchLower))
+            )
+            .slice(0, 5);
     }, [searchQuery, allPosts]);
 
     // Handle scroll to hide/show menu
@@ -117,7 +112,6 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
             if (searchContainerRef.current && !searchContainerRef.current.contains(event.target as Node)) {
                 setIsSearchOpen(false);
                 setSearchQuery("");
-                setSearchResults([]);
             }
         };
 
@@ -135,11 +129,9 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
     const handleCloseSearch = () => {
         setIsSearchOpen(false);
         setSearchQuery("");
-        setSearchResults([]);
     };
 
     const handleResultClick = () => {
-        setSearchResults([]);
         setSearchQuery("");
         setIsSearchOpen(false);
     };

@@ -21,12 +21,11 @@ export default function JobsCareersJobsGridSection({ jobs }: { jobs: SanityJob[]
   const selectedJob = sorted.find((j) => j.id === selectedId) ?? sorted[0] ?? null;
 
   // Keep a valid selection when filters change.
-  useEffect(() => {
-    if (!sorted.some((j) => j.id === selectedId)) {
-      setSelectedId(sorted[0]?.id ?? null);
-      setMobileDetail(false);
-    }
-  }, [sorted, selectedId]);
+  const fallbackId = sorted[0]?.id ?? null;
+  if (!sorted.some((j) => j.id === selectedId) && (selectedId !== fallbackId || mobileDetail)) {
+    setSelectedId(fallbackId);
+    setMobileDetail(false);
+  }
 
   // Deep link: /jobs/careers#<job id> (the JobPosting URL) selects that role.
   useEffect(() => {

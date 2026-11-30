@@ -50,6 +50,15 @@ function LazyShow({
   return <div ref={ref} style={{ minHeight }}>{show ? children : null}</div>;
 }
 
+function Top({ constrained, children }: { constrained: boolean; children: React.ReactNode }) {
+  if (!constrained) return <div className="w-full">{children}</div>;
+  return (
+    <section className="w-full bg-transparent">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">{children}</div>
+    </section>
+  );
+}
+
 /* --------------------------------------------------------------
    Props interface – **no `simplePopup`** (it was only used for the
    hero “bare” variant, but the inner component does not need it).
@@ -82,18 +91,8 @@ export default function LocationsInteractiveMapSection({
       ? `w-full ${className}`
       : `w-full rounded-2xl bg-white/90 ring-1 ring-slate-200 shadow-sm ${className}`;
 
-  const Top = constrained
-    ? ({ children }: { children: React.ReactNode }) => (
-      <section className="w-full bg-transparent">
-        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-          {children}
-        </div>
-      </section>
-    )
-    : ({ children }: { children: React.ReactNode }) => <div className="w-full">{children}</div>;
-
   return (
-    <Top>
+    <Top constrained={constrained}>
       <div className="relative z-20" style={{ height }}>
         <LazyShow minHeight={height}>
           <LocationsLeafletMapInnerSection

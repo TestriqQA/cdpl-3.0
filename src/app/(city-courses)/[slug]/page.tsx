@@ -4,9 +4,7 @@ import type { CourseData } from "@/types/course-data";
 import { courseData } from "@/data/cities";
 import { generateMetadata as generateSEOMetadata } from "@/lib/metadata-generator";
 import {
-  generateCourseSchema,
   generateBreadcrumbSchema,
-  generateFAQSchema,
   generateCityCoursePageSchema,
 } from "@/lib/schema-generators";
 import JsonLd from "@/components/JsonLd";
@@ -33,7 +31,6 @@ function interpolateLocation(text: string, location: string): string {
   return text.replace(/{location_name}/g, location).replace(/{city}/g, location);
 }
 
-import NotFoundPage from "@/components/NotFoundPage";
 import { SITE_STATS } from "@/lib/site-stats";
 
 interface PageProps {
@@ -86,7 +83,7 @@ function parseDuration(durationStr: string): string {
 }
 
 // SEO metadata from the matched course - Enhanced
-export async function generateMetadata({ params, searchParams }: PageProps): Promise<Metadata> {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   let data = getByInternalSlug(slug);
 
@@ -162,7 +159,7 @@ export async function generateStaticParams() {
 // Optional hard lock:
 // export const dynamicParams = false;
 
-export default async function CoursePage({ params, searchParams }: PageProps): Promise<React.ReactNode> {
+export default async function CoursePage({ params }: PageProps): Promise<React.ReactNode> {
   const { slug } = await params;
 
   // T-15: a retired course family 404s outright - no redirect, because
@@ -177,7 +174,7 @@ export default async function CoursePage({ params, searchParams }: PageProps): P
     notFound();
   }
 
-  let data = getByInternalSlug(slug);
+  const data = getByInternalSlug(slug);
 
   // If not found, try the singular/plural version and redirect if it exists
   if (!data) {

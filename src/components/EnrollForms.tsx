@@ -24,7 +24,7 @@ interface LeadFormProps {
     className?: string;
 }
 
-export const LeadForm: React.FC<LeadFormProps> = ({ variants, onSubmit, className }) => {
+export const LeadForm: React.FC<LeadFormProps> = ({ onSubmit, className }) => {
     const [form, setForm] = useState<LeadFormData>({
         name: "",
         email: "",

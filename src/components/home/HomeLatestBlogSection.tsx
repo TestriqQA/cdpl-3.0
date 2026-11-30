@@ -6,7 +6,7 @@ import Image from 'next/image';
 import { SanityPost } from '@/sanity/types';
 
 // --- Blog Card Component ---
-const BlogCard: React.FC<{ post: SanityPost; index: number }> = ({ post, index }) => {
+const BlogCard: React.FC<{ post: SanityPost }> = ({ post }) => {
   // Helper to format the date string
   const formattedDate = new Date(post.publishDate).toLocaleDateString('en-US', {
     year: 'numeric',
@@ -125,8 +125,8 @@ export default function HomeLatestBlogSection({ posts = [] }: HomeLatestBlogSect
 
         {/* Blog Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-          {posts.map((post, index) => (
-            <BlogCard key={post._id} post={post} index={index} />
+          {posts.map((post) => (
+            <BlogCard key={post._id} post={post} />
           ))}
         </div>
 

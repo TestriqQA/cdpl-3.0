@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Home, ChevronRight, Sparkles, CheckCircle2, Clock } from 'lucide-react';
 import type { ServiceClient } from '@/types/service';
 import RequestButton from '@/app/services/[slug]/RequestButton';
-import { getServiceIcon } from './service-detail-shared';
+import { ServiceIcon } from './service-detail-shared';
 
 const DEFAULT_KEYWORDS = [
   'industry-relevant projects',
@@ -18,7 +18,6 @@ const DEFAULT_KEYWORDS = [
  * chips and CTAs. Right: the delivery formats as the "Program Overview" card.
  */
 export default function ServiceDetailHeroSection({ service }: { service: ServiceClient }) {
-  const Icon = getServiceIcon(service.iconName);
   const keywords = service.keywords?.length ? service.keywords : DEFAULT_KEYWORDS;
 
   const breadcrumbs = [
@@ -104,7 +103,7 @@ export default function ServiceDetailHeroSection({ service }: { service: Service
             <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xl sm:p-8">
               <div className="flex items-center gap-4">
                 <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-brand text-white shadow-md" aria-hidden="true">
-                  <Icon className="h-7 w-7" />
+                  <ServiceIcon name={service.iconName} className="h-7 w-7" />
                 </span>
                 <div>
                   <h2 className="text-xl font-bold text-slate-900 sm:text-2xl">Program Overview</h2>

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import RegistrationForm from '@/components/istqb-registration/RegistrationForm';
 import BookingOption from '@/components/istqb-registration/BookingOption';
 import ExamSelection from '@/components/istqb-registration/ExamSelection';
@@ -9,20 +9,22 @@ import { CheckCircle2, ArrowLeft, Calendar, ChevronRight, Clock } from 'lucide-r
 import WhyIstqbSection from '@/components/istqb-registration/WhyIstqbSection';
 import IstqbOverview from '@/components/istqb-registration/IstqbOverview';
 
+const noSubscribe = () => () => {};
+
+// The next 3:30 PM session in the visitor's local time.
+function nextMeetingLabel(): string {
+    const cutoff = new Date();
+    cutoff.setHours(15, 30, 0, 0);
+    return new Date() < cutoff ? 'Today at 3:30 PM' : 'Tomorrow at 3:30 PM';
+}
+
 export default function IstqbRegistrationContainer() {
     const [step, setStep] = useState<1 | 2 | 3>(1);
     const [choice, setChoice] = useState<'none' | 'booking' | 'exam'>('none');
     const [isBookingComplete, setIsBookingComplete] = useState(false);
     const [userData, setUserData] = useState<any>(null);
-    const [meetingTimeLabel, setMeetingTimeLabel] = useState('Loading...');
-
-    useEffect(() => {
-        const now = new Date();
-        const cutoff = new Date();
-        cutoff.setHours(15, 30, 0, 0); // 3:30 PM local client time
-        const isToday = now < cutoff;
-        setMeetingTimeLabel(isToday ? 'Today at 3:30 PM' : 'Tomorrow at 3:30 PM');
-    }, []);
+    // 'Loading...' on the server, the visitor's local label in the browser.
+    const meetingTimeLabel = useSyncExternalStore(noSubscribe, nextMeetingLabel, () => 'Loading...');
 
     // Handlers
     const handleStep1Success = (data: any) => {

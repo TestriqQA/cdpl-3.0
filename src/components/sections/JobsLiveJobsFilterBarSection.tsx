@@ -151,7 +151,11 @@ export function JobsLiveJobsFilterBarSection({
 }) {
   // local state for debounced search typing
   const [qDraft, setQDraft] = useState(value.q);
-  useEffect(() => setQDraft(value.q), [value.q]);
+  const [syncedQ, setSyncedQ] = useState(value.q);
+  if (value.q !== syncedQ) {
+    setSyncedQ(value.q);
+    setQDraft(value.q);
+  }
 
   useEffect(() => {
     const t = setTimeout(() => {
