@@ -4,7 +4,6 @@ import { useState, useMemo, useRef, useEffect } from "react";
 import CategoryCard from "@/components/courses/CategoryCard";
 import CourseCard, { type CourseCardData } from "@/components/courses/CourseCard";
 import { coursesData } from "@/components/courses/courses-data";
-import { textToBg } from "@/components/courses/course";
 import { Hash } from "lucide-react";
 
 import type { Course as BaseCourse, Category as BaseCategory } from "@/components/courses/course";
@@ -67,12 +66,10 @@ function toCard(course: UICourse): CourseCardData {
 /** Renders the grid with “show 3 then reveal the rest smoothly”. */
 function RevealCoursesGrid({
   courses,
-  categoryBgColor,
   buttonLabel = "View All Courses",
   visibleCount = 3,
 }: {
   courses: UICourse[];
-  categoryBgColor: string;
   buttonLabel?: string;
   visibleCount?: number;
 }) {
@@ -311,7 +308,6 @@ export default function FilterableCourseSections() {
 
                   <RevealCoursesGrid
                     courses={category.courses as UICourse[]}
-                    categoryBgColor={textToBg(category.color)}
                     buttonLabel={`View All ${category.name} Courses`}
                     visibleCount={3}
                   />

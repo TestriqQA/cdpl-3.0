@@ -1,5 +1,7 @@
 'use client';
 
+import Link from 'next/link';
+
 /**
  * BLG-024: site-themed error boundary.
  * Previously rendered an unstyled fallback with inline system-ui styles.
@@ -31,12 +33,12 @@ export default function Error({
           >
             Try again
           </button>
-          <a
+          <Link
             href="/"
             className="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-6 py-3 text-base font-semibold text-slate-700 transition hover:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-slate-200"
           >
             Go to homepage
-          </a>
+          </Link>
         </div>
       </div>
     </div>

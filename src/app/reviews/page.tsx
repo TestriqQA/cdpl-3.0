@@ -1,12 +1,9 @@
 import type { Metadata } from "next";
 import { generateStaticPageMetadata } from "@/lib/metadata-generator";
 import {
-  generateReviewSchema,
   generateBreadcrumbSchema,
-  generateWebPageSchema,
   generateReviewsPageAllSchemas
 } from "@/lib/schema-generators";
-import { STATISTICS } from "@/lib/seo-config";
 import { getAllReviews } from "src/data/reviews";
 import JsonLd from "@/components/JsonLd";
 

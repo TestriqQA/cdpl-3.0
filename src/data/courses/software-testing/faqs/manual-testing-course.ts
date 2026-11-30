@@ -1,5 +1,4 @@
 import { type QA } from "@/types/faq";
-import { SITE_STATS } from "@/lib/site-stats";
 
 export const MANUAL_TESTING_FAQS: QA[] = [
     {
