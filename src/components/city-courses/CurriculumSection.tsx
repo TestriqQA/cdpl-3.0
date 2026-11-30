@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
 import type { CourseData } from "@/types/course-data";
 import { BookOpen, Zap, CheckCircle2 } from "lucide-react";
 
@@ -45,7 +45,7 @@ interface CurriculumSectionProps {
 const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
   const { curriculumContent } = data;
 
-  const tracks = useMemo(() => curriculumContent?.tracks ?? [], [curriculumContent?.tracks]) as Track[];
+  const tracks = (curriculumContent?.tracks ?? []) as Track[];
   const [activeTrack, setActiveTrack] = useState<number>(0);
   const current = tracks[activeTrack];
   const currentVariant = pickVariant(activeTrack);

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 const pad = (n: number) => n.toString().padStart(2, "0");
 
@@ -18,7 +18,7 @@ const pad = (n: number) => n.toString().padStart(2, "0");
  * suppressHydrationWarning because the value depends on the client clock.
  */
 export default function OfferCountdown({ offerEndsAt }: { offerEndsAt?: string | Date }) {
-    const deadlineRef = useRef<number>(
+    const [deadline] = useState(() =>
         offerEndsAt ? new Date(offerEndsAt).getTime() : Date.now() + 48 * 3600 * 1000
     );
     const [now, setNow] = useState(() => Date.now());
@@ -28,7 +28,7 @@ export default function OfferCountdown({ offerEndsAt }: { offerEndsAt?: string |
         return () => clearInterval(id);
     }, []);
 
-    const diff = Math.max(0, deadlineRef.current - now);
+    const diff = Math.max(0, deadline - now);
     const totalSeconds = Math.floor(diff / 1000);
     const hours = pad(Math.floor(totalSeconds / 3600));
     const minutes = pad(Math.floor((totalSeconds % 3600) / 60));

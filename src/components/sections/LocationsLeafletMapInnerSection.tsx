@@ -112,7 +112,7 @@ function EnforceIndia({
         const apply = () => {
             if (!isMapReady(map)) return;
             map.setMaxBounds(lb);
-            map.options.minZoom = minZoom;
+            map.setMinZoom(minZoom);
             map.fitBounds(lb, { padding: [20, 20], maxZoom: Math.max(minZoom + 1, 5) });
         };
 
