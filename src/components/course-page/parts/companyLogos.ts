@@ -1,7 +1,7 @@
 // Logos for hiring-company names in course Career sections, keyed by
 // lower-case name. Names without a logo render as text only.
 export const COMPANY_LOGOS: Record<string, string> = {
-  tcs: "/images/logos/tcs.svg",
+  tcs: "/company_images/tcs.png",
   infosys: "/images/logos/infosys.svg",
   wipro: "/images/logos/wipro.svg",
   cognizant: "/images/logos/cognizant.svg",
