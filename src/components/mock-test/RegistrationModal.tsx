@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useRef } from "react";
 import { useFormErrorReset } from '@/hooks/useFormErrorReset';
 import { X, User, Mail, Briefcase } from "lucide-react";
 import dynamic from "next/dynamic";
@@ -45,23 +45,6 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
     useFormErrorReset(formRef, [
         () => setErrors({ name: "", email: "", number: "" })
     ]);
-
-    // Reset form when modal opens
-    useEffect(() => {
-        if (isOpen) {
-            setFormData({
-                name: "",
-                email: "",
-                number: "",
-                occupation: "student",
-            });
-            setErrors({
-                name: "",
-                email: "",
-                number: ""
-            });
-        }
-    }, [isOpen]);
 
     if (!isOpen) return null;
 

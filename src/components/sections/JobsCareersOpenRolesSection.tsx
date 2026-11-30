@@ -42,12 +42,15 @@ function StyledSelect({
     return () => document.removeEventListener("mousedown", onDocClick);
   }, []);
 
-  // manage active index when opening
+  function openList() {
+    setActiveIndex(Math.max(0, options.findIndex((o) => o === value)));
+    setOpen(true);
+  }
+
+  // scroll the selected option into view when opening
   useEffect(() => {
     if (open) {
       const idx = Math.max(0, options.findIndex((o) => o === value));
-      setActiveIndex(idx);
-      // ensure scroll to active item
       setTimeout(() => {
         const el = listRef.current?.querySelector<HTMLLIElement>(
           `[data-index="${idx}"]`
@@ -72,7 +75,7 @@ function StyledSelect({
         e.key === "Enter")
     ) {
       e.preventDefault();
-      setOpen(true);
+      openList();
       return;
     }
     if (!open) return;
@@ -109,7 +112,7 @@ function StyledSelect({
         aria-haspopup="listbox"
         aria-expanded={open}
         aria-label={ariaLabel}
-        onClick={() => setOpen((o) => !o)}
+        onClick={() => (open ? setOpen(false) : openList())}
         onKeyDown={onKeyDown}
         className="w-full sm:w-56 inline-flex items-center justify-between gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm hover:border-amber-200 focus:outline-none focus:ring-4 focus:ring-amber-100"
       >
