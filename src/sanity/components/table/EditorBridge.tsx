@@ -19,12 +19,7 @@ function EditorProbe({ onEditor }: { onEditor: (editor: Editor) => void }) {
     return null
 }
 
-/**
- * Hands the surrounding Portable Text editor to `onEditor`. The table pop-up
- * renders inside the blog body's editor, so this normally finds it; when the
- * input is shown anywhere else, `useEditor` throws, the boundary swallows it
- * and `onEditor` is never called, so the input keeps its direct-save fallback.
- */
+// Finds the surrounding body editor; outside one, useEditor throws and the input keeps its direct-save fallback.
 export function EditorBridge({ onEditor }: { onEditor: (editor: Editor) => void }) {
     return (
         <EditorBoundary>

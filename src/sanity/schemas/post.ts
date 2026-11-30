@@ -1,7 +1,7 @@
-import { TablePreview } from '@sanity/table'
 import { defineField, defineType } from 'sanity'
 import { BlogContentInput } from '../components/blog-content/BlogContentInput'
 import { BlogTableInput } from '../components/table/BlogTableInput'
+import { BlogTablePreview } from '../components/table/BlogTablePreview'
 
 export default defineType({
     name: 'post',
@@ -128,15 +128,11 @@ export default defineType({
                         withFilename: true
                     }
                 },
-                // Custom input: saves table edits through the body editor so
-                // Ctrl+Z / Ctrl+Y work per edit. Same stored shape as the
-                // @sanity/table plugin, whose preview is kept.
                 {
                     type: 'table',
-                    components: { input: BlogTableInput as any, preview: TablePreview as any },
+                    components: { input: BlogTableInput as any, preview: BlogTablePreview as any },
                 },
             ],
-            // Turns pasted markdown, web-page and spreadsheet tables into real tables.
             components: { input: BlogContentInput as any },
         }),
         defineField({

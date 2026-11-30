@@ -1,17 +1,18 @@
 import { type DeserializerRule, htmlToBlocks, randomKey } from '@portabletext/block-tools'
 import { markdownToPortableText } from '@portabletext/markdown'
 import type { ArraySchemaType, OnPasteFn } from 'sanity'
+import { escapeCellText, formatCellLink, isAbsoluteSafeHref, isSafeHref } from '@/lib/table-cell-links'
 import { gridToRows, TABLE_TYPE } from '../table/tableGrid'
 
-/** A pasted block as handed to the editor. */
 type Block = { _type: string; _key?: string; [field: string]: unknown }
+type MdSpan = { text?: string; marks?: string[] }
+type MdBlock = { children?: MdSpan[]; markDefs?: { _key: string; _type: string; href?: string }[] }
 
 const keyGenerator = () => randomKey(12)
 
-/** Marks markdown things the blog body has no place for (images, rules, raw HTML) so they can be removed. */
+// Markdown content with no place in the blog body (images, rules, raw HTML).
 const DROP = '__dropOnPaste'
 
-// Markdown fence names → @sanity/code-input language values.
 const CODE_LANGUAGES: Record<string, string> = {
     js: 'javascript',
     jsx: 'jsx',
@@ -28,12 +29,39 @@ const CODE_LANGUAGES: Record<string, string> = {
     cs: 'csharp',
 }
 
-const textOf = (blocks: object[]) =>
+const cellLink = (text: string, href: string) => {
+    const label = text.replace(/\s+/g, ' ').trim()
+    if (!isAbsoluteSafeHref(href)) return escapeCellText(text)
+    return formatCellLink(label || href.trim(), href)
+}
+
+const cellFromBlocks = (blocks: object[]) =>
     blocks
-        .map((block) => ((block as { children?: { text?: string }[] }).children ?? []).map((child) => child.text ?? '').join(''))
+        .map((block) => {
+            const { children = [], markDefs = [] } = block as MdBlock
+            const hrefs = new Map(markDefs.filter((d) => d._type === 'link' && d.href).map((d) => [d._key, d.href as string]))
+            let out = ''
+            let open: { href: string; text: string } | null = null
+            const close = () => {
+                if (open) out += cellLink(open.text, open.href)
+                open = null
+            }
+            for (const child of children) {
+                const text = child.text ?? ''
+                const href = child.marks?.map((mark) => hrefs.get(mark)).find(Boolean)
+                if (href && open?.href === href) {
+                    open.text += text
+                    continue
+                }
+                close()
+                if (href) open = { href, text }
+                else out += escapeCellText(text)
+            }
+            close()
+            return out
+        })
         .join(' ')
 
-/** Removes DROP markers and any text block left with no text. */
 const tidy = (blocks: Block[]) =>
     blocks.flatMap((block) => {
         if (block._type === DROP) return []
@@ -44,10 +72,7 @@ const tidy = (blocks: Block[]) =>
         return hasText ? [{ ...block, children: kept }] : []
     })
 
-/** A GFM delimiter row such as `|---|:---:|` or `--- | ---`. */
 const DELIMITER_ROW = /^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$/
-
-/** Leading `>` quote markers, so a table inside a markdown quote is still spotted. */
 const QUOTE_PREFIX = /^\s*(>\s?)+/
 
 const mightHoldMarkdownTable = (text: string) =>
@@ -57,27 +82,7 @@ const mightHoldMarkdownTable = (text: string) =>
         return line.includes('|') && line.includes('-') && DELIMITER_ROW.test(line)
     })
 
-/**
- * Links the blog may render: web, mail, phone, same-site paths and anchors.
- * Anything else (javascript:, data:, vbscript: …) would become a live href on
- * the public page, so those keep their text but lose the link.
- */
-export const isSafeHref = (href: string) => {
-    const value = href.trim()
-    if (/^(\/(?!\/)|#|\?)/.test(value)) return true
-    try {
-        return ['http:', 'https:', 'mailto:', 'tel:'].includes(new URL(value).protocol)
-    } catch {
-        return false
-    }
-}
-
-/**
- * Converts pasted markdown that contains at least one table. The whole paste
- * is converted so the text around the table keeps its headings, lists, bold
- * and links. Returns undefined when there is no table, leaving the paste to
- * the editor as before.
- */
+// Converts the whole paste when it holds a markdown table; otherwise leaves it to the editor.
 export function markdownTableToBlocks(markdown: string): Block[] | undefined {
     if (!mightHoldMarkdownTable(markdown)) return undefined
     let foundTable = false
@@ -85,7 +90,7 @@ export function markdownTableToBlocks(markdown: string): Block[] | undefined {
 
     const blocks = markdownToPortableText(markdown, {
         keyGenerator,
-        // H1 is reserved for the post title (BLG-141); H5/H6 don't exist in the body.
+        // H1 is the post title (BLG-141).
         block: {
             normal: () => 'normal',
             blockquote: () => 'blockquote',
@@ -107,8 +112,7 @@ export function markdownTableToBlocks(markdown: string): Block[] | undefined {
         },
         types: {
             table: ({ context, value }) => {
-                const rows = gridToRows(value.rows.map((row) => row.cells.map((cell) => textOf(cell.value))))
-                // A table with no text at all would only leave an empty table block behind.
+                const rows = gridToRows(value.rows.map((row) => row.cells.map((cell) => cellFromBlocks(cell.value))))
                 if (rows.length === 0) return drop()
                 foundTable = true
                 return { _type: TABLE_TYPE, _key: context.keyGenerator(), rows }
@@ -118,7 +122,6 @@ export function markdownTableToBlocks(markdown: string): Block[] | undefined {
                 const language = fence ? (CODE_LANGUAGES[fence] ?? fence) : undefined
                 return { _type: 'code', _key: context.keyGenerator(), code: value.code, ...(language ? { language } : {}) }
             },
-            // A markdown image is only a URL; a Sanity image needs an uploaded asset.
             image: drop,
             horizontalRule: drop,
             html: drop,
@@ -134,12 +137,22 @@ const isTableElement = (node: Node): node is HTMLTableElement =>
 const SKIPPED_TAGS = new Set(['script', 'style', 'template', 'noscript'])
 const SPACED_TAGS = new Set(['br', 'p', 'div', 'li', 'tr', 'td', 'th', 'table', 'section', 'article', 'blockquote', 'hr'])
 
-/** A cell's text, with a space wherever a line break or block boundary was (textContent would glue those words). */
-const cellText = (node: Node): string => {
+const plainText = (node: Node): string => {
     if (node.nodeType === 3) return node.nodeValue ?? ''
     if (node.nodeType !== 1) return ''
     const tag = (node as Element).tagName.toLowerCase()
     if (SKIPPED_TAGS.has(tag)) return ''
+    const inner = Array.from(node.childNodes).map(plainText).join('')
+    return SPACED_TAGS.has(tag) ? ` ${inner} ` : inner
+}
+
+const cellText = (node: Node): string => {
+    if (node.nodeType === 3) return escapeCellText(node.nodeValue ?? '')
+    if (node.nodeType !== 1) return ''
+    const el = node as Element
+    const tag = el.tagName.toLowerCase()
+    if (SKIPPED_TAGS.has(tag)) return ''
+    if (tag === 'a' && el.getAttribute('href')) return cellLink(plainText(el), el.getAttribute('href') as string)
     const inner = Array.from(node.childNodes).map(cellText).join('')
     return SPACED_TAGS.has(tag) ? ` ${inner} ` : inner
 }
@@ -152,14 +165,9 @@ const readHtmlTable = (table: HTMLTableElement): string[][] =>
         }),
     )
 
-/** Code views (GitHub, GitLab, diff viewers) lay lines out as a table of line numbers and code. */
 const CODE_VIEW = /\b(highlight|blob|code|diff|line-?num(ber)?s?|lineno|gutter|hljs)(?![a-z])/i
 
-/**
- * Whether a pasted <table> holds data worth keeping as a table. Pages also
- * use tables for layout or code listings; those are left to the normal paste,
- * which turns their content into paragraphs as before.
- */
+// Layout tables and code views are left to the normal paste.
 const isDataTable = (table: HTMLTableElement, grid: string[][]) => {
     if (grid.length === 0 || grid[0].length < 2) return false
     if (table.querySelector('h1, h2, h3, h4, h5, h6, ul, ol, pre, blockquote')) return false
@@ -167,12 +175,6 @@ const isDataTable = (table: HTMLTableElement, grid: string[][]) => {
     return !CODE_VIEW.test(classes)
 }
 
-/**
- * Converts pasted HTML that contains a table (from a web page, GitHub,
- * Google Docs, Google Sheets or Excel). Uses the editor's own HTML converter
- * with one extra rule for tables, so everything around the table pastes as it
- * did before. Returns undefined when there is no usable table.
- */
 export function htmlTableToBlocks(html: string, schemaType: ArraySchemaType): Block[] | undefined {
     if (!/<table[\s>]/i.test(html)) return undefined
     let foundTable = false
@@ -191,19 +193,13 @@ export function htmlTableToBlocks(html: string, schemaType: ArraySchemaType): Bl
     return foundTable ? blocks : undefined
 }
 
-/**
- * Paste handler for the blog body: turns pasted tables into real table
- * blocks. Anything without a table falls through to the editor's normal paste.
- */
 export const handleBlogPaste: OnPasteFn = ({ event, schemaTypes }) => {
     const clipboard = event.clipboardData
     if (!clipboard) return undefined
-    // Copy and paste inside the Studio already keeps tables intact.
     if (Array.from(clipboard.types ?? []).includes('application/x-portable-text')) return undefined
 
     try {
-        // Read the plain text first: VS Code and similar editors also put HTML
-        // on the clipboard, which the editor would otherwise prefer.
+        // Plain text first: VS Code also puts HTML on the clipboard, which the editor would prefer.
         const fromMarkdown = markdownTableToBlocks(clipboard.getData('text/plain'))
         if (fromMarkdown) return { insert: fromMarkdown }
 

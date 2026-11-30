@@ -1,7 +1,5 @@
 import { randomKey } from '@portabletext/block-tools'
 
-// Same stored shape as the @sanity/table plugin, so existing posts and the
-// blog renderer (PortableTextRenderer) keep working unchanged.
 export const TABLE_TYPE = 'table'
 export const ROW_TYPE = 'tableRow'
 
@@ -17,21 +15,20 @@ export const newKey = () => randomKey(12)
 
 export const createRow = (cells: string[]): TableRow => ({ _type: ROW_TYPE, _key: newKey(), cells })
 
-/**
- * Makes stored rows safe to edit: every row gets a key and a cells array of
- * strings. Returns the same array when nothing needed fixing, so callers can
- * compare by identity.
- */
 export const normaliseRows = (rows: unknown): TableRow[] => {
     if (!Array.isArray(rows)) return EMPTY_ROWS
     let changed = false
+    const seen = new Set<string>()
     const next = rows.map((row) => {
         const r = (row ?? {}) as Partial<TableRow>
         const cells = Array.isArray(r.cells) ? r.cells : []
         const clean = cells.every((cell) => typeof cell === 'string') ? cells : cells.map((cell) => (cell == null ? '' : String(cell)))
-        if (r === row && typeof r._key === 'string' && r._key && Array.isArray(r.cells) && clean === cells) return row as TableRow
+        const keyOk = typeof r._key === 'string' && r._key !== '' && !seen.has(r._key)
+        const key = keyOk ? (r._key as string) : newKey()
+        seen.add(key)
+        if (r === row && keyOk && Array.isArray(r.cells) && clean === cells) return row as TableRow
         changed = true
-        return { _type: r._type ?? ROW_TYPE, _key: typeof r._key === 'string' && r._key ? r._key : newKey(), cells: clean }
+        return { _type: r._type ?? ROW_TYPE, _key: key, cells: clean }
     })
     return changed ? next : (rows as TableRow[])
 }
@@ -70,7 +67,6 @@ export const insertColumn = (rows: TableRow[], index: number): TableRow[] =>
 export const deleteColumn = (rows: TableRow[], index: number): TableRow[] =>
     rows.map((row) => ({ ...row, cells: cellsOf(row).filter((_, c) => c !== index) }))
 
-/** Compares content only, so the editor echoing our own save back is not treated as an outside change. */
 export const sameRows = (a: TableRow[], b: TableRow[]) =>
     a === b ||
     (a.length === b.length &&
@@ -80,10 +76,6 @@ export const sameRows = (a: TableRow[], b: TableRow[]) =>
             return row._key === b[r]._key && mine.length === theirs.length && mine.every((cell, c) => cell === theirs[c])
         }))
 
-/**
- * Tidies a pasted grid: drops rows and trailing columns that are empty
- * everywhere, then pads short rows so every row has the same column count.
- */
 export const normaliseGrid = (grid: string[][]): string[][] => {
     const rows = grid.map((row) => row.map((cell) => cell.replace(/\s+/g, ' ').trim())).filter((row) => row.some(Boolean))
     let width = rows.reduce((max, row) => Math.max(max, row.length), 0)

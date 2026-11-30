@@ -1,8 +1,9 @@
 import { PortableText, PortableTextComponents } from '@portabletext/react'
 import Image from 'next/image'
-import Link from 'next/link'
 import { useNextSanityImage } from 'next-sanity-image'
 import { client } from '@/sanity/client'
+import { BlogLink } from './BlogLink'
+import { TableCellContent } from './TableCellContent'
 
 // Custom Image Component using next-sanity-image for optimization
 const SanityImage = ({ value }: { value: any }) => {
@@ -61,15 +62,15 @@ const components: PortableTextComponents = {
                     <table className="min-w-full divide-y divide-gray-200 border border-gray-200 rounded-lg overflow-hidden">
                         <tbody className="bg-white divide-y divide-gray-200">
                             {rows.map((row: any, rowIndex: number) => (
-                                <tr key={row._key || rowIndex} className={rowIndex === 0 ? "bg-gray-50" : "hover:bg-gray-50 transition-colors"}>
-                                    {row.cells.map((cell: string, cellIndex: number) => {
+                                <tr key={row?._key || rowIndex} className={rowIndex === 0 ? "bg-gray-50" : "hover:bg-gray-50 transition-colors"}>
+                                    {(Array.isArray(row?.cells) ? row.cells : []).map((cell: unknown, cellIndex: number) => {
                                         const CellTag = rowIndex === 0 ? 'th' : 'td';
                                         return (
                                             <CellTag
                                                 key={cellIndex}
                                                 className={`px-6 py-4 whitespace-nowrap text-sm text-gray-700 border-r last:border-r-0 border-gray-200 ${rowIndex === 0 ? 'font-bold text-gray-900' : ''}`}
                                             >
-                                                {cell}
+                                                <TableCellContent cell={cell} />
                                             </CellTag>
                                         );
                                     })}
@@ -115,30 +116,7 @@ const components: PortableTextComponents = {
         ),
     },
     marks: {
-        link: ({ children, value }) => {
-            const href = value?.href || '#'
-            // BLG-150: external = an absolute http(s) URL on a different host.
-            // The old `!href.startsWith('/')` test wrongly flagged absolute
-            // links to cinutedigital.com (and mailto:/tel:/#anchor) as external.
-            let isExternal = false
-            if (/^https?:\/\//i.test(href)) {
-                try {
-                    const host = new URL(href).hostname.replace(/^www\./, '')
-                    isExternal = host !== 'cinutedigital.com'
-                } catch {
-                    isExternal = false
-                }
-            }
-            return (
-                <Link
-                    href={href}
-                    {...(isExternal && { target: '_blank', rel: 'noopener noreferrer' })}
-                    className="text-indigo-600 hover:text-indigo-800 underline transition-colors"
-                >
-                    {children}
-                </Link>
-            )
-        },
+        link: ({ children, value }) => <BlogLink href={value?.href || '#'}>{children}</BlogLink>,
     },
     list: {
         bullet: ({ children }) => <ul className="list-disc ml-6 my-6 space-y-2 text-gray-700">{children}</ul>,
