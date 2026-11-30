@@ -4,6 +4,7 @@ import { useMemo } from "react";
 import type React from "react";
 import Image from "next/image";
 import type { SanityHiringPartner } from "@/sanity/types";
+import SectionContainer from "./SectionContainer";
 
 /**
  * CDPL — Hiring Partners Ticker (Logos Only)
@@ -272,16 +273,9 @@ export default function PlacementsCompanyWallSection({
     return [r1, r2, r3];
   }, [partners]);
 
-  const Wrapper = ({ children }: { children: React.ReactNode }) =>
-    contained ? (
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div>
-    ) : (
-      <>{children}</>
-    );
-
   return (
     <section className="w-full py-10 sm:py-12" aria-label="CDPL hiring partners">
-      <Wrapper>
+      <SectionContainer contained={contained}>
         {heading ?? (
           <h2 className="text-center text-3xl font-extrabold leading-tight text-gray-900 sm:text-4xl">
             Hiring <span className="text-brand">Partners</span>
@@ -296,7 +290,7 @@ export default function PlacementsCompanyWallSection({
           {/* Row 3: right → left */}
           <TickerRow items={rows[2]} direction="ltr" speedSec={40} />
         </div>
-      </Wrapper>
+      </SectionContainer>
 
       <style jsx global>{`
         /* Move exactly one "list width" (50% of the doubled track) for a perfect loop */

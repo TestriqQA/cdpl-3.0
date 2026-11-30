@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Quote } from "lucide-react";
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties } from "react";
+import SectionContainer from "./SectionContainer";
 
 type Story = { name: string; role: string; text: string; src: string };
 
@@ -54,12 +55,9 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
   const cardClasses =
     "relative shrink-0 w-[260px] sm:w-[300px] lg:w-[340px] rounded-2xl border border-orange-100 bg-white shadow-sm transition-transform duration-300 hover:-translate-y-0.5 hover:shadow-md overflow-hidden";
 
-  const Wrapper = ({ children }: { children: ReactNode }) =>
-    contained ? <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div> : <>{children}</>;
-
   return (
     <section aria-label="CDPL Success Stories" className="w-full py-10 sm:py-12">
-      <Wrapper>
+      <SectionContainer contained={contained}>
         <div className="mb-8 text-center">
           <h2 className="text-3xl font-extrabold leading-tight text-gray-900 sm:text-4xl">
             Success <span className="text-brand">Stories</span>
@@ -111,7 +109,7 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
           </div>
         </div>
 
-      </Wrapper>
+      </SectionContainer>
 
       {/* Keyframes */}
       <style

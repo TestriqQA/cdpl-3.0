@@ -1,5 +1,6 @@
 import { Users, TrendingUp, MapPin, ShieldCheck } from "lucide-react";
 import { SiteStat } from "@/components/stats/SiteStatsProvider";
+import SectionContainer from "./SectionContainer";
 
 const stats = [
   { icon: Users, label: "Learners Placed", value: <SiteStat k="studentsPlaced" /> },
@@ -16,16 +17,9 @@ type Props = {
 };
 
 export default function PlacementsHighlightsStatsSection({ contained = false }: Props) {
-  const Wrapper = ({ children }: { children: React.ReactNode }) =>
-    contained ? (
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">{children}</div>
-    ) : (
-      <>{children}</>
-    );
-
   return (
     <section className="w-full py-10 sm:py-12" aria-label="CDPL placements highlights">
-      <Wrapper>
+      <SectionContainer contained={contained}>
         {/* Anchor placed exactly where the content should align after jump */}
         <div
           id="placements-highlights"
@@ -74,7 +68,7 @@ export default function PlacementsHighlightsStatsSection({ contained = false }: 
             );
           })}
         </div>
-      </Wrapper>
+      </SectionContainer>
     </section>
   );
 }
