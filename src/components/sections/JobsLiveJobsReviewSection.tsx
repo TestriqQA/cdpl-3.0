@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { SiteStat } from "@/components/stats/SiteStatsProvider";
 import dynamic from "next/dynamic";
 import Image from "next/image";
@@ -180,6 +180,17 @@ const REVIEWS: Review[] = [
   },
 ];
 
+function subscribeToResize(onChange: () => void) {
+  window.addEventListener("resize", onChange);
+  return () => window.removeEventListener("resize", onChange);
+}
+
+// Marquee speed (px/s) for the current viewport width.
+function speedForViewport(): number {
+  const w = window.innerWidth;
+  return w >= 1280 ? 110 : w >= 1024 ? 95 : w >= 640 ? 85 : 75;
+}
+
 export default function JobsLiveJobsReviewSection() {
   const [tab] = useState<PLATFORM>("Google");
   const filtered = useMemo(() => REVIEWS.filter((r) => r.source === tab), [tab]);
@@ -195,7 +206,7 @@ export default function JobsLiveJobsReviewSection() {
   const rafRef = useRef<number | null>(null);
   const lastTsRef = useRef<number | null>(null);
   const [paused] = useState(false);
-  const [speed, setSpeed] = useState(80);
+  const speed = useSyncExternalStore(subscribeToResize, speedForViewport, () => 80);
   const [reduced, setReduced] = useState(false);
 
   useEffect(() => {
@@ -210,12 +221,6 @@ export default function JobsLiveJobsReviewSection() {
     const track = trackRef.current;
     if (!track) return;
     halfWidthRef.current = track.scrollWidth / 2;
-    if (typeof window !== "undefined") {
-      if (window.innerWidth >= 1280) setSpeed(110);
-      else if (window.innerWidth >= 1024) setSpeed(95);
-      else if (window.innerWidth >= 640) setSpeed(85);
-      else setSpeed(75);
-    }
   };
 
   useEffect(() => {

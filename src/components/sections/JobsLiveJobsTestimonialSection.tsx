@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import { useIsClient } from "@/hooks/useIsClient";
+import { useLocationHash } from "@/hooks/useLocationHash";
 import Image from "next/image";
 import { Play, Share2, X, Sparkles, Clock, Star } from "lucide-react";
 import { createPortal } from "react-dom";
@@ -258,14 +259,14 @@ export default function JobsLiveJobsTestimonialSection(
   // No tag filtering while tags UI is disabled
   const filtered = videos;
 
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    const hash = window.location.hash.replace("#", "");
-    if (!hash.startsWith("video-")) return;
-    const id = hash.replace("video-", "");
-    const found = videos.find((v) => v.id === id);
+  // Deep link: #video-<id> opens that video.
+  const hash = useLocationHash();
+  const [handledHash, setHandledHash] = useState("");
+  if (hash !== handledHash) {
+    setHandledHash(hash);
+    const found = hash.startsWith("video-") ? videos.find((v) => v.id === hash.slice("video-".length)) : undefined;
     if (found) setActive(found);
-  }, [videos]);
+  }
 
   const copyLink = (id: string) => {
     try {
