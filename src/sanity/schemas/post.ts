@@ -1,4 +1,7 @@
 import { defineField, defineType } from 'sanity'
+import { BlogContentInput } from '../components/blog-content/BlogContentInput'
+import { BlogTableInput } from '../components/table/BlogTableInput'
+import { BlogTablePreview } from '../components/table/BlogTablePreview'
 
 export default defineType({
     name: 'post',
@@ -125,8 +128,12 @@ export default defineType({
                         withFilename: true
                     }
                 },
-                { type: 'table' }
+                {
+                    type: 'table',
+                    components: { input: BlogTableInput as any, preview: BlogTablePreview as any },
+                },
             ],
+            components: { input: BlogContentInput as any },
         }),
         defineField({
             name: 'tags',
