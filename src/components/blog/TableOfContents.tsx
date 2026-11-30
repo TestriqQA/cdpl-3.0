@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
@@ -15,50 +15,41 @@ interface TableOfContentsProps {
     isMobile?: boolean;
 }
 
+// Helper to generate IDs - MUST MATCH PortableTextRenderer logic
+const slugify = (text: string) => {
+    return text
+        .toString()
+        .toLowerCase()
+        .replace(/\s+/g, '-')
+        .replace(/[^\w\-]+/g, '')
+        .replace(/\-\-+/g, '-')
+        .replace(/^-+/, '')
+        .replace(/-+$/, '');
+};
+
+// Plain text of a PortableText block.
+const getBlockText = (block: any): string => {
+    if (!block.children) return '';
+    return block.children.map((child: any) => child.text || '').join('');
+};
+
 const TableOfContents: React.FC<TableOfContentsProps> = ({ content, isMobile = false }) => {
     const [activeId, setActiveId] = useState<string>("");
-    const [headings, setHeadings] = useState<TocItem[]>([]);
     const [isOpen, setIsOpen] = useState(true); // OpenByDefault for mobile per user request
 
-    // Helper to generate IDs - MUST MATCH PortableTextRenderer logic
-    const slugify = (text: string) => {
-        return text
-            .toString()
-            .toLowerCase()
-            .replace(/\s+/g, '-')
-            .replace(/[^\w\-]+/g, '')
-            .replace(/\-\-+/g, '-')
-            .replace(/^-+/, '')
-            .replace(/-+$/, '');
-    };
-
-    // Extract headings from PortableText
-    useEffect(() => {
-        // Helper to extract text from a node
-        const getBlockText = (block: any) => {
-            if (!block.children) return '';
-            return block.children
-                .map((child: any) => child.text || '')
-                .join('');
-        };
-
-        if (!content) return;
-
-        // Filter blocks that are h2 or h3
-        const extractedHeadings = content
+    // Headings (h2/h3) extracted from the PortableText body.
+    const headings = useMemo<TocItem[]>(() => {
+        if (!content) return [];
+        return content
             .filter((block: any) => block.style === 'h2' || block.style === 'h3')
             .map((block: any) => {
                 const text = getBlockText(block);
-                const id = block._key || slugify(text);
-
                 return {
-                    id,
+                    id: block._key || slugify(text),
                     text,
                     level: block.style === 'h2' ? 2 : 3
                 };
             });
-
-        setHeadings(extractedHeadings);
     }, [content]);
 
     // Scroll spy effect
