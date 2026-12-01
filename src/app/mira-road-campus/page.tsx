@@ -28,6 +28,7 @@ import { getSiteStats } from "@/lib/live-stats";
 import { getGoogleReviews } from "@/lib/reviews";
 import ReviewsMarquee from "@/components/sections/ReviewMarque";
 import { generateBreadcrumbSchema, generateFAQSchema, generateLocalBusinessSchema } from "@/lib/schema-generators";
+import { CAMPUS_ADDRESS, PHONE_DISPLAY, openingHours } from "@/lib/campus-info";
 import CampusVisitButton from "./CampusVisitButton";
 import CampusPhotoCarousel from "./CampusPhotoCarousel";
 import {
@@ -57,37 +58,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/mira-road-campus" },
 };
 
-const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
-
-/** "09:00" -> "9:00 AM" */
-function to12h(t: string) {
-  const [h, m] = t.split(":").map(Number);
-  const suffix = h >= 12 ? "PM" : "AM";
-  return `${((h + 11) % 12) + 1}:${String(m).padStart(2, "0")} ${suffix}`;
-}
-
-/** Opening hours from BUSINESS_INFO, with consecutive identical days merged. */
-function openingHours(): { days: string; time: string }[] {
-  const byDay = new Map<string, string>();
-  for (const entry of BUSINESS_INFO.openingHours) {
-    const [day, range] = entry.split(" ");
-    const [open, close] = range.split("-");
-    byDay.set(day, `${to12h(open)} – ${to12h(close)}`);
-  }
-  const rows: { start: string; end: string; time: string }[] = [];
-  for (const day of DAYS) {
-    const time = byDay.get(day) ?? "Closed";
-    const last = rows[rows.length - 1];
-    if (last && last.time === time) last.end = day;
-    else rows.push({ start: day, end: day, time });
-  }
-  const short = (d: string) => d.slice(0, 3);
-  return rows.map((r) => ({
-    days: r.start === r.end ? r.start : `${short(r.start)} – ${short(r.end)}`,
-    time: r.time,
-  }));
-}
-
 /** Section titles are centred; card content below stays left-aligned. */
 function SectionHeader({ id, eyebrow, title, accent }: { id: string; eyebrow: string; title: string; accent: string }) {
   return (
@@ -108,9 +78,8 @@ const CARD = "rounded-2xl border border-slate-200 bg-white p-6 shadow-sm";
 const BODY = "mx-auto mt-4 max-w-3xl text-center text-base leading-7 text-slate-600";
 
 export default async function MiraRoadCampusPage() {
-  const a = BUSINESS_INFO.address;
-  const fullAddress = `${a.streetAddress}, ${a.addressLocality}, ${a.addressRegion} ${a.postalCode}`;
-  const phoneDisplay = BUSINESS_INFO.phone.replace(/^\+91(\d{5})(\d{5})$/, "+91 $1 $2");
+  const fullAddress = CAMPUS_ADDRESS;
+  const phoneDisplay = PHONE_DISPLAY;
   const hours = openingHours();
   const [stats, { reviews }] = await Promise.all([getSiteStats(), getGoogleReviews()]);
   const photos = CAMPUS_PHOTOS.flatMap((p) => (p.src ? [p.src] : []));
