@@ -94,6 +94,8 @@ export const INDEXABLE_SLUG_OVERRIDES: readonly string[] = [
     'artificial-intelligence-course-in-mira-road',
     'business-intelligence-course-in-mira-road',
     'digital-marketing-course-in-mira-road',
+    // Doc 25 §5: rewritten as an honest "no Thane centre: online or Mira Road" page.
+    'data-science-course-in-thane',
 ];
 
 /** Course-family prefixes used by the city slugs, e.g. `data-science-course-in-pune`. */
