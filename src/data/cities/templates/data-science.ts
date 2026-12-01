@@ -39,10 +39,10 @@ export const dataScienceTemplate: CityCourseTemplate = {
     description: "Our comprehensive Data Science course is designed to transform you into a job-ready Data Scientist. Learn from top industry experts and gain practical experience through real-world projects relevant to the financial capital, Mumbai.",
     certifications: ["Certified Data Scientist", "Python Programming", "Machine Learning Expert"],
     stats: [
-      { number: "600+", label: "Hours of Training", description: "Comprehensive curriculum" },
-      { number: "15+", label: "Real-World Projects", description: "Build your portfolio" },
-      { number: "100%", label: "Placement Support", description: "Job assistance" },
-      { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },
+      { number: "6", label: "Programmes", description: "From Python basics to generative AI" },
+      { number: "20–255", label: "Hours of Training", description: "Depending on the programme" },
+      { number: "Live", label: "Trainer-Led Classes", description: "Online or at our Mira Road classroom" },
+      { number: "Same", label: "Fee in Both Modes", description: "Online or classroom, GST included" },
     ],
     landmarks: [
       "Local landmarks and business centers near {{city}}",
@@ -560,7 +560,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
   toolsFrameworkContent: {
     title: "Tools & Technologies",
     description: "Learn industry-standard tools used by leading companies.",
-    stats: { totalHours: "600+", projects: "15+", mentorSupport: "24/7", jobPlacement: "100%" },
+    stats: { totalHours: "20–255", projects: "Hands-on", mentorSupport: "Trainer-led", jobPlacement: "Assistance" },
   },
   whyChooseContent: {
     title: "Why Choose Our Data Science Course?",
@@ -587,8 +587,8 @@ export const dataScienceTemplate: CityCourseTemplate = {
       {
         icon: "Clock",
         title: "Flexible Learning",
-        stats: "Self-Paced Options",
-        description: "Learn at your own pace with recorded sessions available.",
+        stats: "Weekday & Saturday Batches",
+        description: "Join a batch live online or at our Mira Road classroom. Saturday batches run alongside weekday ones.",
       },
     ],
     testimonial: {
@@ -670,7 +670,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       },
       {
         question: "What is the course duration?",
-        answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+        answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
       },
       {
         question: "Will I get a certificate?",
@@ -688,8 +688,8 @@ export const dataScienceTemplate: CityCourseTemplate = {
     subtitle: "Limited Seats Available! Enroll now and get a special discount.",
     benefits: [
       "Industry-recognized certificate",
-      "Lifetime access to course materials",
-      "24/7 mentor support",
+      "Live, trainer-led classes",
+      "Same fee online or in the classroom",
       "Job placement assistance",
       "Real-world projects",
       "Interview preparation",

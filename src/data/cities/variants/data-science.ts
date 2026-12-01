@@ -84,7 +84,7 @@ export const dataScienceVariants: CourseVariants = {
         },
         {
           question: "What is the course duration?",
-          answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+          answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
         },
         {
           question: "Will I get a certificate?",
@@ -102,7 +102,7 @@ export const dataScienceVariants: CourseVariants = {
         },
         {
           question: "What is the course duration?",
-          answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+          answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
         },
         {
           question: "Will I get a certificate?",
