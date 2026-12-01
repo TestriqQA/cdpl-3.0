@@ -192,7 +192,7 @@ export const COURSE_CITY_FAQS: Record<string, { question: string; answer: string
         {
             question: 'What is the fee for the Software Testing Course in Mumbai at CDPL?',
             answer:
-                'The Software Testing Course in Mumbai starts at lowest price, with easy EMI options available. ' +
+                'The fee depends on the programme you choose, is inclusive of GST and is the same for classroom and live online batches. ' +
                 'The fee covers manual + automation testing modules, ISTQB exam prep, hands-on projects, and placement support. ' +
                 'Batch-wise offers may apply — talk to our counsellors for the current fee and any active discount.',
         },
@@ -205,28 +205,26 @@ export const COURSE_CITY_FAQS: Record<string, { question: string; answer: string
         {
             question: 'Does CDPL provide placement assistance after the Software Testing Course in Mumbai?',
             answer:
-                'Yes. CDPL offers dedicated placement support including resume building, mock interviews, and job referrals, with 92% of learners placed within 3 months of completing the course. ' +
+                'Yes. CDPL offers dedicated placement support including resume building, mock interviews, and job referrals. ' +
                 'Mumbai alumni have been placed at companies like Tech Mahindra, Accenture, JM Financial, and IDfy.',
         },
     ],
 
-    // Supplied by the SEO team, September 2026. The hours, project count and
-    // "100% placement support" wording all match this page's own stat cards.
+    // Supplied by the SEO team, September 2026.
     'data-science-course-in-mumbai': [
         {
             question: 'What is the fee for the Data Science Course in Mumbai at CDPL?',
             answer:
-                'The Data Science Course in Mumbai starts at lowest price, with EMI options available. ' +
-                'It covers 600+ hours of training across Python, Machine Learning, Statistics and Generative AI, ' +
-                'plus 15+ real-world projects and full placement support. ' +
-                'Speak to our counsellors for the current fee and any active batch offer.',
+                'It depends on the programme, from a 20-hour R course to the 255-hour Data Science & AI Master Program. ' +
+                'Every fee is inclusive of GST and is the same for classroom and live online batches. ' +
+                'Call +91 84889 88984 for the current fee of the programme you are considering.',
         },
         {
             question: 'Does CDPL provide placement assistance after the Data Science Course in Mumbai?',
             answer:
-                'Yes. CDPL offers 100% placement support — resume building, mock interviews, and direct job referrals — ' +
-                'with Mumbai learners going on to roles like Data Scientist (₹8L+) and Data Analyst (₹5L+) ' +
-                'at companies across BFSI, e-commerce, and consulting.',
+                'Yes. CDPL\'s placement support covers resume building, mock interviews and job referrals, ' +
+                'for roles such as Data Analyst, Data Scientist and Machine Learning Engineer. ' +
+                'We do not promise a job, and you should be wary of anyone who does.',
         },
         {
             question: 'Do I need a coding or IT background to join the Data Science course in Mumbai?',
