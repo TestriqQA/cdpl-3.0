@@ -27,7 +27,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
     keywords: "Data Science course {{cityLower}}, {{city}} Data Science Training, Python, Machine Learning, AI, Data Analyst, Data Scientist, certification, online training, placement, {{city}}, {{state}}",
   },
   courseDetails: {
-    duration: "6 Months",
+    duration: "",
     level: "Expert",
     language: "English & Hindi",
     price: "₹1,50,000",

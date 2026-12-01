@@ -507,7 +507,7 @@ export function generateCourseSchema(
   const defaultCourseInstance: Record<string, unknown> = {
     "@type": "CourseInstance",
     courseMode: ["online", "onsite"],
-    courseWorkload: course.duration || "P3M", // Use course duration or default to 3 months
+    ...(course.duration && { courseWorkload: course.duration }),
     ...(course.instructor && {
       instructor: {
         "@type": "Person",

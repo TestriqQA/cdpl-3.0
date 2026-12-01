@@ -74,7 +74,7 @@ function getByInternalSlug(slug: string): CourseData | undefined {
 
 // Helper: Convert duration string to ISO 8601 duration (approximate)
 // e.g., "12 weeks" -> "P12W"
-function parseDuration(durationStr: string): string {
+function parseDuration(durationStr: string): string | undefined {
   const num = durationStr.match(/\d+/)?.[0];
   if (num && durationStr.toLowerCase().includes("week")) {
     return `P${num}W`;
@@ -82,7 +82,7 @@ function parseDuration(durationStr: string): string {
   if (num && durationStr.toLowerCase().includes("month")) {
     return `P${num}M`;
   }
-  return "P3M"; // Default fallback
+  return undefined;
 }
 
 // SEO metadata from the matched course - Enhanced
