@@ -233,7 +233,7 @@ Full table, reasoning, acceptance criteria and **the file for each change: [25 �
 5. **Same release, every city page:**
    - Remove the "92% / 5000+ / 24/7" stats in `WhyChooseSection.tsx:208–211`.
    - Remove the `HowTo` schema.
-   - Stop the schema emitting `150000` / `P6M` on the kept pages ([25 §7](25-data-science-local-pages.md)).
+   - Stop the schema emitting `courseWorkload: "P6M"` on the kept pages ([25 §7](25-data-science-local-pages.md)). Price is already out of city-page schema (`a886d33e`, 27 Nov).
 
 **Acceptance:**
 - Each URL, singular or plural, gives a single-hop 301 to a 200 target.
@@ -301,9 +301,15 @@ Every page carries roughly **14 navigation/footer `<h2>` elements**. Search engi
 
 Production `/mira-road-campus` now serves `index, follow` and is in `sitemap.xml`. ✅
 
-**Two follow-ups remain:**
-1. **Request indexing in the GSC UI.** URL Inspection still says "unknown to Google" — the sitemap was last downloaded 26 Nov, before the change.
-2. **The page went live with 211 words**, no campus photos, no FAQ, and a "Book a Campus Visit" button that opens the generic "Book a Free Demo" form. Fix the button (open a real visit form with date/time and course interest, or relabel it "Book a Free Demo"), add `FAQPage` schema when the FAQ copy lands, and add `hasMap` + campus `image` to the `LocalBusiness` schema. Copy and photos come from Content.
+**Follow-ups:**
+1. **Request indexing in the GSC UI.** URL Inspection still says "unknown to Google" (re-checked 1 Dec, after the content release) — the sitemap was last downloaded 26 Nov, before the change.
+2. ~~Thin page, wrong button, no FAQ schema~~ — **✅ done in `f6e875f3` (27 Nov), verified live 1 Dec:**
+   - about 1,020 words of copy
+   - "Book a Campus Visit" opens a correctly titled form
+   - 12 FAQs with `FAQPage` schema
+   - `hasMap` on the `LocalBusiness` schema
+
+   **Still open:** the 7 photo slots are placeholders. Add real campus photos, plus `image` on `LocalBusiness`, as soon as Content supplies them.
 
 ---
 

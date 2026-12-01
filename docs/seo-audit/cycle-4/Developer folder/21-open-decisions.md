@@ -100,6 +100,16 @@ The site **already says "0-cost EMI\*"** with an asterisk and no terms anywhere.
 
 ## A6. Online and classroom cost the same. Is the *delivery* also the same?
 
+> **↻ Mostly answered 27 Nov 2026** (for the campus page, `src/app/mira-road-campus/campus-content.ts`):
+> - the syllabus, hours, certificate and fee are the same in both modes
+> - online learners join the same batches live
+> - in-person guidance is the classroom's only extra
+>
+> **Still open:**
+> - Is it the same trainer in both modes?
+> - Are sessions recorded?
+> - Can a learner switch a single session between modes?
+
 Confirmed that one price covers both modes. Before the site says so in writing, we need to know whether the two are genuinely equivalent.
 
 **Recommended:** confirm same hours, same sessions, same trainer, same certificate. If the classroom batch includes anything extra (lab access, in-person mock interviews, campus library), name it — we will say so rather than implying the two are identical. Equal price with unequal content is a complaint waiting to happen.

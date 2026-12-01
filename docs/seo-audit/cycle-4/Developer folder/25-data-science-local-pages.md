@@ -10,15 +10,31 @@
 >
 > - **`/data-science-course-in-chennai` added to the redirects.** It is indexed, in the sitemap and linked from the footer, yet has **1,671 impressions and 0 clicks in 16 months** (§1, §8).
 > - **Six more claims to remove (§7).** "92% Job Placement", "5000+ Students Trained", "24/7 Mentor Support", "100%" job placement, "learn at your own pace / recorded sessions", and the template title "near {city} Station, Mumbai". Most of them sit in shared code, so they appear on **all 181** Data Science city pages, not only the three kept here.
-> - **The schema advertises ₹1,50,000 and 6 months (`P6M`).** That matches no V7 programme. It also emits `HowTo`, which Google no longer shows (§7).
+> - **The schema says 6 months (`courseWorkload: "P6M"`).** No V7 programme lasts 6 months. It also emits `HowTo`, which Google no longer shows (§7). *(Rev. 3 said the schema also carried a ₹1,50,000 price. That was wrong: commit `a886d33e` (27 Nov) had already removed price from city-page schema — see revision 4.)*
 > - **City pages do not read Sanity today.** Every "from Sanity" in this document is the target design, not how the site works now (§6, §10).
 > - **Exact files and lines for each fix** are in §10.
+
+> ### Revision 4 — 1 Dec 2026: what the 27–30 Nov commits already settled
+>
+> Re-checked after `develop` was merged into this branch (`758b2c85`, same code as `main`).
+>
+> - **No price in city-page schema** — done in `a886d33e`. ₹1,50,000 / ₹99,999 remain only in the page's serialised data, not in visible text or JSON-LD. Low priority; replace with V7 when R7 ships.
+> - **Breadcrumbs on all 181 DS city pages** now point to `/courses/ds-ml-courses` — done in `a244060e`.
+> - **Delivery facts confirmed on 27 Nov** for the campus page (`src/app/mira-road-campus/campus-content.ts`):
+>   - syllabus, hours, certificate and fee are the same in both modes
+>   - online learners join the same batches live
+>   - Saturday batches run alongside weekday batches
+>   - classroom batches are capped at 20
+>   - the campus is under a 5-minute walk from the East exit
+>
+>   The matching [CONFIRM] markers below are removed. **Still open:** same trainer in both modes, recordings, switching a single session between modes, evening batches, parking, and travel time from Thane.
+> - **Campus page follow-ups** — the visit button, FAQ schema and `hasMap` are done (`f6e875f3`). Real photos are still placeholders, and Google still reports the URL as "unknown" (URL Inspection, 1 Dec).
 
 > ### Revision 2 — 1 Dec 2026: AEO · GEO · SXO · AIO pass
 >
 > Each page now has a **Key facts box** (the block AI answers and featured snippets lift first), **question-phrased H2s**, a **classroom-vs-online table**, a full **`Course` / `ItemList` schema** spec, **jump links**, a **sticky mobile CTA**, a **"Last reviewed" line** and **`llms.txt`** entries — §6b–§6f. What still needs people, not writing: trainer names and consent, batch dates, campus photos, the Google rating.
 >
-> ⚠ **Every "same syllabus / same trainers / same batch online and in class" statement is marked [CONFIRM A6].** Only the *same fee* is confirmed. Decision A6 in [21](21-open-decisions.md) asks whether delivery is genuinely identical — get that answer before publishing those lines.
+> ✅ **Same syllabus, hours, certificate, fee and batch in both modes — confirmed 27 Nov** (revision 4). Only **"same trainer"** is still open (decision A6 in [21](21-open-decisions.md)), so do not write it until it is answered.
 
 > ### How to use this document
 >
@@ -98,13 +114,14 @@ Each keyword belongs to **one** page. A page may mention the others' terms natur
 | **Modes** | Classroom or live online — same fee |
 | **Programmes** | 6, from 20 hours (R) to 255 hours (Master Program) |
 | **Fees** | Inclusive of GST, one-time payment *(from Sanity)* |
-| **Hours** | Mon–Fri 9 AM–6 PM · Sat 9 AM–3 PM |
+| **Hours** | Mon–Fri 9 AM–6 PM · Sat 9 AM–3 PM · walk-ins welcome |
+| **Batch size** | Up to 20 students per classroom batch |
 | **Phone** | +91 84889 88984 |
 | **Next batch** | *from Sanity* — or "Call for the next date" |
 
 ### Opening (answer block)
 
-> CDPL runs its data science course in Mira Road from one classroom campus: Office 203 & 204, B-Wing, Shanti Shopping Centre, directly opposite Mira Road station (East). You can learn Python, statistics, machine learning and generative AI in a classroom batch, or join the same batch live online. [CONFIRM A6] The fee is the same either way, and it includes GST.
+> CDPL runs its data science course in Mira Road from one classroom campus: Office 203 & 204, B-Wing, Shanti Shopping Centre, directly opposite Mira Road station (East). You can learn Python, statistics, machine learning and generative AI in a classroom batch, or join the same batch live online. The fee is the same either way, and it includes GST.
 
 ### H2 — Why learn data science in a classroom rather than online?
 
@@ -135,7 +152,7 @@ Each keyword belongs to **one** page. A page may mention the others' terms natur
 > **Hours:** Monday to Friday 9 AM – 6 PM · Saturday 9 AM – 3 PM · Sunday closed
 > **Phone:** +91 84889 88984
 >
-> Take the East exit at Mira Road station; Shanti Shopping Centre is directly across the road. Go to B-Wing, first floor. [CONFIRM: walking time from the platform, and whether there is parking nearby.]
+> Take the East exit at Mira Road station; Shanti Shopping Centre is directly across the road. Go to B-Wing, first floor. It is under a five-minute walk. [CONFIRM: parking nearby — or leave parking out, as the campus page does.]
 >
 > The campus is easiest to reach from Mira Road, Bhayandar, Kashimira, Dahisar, Borivali, Naigaon and Vasai — all on or near the Western Line. [Full directions and campus photos →](/mira-road-campus)
 
@@ -169,7 +186,7 @@ Yes. CDPL's campus is in Shanti Shopping Centre, B-Wing, directly opposite the E
 Not for the Hero Program — it starts from Python basics. The ML Algorithms course expects you to know Python already.
 
 **Is the classroom course more expensive than online?**
-No. The fee is the same for both, inclusive of GST. The syllabus, hours and certificates are identical. [CONFIRM A6]
+No. The fee is the same for both, inclusive of GST. The syllabus, hours and certificates are identical.
 
 **What if I miss a classroom session?**
 You can join that day's session live online instead. [CONFIRM: are sessions recorded?]
@@ -209,7 +226,7 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 
 ### Opening (answer block)
 
-> CDPL's data science course in Mumbai is taught in two ways: in a classroom at our Mira Road campus on the Western Line, or live online in the same batch. [CONFIRM A6] Programmes run from a 20-hour R course to a 255-hour Master Program covering Python, machine learning and generative AI. Fees are inclusive of GST and identical in both modes.
+> CDPL's data science course in Mumbai is taught in two ways: in a classroom at our Mira Road campus on the Western Line, or live online in the same batch. Programmes run from a 20-hour R course to a 255-hour Master Program covering Python, machine learning and generative AI. Fees are inclusive of GST and identical in both modes.
 
 ### H2 — How do you choose a data science course in Mumbai?
 
@@ -235,7 +252,7 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 > - **Western Line — Borivali, Kandivali, Malad, Goregaon, Andheri:** Mira Road is a direct Western Line local, with no change of train.
 > - **Mira-Bhayandar, Vasai and Virar:** the campus is a short ride away — see our [Mira Road data science course](/data-science-course-in-mira-road).
 > - **Thane and Ghodbunder Road:** road access via Ghodbunder Road, or learn online — see [Data science for Thane learners](/data-science-course-in-thane).
-> - **Central Mumbai, Harbour Line and Navi Mumbai:** the commute is long, and most learners from these areas choose live online. You get the same live sessions and the same certificates. [CONFIRM A6]
+> - **Central Mumbai, Harbour Line and Navi Mumbai:** the commute is long, and most learners from these areas choose live online. You get the same live sessions and the same certificates.
 >
 > You can switch an individual session between classroom and online when your week demands it.
 
@@ -244,7 +261,7 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 | | Classroom (Mira Road) | Live online |
 |---|---|---|
 | Fee | Same — inclusive of GST | Same — inclusive of GST |
-| Syllabus, hours, certificates | Same [CONFIRM A6] | Same [CONFIRM A6] |
+| Syllabus, hours, certificates | Same | Same |
 | Trainer contact | In the room | Live, in real time — not recorded videos |
 | Travel | To Mira Road station (E) | None |
 | Best if you… | live on the Western Line or learn better face to face | live off the Western Line or work long hours |
@@ -276,7 +293,7 @@ No. Our only classroom is in Mira Road, opposite the station. From the Western s
 Yes — résumé support, mock interviews and help applying to openings. [CONFIRM exact scope.] We do not promise a job, and you should be wary of anyone who does.
 
 **Can I study data science while working full time?**
-Yes. Plan for six to eight hours a week. [CONFIRM: evening and weekend batch availability, shown from Sanity.]
+Yes. Saturday batches run alongside weekday batches. Plan for six to eight hours a week. [CONFIRM: evening batch timings, shown from Sanity.]
 
 **Which programme should a complete beginner choose?**
 The ML & Data Science with Python Hero Program. It starts from Python basics and needs no coding background.
@@ -316,11 +333,11 @@ Yes — CDPL certificates for each module you complete, listed on each course pa
 
 ### Opening (answer block)
 
-> If you are looking for a data science course in Thane, here is the honest answer first: CDPL does not have a centre in Thane. Learners from Thane take our course in one of two ways: live online, in the same real-time batch as our classroom students, or in person at our Mira Road campus, reachable from Thane by road via Ghodbunder Road. The fee is the same either way; the syllabus and certificates are too. [CONFIRM A6]
+> If you are looking for a data science course in Thane, here is the honest answer first: CDPL does not have a centre in Thane. Learners from Thane take our course in one of two ways: live online, in the same real-time batch as our classroom students, or in person at our Mira Road campus, reachable from Thane by road via Ghodbunder Road. The fee is the same either way; the syllabus and certificates are too.
 
 ### H2 — How does the live online data science course work from Thane?
 
-> Online here means live, not recorded videos. You join the same session as the classroom batch, at the same time [CONFIRM A6], and can ask the trainer questions as they come up. You write code in your own notebook while the trainer works through the same problem.
+> Online here means live, not recorded videos. You join the same session as the classroom batch, at the same time, and can ask the trainer questions as they come up. You write code in your own notebook while the trainer works through the same problem.
 >
 > If you live in Thane, Kalwa, Mumbra or along the Central Line, this saves a long weekly commute without losing the trainer contact that makes a classroom worth it. [CONFIRM: are sessions recorded for revision?]
 
@@ -344,7 +361,7 @@ Yes — CDPL certificates for each module you complete, listed on each course pa
 
 ### H2 — Can you study data science from Thane while working full time?
 
-> If you work full time, plan for six to eight hours a week. Studying online removes the travel time that usually makes that hard to sustain. [CONFIRM: evening/weekend batch timings, shown from Sanity.]
+> If you work full time, plan for six to eight hours a week. Studying online removes the travel time that usually makes that hard to sustain, and Saturday batches run alongside weekday ones. [CONFIRM: evening batch timings, shown from Sanity.]
 
 ### H2 — Frequently asked questions *(FAQPage schema)*
 
@@ -355,7 +372,7 @@ No. CDPL's only classroom is in Mira Road. Thane learners study live online or t
 No — the fee is the same as the classroom course, inclusive of GST.
 
 **Is online data science training as good as classroom training?**
-The content and certificates are identical. [CONFIRM A6] What you trade is the in-room experience against the commute. If you are unsure, try a demo session in both modes.
+The content and certificates are identical. What you trade is the in-room experience against the commute. If you are unsure, try a demo session in both modes.
 
 **How do I get from Thane to the Mira Road campus?**
 By road via Ghodbunder Road. [CONFIRM: typical travel time and public transport option.]
@@ -387,13 +404,13 @@ Yes — the same assistance as classroom learners. [CONFIRM scope.]
 
 Each fee shows **inclusive of GST · one-time payment · same fee online or classroom**, with *\*Contact us to get the final price.* as visible text. **No "X% off" badge.** Figures are from V7 and must come from Sanity, so the city pages can never disagree with the course pages.
 
-> ⚠ **Today the city pages do not read Sanity.** Sanity has `course` and `city` schemas (`src/sanity/schemas/course.ts`, `city.ts`), but no code queries them. The city pages take price and duration from `src/data/cities/templates/data-science.ts` (`price: "₹1,50,000"`, `duration: "6 Months"`). There are two options:
+> ⚠ **Today the city pages do not read Sanity.** Sanity has `course` and `city` schemas (`src/sanity/schemas/course.ts`, `city.ts`), but no code queries them. The city pages take course details from `src/data/cities/templates/data-science.ts` (`price: "₹1,50,000"`, `duration: "6 Months"`). Since `a886d33e` the price is **not** shown or put in schema, but `duration` still becomes `courseWorkload: "P6M"`. To show the §6 fee table, there are two options:
 > 1. **Build the Sanity pricing read from [19 §4](19-pricing-and-batches-spec.md) first.** This is the right end state.
 > 2. **For the three kept pages, put the V7 table above into `overrides/data-science.ts` now**, and replace it when Sanity is wired.
 >
-> Never leave the ₹1,50,000 / 6 months template values on a page this document rewrites.
+> Never show the ₹1,50,000 template price, and never emit `P6M` on a page this document rewrites.
 
-**Campus block:** address, hours, phone, map and the "Book a Campus Visit" button — shared with `/mira-road-campus`. ⚠ The button must open a real visit form, not "Book a Free Demo" ([23 C4-06 follow-ups](23-developer-handover.md)).
+**Campus block:** address, hours, phone, map and the "Book a Campus Visit" button — shared with `/mira-road-campus`. ✅ Since `f6e875f3` the campus buttons open the enquiry form titled "Book a Campus Visit" — reuse that.
 
 **Schema on each page:** `BreadcrumbList` + `FAQPage` (that page's own FAQs) + a `Course` with `offers.priceSpecification.minPrice` and `valueAddedTaxIncluded: true`, `offers` once on the `Course`, and `CourseInstance` per real batch. `LocalBusiness` with the Mira Road address **only** — never a Thane or Mumbai address. **No `AggregateRating`.**
 
@@ -502,7 +519,7 @@ Found on 1 Dec 2026:
 | **"Learn at your own pace with recorded sessions"**, "complete it at your own pace" | `templates/data-science.ts:591`, `:673`; `components/city-courses/FaqSection.tsx:19` | All 181 DS city pages | Contradicts the live-batch, classroom/online offer this copy sells. [CONFIRM A6: are recordings given?] |
 | Title/description **"near {city} Station, Mumbai"** | `templates/data-science.ts:25–26` — the default for every city without an override | Thane and ~170 noindexed pages ("near Delhi Station, Mumbai") | False for every city except Mira Road |
 | "starts at lowest price" | `local-content.ts:219` (DS Mumbai) **and `:195` (Software Testing Mumbai)** | 2 pages | A placeholder, not a fee |
-| Schema `offers.price` **150000** and `timeRequired`/duration **`P6M`** | `templates/data-science.ts:30–33` → `parsePrice`/`parseDuration` in `src/app/(city-courses)/[slug]/page.tsx` | All 181 DS city pages | No V7 programme costs ₹1,50,000 or lasts 6 months. The schema must show the §6 figures |
+| Schema `courseWorkload` **`P6M`** *(price already removed in `a886d33e`)* | `templates/data-science.ts:30` `duration: "6 Months"` → `parseDuration` in `src/app/(city-courses)/[slug]/page.tsx` | All 181 DS city pages | No V7 programme lasts 6 months. Emit each programme's own hours (`PT95H` …) as in §6b, or omit |
 | `HowTo` schema "How to Enroll…" ("…high-paying tech career") | `generateCityCoursePageSchema` in `src/lib/schema-generators.ts` | Every city page | Google stopped showing HowTo rich results in 2023, so it earns nothing. The text is also an unsupported claim. Remove it |
 
 ---
@@ -570,7 +587,7 @@ The page itself is `src/app/(city-courses)/[slug]/page.tsx`.
 | False stats block | `src/components/city-courses/WhyChooseSection.tsx:208–211` | Remove the block, or feed it only verified figures (B1). It is shared by **every** city page |
 | "own pace / recorded" lines | `templates/data-science.ts:591, 673`; `FaqSection.tsx:19` | Rewrite after A6 is answered |
 | Template default title "near {city} Station, Mumbai" | `templates/data-science.ts:25–26` | Change to a neutral "Data Science Course in {city} — Live Online \| CDPL". It still matters for noindexed pages that are shared or linked |
-| Schema price / duration | `templates/data-science.ts:30–33` → `page.tsx` `parsePrice` / `parseDuration` | Kept pages: emit the §6 V7 figures (see the §6 note — Sanity is not wired). Never `150000` / `P6M` |
+| Schema duration | `templates/data-science.ts:30` → `page.tsx` `parseDuration` | Price is already out of schema (`a886d33e`). Kept pages: replace `P6M` with the §6b per-programme hours. Add price back only with the visible V7 fee table (R7) |
 | Drop `HowTo` schema | `src/lib/schema-generators.ts` → `generateCityCoursePageSchema` | Remove `howToSchema` from the returned list |
 | Redirects (C4-44) | `next.config.ts` → `redirects()` | Singular and plural sources, `permanent: true`. Remove each redirected city from `COURSE_CITIES` in `cities.ts` |
 | Footer links | `src/components/layout/CityFooter.tsx:75–103` | Keep Mumbai; add Mira Road and Thane; remove the redirected and noindexed cities |
