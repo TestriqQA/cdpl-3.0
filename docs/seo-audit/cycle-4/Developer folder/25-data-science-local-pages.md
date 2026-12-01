@@ -1,8 +1,18 @@
 # 25 — Data Science Local Pages: Content + Consolidation
 
 **Date:** 1 December 2026
-**Scope:** the Data Science city pages. **Three pages are kept and rewritten** (Mira Road, Mumbai, Thane). **Eight are redirected** (seven non-campus cities plus Mumbai Central).
-**Evidence:** live crawl and Search Console API, 1 Dec 2026 — 16 months to 28 Nov. Course facts come from `CDPL course Details & Fees.xlsx` (V7), and the GST and same-fee decisions from [19 §0](19-pricing-and-batches-spec.md).
+**Scope:** the Data Science city pages. **Three pages are kept and rewritten** (Mira Road, Mumbai, Thane). **Nine are redirected** (eight non-campus cities plus Mumbai Central).
+**Evidence:** live crawl and Search Console API, 1 Dec 2026 — 16 months to 28 Nov. Course facts come from `CDPL course Details & Fees.xlsx` (V7), and the GST and same-fee decisions from [19 §0](19-pricing-and-batches-spec.md). Revision 3 adds a check of the source code on `main` (commit `b1eb722d`, 30 Nov).
+
+> ### Revision 3 — 1 Dec 2026: checked against the code on `main`
+>
+> Revisions 1–2 were written from the live pages and Search Console. Revision 3 reads the code that builds them. Since PR #74 (30 Nov), city pages are built from `src/data/cities/` templates and overrides, not one large data file. What changed in this document:
+>
+> - **`/data-science-course-in-chennai` added to the redirects.** It is indexed, in the sitemap and linked from the footer, yet has **1,671 impressions and 0 clicks in 16 months** (§1, §8).
+> - **Six more claims to remove (§7).** "92% Job Placement", "5000+ Students Trained", "24/7 Mentor Support", "100%" job placement, "learn at your own pace / recorded sessions", and the template title "near {city} Station, Mumbai". Most of them sit in shared code, so they appear on **all 181** Data Science city pages, not only the three kept here.
+> - **The schema advertises ₹1,50,000 and 6 months (`P6M`).** That matches no V7 programme. It also emits `HowTo`, which Google no longer shows (§7).
+> - **City pages do not read Sanity today.** Every "from Sanity" in this document is the target design, not how the site works now (§6, §10).
+> - **Exact files and lines for each fix** are in §10.
 
 > ### Revision 2 — 1 Dec 2026: AEO · GEO · SXO · AIO pass
 >
@@ -13,7 +23,7 @@
 > ### How to use this document
 >
 > - **Content team:** §3–§5 are ready-to-publish copy. Anything in **[CONFIRM: …]** is a fact we do not have yet — **get it confirmed or delete the sentence. Do not publish a guess.**
-> - **Developer:** §6 is the price and campus block (rendered from Sanity, not typed into the copy), §7 lists what to remove from the live pages, and §8 is the redirect ticket (**C4-44**, also in [23](23-developer-handover.md)).
+> - **Developer:** §6 is the price and campus block (rendered from Sanity, not typed into the copy), §7 lists what to remove from the live pages, and §8 is the redirect ticket (**C4-44**, also in [23](23-developer-handover.md)). **Start with §10**, which says which file each change goes in.
 
 ---
 
@@ -29,6 +39,7 @@
 | `/data-science-course-in-hyderabad` | 1,391 / 1 / 61.2 | 119 / 0 / 39.7 | 61–82% | ↪ 301 |
 | `/data-science-course-in-delhi` | 2,767 / 1 / 50.8 — noindex | 39 / 0 / 59.1 | 61–89% | ↪ 301 |
 | `/data-science-course-in-bengaluru` | 303 / 0 / 65.0 — noindex | 0 | 61–89% | ↪ 301 |
+| `/data-science-course-in-chennai` *(added in rev. 3)* | 1,671 / 0 / 56.0 | 33 / 0 / 32.9 | same template | ↪ 301 |
 | `/data-science-course-in-mumbai-central` | noindex, still shown | 16 impr at pos 81.9 for `data science course in mumbai` | — | ↪ 301 to the Mumbai page |
 | `/software-testing-course-in-chennai` | 1,593 / 1 / 59.0 | 411 / 0 / 62.5 | 71% with Ahmedabad | ↪ 301 |
 | `/software-testing-course-in-ahmedabad` | 839 / 1 / 26.1 — noindex | 101 / 0 / 35.7 | 71% with Chennai | ↪ 301 |
@@ -376,6 +387,12 @@ Yes — the same assistance as classroom learners. [CONFIRM scope.]
 
 Each fee shows **inclusive of GST · one-time payment · same fee online or classroom**, with *\*Contact us to get the final price.* as visible text. **No "X% off" badge.** Figures are from V7 and must come from Sanity, so the city pages can never disagree with the course pages.
 
+> ⚠ **Today the city pages do not read Sanity.** Sanity has `course` and `city` schemas (`src/sanity/schemas/course.ts`, `city.ts`), but no code queries them. The city pages take price and duration from `src/data/cities/templates/data-science.ts` (`price: "₹1,50,000"`, `duration: "6 Months"`). There are two options:
+> 1. **Build the Sanity pricing read from [19 §4](19-pricing-and-batches-spec.md) first.** This is the right end state.
+> 2. **For the three kept pages, put the V7 table above into `overrides/data-science.ts` now**, and replace it when Sanity is wired.
+>
+> Never leave the ₹1,50,000 / 6 months template values on a page this document rewrites.
+
 **Campus block:** address, hours, phone, map and the "Book a Campus Visit" button — shared with `/mira-road-campus`. ⚠ The button must open a real visit form, not "Book a Free Demo" ([23 C4-06 follow-ups](23-developer-handover.md)).
 
 **Schema on each page:** `BreadcrumbList` + `FAQPage` (that page's own FAQs) + a `Course` with `offers.priceSpecification.minPrice` and `valueAddedTaxIncluded: true`, `offers` once on the `Course`, and `CourseInstance` per real batch. `LocalBusiness` with the Mira Road address **only** — never a Thane or Mumbai address. **No `AggregateRating`.**
@@ -474,6 +491,20 @@ Found on 1 Dec 2026:
 | **"starts at lowest price"** | Mumbai fee FAQ | A placeholder, not a fee |
 | "Master Data Science with our **industry-leading** certification course" | Mira Road, Thane meta descriptions | An unsupported superlative |
 
+**Added in revision 3, after reading the code on `main`:**
+
+| Claim or markup | Where it comes from | Reach | Why it comes out |
+|---|---|---|---|
+| **"92% Job Placement"**, **"5000+ Students Trained"**, **"24/7 Mentor Support"**, "10+ Years Experience" | `src/components/city-courses/WhyChooseSection.tsx:208–211` — hard-coded | **Every city page, all courses** | Placement rate and student count are unverified (decision B1). "24/7" is not a real service level |
+| "…with 92% …" in a placement FAQ | `src/data/cities/local-content.ts:208` | Mumbai pages | Same unverified rate |
+| `jobPlacement: "100%"`, `totalHours: "600+"`, `projects: "15+"` | `src/data/cities/templates/data-science.ts:563` | All 181 DS city pages | Reads as a guarantee; hours are wrong (max 255 h in V7) |
+| `{ number: "600+", label: "Hours of Training" }` | `templates/data-science.ts:42` | All 181 DS city pages | Max is 255 h |
+| **"Learn at your own pace with recorded sessions"**, "complete it at your own pace" | `templates/data-science.ts:591`, `:673`; `components/city-courses/FaqSection.tsx:19` | All 181 DS city pages | Contradicts the live-batch, classroom/online offer this copy sells. [CONFIRM A6: are recordings given?] |
+| Title/description **"near {city} Station, Mumbai"** | `templates/data-science.ts:25–26` — the default for every city without an override | Thane and ~170 noindexed pages ("near Delhi Station, Mumbai") | False for every city except Mira Road |
+| "starts at lowest price" | `local-content.ts:219` (DS Mumbai) **and `:195` (Software Testing Mumbai)** | 2 pages | A placeholder, not a fee |
+| Schema `offers.price` **150000** and `timeRequired`/duration **`P6M`** | `templates/data-science.ts:30–33` → `parsePrice`/`parseDuration` in `src/app/(city-courses)/[slug]/page.tsx` | All 181 DS city pages | No V7 programme costs ₹1,50,000 or lasts 6 months. The schema must show the §6 figures |
+| `HowTo` schema "How to Enroll…" ("…high-paying tech career") | `generateCityCoursePageSchema` in `src/lib/schema-generators.ts` | Every city page | Google stopped showing HowTo rich results in 2023, so it earns nothing. The text is also an unsupported claim. Remove it |
+
 ---
 
 ## 8. Redirects — ticket C4-44
@@ -487,6 +518,7 @@ Found on 1 Dec 2026:
 | `/data-science-course-in-hyderabad` | `/courses/ds-ml-courses` | Same |
 | `/data-science-course-in-delhi` | `/courses/ds-ml-courses` | Same |
 | `/data-science-course-in-bengaluru` | `/courses/ds-ml-courses` | Same |
+| `/data-science-course-in-chennai` *(rev. 3)* | `/courses/ds-ml-courses` | Same — 1,671 impressions, 0 clicks in 16 months |
 | `/data-science-course-in-mumbai-central` | `/data-science-course-in-mumbai` | A Mumbai locality page competing with the main Mumbai page |
 | `/software-testing-course-in-chennai` | `/courses/software-testing-course` | No campus |
 | `/software-testing-course-in-ahmedabad` | `/courses/software-testing-course` | No campus |
@@ -494,11 +526,12 @@ Found on 1 Dec 2026:
 **Why 301 and not delete.** These pages hold ~11,000 impressions of history and some inbound links. A 301 passes that on, and anyone with an old link lands somewhere useful; a 404 throws both away. The cost is small and known: Pune's 602 impressions in the last three months produced **zero clicks** at position 64.
 
 **Also:**
-1. Remove all eight from `sitemap.xml` (Pune, Kolkata, Hyderabad and Chennai are in it today).
-2. Remove any internal links that point at them — city lists, footers, "locations we serve".
-3. Keep `/courses/ds-ml-courses` focused on **online**: its title is already "Data Science Courses Online with Placement Support" — keep it that way.
+1. **Remove all nine from `sitemap.xml`.** Five are in it today: DS Pune, Kolkata, Hyderabad and Chennai, and Software Testing Chennai. The sitemap lists every slug that `isTier1Slug()` passes, and Pune, Kolkata, Hyderabad and Chennai are Tier 1 cities. **Do not take those cities out of `TIER_1_CITIES`** — that would de-index their other courses too. Instead, remove the redirected cities from that course's list in `src/data/cities/cities.ts` (`COURSE_CITIES["data-science"]` etc.). The page then stops being built, and the redirect answers first.
+2. **Also redirect the plural spellings directly** (`/data-science-courses-in-pune` and so on). Today these 308 to the singular. Once the singular 301s, that becomes two hops unless the plural is listed as its own source.
+3. **Remove internal links.** `src/components/layout/CityFooter.tsx` lines 79–103 link DS Delhi, Ahmedabad, Chennai, Bengaluru, Pune, Kolkata and Hyderabad. Replace them with **Mira Road** and **Thane**, which the footer does not link today. Then check "locations we serve".
+4. Keep `/courses/ds-ml-courses` focused on **online**: its title is already "Data Science Courses Online with Placement Support" — keep it that way.
 
-**Acceptance:** each From URL returns a single-hop 301 to its target, which returns 200. None of the eight remains in the sitemap or in any internal link.
+**Acceptance:** each From URL, singular or plural, returns a single-hop 301 to its target, which returns 200. None of the nine remains in the sitemap or in any internal link.
 
 > **Out of scope here, but next:** around 700 more noindexed city pages remain from the Aug 2026 tiering (commit `27786901`). The same evidence applies to them; decide them as a batch, not one by one.
 
@@ -515,3 +548,35 @@ Measured monthly with the GSC API (`node gsc.mjs`), against the **31 Aug – 28 
 | Thane | noindexed; 45.1 for `data science course in thane` when it was indexed | Indexed, then the head term reaches page 2–3 |
 
 No position is promised. The honest target is that the **right** page ranks for each term, and that course-intent clicks — **3 in the last quarter, site-wide** — start to rise.
+
+---
+
+## 10. Where each change goes in the code *(checked on `main` @ `b1eb722d`, 30 Nov 2026)*
+
+Since PR #74 (`refactor(cities): build city course pages from templates`), a city page is built from layers. Each later layer overrides the one before:
+
+1. `src/data/cities/templates/data-science.ts` — the text shared by all **181** Data Science city pages
+2. `src/data/cities/variants/data-science.ts` — shared alternative blocks a city can pick
+3. `src/data/cities/overrides/data-science.ts` — one city's own text (`"mira-road"` at line 1042, `thane` at 1088)
+4. `src/data/cities/local-content.ts` — city-wide FAQs and job-market text, merged in by the page
+
+The page itself is `src/app/(city-courses)/[slug]/page.tsx`.
+
+| Change | File | What to do |
+|---|---|---|
+| §3–§5 copy for Mira Road, Mumbai, Thane | `overrides/data-science.ts` (+ `local-content.ts` for FAQs) | Put the new copy in each city's override. **Do not edit the template for one city** — it changes all 181 pages |
+| Thane title (no "near Thane Station") | `overrides/data-science.ts` → `thane.metadata` | Today Thane only overrides keywords, so it inherits the template's false title |
+| Index Thane | `src/lib/city-tiers.ts` → `INDEXABLE_SLUG_OVERRIDES` | Add `'data-science-course-in-thane'`. The sitemap follows automatically, because it uses `isTier1Slug()` |
+| False stats block | `src/components/city-courses/WhyChooseSection.tsx:208–211` | Remove the block, or feed it only verified figures (B1). It is shared by **every** city page |
+| "own pace / recorded" lines | `templates/data-science.ts:591, 673`; `FaqSection.tsx:19` | Rewrite after A6 is answered |
+| Template default title "near {city} Station, Mumbai" | `templates/data-science.ts:25–26` | Change to a neutral "Data Science Course in {city} — Live Online \| CDPL". It still matters for noindexed pages that are shared or linked |
+| Schema price / duration | `templates/data-science.ts:30–33` → `page.tsx` `parsePrice` / `parseDuration` | Kept pages: emit the §6 V7 figures (see the §6 note — Sanity is not wired). Never `150000` / `P6M` |
+| Drop `HowTo` schema | `src/lib/schema-generators.ts` → `generateCityCoursePageSchema` | Remove `howToSchema` from the returned list |
+| Redirects (C4-44) | `next.config.ts` → `redirects()` | Singular and plural sources, `permanent: true`. Remove each redirected city from `COURSE_CITIES` in `cities.ts` |
+| Footer links | `src/components/layout/CityFooter.tsx:75–103` | Keep Mumbai; add Mira Road and Thane; remove the redirected and noindexed cities |
+
+**Already correct — no change:**
+- No `AggregateRating` on city pages. `Course` emits it only when the page has its own testimonials, and none do.
+- `LocalBusiness` schema appears only on the Mira Road page.
+- Mira Road and Mumbai are indexed; Thane is `noindex`.
+- `/courses/ds-ml-courses` returns 200 with the online title.

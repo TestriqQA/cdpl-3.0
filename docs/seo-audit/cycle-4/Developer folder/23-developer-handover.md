@@ -215,20 +215,31 @@ The listing was removed and both forms now permanently redirect to the jobs list
 
 ---
 
-## C4-44 · Redirect 8 non-campus / duplicate city pages — **added 1 Dec 2026**
-**Effort: S · Ship after the three rewritten pages in [25](25-data-science-local-pages.md) are live**
+## C4-44 · Redirect 9 non-campus / duplicate city pages — **added 1 Dec 2026, revised same day after a code check**
+**Effort: S–M · Ship after the three rewritten pages in [25](25-data-science-local-pages.md) are live**
 
-Full table, reasoning and acceptance criteria: **[25 §8](25-data-science-local-pages.md)**. In short:
+Full table, reasoning, acceptance criteria and **the file for each change: [25 §8 and §10](25-data-science-local-pages.md)**. The city pages are now built from `src/data/cities/` (PR #74), so check §10 before editing. In short:
 
-| From | 301 to |
+| From (singular **and** `-courses-in-` plural) | 301 to |
 |---|---|
-| `/data-science-course-in-{pune, kolkata, hyderabad, delhi, bengaluru}` | `/courses/ds-ml-courses` |
+| `/data-science-course-in-{pune, kolkata, hyderabad, delhi, bengaluru, chennai}` | `/courses/ds-ml-courses` |
 | `/data-science-course-in-mumbai-central` | `/data-science-course-in-mumbai` |
 | `/software-testing-course-in-{chennai, ahmedabad}` | `/courses/software-testing-course` |
 
-Remove all eight from `sitemap.xml` and from internal links. Then remove `noindex` from `/data-science-course-in-thane` — **only after** its "near Thane Station" wording is replaced.
+1. **Redirects:** add them in `next.config.ts`, plural sources included, so there is never a 308 → 301 chain.
+2. **Sitemap:** remove the redirected cities from `COURSE_CITIES` in `src/data/cities/cities.ts`. Do not edit `TIER_1_CITIES` — that would de-index the cities' other courses.
+3. **Footer:** in `CityFooter.tsx:75–103`, remove the dead links and add Mira Road and Thane.
+4. **Thane:** add `'data-science-course-in-thane'` to `INDEXABLE_SLUG_OVERRIDES` in `src/lib/city-tiers.ts` — **only after** its own `metadata` override replaces the template's "near Thane Station, Mumbai" title.
+5. **Same release, every city page:**
+   - Remove the "92% / 5000+ / 24/7" stats in `WhyChooseSection.tsx:208–211`.
+   - Remove the `HowTo` schema.
+   - Stop the schema emitting `150000` / `P6M` on the kept pages ([25 §7](25-data-science-local-pages.md)).
 
-**Acceptance:** each URL gives a single-hop 301 to a 200 target; none remains in the sitemap or in internal links; the Thane page is indexable and contains no "near Thane Station" text.
+**Acceptance:**
+- Each URL, singular or plural, gives a single-hop 301 to a 200 target.
+- None remains in the sitemap or in internal links.
+- The Thane page is indexable and contains no "near Thane Station" text.
+- No city page shows "92% Job Placement" or emits `HowTo`.
 
 ---
 
@@ -711,7 +722,7 @@ It checks: the five soft-404 routes return 404, a sample of `/blog/post/*` redir
 |---|---|---|
 | **1** | **C4-41**, C4-01, C4-02, C4-04 | Stops 20% of traffic hitting 404s and removes every live policy risk. None needs a decision |
 | **2** | C4-21, C4-08(a), C4-39, **C4-42, C4-43** *(C4-40 ✅ done)* | Measurement starts working; the 1,600-volume B2B keyword gets somewhere to convert; the remaining dead URLs close; the SDET page gets discovered; the space-in-slug post gets a real URL |
-| **3** | C4-05, C4-07, C4-12, campus follow-ups (C4-06 ✅ shipped), **C4-44** after the doc-25 copy is live | Heading outline and event proof — the prerequisites for the content work. Campus page: fix the visit button, add FAQ schema and campus images |
+| **3** | C4-05, C4-07, C4-12, campus follow-ups (C4-06 ✅ shipped), **C4-44** (9 redirects + shared-claim cleanup, see 25 §10) after the doc-25 copy is live | Heading outline and event proof — the prerequisites for the content work. Campus page: fix the visit button, add FAQ schema and campus images |
 | **4–5** | C4-27 → C4-38 | Prices and batches, once the six confirmations arrive. C4-36 ships **in the same release** as C4-28 so two prices are never live at once |
 | **6** | C4-11, C4-13, C4-14, C4-15, C4-17, C4-18, C4-08(b) | On-page cleanup and the blog archive |
 | Later | Backlog | — |
