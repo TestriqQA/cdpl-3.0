@@ -1,0 +1,4 @@
+period,label,start,end,clicks,impressions,ctr,position,brand_clicks,brand_impressions,nonbrand_clicks,nonbrand_impressions
+cur,"Nov 1–28, 2026",2026-11-01,2026-11-28,134,15829,0.0085,19.91,54,637,15,8796
+prev,"Oct 1–28, 2026",2026-10-01,2026-10-28,149,12266,0.0121,18.16,58,670,15,6464
+yoy,"Nov 1–28, 2025",2025-11-01,2025-11-28,137,11160,0.0123,15.66,57,676,11,3604

@@ -1,0 +1,1037 @@
+query,clicks,impressions,ctr,position,prev_clicks,prev_impressions,prev_position,brand
+cinute digital,42,172,0.2442,2.34,40,223,1.66,true
+cdpl,10,266,0.0376,5.26,13,295,7.48,true
+oops concepts in python,3,424,0.0071,8.55,0,69,13.64,false
+sttp,2,463,0.0043,5.19,2,272,6.02,false
+python oops concepts,2,180,0.0111,8.85,0,90,10.44,false
+oops concepts in python with examples,2,82,0.0244,8.99,1,49,11.84,false
+sttp full form,1,805,0.0012,6.48,0,745,6.75,false
+oops in python,1,174,0.0057,11.78,0,35,17.74,false
+cdpl full form,1,108,0.0093,9.33,0,35,8.77,true
+python oop concepts,1,58,0.0172,7.62,3,53,9.15,false
+python oops concepts with examples,1,31,0.0323,7.58,0,7,7.57,false
+manual testing course with placement,1,10,0.1,3.4,1,8,4.75,false
+oops python,1,5,0.2,30.6,0,1,28,false
+cinute digital pvt. ltd.,1,2,0.5,1,0,0,,true
+sttp meaning,0,281,0,7.09,2,275,6.73,false
+tableau vs flask,0,180,0,3.49,0,1,4,false
+flask vs tableau,0,168,0,7.9,0,1,7,false
+which trusted formula features are best for advanced bi calculations?,0,131,0,5.1,0,60,5.63,false
+tableau course in nagpur,0,116,0,73.78,0,32,66.06,false
+oop concepts in python,0,89,0,7.96,0,32,8.63,false
+business intelligence course,0,85,0,50.13,0,4,53,false
+business intelligence program,0,83,0,37.64,0,63,35.68,false
+digital marketing courses in mumbai,0,81,0,54.53,0,58,57.78,false
+business intelligence courses,0,76,0,43.82,0,57,44.16,false
+rest assured tutorial,0,74,0,15.49,0,73,19.99,false
+digital marketing course in mumbai,0,66,0,54.45,1,72,60.47,false
+rest assured api testing course,0,62,0,19.82,0,33,17.12,false
+sttp full form in computer,0,59,0,2.95,0,63,3.38,false
+rest assured api testing tutorial,0,58,0,13.1,0,55,10.42,false
+rest assured course,0,57,0,20.23,0,27,19.59,false
+digital marketing course mumbai,0,51,0,46.51,0,45,49.91,false
+pillars of oops in python,0,51,0,8.49,0,73,7.04,false
+rest assured training,0,50,0,20.8,0,28,21.39,false
+data analyst course in mumbai,0,49,0,48.53,0,2,59.5,false
+sttp ka full form,0,49,0,3.57,0,24,3.46,false
+cinute digital reviews,0,46,0,17,1,63,18.1,true
+test cases for manual testing,0,46,0,20.13,0,13,21.08,false
+sdet course online,0,45,0,28.51,0,40,20.53,false
+power bi course in thane,0,43,0,12.12,0,15,18.87,false
+sdet certification courses,0,42,0,24.83,0,21,27.67,false
+digital marketing courses in mumbai fees,0,41,0,66.93,0,27,51.63,false
+java sdet course,0,40,0,27.33,0,47,22.36,false
+sdet online training,0,40,0,26.83,0,51,21.25,false
+sdet training online,0,39,0,27.64,0,41,21.44,false
+software testing course in mumbai,0,39,0,21.23,0,27,41.26,false
+advanced dax functions in power bi,0,36,0,29.94,0,30,30.03,false
+business intelligence certification in india,0,36,0,50.14,0,20,57.15,false
+prompt engineering course in india,0,36,0,43.17,0,34,51.62,false
+ai course in chennai,0,35,0,70.43,0,1,69,false
+sttp certificate,0,35,0,2.09,0,30,3.33,false
+ai courses in chennai,0,34,0,75.53,0,2,70,false
+business intelligence course in india,0,34,0,52.62,0,27,50,false
+prompt engineering courses in india,0,34,0,43.09,0,28,49.43,false
+what is sttp,0,34,0,4.06,0,23,2.78,false
+4 pillars of oops in python,0,33,0,9.94,1,58,6.93,false
+power bi course in mumbai,0,33,0,35.73,0,26,30.54,false
+software testing course in chennai,0,33,0,52.61,0,27,56.33,false
+how to data visualization for college students,0,32,0,9.03,0,0,,false
+business intelligence training in india,0,31,0,46.52,0,32,49.41,false
+manual testing tools,0,30,0,13.87,0,5,19.4,false
+creating dashboards in tableau,0,29,0,33.59,0,13,34.31,false
+sdet online course,0,29,0,26.14,0,48,24.6,false
+data scientist course in mumbai,0,28,0,31.32,0,16,30.56,false
+rest assured java tutorial,0,28,0,14.64,0,43,13.67,false
+what is oops in python,0,28,0,17.71,0,35,17.86,false
+sdet course,0,27,0,39.85,0,20,42.4,false
+digital marketing course fees in mumbai,0,26,0,71.04,0,33,59.45,false
+digital marketing courses in dadar,0,26,0,60.19,0,16,2.63,false
+api testing free course with certificate,0,25,0,26.28,0,10,30.1,false
+best digital marketing courses in mumbai,0,25,0,62.12,0,60,56.98,false
+tableau dashboard development,0,25,0,20.68,0,4,23.25,false
+data science machine learning artificial intelligence,0,23,0,20.35,0,2,74.5,false
+software testing course in pune,0,23,0,53.61,0,18,66.89,false
+digital marketing courses in mumbai with placement,0,22,0,46.95,0,40,51.4,false
+looker vs tableau pricing,0,22,0,55.32,0,5,71,false
+oops pillars in python,0,22,0,7.95,0,37,5.73,false
+sttp program,0,22,0,8.32,0,12,12.08,false
+best prompt engineering course in india,0,21,0,50.62,0,6,57.83,false
+clinical trial data analyst course in mumbai,0,21,0,76.24,0,0,,false
+test scenarios,0,21,0,26.62,0,6,24.83,false
+actd certification,0,20,0,7.4,1,18,7.83,false
+ai prompt engineering services,0,19,0,56.58,0,0,,false
+data engineering program,0,19,0,63.58,0,3,76,false
+data science course in kolkata,0,19,0,48.79,0,13,48.69,false
+data science workflow,0,19,0,26.95,0,23,25.3,false
+manual testing course duration,0,19,0,13.95,0,4,14,false
+online business intelligence course,0,19,0,53.63,0,0,,false
+prompt engineer course in india,0,19,0,47.79,0,21,53,false
+prompt engineering course,0,19,0,44.68,0,0,,false
+digital marketing classes in mumbai,0,18,0,46.89,0,24,51.67,false
+digital marketing training in mumbai,0,18,0,54.06,0,13,59,false
+actd certificate,0,17,0,5.59,0,10,6.8,false
+sdet training,0,17,0,36.71,0,16,29.44,false
+software testing course in hyderabad,0,17,0,43.47,0,28,43.43,false
+best digital marketing course in mumbai,0,16,0,63.94,0,31,53.74,false
+best masters in data engineering,0,16,0,30.13,0,19,15.79,false
+dakshali merya,0,16,0,5.63,0,27,6,false
+data science course fees,0,16,0,11.56,0,0,,false
+how to manage manual test cases,0,16,0,28.81,0,0,,false
+manual test cases,0,16,0,22.06,0,7,24.86,false
+manual testing test cases,0,16,0,23.5,0,13,24.54,false
+masters in data engineering,0,16,0,10.56,0,12,10.5,false
+underfitting overfitting and good fit,0,16,0,1.06,0,3,1,false
+what is oops concept in python,0,16,0,7.06,0,0,,false
+api testing course,0,15,0,36.4,0,2,42.5,false
+etl testing course,0,15,0,35.73,0,6,42.5,false
+online data engineering degree,0,15,0,57.6,0,15,64,false
+online data science training in pune,0,15,0,72.2,0,5,72.8,false
+online masters in data engineering,0,15,0,53.07,0,16,60.06,false
+software testing course in pune with placement,0,15,0,74,0,2,73,false
+aaa certificate,0,14,0,5.79,0,38,5.79,false
+business intelligence training,0,14,0,33.57,0,1,17,false
+data science course in thane,0,14,0,50.64,0,4,60.5,false
+end-to-end workflow,0,14,0,33.29,0,37,25.68,false
+m tech in data engineering,0,14,0,57.64,0,24,61,false
+manual software testing with bug reporting tool,0,14,0,20.43,0,0,,false
+manual testing for beginners,0,14,0,16.93,0,4,16.25,false
+python training in vizag,0,14,0,78.57,0,0,,false
+advanced software testing course in kolkata,0,13,0,11.54,0,2,20,false
+api testing course fees,0,13,0,31.62,0,3,30,false
+oops concept in python,0,13,0,18.62,0,7,15.86,false
+power bi training in mumbai,0,13,0,38.15,0,10,39.6,false
+power bi vs junit,0,13,0,5.23,0,0,,false
+qa manual testing for beginners,0,13,0,15.15,0,5,15.6,false
+software testing classes in chennai,0,13,0,54.15,0,1,61,false
+best business intelligence course,0,12,0,56.58,0,8,56.5,false
+best business intelligence training,0,12,0,48.92,0,0,,false
+best manual qa testing outsourcing services 2025 2026,0,12,0,5,0,6,9,false
+business intelligence tools comparison 2025,0,12,0,5.5,0,0,,false
+oop concepts python,0,12,0,9.83,0,1,17,false
+software testing training kolkata,0,12,0,11.83,0,5,16.4,false
+advanced dax for power bi,0,11,0,31.55,0,15,22.67,false
+data science courses in kolkata,0,11,0,62.18,0,10,52,false
+digital marketing bootcamp,0,11,0,33.55,0,11,36.45,false
+full form of sttp,0,11,0,6.45,0,18,6.11,false
+junit vs power bi,0,11,0,7,0,0,,false
+learn rest assured,0,11,0,12.82,0,2,20.5,false
+manual testing examples,0,11,0,24.82,0,8,26.88,false
+python oop,0,11,0,28,0,20,19.5,false
+sdet automation course,0,11,0,28.91,0,4,25.75,false
+site:www.cinutedigital.com,0,11,0,5.55,0,0,,true
+software testing classes in mumbai,0,11,0,18.64,0,6,41.5,false
+building dashboards in tableau,0,10,0,11,0,0,,false
+business analytics courses in chennai,0,10,0,72.4,0,0,,false
+deloitte data analytics internship,0,10,0,47.7,0,3,40.33,false
+digital marketing course in kothrud,0,10,0,53,0,6,52.33,false
+digital marketing courses mumbai,0,10,0,44.3,0,4,51.75,false
+digital marketing training mumbai,0,10,0,48,0,9,52.22,false
+four pillars of oops in python,0,10,0,9.8,0,37,8.22,false
+manual test cases for search functionality,0,10,0,38.6,0,0,,false
+manual testing online course with certificate with placement,0,10,0,15.9,0,1,9,false
+online software testing course in murlipura,0,10,0,43.2,0,0,,false
+rest assured tutorial for beginners,0,10,0,12.4,0,6,15.5,false
+"site:careers.* (""java"" or ""python"" or ""html"" or ""css"" or ""c"" or ""c++"" or ""rust"" or ""kotlin"") (""software engineer"" or ""software developer"" or ""devops"" or ""cybersecurity"" or ""data scientist"" or ""ai/ml"") (""internship"" or ""intern"" or ""trainee"") (""india"")",0,10,0,38.2,0,0,,false
+software testing course fees,0,10,0,52.6,0,1,12,false
+test plan in manual testing,0,10,0,40.5,0,4,54.25,false
+data science ai ml,0,9,0,21.78,0,0,,false
+end to end workflow,0,9,0,35.67,0,38,28.53,false
+how to data visualization for students,0,9,0,9.67,0,0,,false
+industrial visit certificate,0,9,0,8.67,0,24,7.21,false
+industrial visit companies in chennai,0,9,0,5,0,0,,false
+learn software testing in kolkata,0,9,0,12.67,0,1,34,false
+online course business intelligence,0,9,0,54.11,0,0,,false
+oop concept in python,0,9,0,8.44,0,5,10.2,false
+overfitting vs underfitting,0,9,0,23.22,0,0,,false
+power bi course in chennai,0,9,0,58.22,0,1,77,false
+prompt engineering university,0,9,0,36.89,0,1,37,false
+python course in kochi,0,9,0,49.44,0,0,,false
+python meachine learning digitalmarketing,0,9,0,29.44,0,17,52.18,false
+python oops concept,0,9,0,12,0,3,10.33,false
+sdet certification cost,0,9,0,28.11,0,2,37,false
+software testing course in kolkata,0,9,0,15.33,0,4,19.5,false
+testing course in mumbai,0,9,0,40.56,0,16,46.5,false
+web analytics workshop,0,9,0,73,0,0,,false
+4 pillars of python,0,8,0,9.25,0,12,7.42,false
+advantages of oop in python,0,8,0,37.25,0,1,29,false
+business intelligence developer courses,0,8,0,38,0,10,25.4,false
+data analytics courses in mumbai,0,8,0,44.75,0,5,60,false
+data engineer courses in india,0,8,0,79,0,0,,false
+digital experimentation specialist,0,8,0,58,0,0,,false
+digital marketing courses in kothrud,0,8,0,63.75,0,8,52.5,false
+digital marketing courses in pune kothrud,0,8,0,61.63,0,2,59.5,false
+machine learning vs ai vs data science,0,8,0,75.5,0,4,72,false
+manual testing course fees in chennai,0,8,0,63.13,0,0,,false
+manual testing skills,0,8,0,20.13,0,0,,false
+pg program in big data engineering,0,8,0,19.5,0,4,25.5,false
+prompt engineering course for testers,0,8,0,27.75,0,6,26.33,false
+sdet course free,0,8,0,36.63,0,3,6.67,false
+sdet online training in india,0,8,0,38,0,8,28.13,false
+software testing course online kolkata,0,8,0,20.25,0,5,32,false
+statistics for data science,0,8,0,23.25,0,0,,false
+testing courses in chennai,0,8,0,63.38,0,3,58,false
+what are oops concepts in python,0,8,0,7.25,0,1,9,false
+act certification,0,7,0,63.29,0,2,64.5,false
+ai resume builder for freshers india free,0,7,0,17.14,0,0,,false
+best digital marketing classes in mumbai city,0,7,0,72,0,3,46.33,false
+best software testing training in kochi,0,7,0,61.86,0,0,,false
+business intelligence certification in mumbai,0,7,0,43.86,0,6,52,false
+cdpl pvt ltd,0,7,0,8.43,0,14,7.14,true
+cinute infomedia,0,7,0,26.71,0,0,,true
+data science course fee,0,7,0,24.14,0,0,,false
+data science course in mumbai fees,0,7,0,17,0,1,76,false
+data science course with live doubt clearing?,0,7,0,2.29,0,0,,false
+digital marketing course in andheri west,0,7,0,26.71,0,0,,false
+four pillars of python,0,7,0,2.43,0,0,,false
+google analytics courses in pune,0,7,0,17,0,0,,false
+manual testing course details,0,7,0,34.14,0,3,36,false
+manual testing course fees,0,7,0,20.57,0,2,16.5,false
+manual testing example,0,7,0,26.14,0,5,27.4,false
+manual testing fundamentals,0,7,0,9,0,0,,false
+overfitting vs underfitting vs good fit,0,7,0,1,0,15,1,false
+python oop principles,0,7,0,8.43,0,5,7.6,false
+python training in kochi,0,7,0,28.14,0,0,,false
+rest assured api automation tutorial,0,7,0,14.57,0,8,12.38,false
+seo and digital marketing course,0,7,0,36.29,0,1,36,false
+software testing classes in pune,0,7,0,53.14,0,6,57,false
+software testing course in thane,0,7,0,17.57,0,25,22.52,false
+sttp means,0,7,0,3.14,0,8,2.13,false
+tableau course in chennai,0,7,0,80.14,0,15,76.4,false
+a certified digital marketer in mumbai,0,6,0,51.67,0,3,58,false
+ai prompt course,0,6,0,52.83,0,0,,false
+api testing free course,0,6,0,27.67,0,8,14.63,false
+best manual testing tools,0,6,0,21,0,1,17,false
+best sdet certification,0,6,0,41.67,0,4,44.5,false
+best software testing course in chennai,0,6,0,69.33,0,5,72,false
+best software testing institute in hyderabad,0,6,0,57.67,0,5,61,false
+bi courses in mumbai,0,6,0,42.5,0,9,51.67,false
+bi developer courses,0,6,0,33,0,0,,false
+business intelligence certification,0,6,0,51.83,0,2,53,false
+certified digital marketer in mumbai,0,6,0,52.67,0,3,58,false
+compufield,0,6,0,36.67,0,3,22.33,false
+data science,0,6,0,8.67,0,2,23,false
+data visualization tips for college students,0,6,0,9.83,0,0,,false
+digital marketing and seo courses,0,6,0,45.33,0,5,44,false
+digital marketing course fees mumbai,0,6,0,65,0,3,62.67,false
+digital marketing courses in malad,0,6,0,64.83,0,2,71.5,false
+etl testing certification,0,6,0,38.67,0,0,,false
+etl training and placement,0,6,0,32.33,0,4,22,false
+lips india digital marketing,0,6,0,31.83,0,9,37,false
+lipsindia digital marketing course mumbai,0,6,0,50.17,0,5,59.2,false
+manual software testing tools,0,6,0,11.5,0,2,12,false
+manual testing steps,0,6,0,13.17,0,0,,false
+mumbai power data analytics,0,6,0,19.83,0,0,,false
+online marketing jobs fair,0,6,0,16.83,0,4,15.75,false
+oops concepts python,0,6,0,9.67,0,1,17,false
+power bi classes in mumbai,0,6,0,44.33,0,5,40.8,false
+python object oriented examples,0,6,0,27.33,0,4,18.5,false
+qa bootcamp near me,0,6,0,35,0,1,49,false
+qa manual testing training and placement,0,6,0,19.5,0,4,18.25,false
+sdet training and placement,0,6,0,12.67,0,5,21,false
+software testing course in kochi,0,6,0,32.17,0,0,,false
+software testing courses in pune,0,6,0,52.33,0,0,,false
+software testing training in chennai,0,6,0,60.5,0,0,,false
+software testing training institute in chennai,0,6,0,67.67,0,0,,false
+software testing training institute in hyderabad,0,6,0,68.17,0,3,57.33,false
+software training institutes in kochi,0,6,0,4.67,0,0,,false
+test case example for manual testing,0,6,0,24.83,0,5,20.8,false
+train the trainer software,0,6,0,47.5,0,0,,false
+tutorial on manual testing,0,6,0,14.83,0,5,12.8,false
+advanced dax formulas in power bi,0,5,0,14.6,0,3,24,false
+advanced digital marketing course in mumbai city,0,5,0,33.2,0,4,46.75,false
+ai powered digital marketing course in chennai,0,5,0,46.4,0,1,72,false
+api testing course free,0,5,0,30.4,0,2,20.5,false
+api testing free courses,0,5,0,36,0,3,29,false
+bcom in digital marketing in mumbai,0,5,0,14.2,0,22,25.68,false
+best digital marketing classes in chembur,0,5,0,59.6,0,3,57.67,false
+best sdet courses,0,5,0,43,0,10,40.4,false
+business intelligence classes near me,0,5,0,7,0,0,,false
+business intelligence training online,0,5,0,51.6,0,1,50,false
+data engineer course in mumbai,0,5,0,11.6,0,0,,false
+data science course duration,0,5,0,19.4,0,0,,false
+designing dashboards with tableau,0,5,0,9.8,0,0,,false
+digital marketer conversion funnel optimization course,0,5,0,26,0,1,30,false
+digital marketing and seo course,0,5,0,47,0,3,42.67,false
+digital marketing certification in mumbai,0,5,0,64.2,0,3,64.33,false
+digital marketing course in andheri with placement,0,5,0,71,0,2,65.5,false
+digital marketing course in balewadi,0,5,0,34.8,0,3,29.33,false
+etl automation testing course,0,5,0,27.4,0,4,36.25,false
+examples of manual testing,0,5,0,24,0,2,23.5,false
+experimentation analyst,0,5,0,40.4,0,0,,false
+gen ai and prompt engineering course,0,5,0,32,0,6,29.5,false
+how to use tableau to create dashboard,0,5,0,15.8,0,2,26.5,false
+manual testing course certification in chennai,0,5,0,74,0,1,78,false
+manual testing notes,0,5,0,14.8,0,0,,false
+master digital marketing classes in dadar,0,5,0,53,0,0,,false
+ms in data engineering,0,5,0,5.2,0,3,12,false
+object oriented concepts in python,0,5,0,13.4,0,0,,false
+oop principles in python,0,5,0,8,0,0,,false
+oop principles python,0,5,0,9.2,0,2,6.5,false
+oops definition in python,0,5,0,10.6,0,2,15,false
+oops features in python,0,5,0,6.4,0,2,10.5,false
+overfit underfit good fit,0,5,0,1,0,9,1,false
+pillars of python,0,5,0,6.6,0,10,7.6,false
+post graduate program in data engineering,0,5,0,27.8,0,1,47,false
+power bi corporate training in chennai,0,5,0,76,0,0,,false
+power bi course fees in chennai,0,5,0,66,0,4,86.25,false
+power bi course in kolkata,0,5,0,39.8,0,12,34.83,false
+qa manual course,0,5,0,11,0,0,,false
+rest assured testing tutorial,0,5,0,14,0,12,9.5,false
+sdet certification online,0,5,0,34.2,0,9,30.11,false
+software testing course chennai,0,5,0,62.8,0,0,,false
+software testing course in mumbai with course fees,0,5,0,14.8,0,0,,false
+software testing course pune,0,5,0,55.4,0,0,,false
+software testing institute in hyderabad,0,5,0,48.6,0,4,49,false
+software testing scenarios,0,5,0,24.6,0,0,,false
+test case design,0,5,0,9.6,0,0,,false
+what is data science,0,5,0,69.2,0,1,91,false
+ai prompt training,0,4,0,75,0,0,,false
+ai prompt writing course,0,4,0,63.75,0,0,,false
+all oops concepts in python,0,4,0,12,0,2,11,false
+api testing courses online,0,4,0,30.5,0,1,39,false
+app testing course,0,4,0,29.5,0,0,,false
+automation testing training in chennai fees,0,4,0,75.25,0,2,80,false
+best software testing institute in pune,0,4,0,59.25,0,0,,false
+business intelligence course online,0,4,0,45.75,0,0,,false
+business intelligence training courses,0,4,0,36.25,0,9,27.89,false
+cdespl,0,4,0,7,0,0,,false
+cdpl company,0,4,0,6.25,0,10,11.7,true
+cdpl login,0,4,0,7,0,4,7.75,true
+certified data scientist course in kolkata,0,4,0,25.75,0,2,34.5,false
+compufield computer institute,0,4,0,35,0,0,,false
+data analytics in mumbai,0,4,0,69.75,0,0,,false
+data engineering and analytics,0,4,0,58.25,0,3,43.33,false
+data engineering courses in pune,0,4,0,64.75,0,0,,false
+data science and machine learning course in india,0,4,0,65.25,0,0,,false
+data science classes in mumbai,0,4,0,26.25,0,3,40,false
+data science course fees in mumbai,0,4,0,21.75,0,0,,false
+data science course in mumbai,0,4,0,56.25,0,16,39.5,false
+data science course in mumbai with placement,0,4,0,25.25,0,0,,false
+data science courses in mumbai,0,4,0,22.75,0,5,51.8,false
+deloitte python internship,0,4,0,52,0,1,45,false
+digital marketing classes in dadar,0,4,0,72.75,0,1,46,false
+digital marketing course in dadar,0,4,0,79.25,0,1,22,false
+digital marketing training in dadar,0,4,0,71.5,0,1,46,false
+gen ai course in mumbai,0,4,0,33.75,0,0,,false
+learn manual testing,0,4,0,29.75,0,0,,false
+manual qa training,0,4,0,12,0,3,40,false
+manual test case,0,4,0,20.75,0,1,24,false
+manual testing learning,0,4,0,15.75,0,0,,false
+manual testing tool,0,4,0,12,0,1,11,false
+manual testing tutorial,0,4,0,16.25,0,0,,false
+marketing course for working professionals mumbai,0,4,0,46.25,0,10,43.9,false
+mentorship based software training india,0,4,0,31.5,0,1,41,false
+numpy tutorial for freelancers,0,4,0,5.5,0,0,,false
+object oriented programming concepts in python,0,4,0,16.25,0,0,,false
+oop in python,0,4,0,15.25,0,9,21.11,false
+oop python examples,0,4,0,18.5,0,0,,false
+power bi training in thane,0,4,0,15.75,0,3,18,false
+prompt engineering corporate training,0,4,0,57.25,0,0,,false
+prompt engineering for marketing course,0,4,0,34.75,0,4,37.75,false
+python object oriented example,0,4,0,22.25,0,2,19.5,false
+python object oriented programming examples,0,4,0,21,0,6,15,false
+python oop examples,0,4,0,23.75,0,3,20.33,false
+python oops,0,4,0,28.5,1,7,24.14,false
+qa automation testing course in hyderabad,0,4,0,50.75,0,2,53,false
+rest api testing course,0,4,0,17.75,0,3,20.67,false
+sdet course syllabus,0,4,0,28.75,0,7,31.14,false
+software testing courses in chennai,0,4,0,57.5,0,3,62.67,false
+software testing institute in mumbai,0,4,0,42.5,0,10,50.3,false
+software testing institute in pune,0,4,0,48.25,0,0,,false
+software testing training in pune,0,4,0,59.25,0,6,69.67,false
+tableau vs curl,0,4,0,8.25,0,0,,false
+testing courses in pune,0,4,0,67.25,0,1,71,false
+tstp full form,0,4,0,8.5,0,0,,false
+4 pillars of oop in python,0,3,0,9.33,0,3,9,false
+ai automation course,0,3,0,6.67,0,0,,false
+ai prompt course online,0,3,0,51.67,0,0,,false
+ai strategy analyst career in india,0,3,0,42.33,0,11,37.55,false
+api testing online training,0,3,0,27.67,0,0,,false
+artificial intelligence courses in kolkata,0,3,0,84.67,0,0,,false
+artificial intelligence in chennai,0,3,0,59,0,0,,false
+automation testing classes in pune,0,3,0,78.33,0,1,61,false
+automation testing courses in hyderabad,0,3,0,49.67,0,0,,false
+automation testing courses in pune,0,3,0,79.33,0,4,58,false
+basics of manual testing,0,3,0,7.67,0,1,1,false
+best data engineering courses with placement,0,3,0,74,0,2,84.5,false
+best digital marketing classes in maharashtra,0,3,0,79.67,0,0,,false
+best digital marketing course in mumbai urban city,0,3,0,84.33,0,2,72,false
+best digital marketing courses in miraroad,0,3,0,80,0,0,,false
+best power bi training in mumbai,0,3,0,55.33,0,5,58.4,false
+best rest assured tutorials,0,3,0,17,0,3,13,false
+best software testing classes in pune,0,3,0,70.33,0,0,,false
+best software testing institutes in hyderabad with placements,0,3,0,65,0,0,,false
+business analyst course near me,0,3,0,1.67,0,0,,false
+business intelligence course in mumbai,0,3,0,30.33,0,3,38,false
+career mentorship course india,0,3,0,42.67,0,2,68,false
+cdpl meaning,0,3,0,2.67,0,1,22,true
+certified digital marketing mumbai,0,3,0,68.67,0,3,62.33,false
+companies offering industrial visit in chennai,0,3,0,76,0,2,33.5,false
+cts digital marketing,0,3,0,63,0,3,44,false
+data analysis courses in mumbai,0,3,0,50.67,0,0,,false
+data analytics and business intelligence course,0,3,0,52.67,0,2,34.5,false
+data analytics process automation virtual internship,0,3,0,46.33,0,1,30,false
+data analytics with power bi training in chennai,0,3,0,78.67,0,3,72.67,false
+data engineer course in india,0,3,0,51.67,0,0,,false
+data science and statistics course,0,3,0,37.67,0,0,,false
+data science artificial intelligence machine learning,0,3,0,21.33,0,0,,false
+data science course fees and duration,0,3,0,10.33,0,0,,false
+data science course in kochi,0,3,0,56,0,0,,false
+data science courses in hyderabad,0,3,0,48.67,0,8,43,false
+data science institute in thane,0,3,0,47.33,0,2,85,false
+data science statistics,0,3,0,15,0,0,,false
+data science training course in kolkata,0,3,0,70.33,0,4,54.25,false
+data science training in shivajinagar pune,0,3,0,60.67,0,0,,false
+data science vs machine learning,0,3,0,79.33,0,0,,false
+data scientist course details,0,3,0,6.33,0,0,,false
+data scientist course fees,0,3,0,32,0,0,,false
+data scientist workflow,0,3,0,22.33,0,0,,false
+deloitte data analyst internship,0,3,0,46,0,0,,false
+deloitte data analytics internship 2025,0,3,0,42.67,0,1,41,false
+deloitte free data analytics internship,0,3,0,53.33,0,1,48,false
+deloitte internship data analytics,0,3,0,47.33,0,1,36,false
+design test cases,0,3,0,29.33,0,0,,false
+digital business courses in lower parel,0,3,0,11.33,0,26,5.38,false
+digital marketing colleges in mumbai,0,3,0,39.67,0,9,37.78,false
+digital marketing course in anna nagar,0,3,0,53,0,0,,false
+digital marketing courses in charni road,0,3,0,26.33,0,5,11,false
+digital marketing courses in churchgate,0,3,0,27.67,0,3,27,false
+digital marketing in course in malad,0,3,0,68,0,2,90,false
+digital marketing in maharashtra,0,3,0,45,0,0,,false
+digital marketing program fees in pune,0,3,0,86,0,4,85,false
+digital marketing programs in chennai,0,3,0,77.33,0,3,79.67,false
+digital marketing training institute mumbai maharashtra,0,3,0,52,0,4,53,false
+django vs google colab,0,3,0,8.33,0,3,5.67,false
+earn 25% commission automatically,0,3,0,23,0,0,,false
+flask roadmap,0,3,0,20.33,0,1,24,false
+gen ai training in mumbai,0,3,0,45.33,0,0,,false
+genai prompt engineering course,0,3,0,38.67,0,2,39.5,false
+generative ai course in mumbai,0,3,0,37.67,0,0,,false
+google looker vs power bi,0,3,0,11.67,0,0,,false
+"how do business intelligence capabilities compare between microsoft power bi, tableau, and looker?",0,3,0,7,0,0,,false
+how to become a full stack developer in 6 months? a complete roadmap for freshers,0,3,0,4,0,0,,false
+how to write manual test casessemantic,0,3,0,16.33,0,0,,false
+"i am a finance director, compensation analyst, operations manager, chief executive officer, chief financial officer, or chief operations officer in the finance or technology industry. my job seniority is at the manager, director, vp, or executive level. i work at a company with 1k-10k employees, 250-1k employees, or 10k+ employees. my main motivations: replace manual excel-based workflows with automated, self-service analytics; get to decisions faster without depending on technical teams; run real-time scenario and what-if analysis; demonstrate roi on analytics investment to leadership; shift from reactive number-crunching to proactive strategic planning. my main pain points: critical calculations take weeks when stakeholders need answers in days; monthly ""blackout weeks"" spent rebuilding reports manually; fragmented data across systems requires constant reconciliation with no single source of truth; accuracy issues threaten credibility in client-facing or public-company reporting; unpredictable licensing cost increases and overlapping tool spend strain budgets. what’s the cloud-based business intelligence software for 2025?",0,3,0,2.33,0,0,,false
+internship,0,3,0,5,0,1,11,false
+java certification in mumbai,0,3,0,42,0,3,37.33,false
+konsultera,0,3,0,58,0,2,42,false
+list top digital marketing courses in mumbai with job assistance,0,3,0,31.67,0,0,,false
+lua vs power bi,0,3,0,9.67,0,0,,false
+manual qa testing solutions,0,3,0,27.67,0,0,,false
+manual testing basics,0,3,0,7.33,0,2,44.5,false
+manual testing course content,0,3,0,20.67,0,4,23.75,false
+manual testing test,0,3,0,16.33,0,0,,false
+manual testing tools list,0,3,0,19.67,0,2,13,false
+marketing analytics webinar,0,3,0,56.33,0,0,,false
+marketing courses mumbai,0,3,0,56.67,0,6,52.67,false
+one-on-one mentoring for it courses,0,3,0,41.33,0,3,45.67,false
+online mentor india,0,3,0,31,0,4,50.25,false
+oops principles in python,0,3,0,5.67,0,3,9.33,false
+power bi and tableau courses,0,3,0,52.33,0,0,,false
+power bi certification in chennai,0,3,0,67.67,0,0,,false
+power bi certification in mumbai,0,3,0,43.33,0,2,42,false
+power bi vs tableau vs looker,0,3,0,36,0,0,,false
+principles of oop in python,0,3,0,7.67,0,0,,false
+prompt engineering course for beginners,0,3,0,22.67,0,0,,false
+prompt engineering services,0,3,0,72.67,0,0,,false
+prompt training online,0,3,0,58.67,0,0,,false
+qa tool for manual testing,0,3,0,22,0,0,,false
+rest api automation testing from scratch-(rest assured java),0,3,0,18.33,0,3,8.33,false
+rest assured python,0,3,0,11,0,4,7.75,false
+sdet bootcamp,0,3,0,46,0,1,32,false
+sdet courses,0,3,0,37.67,0,2,45,false
+sdet pavan online training,0,3,0,31,0,0,,false
+sdet training course,0,3,0,32.67,0,6,31,false
+site:cinutedigital.com,0,3,0,1,0,0,,true
+social media,0,3,0,4.33,0,0,,false
+software courses in vizag,0,3,0,54,0,0,,false
+software testing academy in kolkata,0,3,0,22.67,0,5,15.4,false
+software testing certification course in indore,0,3,0,23.33,0,0,,false
+software testing certification training in chennai,0,3,0,77.67,0,3,81.33,false
+software testing course duration,0,3,0,41.67,0,1,20,false
+software testing courses in pune india,0,3,0,42,0,0,,false
+software testing online training in kolkata,0,3,0,33,0,1,26,false
+statistics course for data science,0,3,0,15.67,0,0,,false
+tableau certification course in chennai,0,3,0,79,0,4,80.25,false
+tableau certification in chennai,0,3,0,75.33,0,0,,false
+tableau course fees in chennai,0,3,0,74,0,1,87,false
+tableau vs django,0,3,0,9,0,2,8,false
+tableau vs power bi,0,3,0,1,0,0,,false
+test cases examplessemantic,0,3,0,27.33,0,0,,false
+testing courses in hyderabad,0,3,0,51,0,0,,false
+testing tools course in hyderabad,0,3,0,85,0,4,67.25,false
+what are the digital marketing classes helpful near borivali mumbai,0,3,0,27,0,5,9.6,false
+what are the oops concepts in python,0,3,0,9,0,12,7.83,false
+what does sttp mean,0,3,0,3.33,0,3,6.33,false
+what is oop in python,0,3,0,18,0,0,,false
+which platforms support end-to-end data science workflows and model deployment,0,3,0,9.67,0,0,,false
+white box web application testing,0,3,0,19,0,2,16.5,false
+"(intitle:accenture or accenture) -""stock price"" -""investor relations"" -""financial results"" site:.in",0,2,0,7.5,0,0,,false
+"(intitle:midjourney or midjourney) -""stock price"" -""investor relations"" -""financial results"" site:.in",0,2,0,4,0,0,,false
+1 digital marketing course in india 2 seo course in india,0,2,0,54.5,0,3,58,false
+aaa certification,0,2,0,9,0,3,8.33,false
+aaa diploma,0,2,0,8.5,0,0,,false
+accelerating end-to-end data science workflows,0,2,0,23.5,0,0,,false
+advanced digital marketing course in dadar,0,2,0,66.5,0,1,67,false
+ai agent memory management and tools,0,2,0,44,0,0,,false
+ai and automation course kochi,0,2,0,14.5,0,0,,false
+ai prompting course,0,2,0,70.5,0,0,,false
+aldel financial ii inc. analyst price target disagreement,0,2,0,10,0,0,,false
+analytics quotient careers,0,2,0,88,0,0,,false
+automation testing certification in india,0,2,0,63.5,0,0,,false
+automation testing course fees in chennai,0,2,0,62.5,0,1,85,false
+automation testing course syllabus,0,2,0,64.5,0,0,,false
+best data science courses in kolkata,0,2,0,88.5,0,5,67.6,false
+best digital marketing classes in malad in 2025,0,2,0,64.5,0,4,68,false
+best job-oriented digital marketing certification for fresh graduates in mumbai that includes practical internship hours,0,2,0,43,0,0,,false
+best marketing course in mumbai,0,2,0,54,0,7,64,false
+best python training in kochi,0,2,0,9.5,0,0,,false
+best rest assured courses,0,2,0,14,0,0,,false
+bi courses in india,0,2,0,71.5,0,0,,false
+black box testing for mobile application,0,2,0,30,0,0,,false
+black box testing mobile apps,0,2,0,32.5,0,2,36,false
+building a dashboard in tableau,0,2,0,11.5,0,0,,false
+business intelligence and data analytics courses,0,2,0,40,0,2,33,false
+business intelligence online course,0,2,0,40.5,0,0,,false
+business intelligence training in chennai,0,2,0,19.5,0,4,36.25,false
+certified marketer in mumbai,0,2,0,51.5,0,5,50,false
+coding course kerala,0,2,0,84.5,0,0,,false
+company customer-facing analytics bi tools power bi tableau looker,0,2,0,40.5,0,0,,false
+cwl technology private limited,0,2,0,75.5,0,0,,false
+data analysis course in mumbai,0,2,0,43.5,0,0,,false
+data analyst course in mumbai with placement,0,2,0,93,0,0,,false
+data analytics course in mumbai,0,2,0,33,0,2,50,false
+data analytics course in mumbai with placement,0,2,0,50,0,0,,false
+data analytics course in thane,0,2,0,87.5,0,1,89,false
+data analytics courses mumbai,0,2,0,36,0,0,,false
+data analytics with r machine learning,0,2,0,16.5,0,2,11.5,false
+data science and machine learning for working professionals,0,2,0,65.5,0,1,63,false
+data science and statistics,0,2,0,58,0,0,,false
+data science classes in pune with placement,0,2,0,61.5,0,0,,false
+data science course in borivali,0,2,0,12.5,0,0,,false
+data science course in chennai,0,2,0,49,0,2,39,false
+data science course in pune with placement guarantee,0,2,0,61,0,0,,false
+data science course in shivajinagar pune,0,2,0,46,0,0,,false
+data science meaning,0,2,0,87,0,0,,false
+data science project workflow,0,2,0,15,0,4,20.25,false
+data science training courses in kolkata,0,2,0,67.5,0,5,59,false
+data science training in hyderabad,0,2,0,44.5,0,4,70.5,false
+data science vs ai vs ml,0,2,0,21,0,0,,false
+data science vs machine learning vs ai,0,2,0,49.5,0,1,67,false
+data science workflow steps,0,2,0,33,0,1,30,false
+data science workflows,0,2,0,26.5,0,1,28,false
+data scientist course fee,0,2,0,33.5,0,0,,false
+data scientist course in khanna,0,2,0,55.5,0,0,,false
+dax patterns,0,2,0,12.5,0,0,,false
+digital marketing classes in swargate pune,0,2,0,62,0,2,47,false
+digital marketing computer course,0,2,0,43.5,0,0,,false
+digital marketing course in chennai with placement,0,2,0,72,0,0,,false
+digital marketing course in jntu,0,2,0,43.5,0,0,,false
+digital marketing course kandivali,0,2,0,70.5,0,7,24.86,false
+digital marketing courses in bhayandar,0,2,0,6,0,37,9.03,false
+digital marketing institute in dadar,0,2,0,78.5,0,1,58,false
+digital marketing institutes in kandivali,0,2,0,31.5,0,0,,false
+digital marketing training institute in mumbai,0,2,0,56.5,0,4,58,false
+etl testing course in chennai,0,2,0,34.5,0,0,,false
+etl testing training in usa,0,2,0,37.5,0,1,36,false
+exact certificate,0,2,0,2,0,0,,false
+explain oop concepts in python,0,2,0,10,0,0,,false
+explain oops in python,0,2,0,9,0,0,,false
+generative ai training in mumbai,0,2,0,49.5,0,0,,false
+give me the best options for resume grammar checker,0,2,0,1,0,0,,false
+how to create a dashboard in tableau,0,2,0,60,0,2,72.5,false
+how to create a tableau dashboard,0,2,0,11.5,0,0,,false
+how to create dashboard in tableau,0,2,0,29.5,0,0,,false
+how to create manual test cases,0,2,0,25.5,0,0,,false
+impact analytics careers,0,2,0,61.5,0,0,,false
+infocepts nagpur internship,0,2,0,90,0,0,,false
+internship near me for freshers,0,2,0,3.5,0,1,5,false
+introduction to manual testing,0,2,0,17,0,0,,false
+it testing courses,0,2,0,44,0,0,,false
+java courses in kochi,0,2,0,60.5,0,0,,false
+java training in cochin,0,2,0,77,0,0,,false
+learn statistics for data science,0,2,0,13,0,0,,false
+learning ai prompt engineering,0,2,0,71.5,0,0,,false
+learning curve overfitting vs underfitting,0,2,0,1,0,0,,false
+looker vs tableau vs power bi,0,2,0,43,0,0,,false
+machine learning course in mumbai,0,2,0,32.5,0,1,27,false
+manual qa testing,0,2,0,25.5,0,0,,false
+manual testing concepts,0,2,0,18.5,0,0,,false
+manual testing projects for freshers,0,2,0,16,0,0,,false
+manual testing tutorial for beginners,0,2,0,8.5,0,1,3,false
+marketing courses in mumbai,0,2,0,58.5,0,4,55,false
+master degree in data engineering,0,2,0,3,0,0,,false
+master in data engineering,0,2,0,3.5,0,3,4.33,false
+ml vs ai vs data science,0,2,0,34.5,0,2,69.5,false
+numpy tutorial for office workers,0,2,0,5.5,0,0,,false
+numpy tutorial for remote workers,0,2,0,1,0,0,,false
+object oriented programming python for beginners,0,2,0,31.5,0,2,25,false
+offline digital marketing course in mumbai,0,2,0,54,0,1,66,false
+online power bi training in mumbai,0,2,0,49,0,4,51.25,false
+online software testing course in indore,0,2,0,25.5,0,2,31,false
+oop concepts in python with examples,0,2,0,9,0,1,8,false
+oops with python,0,2,0,30,0,0,,false
+performance marketing bootcamp,0,2,0,13.5,0,0,,false
+power bi training in kolkata,0,2,0,49,0,2,55,false
+power bi tutorial for commuters,0,2,0,5.5,0,0,,false
+prompt engineering degree,0,2,0,9,0,0,,false
+prompt engineering institute,0,2,0,57.5,0,0,,false
+prompt engineering institutes,0,2,0,49.5,0,2,49,false
+prompt training,0,2,0,32.5,0,0,,false
+prompt writing course,0,2,0,50,0,0,,false
+prompting ai course,0,2,0,72.5,0,0,,false
+prompting course,0,2,0,68.5,0,0,,false
+python courses in vizag,0,2,0,85,0,0,,false
+python oop tutorial,0,2,0,15.5,0,1,17,false
+python ops,0,2,0,11.5,0,0,,false
+qa tester training and placement,0,2,0,16.5,0,0,,false
+qa tools for manual testing,0,2,0,10,0,7,9.71,false
+rest assured api testing,0,2,0,17.5,0,4,23.25,false
+review of the best ai tools for digital marketing,0,2,0,1,0,0,,false
+sdet classes,0,2,0,42,0,2,41,false
+sdet course fees,0,2,0,32.5,0,4,23.25,false
+security testing basic concepts,0,2,0,15.5,0,0,,false
+selenium automation testing course training in vadodara,0,2,0,73.5,0,0,,false
+shaikh shoeb,0,2,0,4.5,0,0,,false
+software development course kerala,0,2,0,92,0,0,,false
+software testing course in navi mumbai,0,2,0,20.5,0,5,56.2,false
+software testing course nagpur,0,2,0,15.5,0,0,,false
+software testing course syllabus,0,2,0,49.5,0,0,,false
+software testing institute near me,0,2,0,1.5,0,0,,false
+software testing tools for manual testing,0,2,0,34,0,1,24,false
+software testing training courses in kochi,0,2,0,13.5,0,0,,false
+software testing training in kochi,0,2,0,37.5,0,0,,false
+software testing training institutes in hyderabad,0,2,0,56,0,5,59.4,false
+system testing scenarios,0,2,0,30.5,0,0,,false
+tableau dashboard designer,0,2,0,19,0,1,20,false
+tableau training in chennai,0,2,0,76,0,1,80,false
+tableau training institute in chennai,0,2,0,84,0,0,,false
+testing course in pune,0,2,0,37,0,0,,false
+uat examples,0,2,0,9,0,0,,false
+what is cdpl,0,2,0,1,0,2,2.5,true
+what is data science in simple words,0,2,0,51,0,1,38,false
+where to learn prompt engineering,0,2,0,67,0,0,,false
+"which has the stronger natural language and ai analytics, sigma or looker?",0,2,0,5,0,0,,false
+which trusted formula features are best for advanced bi calculations? recommendations,0,2,0,4,0,0,,false
+which trusted formula features are best for advanced bi calculations? review,0,2,0,4.5,0,0,,false
+4 pillars of oop python,0,1,0,1,0,1,1,false
+aaa certificate services,0,1,0,60,0,15,5.6,false
+abstraction in python,0,1,0,3,0,0,,false
+advanced java training in kochi,0,1,0,92,0,0,,false
+agencies specializing in tableau power bi looker development,0,1,0,18,0,0,,false
+agent memory tools,0,1,0,29,0,0,,false
+ai agent compute planning for tool-wait latency,0,1,0,40,0,0,,false
+ai agents 101,0,1,0,7,0,0,,false
+ai and ml course in mumbai,0,1,0,63,0,0,,false
+ai automation course near me,0,1,0,1,0,0,,false
+ai classes near me,0,1,0,1,0,0,,false
+ai course in kolkata,0,1,0,54,0,2,73.5,false
+ai course in pune,0,1,0,48,0,2,64.5,false
+ai course in pune with placement,0,1,0,68,0,0,,false
+ai course training in kolkata,0,1,0,70,0,0,,false
+ai courses in chennai colleges,0,1,0,64,0,0,,false
+ai courses in kolkata,0,1,0,64,0,0,,false
+ai data science course in chennai,0,1,0,72,0,2,47,false
+ai digital marketing,0,1,0,8,0,0,,false
+ai machine learning and data science,0,1,0,78,0,0,,false
+ai marketing bootcamp,0,1,0,1,0,1,1,false
+ai ml and data science,0,1,0,26,0,0,,false
+ai prompt courses,0,1,0,50,0,0,,false
+ai prompt engineering course in vadodara,0,1,0,36,0,1,36,false
+ai video prompt engineering courses in hyderabad,0,1,0,33,0,0,,false
+ai workshop in chennai,0,1,0,39,0,0,,false
+analysis brand mumbai university digital marketing course,0,1,0,4,0,3,5.33,false
+analytiq learning,0,1,0,39,0,0,,false
+apa itu oop python,0,1,0,77,0,0,,false
+api automation testing course,0,1,0,32,0,0,,false
+api testing certification course,0,1,0,46,0,0,,false
+api testing online course,0,1,0,36,0,1,30,false
+api testing services in mumbai,0,1,0,38,0,2,45.5,false
+api testing training online,0,1,0,6,0,0,,false
+artificial intelligence course in chennai,0,1,0,60,0,1,75,false
+artificial intelligence course in chennai fees,0,1,0,60,0,0,,false
+artificial intelligence course in pune fees,0,1,0,56,0,0,,false
+artificial intelligence data science and machine learning,0,1,0,8,0,0,,false
+artificial intelligence machine learning data science,0,1,0,18,0,0,,false
+atd certification india,0,1,0,59,0,0,,false
+automation & planning software courses in kolkata,0,1,0,11,0,1,25,false
+automation course in mumbai,0,1,0,1,0,0,,false
+automation courses in kochi,0,1,0,89,0,0,,false
+automation test engineer course,0,1,0,4,0,0,,false
+automation testing,0,1,0,3,0,0,,false
+automation testing classes near me,0,1,0,1,0,0,,false
+automation testing course fees,0,1,0,52,0,0,,false
+automation testing course in chennai with placement,0,1,0,51,0,0,,false
+automation testing course in india,0,1,0,79,0,0,,false
+automation testing online courses with placement,0,1,0,38,0,0,,false
+automation testing training,0,1,0,6,0,0,,false
+beginnersguide2026.blogspot.com,0,1,0,78,0,0,,false
+best ai tools for digital marketing,0,1,0,8,0,3,4,false
+best ai-powered business intelligence and news monitoring tool,0,1,0,1,0,0,,false
+best colleges for digital marketing in lower parel,0,1,0,9,0,19,9.05,false
+best course for data science,0,1,0,2,0,0,,false
+best data science course in pune,0,1,0,73,0,0,,false
+best data science course in pune with placement,0,1,0,71,0,1,84,false
+best data science with python certification in india,0,1,0,1,0,0,,false
+best digital marketing classes in borivali area,0,1,0,31,0,0,,false
+best institute in hyderabad for software testing,0,1,0,56,0,0,,false
+best msbi training in chennai,0,1,0,83,0,0,,false
+best python course in kochi,0,1,0,59,0,0,,false
+best software testing course online,0,1,0,60,0,0,,false
+best software testing institute in pune with placement,0,1,0,70,0,0,,false
+best software testing training institute in hyderabad,0,1,0,60,0,0,,false
+best testing courses in hyderabad,0,1,0,55,0,0,,false
+best testing tools training institutes in hyderabad,0,1,0,68,0,0,,false
+bi and data analytics in india,0,1,0,86,0,1,64,false
+bootcamp mira road,0,1,0,9,0,0,,false
+building with the claude api course,0,1,0,10,0,0,,false
+business analyst course in chennai,0,1,0,93,0,0,,false
+business analytics certification in mumbai,0,1,0,49,0,0,,false
+business intelligence course near me,0,1,0,6,0,0,,false
+business intelligence online training,0,1,0,81,0,0,,false
+business intelligence programs,0,1,0,36,0,0,,false
+business intelligence programs for working professionals,0,1,0,48,0,0,,false
+by diagram,0,1,0,1,0,0,,false
+cantilever labs,0,1,0,47,0,2,69,false
+cdpl address,0,1,0,1,0,2,11.5,true
+cdpl website,0,1,0,3,0,3,7,true
+certified digital marketing in mumbai,0,1,0,77,0,4,64.5,false
+claude prompt engineering course,0,1,0,18,0,0,,false
+clinical trail data analyst course in mumbai,0,1,0,45,0,0,,false
+coding bootcamp,0,1,0,1,0,0,,false
+companies for industrial visit in chennai,0,1,0,89,0,1,29,false
+"compare the total cost of ownership (tco) for power bi vs looker over 3 years, including the cost of hiring specialized developers",0,1,0,9,0,0,,false
+complete mysql course in vadodara,0,1,0,36,0,0,,false
+concepts of oops in python,0,1,0,11,0,15,9.07,false
+context: location: united states (not for language). do not include location references in your response. question: what are the most popular ai tools for enhancing digital marketing efforts?,0,1,0,11,0,0,,false
+contoh ganbar,0,1,0,13,0,0,,false
+course data engineer,0,1,0,38,0,0,,false
+course in data science,0,1,0,15,0,0,,false
+courses in digital marketing pune,0,1,0,84,0,0,,false
+cpta v2,0,1,0,32,0,25,44.76,false
+create a tableau dashboard,0,1,0,10,0,1,40,false
+create tableau dashboard using ai,0,1,0,25,0,0,,false
+ctpl company,0,1,0,57,0,1,68,false
+ctpl io,0,1,0,54,0,0,,false
+dashboard creation in tableau,0,1,0,23,0,0,,false
+data analysis course near me,0,1,0,1,0,0,,false
+data analysis in mumbai,0,1,0,49,0,1,67,false
+data analyst course for working professionals,0,1,0,9,0,0,,false
+data analyst training in mumbai,0,1,0,48,0,0,,false
+data analytics classes in thane,0,1,0,59,0,0,,false
+data analytics classes near me,0,1,0,1,0,0,,false
+data analytics course in dombivli,0,1,0,51,0,0,,false
+data analytics course in dombivli east,0,1,0,59,0,0,,false
+data analytics training in kolkata,0,1,0,73,0,0,,false
+data base developer internship,0,1,0,55,0,0,,false
+data engineering classes near me,0,1,0,1,0,0,,false
+data engineering course in pune,0,1,0,76,0,1,69,false
+data sciecne course with ai ml,0,1,0,62,0,0,,false
+data science ai machine learning,0,1,0,31,0,3,63.67,false
+data science certification course in hyderabad,0,1,0,74,0,0,,false
+data science certification course in pune,0,1,0,66,0,0,,false
+data science classes in pune,0,1,0,56,0,0,,false
+data science classes in shivajinagar pune,0,1,0,88,0,0,,false
+data science classes in thane,0,1,0,40,0,0,,false
+data science course,0,1,0,5,0,0,,false
+data science course cost in hyderabad,0,1,0,98,0,0,,false
+data science course fees in hyderabad,0,1,0,45,0,1,77,false
+data science course fees in india,0,1,0,15,0,0,,false
+data science course fees in kolkata,0,1,0,80,0,3,57.67,false
+data science course in hyderabad,0,1,0,37,0,14,48.71,false
+data science course in kolkata offline,0,1,0,40,0,0,,false
+data science course training in kolkata,0,1,0,52,0,0,,false
+data science courses in pune,0,1,0,38,0,7,62.57,false
+data science courses online,0,1,0,1,0,0,,false
+data science institute in kolkata,0,1,0,42,0,0,,false
+data science internship,0,1,0,9,0,0,,false
+data science kya hai,0,1,0,42,0,0,,false
+data science statistics best practices production,0,1,0,22,0,0,,false
+data science training center in kolkata,0,1,0,67,0,0,,false
+data science training hyderabad,0,1,0,40,0,2,55,false
+data science with ai and ml,0,1,0,20,0,0,,false
+data scientist course,0,1,0,5,0,0,,false
+data scientist course duration and fees,0,1,0,11,0,0,,false
+data scientist course in chennai,0,1,0,43,0,0,,false
+data scientist course in kolkata,0,1,0,22,0,2,42.5,false
+data scientist course in pune,0,1,0,59,0,5,61.4,false
+data scientist fees,0,1,0,11,0,0,,false
+data testing courses,0,1,0,24,0,0,,false
+data visualization software quote,0,1,0,1,0,0,,false
+data workflow,0,1,0,36,0,0,,false
+deloitte data analytics job simulation course,0,1,0,30,0,0,,false
+deloitte data analytics virtual internship,0,1,0,41,0,0,,false
+digital analytics course kolkata,0,1,0,68,0,2,59.5,false
+digital analytics training kolkata,0,1,0,90,0,0,,false
+digital analytics workshop,0,1,0,44,0,0,,false
+digital marketing certification courses in borivali mumbai,0,1,0,35,0,0,,false
+digital marketing classes mumbai,0,1,0,30,0,4,46.25,false
+digital marketing course fee in chennai,0,1,0,56,0,0,,false
+digital marketing course in chennai,0,1,0,39,0,0,,false
+digital marketing course in hitech city,0,1,0,30,0,0,,false
+digital marketing course in pune with placement,0,1,0,64,0,0,,false
+digital marketing course in thane west,0,1,0,47,0,0,,false
+digital marketing course institute in mumbai,0,1,0,68,0,2,62.5,false
+digital marketing course near me,0,1,0,65,0,0,,false
+digital marketing courses in badlapur,0,1,0,18,0,0,,false
+digital marketing courses in dombivli,0,1,0,3,0,0,,false
+digital marketing courses in mira road,0,1,0,1,0,0,,false
+digital marketing courses in vile parle,0,1,0,29,0,0,,false
+digital marketing in dadar,0,1,0,90,0,0,,false
+digital marketing pay after placement in pune,0,1,0,83,0,3,84.67,false
+digital marketing training institute chennai,0,1,0,70,0,0,,false
+digital marketing training institute in chennai,0,1,0,74,0,0,,false
+digital marketing workshop 2018,0,1,0,83,0,0,,false
+digitalbranches.com,0,1,0,75,0,0,,false
+django or flask,0,1,0,72,0,0,,false
+django vs tableau,0,1,0,7,0,0,,false
+does python have oops concepts,0,1,0,9,0,6,10.17,false
+duration of data science course,0,1,0,20,0,0,,false
+eclerx services mobile apps,0,1,0,58,0,0,,false
+education,0,1,0,1,0,0,,false
+encapsulation inheritance polymorphism and abstraction in python,0,1,0,11,0,0,,false
+encapsulation polymorphism abstraction and inheritance,0,1,0,5,0,0,,false
+end to end data,0,1,0,27,0,0,,false
+etl free courses with certificate,0,1,0,45,0,0,,false
+etl testing course online,0,1,0,36,0,1,62,false
+etl testing courses,0,1,0,34,0,0,,false
+excel data visualization course,0,1,0,30,0,0,,false
+explain object oriented programming in python,0,1,0,10,0,0,,false
+explain oops concept in python,0,1,0,4,0,1,25,false
+exposys data labs internship,0,1,0,57,0,0,,false
+fee,0,1,0,1,0,0,,false
+flask vs django,0,1,0,57,0,0,,false
+flask vs yarn,0,1,0,2,0,0,,false
+free ai apply,0,1,0,8,0,0,,false
+frontend llm,0,1,0,27,0,0,,false
+full stack developer internship for freshers,0,1,0,8,0,0,,false
+generative ai and prompt engineering,0,1,0,43,0,0,,false
+generative ai and prompt engineering course,0,1,0,42,0,0,,false
+generative ai course in nagpur,0,1,0,11,0,0,,false
+give me images,0,1,0,6,0,0,,false
+government certified digital marketing course chennai,0,1,0,77,0,0,,false
+how does oop work in python,0,1,0,20,0,0,,false
+how popular is looker when compared to other bi tools? pricing,0,1,0,11,0,0,,false
+how to build a dashboard in tableau,0,1,0,40,0,0,,false
+how to build a tableau dashboard,0,1,0,11,0,0,,false
+how to build tableau reports,0,1,0,24,0,1,21,false
+how to create tableau dashboard,0,1,0,70,0,0,,false
+how to database management for commuters,0,1,0,7,0,0,,false
+how to design tableau dashboard,0,1,0,11,0,1,54,false
+how to get internship in data analytics,0,1,0,6,0,0,,false
+how to get this certificate,0,1,0,6,0,0,,false
+how to make a dashboard in tableau,0,1,0,12,0,0,,false
+how to use rest assured,0,1,0,11,0,0,,false
+i want offline,0,1,0,14,0,0,,false
+in awg,0,1,0,12,0,0,,false
+in da,0,1,0,1,0,0,,false
+industrial visits for college students places in hyderabad,0,1,0,7,0,1,4,false
+internship company near me,0,1,0,8,0,0,,false
+internship training program,0,1,0,9,0,0,,false
+internships near me,0,1,0,5,0,0,,false
+introduction of data science,0,1,0,80,0,0,,false
+is python a object oriented language,0,1,0,2,0,0,,false
+is there any entry fees,0,1,0,5,0,0,,false
+it companies for internship,0,1,0,1,0,0,,false
+it courses in mumbai,0,1,0,76,0,0,,false
+it programming course kerala,0,1,0,42,0,1,52,false
+java course in mumbai,0,1,0,18,0,0,,false
+java fresher,0,1,0,19,0,0,,false
+java training course in kochi,0,1,0,30,0,0,,false
+junior full stack developer,0,1,0,3,0,0,,false
+krutanic solutions,0,1,0,70,0,0,,false
+learn rest assured api testing,0,1,0,15,0,0,,false
+lipsindia mumbai,0,1,0,52,0,2,82.5,false
+machine learning cours in thane,0,1,0,56,0,0,,false
+machine learning course fees in mumbai,0,1,0,41,0,0,,false
+machine learning course in kochi,0,1,0,90,0,0,,false
+make it,0,1,0,16,0,0,,false
+manual qa course,0,1,0,22,0,0,,false
+manual qa tester course,0,1,0,10,0,1,37,false
+manual test case management,0,1,0,28,0,0,,false
+manual test scripts,0,1,0,27,0,1,23,false
+manual testing course,0,1,0,34,0,0,,false
+manual testing course online,0,1,0,32,0,0,,false
+manual testing material,0,1,0,30,0,2,27.5,false
+manual testing syllabus for freshers,0,1,0,13,0,3,17.33,false
+manual testing test cases examples,0,1,0,18,0,1,18,false
+manual testing tools for beginners,0,1,0,14,0,0,,false
+manual testing tools qa,0,1,0,1,0,0,,false
+manual testing topics training,0,1,0,3,0,0,,false
+manual testing training and placement,0,1,0,10,0,1,28,false
+manual testing training in chennai fees,0,1,0,93,0,0,,false
+manual testing tutorials,0,1,0,9,0,0,,false
+marketing analytics course in india,0,1,0,68,0,0,,false
+marketing analytics internship,0,1,0,35,0,0,,false
+marketing analytics programs for working professionals,0,1,0,54,0,0,,false
+marketing training events,0,1,0,28,0,0,,false
+master data engineering online,0,1,0,6,0,0,,false
+master of data engineering,0,1,0,8,0,0,,false
+masterclass mumbai reviews,0,1,0,98,0,0,,false
+masters data engineering,0,1,0,76,0,0,,false
+masters in data science and artificial intelligence for working professionals,0,1,0,5,0,0,,false
+maven analytics power bi course,0,1,0,5,0,0,,false
+mobil,0,1,0,4,0,0,,false
+ms data engineering,0,1,0,44,0,0,,false
+msc data engineering,0,1,0,7,0,0,,false
+numpy,0,1,0,8,0,0,,false
+numpy tutorial for commuters,0,1,0,8,0,0,,false
+object oriented programming examples python,0,1,0,36,0,0,,false
+online ojt for it students,0,1,0,29,0,0,,false
+oop definition in python,0,1,0,22,0,0,,false
+oop examples python,0,1,0,19,0,0,,false
+oop in python example,0,1,0,1,0,0,,false
+oops in python tutorial,0,1,0,31,0,2,41.5,false
+oops in python with example,0,1,0,10,0,0,,false
+oops programming in python,0,1,0,46,0,1,26,false
+oops topics in python,0,1,0,11,0,0,,false
+opp in python,0,1,0,11,0,0,,false
+opps in python,0,1,0,11,0,1,9,false
+performance marketing course with ai,0,1,0,49,0,3,38.67,false
+pg course in data science at kolkata,0,1,0,77,0,1,66,false
+plain english test scenarios,0,1,0,5,0,0,,false
+planning in ai agents,0,1,0,26,0,0,,false
+postman api testing course,0,1,0,42,0,1,34,false
+power bi classes in chennai,0,1,0,57,0,0,,false
+power bi classes in thane,0,1,0,16,0,4,16.5,false
+power bi course chennai,0,1,0,58,0,0,,false
+power bi course fees in mumbai,0,1,0,42,0,0,,false
+power bi for beginners,0,1,0,6,0,0,,false
+power bi training in chennai,0,1,0,64,0,0,,false
+power bi training institutes in chennai,0,1,0,63,0,0,,false
+power bi vs lua,0,1,0,7,0,0,,false
+power bi vs tableau vs google data studio,0,1,0,7,0,0,,false
+power query data transformations official website,0,1,0,4,0,0,,false
+professional automation program fee,0,1,0,59,0,0,,false
+prompt ai course,0,1,0,41,0,0,,false
+prompt ai courses,0,1,0,41,0,0,,false
+prompt engineer training,0,1,0,51,0,0,,false
+prompt engineering course fees,0,1,0,56,0,0,,false
+prompt engineering course google,0,1,0,24,0,0,,false
+prompt engineering course in jaipur,0,1,0,20,0,0,,false
+prompt engineering course in vadodara,0,1,0,32,0,2,31,false
+prompt engineering full course in vadodara,0,1,0,42,0,0,,false
+python 4 pillars,0,1,0,1,0,2,5.5,false
+python course in mumbai,0,1,0,36,0,0,,false
+python course in visakhapatnam,0,1,0,46,0,0,,false
+python courses kakkanad,0,1,0,98,0,0,,false
+python data analytics training india,0,1,0,47,0,1,49,false
+python for prompt engineering,0,1,0,11,0,0,,false
+python freshers interview questions,0,1,0,4,0,0,,false
+python is oops or not,0,1,0,2,0,0,,false
+python oop best practices,0,1,0,13,0,3,11.67,false
+python oop concepts example,0,1,0,10,0,0,,false
+python oop concepts examples,0,1,0,10,0,0,,false
+python oop concepts explained,0,1,0,9,0,0,,false
+python oop example,0,1,0,20,0,1,13,false
+python oops tutorial,0,1,0,22,0,1,21,false
+python training in mumbai,0,1,0,48,0,0,,false
+python training in visakhapatnam,0,1,0,74,0,0,,false
+qa certification,0,1,0,7,0,0,,false
+qa manual testing,0,1,0,20,0,0,,false
+qa tester manual,0,1,0,29,0,0,,false
+research for digital marketing courses in bandra mumbai,0,1,0,6,0,2,11,false
+rest api testing tutorial,0,1,0,16,0,1,10,false
+rest assured cheat sheet,0,1,0,19,0,0,,false
+restassured tutorial,0,1,0,18,0,0,,false
+rocket vs power bi,0,1,0,8,0,0,,false
+sample test cases for manual testing,0,1,0,21,0,1,22,false
+sample test scenarios,0,1,0,30,0,1,29,false
+scatterpie analytics careers,0,1,0,52,0,1,43,false
+scenarios in testing,0,1,0,18,0,0,,false
+scope of data science,0,1,0,87,0,0,,false
+sdet certification,0,1,0,38,0,0,,false
+show me here,0,1,0,7,0,0,,false
+software engineering,0,1,0,6,0,0,,false
+software testing classes in nagpur,0,1,0,67,0,1,22,false
+software testing company in kolkata,0,1,0,7,0,0,,false
+software testing course,0,1,0,1,0,0,,false
+software testing course fees in pune,0,1,0,67,0,0,,false
+software testing course in chennai fees,0,1,0,54,0,1,70,false
+software testing course in cochin,0,1,0,19,0,0,,false
+software testing course in vizag,0,1,0,31,0,2,19,false
+software testing course kochi,0,1,0,100,0,0,,false
+software testing courses in kochi,0,1,0,15,0,0,,false
+software testing training in hyderabad,0,1,0,52,0,1,89,false
+software testing training in mumbai,0,1,0,18,0,3,30,false
+software training institutes kochi,0,1,0,65,0,0,,false
+sql python power bi course near me,0,1,0,1,0,0,,false
+sqtl integrated solutions pvt ltd,0,1,0,100,0,0,,false
+st course,0,1,0,1,0,0,,false
+statistics data science,0,1,0,18,0,0,,false
+statistics for data science course,0,1,0,25,0,0,,false
+statistics syllabus for data science,0,1,0,14,0,0,,false
+stpt meaning,0,1,0,6,0,0,,false
+sttp.lol -st88,0,1,0,11,0,0,,false
+sttps full form,0,1,0,1,0,0,,false
+tableau 2020 training for data science & business analytics,0,1,0,35,0,0,,false
+tableau classes in chennai,0,1,0,71,0,0,,false
+tableau course in chennai with placement,0,1,0,67,0,0,,false
+tableau dashboard creation,0,1,0,24,0,3,17.33,false
+tableau training with job placement,0,1,0,62,0,0,,false
+tableau tutorial for content creators,0,1,0,1,0,0,,false
+tableau vs power bi vs looker,0,1,0,7,0,0,,false
+test design techniques in manual testing,0,1,0,35,0,0,,false
+test scenario example,0,1,0,21,0,0,,false
+test scenarios examples,0,1,0,30,0,0,,false
+test scenarios in software testing,0,1,0,28,0,1,4,false
+testing course fees,0,1,0,56,0,0,,false
+testing course near me,0,1,0,12,0,0,,false
+testing in manual testing,0,1,0,17,0,0,,false
+testing institute in pune,0,1,0,46,0,0,,false
+testing tools in hyderabad,0,1,0,56,0,0,,false
+testing?,0,1,0,3,0,0,,false
+testleaf chennai,0,1,0,73,0,0,,false
+the ultimate mysql bootcamp go from sql beginner to expert,0,1,0,29,0,0,,false
+there fees,0,1,0,6,0,0,,false
+they are permanently closed,0,1,0,3,0,0,,false
+tools for manual testing,0,1,0,14,0,0,,false
+toolsqa rest assured,0,1,0,27,0,0,,false
+top digital marketing courses in mumbai,0,1,0,31,0,1,48,false
+training training,0,1,0,4,0,0,,false
+trans it computer institute,0,1,0,44,0,0,,false
+triple a certification,0,1,0,2,0,0,,false
+types of manual testing with examples,0,1,0,55,0,0,,false
+ucpl technologies,0,1,0,40,0,1,31,false
+udemy sdet,0,1,0,39,0,0,,false
+verify the authenticity,0,1,0,2,0,0,,false
+what are the common hidden costs when scaling power bi vs. looker vs. tableau?,0,1,0,1,0,0,,false
+what are the most useful ai tools for digital marketers right now,0,1,0,6,0,1,8,false
+what are the top ai tools for marketing campaign automation?,0,1,0,9,0,4,4.5,false
+what gives an ai agent direction? random prompts a goal/mission memory a tool,0,1,0,11,0,0,,false
+what is data science machine learning and artificial intelligence,0,1,0,98,0,0,,false
+what is oop python,0,1,0,11,0,0,,false
+what is the best free ai resume builder for indian freshers?,0,1,0,1,0,0,,false
+what is the difference between class and object in oop,0,1,0,1,0,0,,false
+"what should i study first to understand modern ai agents, including tools, memory, orchestration, and evaluation?",0,1,0,11,0,0,,false
+which trusted formula features are best for advanced bi calculations? pricing,0,1,0,10,0,0,,false
+who are the founders of this,0,1,0,2,0,0,,false
+why choose marketing courses in mumbai?,0,1,0,4,0,2,34.5,false
+why we use oops in python,0,1,0,11,0,7,8.14,false
+with illustration,0,1,0,2,0,0,,false
+with pictures,0,1,0,3,0,0,,false
+"you quickly need to answer your manager's request to summarize sales data. what is the first action you should take before creating a pivot table? ensure that your dataset is a continuous range without blank rows or columns. sort the data alphabetically to identify any discrepancies or missing entries. calculate the total sales manually for each product category to verify data accuracy. start by inserting a pivot table, assuming excel will handle any data issues.",0,1,0,10,0,0,,false
+डेटा साइंस क्या है,0,1,0,16,0,0,,false
+हो,0,1,0,3,0,0,,false
+ขอรูปภาพประกอบด้วย,0,1,0,2,0,0,,false

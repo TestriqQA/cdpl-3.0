@@ -1,0 +1,4 @@
+device,clicks,impressions,ctr,position,prev_clicks,prev_impressions,prev_position
+DESKTOP,84,9474,0.0089,21.56,96,7482,22.17
+MOBILE,50,6260,0.008,17.27,53,4715,11.7
+TABLET,0,95,0,28.57,0,69,23.96

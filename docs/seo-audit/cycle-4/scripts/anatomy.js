@@ -1,0 +1,34 @@
+const fs = require('fs');
+const D = process.argv[2];
+const dir = D + '/comp/pages';
+const files = fs.readdirSync(dir).filter(f => f.endsWith('.html'));
+const m1 = (h, re) => { const m = h.match(re); return m ? m[1].trim() : ''; };
+const cnt = (h, re) => (h.match(re) || []).length;
+for (const f of files) {
+  const h = fs.readFileSync(dir + '/' + f, 'utf8');
+  const title = m1(h, /<title[^>]*>([\s\S]*?)<\/title>/i).replace(/\s+/g, ' ');
+  const desc = m1(h, /<meta[^>]+name=["']description["'][^>]+content=["']([\s\S]*?)["']/i);
+  const h1 = m1(h, /<h1[^>]*>([\s\S]*?)<\/h1>/i).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const h2s = [...h.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].map(m => m[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+  const types = [...new Set([...h.matchAll(/"@type"\s*:\s*"([^"]+)"/g)].map(m => m[1]))];
+  const body = h.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ');
+  const words = (body.match(/[A-Za-z0-9'’]+/g) || []).length;
+  const rating = m1(h, /"ratingValue"\s*:\s*"?([\d.]+)/) ;
+  const rcount = m1(h, /"(?:ratingCount|reviewCount)"\s*:\s*"?(\d+)/);
+  const feeMatch = (body.match(/(?:₹|Rs\.?|INR)\s?[\d,]{3,}/g) || []).slice(0, 6);
+  const batch = (body.match(/(?:next|upcoming|new)\s+batch[^.]{0,60}/gi) || []).slice(0, 3);
+  const dates = (body.match(/\b\d{1,2}\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s*,?\s*20\d\d\b/gi) || []).slice(0, 5);
+  console.log('\n===== ' + f.replace('.html', '') + ' =====');
+  console.log('words: ' + words + ' | html: ' + Math.round(h.length / 1024) + ' KB | h2s: ' + h2s.length + ' | h3s: ' + cnt(h, /<h3[\s>]/gi));
+  console.log('title (' + title.length + '): ' + title.slice(0, 110));
+  console.log('desc  (' + desc.length + '): ' + desc.slice(0, 150));
+  console.log('h1: ' + h1.slice(0, 110));
+  console.log('schema: ' + (types.join(', ') || 'NONE IN HTML'));
+  if (rating) console.log('*** AggregateRating ' + rating + ' (' + (rcount || '?') + ' ratings)');
+  console.log('forms: ' + cnt(h, /<form[\s>]/gi) + ' | inputs: ' + cnt(h, /<input[\s>]/gi) + ' | whatsapp: ' + cnt(h, /wa\.me|whatsapp/gi) + ' | tel: ' + cnt(h, /href=["']tel:/gi) + ' | mailto: ' + cnt(h, /href=["']mailto:/gi));
+  console.log('fee strings: ' + (feeMatch.join(' / ') || 'none'));
+  console.log('batch mentions: ' + (batch.join(' / ').slice(0, 160) || 'none'));
+  console.log('explicit dates: ' + (dates.join(' / ') || 'none'));
+  console.log('trainer/mentor words: ' + cnt(body, /\b(trainer|instructor|mentor|faculty)\b/gi) + ' | placement words: ' + cnt(body, /\bplacement\b/gi) + ' | guarantee: ' + cnt(body, /guarantee/gi) + ' | EMI: ' + cnt(body, /\bEMI\b/gi) + ' | demo: ' + cnt(body, /\bdemo\b/gi));
+  console.log('h2 list (first 22): ' + h2s.slice(0, 22).join(' | ').slice(0, 900));
+}
