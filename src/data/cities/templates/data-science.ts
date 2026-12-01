@@ -22,8 +22,8 @@ export const dataScienceTemplate: CityCourseTemplate = {
     { label: "{{city}}", href: "/{{slug}}" },
   ],
   metadata: {
-    title: "Comprehensive Data Science Course near {{city}} Station, Mumbai | Professional Data Science Course near {{city}}",
-    description: "Master Data Science with our industry-leading certification course near {{city}} Station, Mumbai. Get hands-on training in Python, Machine Learning, and AI. job placement support.",
+    title: "Data Science Course in {{city}} - Live Online | CDPL",
+    description: "Data science course for {{city}} learners: live online classes in Python, machine learning and AI, or our Mira Road classroom. Same fee in both modes.",
     keywords: "Data Science course {{cityLower}}, {{city}} Data Science Training, Python, Machine Learning, AI, Data Analyst, Data Scientist, certification, online training, placement, {{city}}, {{state}}",
   },
   courseDetails: {
