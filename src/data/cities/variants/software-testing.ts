@@ -35,7 +35,7 @@ export const softwareTestingVariants: CourseVariants = {
   heroContent: {
     stats: {
       v2: [
-        { number: "500+", label: "Students Trained", description: "Successfully completed the course" },
+        { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
         { number: "95%", label: "Job Placement", description: "Within 3 months of completion" },
         { number: "12", label: "Weeks Duration", description: "Intensive learning program" },
         { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },

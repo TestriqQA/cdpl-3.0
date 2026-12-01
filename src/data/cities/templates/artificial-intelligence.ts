@@ -37,7 +37,7 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
       "Microsoft Certified: Azure AI Engineer Associate",
     ],
     stats: [
-      { number: "10000+", label: "Students Trained", description: "Successfully trained in AI and ML" },
+      { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
       { number: "95%", label: "Placement Rate", description: "Placed in top tech companies" },
       { number: "16", label: "Weeks Duration", description: "Intensive learning program" },
       { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },

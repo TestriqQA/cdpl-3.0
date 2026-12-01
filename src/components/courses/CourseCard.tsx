@@ -99,6 +99,7 @@ export default function CourseCard({
   subgrid = false,
   className = "",
   source,
+  location,
 }: {
   course: CourseCardData;
   /** Position among visible cards; picks the header colour. */
@@ -112,6 +113,8 @@ export default function CourseCard({
   className?: string;
   /** Lead source for the syllabus form. */
   source?: string;
+  /** City sent with the syllabus lead (city course pages). */
+  location?: string;
 }) {
   const variant = VARIANTS[index % VARIANTS.length];
   const Icon = COURSE_CARD_ICONS[(course.icon ?? "BookOpen") as CourseCardIcon] ?? BookOpen;
@@ -183,6 +186,7 @@ export default function CourseCard({
             courseTitle={course.title}
             syllabusLink={course.syllabusLink}
             source={source}
+            location={location}
             buttonText={
               <span className="flex items-center justify-center gap-1.5">
                 <Download className="h-4 w-4" aria-hidden="true" />
