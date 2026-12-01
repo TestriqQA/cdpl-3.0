@@ -4793,6 +4793,7 @@ export function generateCityCoursePageSchema(
   courseInput: CourseSchemaInput,
   faqs: { question: string; answer: string }[],
   city: string,
+  programmes?: { listName: string; courses: HubCourseSchemaItem[] },
 ): WithContext<Record<string, unknown>>[] {
   // NOTE: Organization and WebSite schemas are handled by Root Layout
 
@@ -4808,18 +4809,20 @@ export function generateCityCoursePageSchema(
   // 4. FAQPage Schema
   const faqSchema = generateFAQSchema(faqs);
 
-  // 5. ItemList Schema (Course Features/Outcomes)
-  const itemListSchema = generateItemListSchema(
-    (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
-      name: outcome,
-      url: courseInput.url,
-      type: "Thing",
-    })),
-    `${courseInput.name} Key Features & Learning Outcomes`,
-  );
+  // A page that lists real programmes describes those programmes, each with
+  // its own hours, instead of one composite course with outcome bullets.
+  const itemListSchema = programmes
+    ? generateCourseListSchema(programmes.courses, programmes.listName)
+    : generateItemListSchema(
+        (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
+          name: outcome,
+          url: courseInput.url,
+          type: "Thing",
+        })),
+        `${courseInput.name} Key Features & Learning Outcomes`,
+      );
 
-  // 6. Course Schema (contains Aggregate Rating)
-  const courseSchema = generateCourseSchema(courseInput);
+  const courseSchema = programmes ? undefined : generateCourseSchema(courseInput);
 
   // 8. Site Navigation Schema
   const siteNavigationSchema = generateSiteNavigationSchema();

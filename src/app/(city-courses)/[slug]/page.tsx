@@ -27,6 +27,13 @@ import WhyChooseSection from "@/components/city-courses/WhyChooseSection";
 import CareerPathSection from "@/components/city-courses/CareerPathSection";
 import FaqSection from "@/components/city-courses/FaqSection";
 import CtaSection from "@/components/city-courses/CtaSection";
+import {
+  LocalGuideBody,
+  LocalGuideClosing,
+  LocalGuideIntro,
+  LocalGuideMobileBar,
+} from "@/components/city-courses/LocalGuideSection";
+import { dataScienceProgrammes, getLocalGuide } from "@/data/cities/local-guides";
 
 // Helper: interpolate {location_name} with actual location
 function interpolateLocation(text: string, location: string): string {
@@ -55,6 +62,10 @@ function getByInternalSlug(slug: string): CourseData | undefined {
     (c) => c.slug.toLowerCase() === key
   );
   if (!base) return undefined;
+
+  // A hand-written guide page carries only its own FAQs (doc 25 §6b).
+  const guide = getLocalGuide(base.slug);
+  if (guide) return { ...base, localizedFaqs: guide.faqs };
 
   const local = getCityLocalContent(getCityFromSlug(base.slug));
   // FAQs written for this one page (fees, duration, placement for this course
@@ -203,6 +214,8 @@ export default async function CoursePage({ params, searchParams }: PageProps): P
   }
 
   const city = data.location || "";
+  const guide = getLocalGuide(data.slug);
+  const programmes = guide ? dataScienceProgrammes() : [];
 
   // --- Structured Data Generation ---
 
@@ -245,7 +258,20 @@ export default async function CoursePage({ params, searchParams }: PageProps): P
       text: t.text
     })),
     localInsight: data.localJobMarketInsight,
-  }, faqs, city);
+  }, faqs, city, guide ? { listName: `Data science programmes at CDPL for ${city} learners`, courses: programmes } : undefined);
+
+  const ctaSection = (
+    <CtaSection data={{
+      ...data,
+      ctaContent: {
+        ...data.ctaContent,
+        title: interpolateLocation(data.ctaContent.title, city),
+        subtitle: interpolateLocation(data.ctaContent.subtitle, city),
+        description: interpolateLocation(data.ctaContent.description, city),
+      }
+    }} />
+  );
+  const guideSource = `(${city} ${data.courseName}) - Local Guide`;
 
   return (
     <>
@@ -254,27 +280,34 @@ export default async function CoursePage({ params, searchParams }: PageProps): P
         <JsonLd key={`course-${slug}-schema-${index}`} id={`course-${slug}-schema-${index}`} schema={schema} />
       ))}
 
-      {/* Semantic HTML Structure */}
-      <div
-        className="overflow-hidden"
-      >
-        <HeroSection data={data} />
-        <CourseOverviewSection data={data} />
-        <CurriculumSection data={data} />
-        <ProjectsSection data={data} />
-        <WhyChooseSection data={data} />
-        <CareerPathSection data={data} />
-        <FaqSection data={data} />
-        <CtaSection data={{
-          ...data,
-          ctaContent: {
-            ...data.ctaContent,
-            title: interpolateLocation(data.ctaContent.title, city),
-            subtitle: interpolateLocation(data.ctaContent.subtitle, city),
-            description: interpolateLocation(data.ctaContent.description, city),
-          }
-        }} />
-      </div>
+      {guide ? (
+        <div>
+          <div className="overflow-hidden">
+            <HeroSection data={data} />
+            <LocalGuideIntro guide={guide} />
+            <LocalGuideBody guide={guide} programmes={programmes} source={guideSource} />
+            <CurriculumSection data={data} />
+            <ProjectsSection data={data} />
+            <div id="faq" className="scroll-mt-24">
+              <FaqSection data={data} />
+            </div>
+            <LocalGuideClosing guide={guide} source={guideSource} />
+            {ctaSection}
+          </div>
+          <LocalGuideMobileBar source={guideSource} />
+        </div>
+      ) : (
+        <div className="overflow-hidden">
+          <HeroSection data={data} />
+          <CourseOverviewSection data={data} />
+          <CurriculumSection data={data} />
+          <ProjectsSection data={data} />
+          <WhyChooseSection data={data} />
+          <CareerPathSection data={data} />
+          <FaqSection data={data} />
+          {ctaSection}
+        </div>
+      )}
     </>
   );
 }

@@ -209,32 +209,6 @@ export const COURSE_CITY_FAQS: Record<string, { question: string; answer: string
                 'Mumbai alumni have been placed at companies like Tech Mahindra, Accenture, JM Financial, and IDfy.',
         },
     ],
-
-    // Supplied by the SEO team, September 2026.
-    'data-science-course-in-mumbai': [
-        {
-            question: 'What is the fee for the Data Science Course in Mumbai at CDPL?',
-            answer:
-                'It depends on the programme, from a 20-hour R course to the 255-hour Data Science & AI Master Program. ' +
-                'Every fee is inclusive of GST and is the same for classroom and live online batches. ' +
-                'Call +91 84889 88984 for the current fee of the programme you are considering.',
-        },
-        {
-            question: 'Does CDPL provide placement assistance after the Data Science Course in Mumbai?',
-            answer:
-                'Yes. CDPL\'s placement support covers resume building, mock interviews and job referrals, ' +
-                'for roles such as Data Analyst, Data Scientist and Machine Learning Engineer. ' +
-                'We do not promise a job, and you should be wary of anyone who does.',
-        },
-        {
-            question: 'Do I need a coding or IT background to join the Data Science course in Mumbai?',
-            answer:
-                'No. The course is built for both IT and non-IT professionals and starts from Python basics, ' +
-                'so no prior coding or data background is required. ' +
-                'You\'ll build up through hands-on modules — from Python fundamentals to Machine Learning and Generative AI — ' +
-                'with mentor support along the way.',
-        },
-    ],
 };
 
 /** Page-specific FAQs for a course-in-city slug; empty when it has none. */
