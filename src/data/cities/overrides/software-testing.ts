@@ -4,7 +4,6 @@
 // Cities with nothing different are not listed.
 
 import type { CityOverrides } from "../types";
-import { STAT_TEXT } from "@/lib/site-stats";
 
 export const softwareTestingOverrides: CityOverrides = {
   mumbai: {
@@ -117,9 +116,9 @@ export const softwareTestingOverrides: CityOverrides = {
     heroContent: {
       stats: [
         {
-          number: STAT_TEXT.rating,
+          number: "{rating}",
           label: "Learner Rating",
-          description: `From ${STAT_TEXT.reviews} verified reviews`,
+          description: "From {reviews} verified reviews",
         },
         { number: "Yes", label: "Placement Support", description: "Dedicated career assistance" },
         { number: "12", label: "Weeks Duration", description: "Intensive learning program" },

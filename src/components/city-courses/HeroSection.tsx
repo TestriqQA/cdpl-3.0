@@ -8,6 +8,7 @@ import { ArrowRight, Award, ChevronRight, Home, MapPin } from "lucide-react";
 import CityCourseLeadFormSkeleton from "@/components/skeletons/CityCourseLeadFormSkeleton";
 import { CARD, GRID_GAP } from "@/components/course-page/parts/Section";
 import { buttonClass } from "@/components/course-page/parts/CtaButtons";
+import { Rich } from "@/components/ui/Rich";
 import type { CourseData } from "@/types/course-data";
 
 const EnrollModal = dynamic(() => import("@/components/EnrollModal"), { ssr: false });
@@ -122,11 +123,11 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
                         </div>
 
                         <p className="mt-6 text-base font-semibold leading-relaxed text-slate-800 sm:text-lg md:mt-4">
-                            {heroContent.subtitle}
+                            <Rich text={heroContent.subtitle} />
                         </p>
 
                         <p className="mt-3 max-w-3xl text-base leading-relaxed text-slate-600">
-                            {heroContent.description}
+                            <Rich text={heroContent.description} />
                         </p>
 
                         <dl className={`mt-8 grid grid-cols-2 ${GRID_GAP} lg:grid-cols-4`}>
@@ -134,9 +135,13 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
                                 <div key={idx} className={`${CARD} p-4 transition-colors hover:border-orange-200`}>
                                     <dt className="sr-only">{stat.label}</dt>
                                     <dd>
-                                        <span className="block text-2xl font-extrabold tracking-tight text-brand">{stat.number}</span>
+                                        <span className="block text-2xl font-extrabold tracking-tight text-brand">
+                                            <Rich text={stat.number} />
+                                        </span>
                                         <span className="mt-1 block text-sm font-semibold text-slate-900">{stat.label}</span>
-                                        <span className="mt-0.5 block text-xs text-slate-500">{stat.description}</span>
+                                        <span className="mt-0.5 block text-xs text-slate-500">
+                                            <Rich text={stat.description} />
+                                        </span>
                                     </dd>
                                 </div>
                             ))}

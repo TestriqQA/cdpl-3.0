@@ -1,6 +1,7 @@
 import React from "react";
 import { Award, Clock, MapPin, Users, type LucideIcon } from "lucide-react";
 import ReviewsMarquee from "../sections/ReviewMarque";
+import { Rich } from "@/components/ui/Rich";
 import { CARD, CourseSection, GRID_GAP, IconTile, SPACE, SectionHeader } from "@/components/course-page/parts/Section";
 import { tileColour } from "@/components/course-page/parts/icons";
 
@@ -29,7 +30,7 @@ interface WhyChooseSectionProps {
 const REASON_ICONS: Record<string, LucideIcon> = { Award, Users, Clock, MapPin };
 
 const STATS = [
-  { number: "5000+", label: "Students Trained" },
+  { number: "{studentsPlaced}", label: "Students Placed" },
   { number: "92%", label: "Job Placement" },
   { number: "10+", label: "Years Experience" },
   { number: "24/7", label: "Mentor Support" },
@@ -98,7 +99,9 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data }) => {
           <div key={stat.label} className={`${CARD} p-6 text-center`}>
             <dt className="sr-only">{stat.label}</dt>
             <dd>
-              <span className="block text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{stat.number}</span>
+              <span className="block text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+                <Rich text={stat.number} />
+              </span>
               <span className="mx-auto mt-3 block h-1 w-10 rounded-full bg-brand" aria-hidden="true" />
               <span className="mt-3 block text-sm font-semibold text-slate-600">{stat.label}</span>
             </dd>

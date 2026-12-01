@@ -39,7 +39,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
     description: "Learn comprehensive software testing skills from industry experts in {{city}}. Master manual testing, automation, performance testing, and quality assurance to launch your career in tech.",
     certifications: ["ISTQB Certification Ready", "Industry-Recognized", "Hands-on Projects"],
     stats: [
-      { number: "5000+", label: "Students Trained", description: "Successfully completed the course" },
+      { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
       { number: "92%", label: "Job Placement", description: "Within 3 months of completion" },
       { number: "12", label: "Weeks Duration", description: "Intensive learning program" },
       { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },
