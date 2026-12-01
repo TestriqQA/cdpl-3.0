@@ -1575,6 +1575,37 @@ export type HubCourseSchemaItem = {
 };
 
 /**
+ * An ItemList of real courses, each with its own hours. No `offers`: every
+ * price in markup must also be visible on the page (fees arrive with R7).
+ */
+export function generateCourseListSchema(
+  courses: HubCourseSchemaItem[],
+  name: string,
+): WithContext<Record<string, unknown>> | undefined {
+  return generateItemListSchema(
+    courses.map((c) => ({
+      name: c.name,
+      url: c.url,
+      itemSchema: {
+        "@type": "Course",
+        name: c.name,
+        description: c.description,
+        url: getFullUrl(c.url),
+        provider: { "@id": getOrganizationId() },
+        educationalLevel: c.level,
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: ["online", "onsite"],
+          courseWorkload: `PT${c.hours}H`,
+          location: "Mira Road, Mumbai",
+        },
+      },
+    })),
+    name,
+  );
+}
+
+/**
  * The hub describes the courses it actually lists: one ItemList of Course
  * entries built from the hub's own cards.
  *
@@ -1603,27 +1634,7 @@ export function generateDataScienceMachineLearningCategoryPageSchema(
     about: { "@id": getOrganizationId() },
   });
 
-  const itemListSchema = generateItemListSchema(
-    page.courses.map((c) => ({
-      name: c.name,
-      url: c.url,
-      itemSchema: {
-        "@type": "Course",
-        name: c.name,
-        description: c.description,
-        url: getFullUrl(c.url),
-        provider: { "@id": getOrganizationId() },
-        educationalLevel: c.level,
-        hasCourseInstance: {
-          "@type": "CourseInstance",
-          courseMode: ["online", "onsite"],
-          courseWorkload: `PT${c.hours}H`,
-          location: "Mira Road, Mumbai",
-        },
-      },
-    })),
-    "Data Science Courses at CDPL",
-  );
+  const itemListSchema = generateCourseListSchema(page.courses, "Data Science Courses at CDPL");
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 

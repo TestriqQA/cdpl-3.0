@@ -15,6 +15,7 @@ import {
   generateDataScienceMachineLearningCategoryPageSchema,
   generateDigitalMarketingCategoryPageSchema,
   generateSoftwareTestingCategoryPageSchema,
+  type HubCourseSchemaItem,
 } from "@/lib/schema-generators";
 import { SITE_STATS } from "@/lib/site-stats";
 import { COURSES, type CourseCategoryKey, type CourseSlug } from "@/data/courses/registry";
@@ -60,6 +61,16 @@ const DS_ML_COURSE_PAGES: CourseContent[] = [
 const dsMlPageFor = (href: string) =>
   DS_ML_COURSE_PAGES.find((c) => COURSES[c.slug as CourseSlug]?.href === href);
 
+/** The data science hub's courses as its cards state them; also used by the DS city guides. */
+export const dsMlCourseItems = (): HubCourseSchemaItem[] =>
+  dsMlHub.courses.items.map((card) => ({
+    name: card.title,
+    description: dsMlPageFor(card.link)?.schema.description ?? card.description,
+    url: card.link,
+    level: card.level,
+    hours: parseInt(card.duration, 10),
+  }));
+
 export const HUB_PAGES = {
   // National category page; the Mumbai classroom offer is
   // /software-testing-course-in-mumbai, linked from the hero note.
@@ -96,13 +107,7 @@ export const HUB_PAGES = {
       generateDataScienceMachineLearningCategoryPageSchema(
         {
           description: dsMlHub.seo.description,
-          courses: dsMlHub.courses.items.map((card) => ({
-            name: card.title,
-            description: dsMlPageFor(card.link)?.schema.description ?? card.description,
-            url: card.link,
-            level: card.level,
-            hours: parseInt(card.duration, 10),
-          })),
+          courses: dsMlCourseItems(),
         },
         faqsOf(dsMlHub),
         [
