@@ -4776,7 +4776,7 @@ export function generateCityLocalBusinessSchema(
 
 /**
  * Generate a complete 8-point schema set for city-specific course pages.
- * Includes: Organization, WebSite, WebPage, FAQPage, ItemList, Course (AggregateRating), HowTo, and SiteNavigation.
+ * Includes: WebPage, FAQPage, ItemList, Course, SiteNavigation, and LocalBusiness on the campus city only.
  */
 export function generateCityCoursePageSchema(
   courseInput: CourseSchemaInput,
@@ -4810,26 +4810,6 @@ export function generateCityCoursePageSchema(
   // 6. Course Schema (contains Aggregate Rating)
   const courseSchema = generateCourseSchema(courseInput);
 
-  // 7. HowTo Schema (Enrollment Steps)
-  const howToSchema = generateHowToSchema({
-    name: `How to Enroll for ${courseInput.name} in ${city}`,
-    description: `Follow these simple steps to start your ${courseInput.name} training in ${city}.`,
-    steps: [
-      {
-        name: "Inquire Now",
-        text: "Fill out the lead form on this page or call our counselor for course details and batch timings.",
-      },
-      {
-        name: "Free Counseling",
-        text: "Speak with our expert career mentors to understand the curriculum and placement support.",
-      },
-      {
-        name: "Enroll & Start",
-        text: "Secure your seat, access the learning portal, and begin your journey towards a high-paying tech career.",
-      },
-    ],
-  });
-
   // 8. Site Navigation Schema
   const siteNavigationSchema = generateSiteNavigationSchema();
 
@@ -4856,7 +4836,6 @@ export function generateCityCoursePageSchema(
     faqSchema,
     itemListSchema,
     courseSchema,
-    howToSchema,
     siteNavigationSchema,
     cityLocalBusinessSchema,
   ].filter(
