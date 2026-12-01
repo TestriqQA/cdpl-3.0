@@ -4,6 +4,7 @@
 // Placeholders work the same as in the template.
 
 import type { CourseVariants } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const dataScienceVariants: CourseVariants = {
   metadata: {
@@ -52,7 +53,6 @@ export const dataScienceVariants: CourseVariants = {
           role: "Data Scientist",
           trending: true,
           description: "Design and implement machine learning models to solve complex business problems.",
-          salaryRange: "₹8L - ₹25L+",
           skills: ["ML", "Python", "Statistics", "AI"],
           opportunities: ["Top Tech Companies in CSMT", "Global Consulting Firms"],
         },
@@ -60,7 +60,6 @@ export const dataScienceVariants: CourseVariants = {
           role: "Data Analyst",
           trending: false,
           description: "Analyze large datasets to extract actionable insights and create reports.",
-          salaryRange: "₹5L - ₹12L+",
           skills: ["SQL", "Excel", "Visualization", "Business Intelligence"],
           opportunities: ["E-commerce", "Finance", "Healthcare"],
         },
@@ -68,7 +67,6 @@ export const dataScienceVariants: CourseVariants = {
           role: "Machine Learning Engineer",
           trending: true,
           description: "Build and deploy scalable machine learning systems in production.",
-          salaryRange: "₹10L - ₹30L+",
           skills: ["MLOps", "Cloud", "Deployment", "Software Engineering"],
           opportunities: ["Product Companies", "FinTech", "AI Startups"],
         },
@@ -84,7 +82,7 @@ export const dataScienceVariants: CourseVariants = {
         },
         {
           question: "What is the course duration?",
-          answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+          answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
         },
         {
           question: "Will I get a certificate?",
@@ -102,7 +100,7 @@ export const dataScienceVariants: CourseVariants = {
         },
         {
           question: "What is the course duration?",
-          answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+          answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
         },
         {
           question: "Will I get a certificate?",
@@ -121,13 +119,13 @@ export const dataScienceVariants: CourseVariants = {
       v2: {
         phone: "+91 84-889-889-84",
         email: "contact@cinutedigital.com",
-        address: "{{city}}, {{state}}, {{state}}",
+        address: CAMPUS_ADDRESS,
       },
-      v3: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "{{city}}, India, India" },
+      v3: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
       v4: {
         phone: "+91 84-889-889-84",
         email: "contact@cinutedigital.com",
-        address: "{{city}}, Mumbai, {{state}}",
+        address: CAMPUS_ADDRESS,
       },
     },
   },

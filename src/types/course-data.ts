@@ -102,7 +102,7 @@ export interface CourseData {
       role: string;
       trending: boolean;
       description: string;
-      salaryRange: string;
+      salaryRange?: string;
       skills: string[];
       opportunities: string[];
     }[];

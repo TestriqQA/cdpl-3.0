@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/data-science.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const dataScienceTemplate: CityCourseTemplate = {
   courseName: "Data Science",
@@ -22,12 +23,12 @@ export const dataScienceTemplate: CityCourseTemplate = {
     { label: "{{city}}", href: "/{{slug}}" },
   ],
   metadata: {
-    title: "Comprehensive Data Science Course near {{city}} Station, Mumbai | Professional Data Science Course near {{city}}",
-    description: "Master Data Science with our industry-leading certification course near {{city}} Station, Mumbai. Get hands-on training in Python, Machine Learning, and AI. job placement support.",
+    title: "Data Science Course in {{city}} - Live Online | CDPL",
+    description: "Data science course for {{city}} learners: live online classes in Python, machine learning and AI, or our Mira Road classroom. Same fee in both modes.",
     keywords: "Data Science course {{cityLower}}, {{city}} Data Science Training, Python, Machine Learning, AI, Data Analyst, Data Scientist, certification, online training, placement, {{city}}, {{state}}",
   },
   courseDetails: {
-    duration: "6 Months",
+    duration: "",
     level: "Expert",
     language: "English & Hindi",
     price: "₹1,50,000",
@@ -39,10 +40,10 @@ export const dataScienceTemplate: CityCourseTemplate = {
     description: "Our comprehensive Data Science course is designed to transform you into a job-ready Data Scientist. Learn from top industry experts and gain practical experience through real-world projects relevant to the financial capital, Mumbai.",
     certifications: ["Certified Data Scientist", "Python Programming", "Machine Learning Expert"],
     stats: [
-      { number: "600+", label: "Hours of Training", description: "Comprehensive curriculum" },
-      { number: "15+", label: "Real-World Projects", description: "Build your portfolio" },
-      { number: "100%", label: "Placement Support", description: "Job assistance" },
-      { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },
+      { number: "6", label: "Programmes", description: "From Python basics to generative AI" },
+      { number: "20–255", label: "Hours of Training", description: "Depending on the programme" },
+      { number: "Live", label: "Trainer-Led Classes", description: "Online or at our Mira Road classroom" },
+      { number: "Same", label: "Fee in Both Modes", description: "Online or classroom, GST included" },
     ],
     landmarks: [
       "Local landmarks and business centers near {{city}}",
@@ -560,7 +561,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
   toolsFrameworkContent: {
     title: "Tools & Technologies",
     description: "Learn industry-standard tools used by leading companies.",
-    stats: { totalHours: "600+", projects: "15+", mentorSupport: "24/7", jobPlacement: "100%" },
+    stats: { totalHours: "20–255", projects: "Hands-on", mentorSupport: "Trainer-led", jobPlacement: "Assistance" },
   },
   whyChooseContent: {
     title: "Why Choose Our Data Science Course?",
@@ -587,8 +588,8 @@ export const dataScienceTemplate: CityCourseTemplate = {
       {
         icon: "Clock",
         title: "Flexible Learning",
-        stats: "Self-Paced Options",
-        description: "Learn at your own pace with recorded sessions available.",
+        stats: "Weekday & Saturday Batches",
+        description: "Join a batch live online or at our Mira Road classroom. Saturday batches run alongside weekday ones.",
       },
     ],
     testimonial: {
@@ -638,7 +639,6 @@ export const dataScienceTemplate: CityCourseTemplate = {
         role: "Data Scientist",
         trending: true,
         description: "Design and implement machine learning models to solve complex business problems.",
-        salaryRange: "₹8L - ₹25L+",
         skills: ["ML", "Python", "Statistics", "AI"],
         opportunities: ["Top Tech Companies in {{city}}", "Global Consulting Firms"],
       },
@@ -646,7 +646,6 @@ export const dataScienceTemplate: CityCourseTemplate = {
         role: "Data Analyst",
         trending: false,
         description: "Analyze large datasets to extract actionable insights and create reports.",
-        salaryRange: "₹5L - ₹12L+",
         skills: ["SQL", "Excel", "Visualization", "Business Intelligence"],
         opportunities: ["E-commerce", "Finance", "Healthcare"],
       },
@@ -654,7 +653,6 @@ export const dataScienceTemplate: CityCourseTemplate = {
         role: "Machine Learning Engineer",
         trending: true,
         description: "Build and deploy scalable machine learning systems in production.",
-        salaryRange: "₹10L - ₹30L+",
         skills: ["MLOps", "Cloud", "Deployment", "Software Engineering"],
         opportunities: ["Product Companies", "FinTech", "AI Startups"],
       },
@@ -670,7 +668,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       },
       {
         question: "What is the course duration?",
-        answer: "The course is 6 months long with 600+ hours of content. You can complete it at your own pace with flexible learning options.",
+        answer: "It depends on the programme: from 20 hours (Machine Learning with R) to 255 hours (the Data Science & AI Master Program) of live, trainer-led classes. Beginners usually start with the 95-hour Hero Program.",
       },
       {
         question: "Will I get a certificate?",
@@ -688,8 +686,8 @@ export const dataScienceTemplate: CityCourseTemplate = {
     subtitle: "Limited Seats Available! Enroll now and get a special discount.",
     benefits: [
       "Industry-recognized certificate",
-      "Lifetime access to course materials",
-      "24/7 mentor support",
+      "Live, trainer-led classes",
+      "Same fee online or in the classroom",
       "Job placement assistance",
       "Real-world projects",
       "Interview preparation",
@@ -697,7 +695,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
     contactInfo: {
       phone: "+91 84-889-889-84",
       email: "contact@cinutedigital.com",
-      address: "{{city}} Station, Mumbai, {{state}}, India",
+      address: CAMPUS_ADDRESS,
     },
   },
 };

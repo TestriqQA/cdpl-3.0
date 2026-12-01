@@ -507,7 +507,7 @@ export function generateCourseSchema(
   const defaultCourseInstance: Record<string, unknown> = {
     "@type": "CourseInstance",
     courseMode: ["online", "onsite"],
-    courseWorkload: course.duration || "P3M", // Use course duration or default to 3 months
+    ...(course.duration && { courseWorkload: course.duration }),
     ...(course.instructor && {
       instructor: {
         "@type": "Person",
@@ -1575,6 +1575,37 @@ export type HubCourseSchemaItem = {
 };
 
 /**
+ * An ItemList of real courses, each with its own hours. No `offers`: every
+ * price in markup must also be visible on the page (fees arrive with R7).
+ */
+export function generateCourseListSchema(
+  courses: HubCourseSchemaItem[],
+  name: string,
+): WithContext<Record<string, unknown>> | undefined {
+  return generateItemListSchema(
+    courses.map((c) => ({
+      name: c.name,
+      url: c.url,
+      itemSchema: {
+        "@type": "Course",
+        name: c.name,
+        description: c.description,
+        url: getFullUrl(c.url),
+        provider: { "@id": getOrganizationId() },
+        educationalLevel: c.level,
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: ["online", "onsite"],
+          courseWorkload: `PT${c.hours}H`,
+          location: "Mira Road, Mumbai",
+        },
+      },
+    })),
+    name,
+  );
+}
+
+/**
  * The hub describes the courses it actually lists: one ItemList of Course
  * entries built from the hub's own cards.
  *
@@ -1603,27 +1634,7 @@ export function generateDataScienceMachineLearningCategoryPageSchema(
     about: { "@id": getOrganizationId() },
   });
 
-  const itemListSchema = generateItemListSchema(
-    page.courses.map((c) => ({
-      name: c.name,
-      url: c.url,
-      itemSchema: {
-        "@type": "Course",
-        name: c.name,
-        description: c.description,
-        url: getFullUrl(c.url),
-        provider: { "@id": getOrganizationId() },
-        educationalLevel: c.level,
-        hasCourseInstance: {
-          "@type": "CourseInstance",
-          courseMode: ["online", "onsite"],
-          courseWorkload: `PT${c.hours}H`,
-          location: "Mira Road, Mumbai",
-        },
-      },
-    })),
-    "Data Science Courses at CDPL",
-  );
+  const itemListSchema = generateCourseListSchema(page.courses, "Data Science Courses at CDPL");
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 
@@ -4776,12 +4787,13 @@ export function generateCityLocalBusinessSchema(
 
 /**
  * Generate a complete 8-point schema set for city-specific course pages.
- * Includes: Organization, WebSite, WebPage, FAQPage, ItemList, Course (AggregateRating), HowTo, and SiteNavigation.
+ * Includes: WebPage, FAQPage, ItemList, Course, SiteNavigation, and LocalBusiness on the campus city only.
  */
 export function generateCityCoursePageSchema(
   courseInput: CourseSchemaInput,
   faqs: { question: string; answer: string }[],
   city: string,
+  programmes?: { listName: string; courses: HubCourseSchemaItem[] },
 ): WithContext<Record<string, unknown>>[] {
   // NOTE: Organization and WebSite schemas are handled by Root Layout
 
@@ -4797,38 +4809,20 @@ export function generateCityCoursePageSchema(
   // 4. FAQPage Schema
   const faqSchema = generateFAQSchema(faqs);
 
-  // 5. ItemList Schema (Course Features/Outcomes)
-  const itemListSchema = generateItemListSchema(
-    (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
-      name: outcome,
-      url: courseInput.url,
-      type: "Thing",
-    })),
-    `${courseInput.name} Key Features & Learning Outcomes`,
-  );
+  // A page that lists real programmes describes those programmes, each with
+  // its own hours, instead of one composite course with outcome bullets.
+  const itemListSchema = programmes
+    ? generateCourseListSchema(programmes.courses, programmes.listName)
+    : generateItemListSchema(
+        (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
+          name: outcome,
+          url: courseInput.url,
+          type: "Thing",
+        })),
+        `${courseInput.name} Key Features & Learning Outcomes`,
+      );
 
-  // 6. Course Schema (contains Aggregate Rating)
-  const courseSchema = generateCourseSchema(courseInput);
-
-  // 7. HowTo Schema (Enrollment Steps)
-  const howToSchema = generateHowToSchema({
-    name: `How to Enroll for ${courseInput.name} in ${city}`,
-    description: `Follow these simple steps to start your ${courseInput.name} training in ${city}.`,
-    steps: [
-      {
-        name: "Inquire Now",
-        text: "Fill out the lead form on this page or call our counselor for course details and batch timings.",
-      },
-      {
-        name: "Free Counseling",
-        text: "Speak with our expert career mentors to understand the curriculum and placement support.",
-      },
-      {
-        name: "Enroll & Start",
-        text: "Secure your seat, access the learning portal, and begin your journey towards a high-paying tech career.",
-      },
-    ],
-  });
+  const courseSchema = programmes ? undefined : generateCourseSchema(courseInput);
 
   // 8. Site Navigation Schema
   const siteNavigationSchema = generateSiteNavigationSchema();
@@ -4856,7 +4850,6 @@ export function generateCityCoursePageSchema(
     faqSchema,
     itemListSchema,
     courseSchema,
-    howToSchema,
     siteNavigationSchema,
     cityLocalBusinessSchema,
   ].filter(
