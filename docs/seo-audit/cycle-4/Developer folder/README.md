@@ -32,6 +32,7 @@
 | **21** | **[21-open-decisions.md](21-open-decisions.md)** | **Every question Management still needs to answer**, each with a recommended answer. **This is the document to take into a decision meeting** |
 | **22** | **[22-measurement-baseline.md](22-measurement-baseline.md)** | **The real numbers, at last.** Search Console, GA4, backlinks and Google Business Profile — **course intent converts at 0.10%**, **20% of all sessions land on a 404**, 54% of clicks come from one expired job listing, 83% of backlink anchors are link-spam adverts, and the GBP is found through the course queries the website is not. **Read this before acting on 08 or 10** |
 | **23** | **[23-developer-handover.md](23-developer-handover.md)** | 👷 **The single document to give the developer.** Every ticket, in build order, self-contained — the problem, the change, and `curl`-testable acceptance criteria. Includes the Sanity schema for prices and batches, the full redirect maps, and what is blocked on Management. Paired with `scripts/verify.sh` |
+| **25** | **[25-data-science-local-pages.md](25-data-science-local-pages.md)** | ✍️ **Ready-to-publish copy** for the three Data Science local pages that stay (Mira Road, Mumbai, Thane), the keyword-ownership map, the false claims to remove first, and the redirect plan for 8 city pages (ticket C4-44) |
 | data | [data/](../data/) | Live crawl CSV (217 URLs), the 151-keyword volume/KD CSV, the course price/trainer CSV, **the 14-dead-URL redirect map**, **72 job profiles**, sitemaps, competitor URL sets, method log |
 
 ## Evidence labelling
