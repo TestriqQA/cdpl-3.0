@@ -34,6 +34,10 @@ const STYLES = {
 const BASE =
   "group inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold transition focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-200 sm:text-base";
 
+/** Class string for a course-page button, for buttons built outside CtaButtons. */
+export const buttonClass = (tone: keyof typeof STYLES, primary = true) =>
+  `${BASE} ${STYLES[tone][primary ? "primary" : "secondary"]}`;
+
 // Kinds whose icon sits before the label (contact actions, play).
 const LEADING_ICON: CtaAction["kind"][] = ["tel", "mailto", "whatsapp", "video", "demo"];
 

@@ -1,6 +1,8 @@
 import React from "react";
-import { Award, Users, Clock, MapPin, Sparkles } from "lucide-react";
+import { Award, Clock, MapPin, Users, type LucideIcon } from "lucide-react";
 import ReviewsMarquee from "../sections/ReviewMarque";
+import { CARD, CourseSection, GRID_GAP, IconTile, SPACE, SectionHeader } from "@/components/course-page/parts/Section";
+import { tileColour } from "@/components/course-page/parts/icons";
 
 interface Reason {
   icon: "Award" | "Users" | "Clock" | "MapPin" | string;
@@ -9,226 +11,101 @@ interface Reason {
   description: string;
 }
 
-interface Testimonial {
-  rating?: number | string; // may come as "4.5", "5", etc.
-  text?: string;
-  author?: string;
-  role?: string;
-}
-
 interface WhyChooseContent {
   title: string;
   subtitle: string;
   reasons: Reason[];
-  testimonial?: Testimonial; // make it optional to avoid crashes
 }
 
 interface WhyChooseSectionProps {
-  data?: { whyChooseContent: WhyChooseContent };
+  data: {
+    whyChooseContent: WhyChooseContent;
+    location?: string;
+    localJobMarketInsight?: string;
+    localSalaryInsight?: string;
+  };
 }
 
-const iconMap: Record<string, React.ReactNode> = {
-  Award: <Award className="w-7 h-7" />,
-  Users: <Users className="w-7 h-7" />,
-  Clock: <Clock className="w-7 h-7" />,
-  MapPin: <MapPin className="w-7 h-7" />,
-};
+const REASON_ICONS: Record<string, LucideIcon> = { Award, Users, Clock, MapPin };
 
-// Fallback for preview
-const mockData: WhyChooseSectionProps["data"] = {
-  whyChooseContent: {
-    title: "Excellence in Every Detail",
-    subtitle:
-      "Join thousands of successful students who transformed their careers with our proven methodology",
-    reasons: [
-      {
-        icon: "Award",
-        title: "Industry Certified",
-        stats: "100% Certified",
-        description:
-          "Get globally recognized certifications that open doors to top companies worldwide",
-      },
-      {
-        icon: "Users",
-        title: "Expert Mentors",
-        stats: "50+ Instructors",
-        description:
-          "Learn from industry veterans with real-world experience in leading tech companies",
-      },
-      {
-        icon: "Clock",
-        title: "Flexible Learning",
-        stats: "Learn Anytime",
-        description:
-          "Study at your own pace with lifetime access to all course materials and updates",
-      },
-      {
-        icon: "MapPin",
-        title: "Global Community",
-        stats: "80+ Countries",
-        description:
-          "Connect with a worldwide network of learners and professionals in your field",
-      },
-    ],
-    testimonial: {
-      rating: 5,
-      text: "This course completely transformed my career. The hands-on approach and expert guidance helped me land my dream job in just 3 months!",
-      author: "Sarah Johnson",
-      role: "Senior Developer at Google",
-    },
-  },
-};
+const STATS = [
+  { number: "5000+", label: "Students Trained" },
+  { number: "92%", label: "Job Placement" },
+  { number: "10+", label: "Years Experience" },
+  { number: "24/7", label: "Mentor Support" },
+];
 
-const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data = mockData }) => {
-  const { whyChooseContent } = data;
-  const castData = data as any;
-
-  // ⚠️ SEO FIX (April 2026): Unique localized content to differentiate 765+ pages.
-  const testimonialsToDisplay = castData.localizedTestimonials
-    ? castData.localizedTestimonials[0] // Take the primary localized testimonial
-    : whyChooseContent?.testimonial;
-
-  const marketInsight = castData.localJobMarketInsight;
-  const salaryInsight = castData.localSalaryInsight;
+const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data }) => {
+  const { whyChooseContent, location, localJobMarketInsight: marketInsight, localSalaryInsight: salaryInsight } = data;
+  const id = "why-choose";
 
   return (
-    <section className="relative py-8 md:py-16 lg:py-28 bg-gradient-to-b from-slate-50 via-white to-slate-50 overflow-hidden">
-      {/* Background */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-gradient-to-br from-emerald-200/30 to-teal-200/30 rounded-full blur-3xl" />
-        <div className="absolute top-1/3 -left-20 w-72 h-72 bg-gradient-to-br from-blue-200/30 to-indigo-200/30 rounded-full blur-3xl" />
-        <div className="absolute -bottom-32 right-1/4 w-96 h-96 bg-gradient-to-br from-violet-200/20 to-purple-200/20 rounded-full blur-3xl" />
-      </div>
+    <CourseSection id={id} tone="white">
+      <SectionHeader
+        id={id}
+        eyebrow="Why Choose Us"
+        heading={whyChooseContent?.title ?? "Why Choose Us"}
+        intro={whyChooseContent?.subtitle || undefined}
+      />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div
-          className="text-center mb-12 sm:mb-16 lg:mb-20"
-        >
-          <div
-            className="inline-flex items-center gap-2 px-2 py-1 bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-200 rounded-full mb-4 sm:mb-6"
-          >
-            <Sparkles className="w-4 h-4 text-emerald-600" />
-            <span className="text-emerald-700 font-semibold text-[13px] uppercase tracking-wide">
-              Why Choose Us
-            </span>
-          </div>
-
-          <h2
-            className="text-3xl md:text-4xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight"
-          >
-            {whyChooseContent?.title ?? "Why Choose Us"}
-          </h2>
-
-          <p
-            className="text-base sm:text-lg lg:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed"
-          >
-            {whyChooseContent?.subtitle ?? ""}
-          </p>
-        </div>
-
-        {/* Marquee Review */}
+      <div className={SPACE.body}>
         <ReviewsMarquee />
-
-        {/* Local Industry Pulse — SEO Enhancement */}
-        {(marketInsight || salaryInsight) && (
-          <div
-            className="mb-12 sm:mb-16 lg:mb-20 p-6 sm:p-10 bg-gradient-to-br from-emerald-600 to-teal-700 rounded-3xl text-white shadow-xl shadow-emerald-200/50 relative overflow-hidden"
-          >
-             <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32 blur-3xl"></div>
-             <div className="relative z-10 flex flex-col md:flex-row gap-8 items-center">
-                <div className="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center shrink-0">
-                   <MapPin className="w-10 h-10 text-white" />
-                </div>
-                <div>
-                   <h3 className="text-2xl font-bold mb-3 flex items-center gap-2">
-                      Local Industry Pulse: {(data as any).location}
-                      <Sparkles className="w-5 h-5 text-emerald-300" />
-                   </h3>
-                   <div className="space-y-4 text-emerald-50 text-base sm:text-lg leading-relaxed">
-                      {marketInsight && <p>{marketInsight}</p>}
-                      {salaryInsight && (
-                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 rounded-lg border border-white/20">
-                           <Award className="w-5 h-5" />
-                           <span className="font-semibold">{salaryInsight}</span>
-                        </div>
-                      )}
-                   </div>
-                </div>
-             </div>
-          </div>
-        )}
-
-        {/* Reasons Grid */}
-        <div
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 lg:gap-7 mt-10 mb-12 sm:mb-16 lg:mb-20"
-        >
-          {(whyChooseContent?.reasons ?? []).map((reason, index) => (
-            <div
-              key={index}
-              className="group relative hover:-translate-y-2 transition-transform duration-300"
-            >
-              <div className="relative h-full bg-white rounded-2xl p-6 sm:p-7 lg:p-8 shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100 hover:border-transparent overflow-hidden">
-                <div className="absolute inset-0 bg-gradient-to-br from-emerald-50/0 via-teal-50/0 to-blue-50/0 group-hover:from-emerald-50 group-hover:via-teal-50 group-hover:to-blue-50 transition-all duration-500" />
-                <div className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-r from-emerald-100 via-teal-100 to-blue-100 blur-xl opacity-30" />
-                </div>
-
-                <div className="relative z-10 space-y-4">
-                  <div className="inline-flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-br from-emerald-100 to-teal-100 rounded-xl sm:rounded-2xl text-emerald-600 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500 shadow-sm group-hover:shadow-lg">
-                    {iconMap[reason.icon] ?? <Award className="w-7 h-7" />}
-                  </div>
-
-                  <h3 className="text-lg sm:text-xl font-bold text-gray-900 group-hover:text-emerald-700 transition-colors duration-300">
-                    {reason.title}
-                  </h3>
-
-                  <div className="inline-block">
-                    <span className="text-xs sm:text-sm font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full uppercase tracking-wider">
-                      {reason.stats}
-                    </span>
-                  </div>
-
-                  <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                    {reason.description}
-                  </p>
-                </div>
-
-                <div className="absolute top-0 right-0 w-20 h-20 bg-gradient-to-br from-emerald-100/20 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              </div>
-            </div>
-          ))}
-        </div>
-
-        {/* Stats Section */}
-        <div
-          className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 lg:gap-6"
-        >
-          {[
-            { number: "5000+", label: "Students Trained" },
-            { number: "92%", label: "Job Placement" },
-            { number: "10+", label: "Years Experience" },
-            { number: "24/7", label: "Mentor Support" },
-          ].map((stat, index) => (
-            <div
-              key={index}
-              className="group relative bg-white rounded-2xl p-6 sm:p-7 lg:p-8 text-center hover:shadow-xl transition-all duration-500 border border-gray-100 hover:border-emerald-200 overflow-hidden hover:-translate-y-1"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-emerald-50/0 to-teal-50/0 group-hover:from-emerald-50 group-hover:to-teal-50 transition-all duration-500" />
-              <div className="relative z-10">
-                <p className="text-2xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-emerald-600 via-teal-600 to-blue-600 bg-clip-text text-transparent mb-2 sm:mb-3 group-hover:scale-110 transition-transform duration-300">
-                  {stat.number}
-                </p>
-                <p className="text-gray-600 font-semibold text-xs sm:text-sm lg:text-base">
-                  {stat.label}
-                </p>
-              </div>
-              <div className="absolute bottom-0 right-0 w-16 h-16 bg-gradient-to-tl from-emerald-100/30 to-transparent rounded-tl-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-            </div>
-          ))}
-        </div>
       </div>
-    </section>
+
+      {/* Local Industry Pulse - localized insight */}
+      {(marketInsight || salaryInsight) && (
+        <div className={`${SPACE.body} overflow-hidden rounded-3xl bg-slate-950 p-6 text-white shadow-lg sm:p-10`}>
+          <div className="flex flex-col items-start gap-6 md:flex-row md:items-center">
+            <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-brand text-white" aria-hidden="true">
+              <MapPin className="h-7 w-7" />
+            </span>
+            <div>
+              <h3 className="text-xl font-bold sm:text-2xl">Local Industry Pulse: {location}</h3>
+              <div className="mt-3 space-y-4 text-base leading-relaxed text-slate-300">
+                {marketInsight && <p>{marketInsight}</p>}
+                {salaryInsight && (
+                  <p className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2 font-semibold text-white">
+                    <Award className="h-5 w-5 text-brand" aria-hidden="true" />
+                    {salaryInsight}
+                  </p>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <ul className={`${SPACE.body} grid grid-cols-1 ${GRID_GAP} sm:grid-cols-2 lg:grid-cols-4`}>
+        {(whyChooseContent?.reasons ?? []).map((reason, index) => {
+          const Icon = REASON_ICONS[reason.icon] ?? Award;
+          return (
+            <li key={index} className={`${CARD} flex flex-col p-6 transition-colors hover:border-orange-200`}>
+              <IconTile className={tileColour(index)}>
+                <Icon className="h-5 w-5" />
+              </IconTile>
+              <h3 className="mt-4 text-lg font-bold text-slate-900">{reason.title}</h3>
+              <span className="mt-2 w-fit rounded-full bg-orange-50 px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-orange-700">
+                {reason.stats}
+              </span>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600">{reason.description}</p>
+            </li>
+          );
+        })}
+      </ul>
+
+      <dl className={`${SPACE.body} grid grid-cols-2 ${GRID_GAP} lg:grid-cols-4`}>
+        {STATS.map((stat) => (
+          <div key={stat.label} className={`${CARD} p-6 text-center`}>
+            <dt className="sr-only">{stat.label}</dt>
+            <dd>
+              <span className="block text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{stat.number}</span>
+              <span className="mx-auto mt-3 block h-1 w-10 rounded-full bg-brand" aria-hidden="true" />
+              <span className="mt-3 block text-sm font-semibold text-slate-600">{stat.label}</span>
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </CourseSection>
   );
 };
 

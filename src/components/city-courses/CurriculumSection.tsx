@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useState } from "react";
+import { BookOpen, CheckCircle2 } from "lucide-react";
 import type { CourseData } from "@/types/course-data";
-import { BookOpen, Zap, CheckCircle2 } from "lucide-react";
+import { CARD, CourseSection, SPACE, SectionHeader } from "@/components/course-page/parts/Section";
 
 interface Track {
   id?: number | string;
@@ -17,200 +18,117 @@ interface Week {
   deliverables?: string[];
 }
 
-/** ---- Palette for tabs ---- */
-type Variant = {
-  activeBg: string;
-  activeText: string;
-  hoverBorder: string;
-  accentColor: string;
-};
-
-const VARIANTS: Variant[] = [
-  { activeBg: "bg-cyan-700", activeText: "text-white", hoverBorder: "hover:border-cyan-600", accentColor: "text-cyan-700" },
-  { activeBg: "bg-fuchsia-700", activeText: "text-white", hoverBorder: "hover:border-fuchsia-600", accentColor: "text-fuchsia-700" },
-  { activeBg: "bg-lime-500", activeText: "text-slate-900", hoverBorder: "hover:border-lime-300", accentColor: "text-lime-600" },
-  { activeBg: "bg-brand", activeText: "text-white", hoverBorder: "hover:border-brand", accentColor: "text-brand" },
-  { activeBg: "bg-indigo-700", activeText: "text-white", hoverBorder: "hover:border-indigo-600", accentColor: "text-indigo-700" },
-  { activeBg: "bg-red-700", activeText: "text-white", hoverBorder: "hover:border-red-600", accentColor: "text-red-700" },
-];
-
-function pickVariant(i: number): Variant {
-  return VARIANTS[i % VARIANTS.length];
-}
-
 interface CurriculumSectionProps {
   data: CourseData;
 }
 
 const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
   const { curriculumContent } = data;
+  const id = "curriculum-section";
 
-  const tracks = useMemo(() => curriculumContent?.tracks ?? [], [curriculumContent?.tracks]) as Track[];
+  const tracks = (curriculumContent?.tracks ?? []) as Track[];
   const [activeTrack, setActiveTrack] = useState<number>(0);
   const current = tracks[activeTrack];
-  const currentVariant = pickVariant(activeTrack);
-
   const totalWeeks = current?.weeks?.length ?? 0;
 
   return (
-    <section id="curriculum-section" className="relative py-16 sm:py-24 bg-white text-slate-900 overflow-hidden">
-      {/* background glow */}
-      <div className="pointer-events-none absolute inset-0 opacity-20">
-        <div className="absolute -top-40 -left-40 h-96 w-96 rounded-full bg-cyan-100 blur-[150px]" />
-        <div className="absolute -bottom-40 -right-40 h-96 w-96 rounded-full bg-fuchsia-100 blur-[150px]" />
-      </div>
+    <CourseSection id={id} tone="white">
+      <SectionHeader
+        id={id}
+        eyebrow="Curriculum Matrix"
+        heading={curriculumContent.title}
+        intro={tracks.length > 1 ? curriculumContent.subtitle : undefined}
+      />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center mb-12 sm:mb-16">
-          <p className="inline-flex items-center gap-2 text-[13px] font-semibold tracking-widest text-cyan-600 uppercase">
-            <Zap className="h-4 w-4" />
-            Curriculum Matrix
+      <div className={SPACE.body}>
+        <div role="tablist" aria-label="Curriculum tracks" className="flex flex-wrap justify-center gap-2 sm:gap-3">
+          {tracks.map((t: Track, i: number) => {
+            const active = i === activeTrack;
+            return (
+              <button
+                key={t.id ?? i}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                aria-controls={`track-panel-${t.id ?? i}`}
+                id={`track-tab-${t.id ?? i}`}
+                onClick={() => setActiveTrack(i)}
+                title={t.title}
+                className={`max-w-full cursor-pointer rounded-xl px-4 py-2 text-sm font-semibold leading-tight transition focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-200 sm:px-5 sm:py-2.5 ${
+                  active
+                    ? "bg-brand text-white shadow-md shadow-orange-200"
+                    : "border border-slate-200 bg-white text-slate-700 hover:border-orange-200 hover:text-slate-900"
+                }`}
+              >
+                {t.title}
+              </button>
+            );
+          })}
+        </div>
+
+        {current && (
+          <p className="mt-5 text-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-sm font-medium text-slate-600">
+              <BookOpen className="h-4 w-4 text-slate-500" aria-hidden="true" />
+              {totalWeeks} {totalWeeks === 1 ? "Module" : "Modules"}
+            </span>
           </p>
-          <h2 className="mt-4 text-3xl md:text-4xl font-bold tracking-tight text-slate-900">
-            {curriculumContent.title}
-          </h2>
-          {curriculumContent.subtitle && tracks.length > 1 && (
-            <p className="mx-auto mt-6 max-w-3xl text-lg text-slate-600">
-              {curriculumContent.subtitle}
-            </p>
-          )}
-        </div>
-
-        {/* Tabs */}
-        <div className="relative">
-          <div>
-            <div
-              role="tablist"
-              aria-label="Curriculum tracks"
-              className="flex flex-wrap justify-center gap-3 gap-y-3 sm:gap-4 w-full"
-            >
-              {tracks.map((t: Track, i: number) => {
-                const active = i === activeTrack;
-                const variant = pickVariant(i);
-
-                return (
-                  <button
-                    key={t.id ?? i}
-                    role="tab"
-                    aria-selected={active}
-                    aria-controls={`track-panel-${t.id ?? i}`}
-                    id={`track-tab-${t.id ?? i}`}
-                    onClick={() => setActiveTrack(i)}
-                    title={t.title}
-                    className={[
-                      "flex items-center justify-center text-center",
-                      "flex-none max-w-full px-4 py-2 sm:px-5 sm:py-2.5 md:px-6 rounded-lg",
-                      "text-sm font-bold leading-tight whitespace-normal break-words hyphens-auto text-pretty",
-                      "transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-white",
-                      active
-                        ? [variant.activeBg, variant.activeText, "shadow-lg shadow-current/30 transform scale-105"].join(" ")
-                        : ["bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200/70", variant.hoverBorder].join(" "),
-                    ].join(" ")}
-                  >
-                    <span className="block break-words w-full">{t.title}</span>
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          {/* Quick meta */}
-          {current && (
-            <div className="mt-6 text-center text-base text-slate-600">
-              <span className="rounded-full bg-slate-100 border border-slate-200 px-4 py-1.5 font-medium">
-                <BookOpen className="inline h-4 w-4 mr-2 mb-0.5 text-slate-500" />
-                {totalWeeks} {totalWeeks === 1 ? "Module" : "Modules"}
-              </span>
-            </div>
-          )}
-        </div>
-
-        {/* Tab Panel */}
-        <div className="mt-12 lg:mt-16">
-          {/* key remounts the panel on tab switch (was an AnimatePresence
-              crossfade; content swap is now instant) */}
-          {current ? (
-            <div
-              key={current.id ?? activeTrack}
-              id={`track-panel-${current.id ?? activeTrack}`}
-              role="tabpanel"
-              aria-labelledby={`track-tab-${current.id ?? activeTrack}`}
-              className="rounded-xl border border-slate-200 bg-slate-50 p-4 sm:p-6 lg:p-8 shadow-xl shadow-slate-200/50 overflow-hidden"
-            >
-                {/* Curriculum List/Table */}
-                <div className="space-y-6">
-                  {current.weeks.map((w: Week, idx: number) => (
-                    <div
-                      key={idx}
-                      className="rounded-xl bg-white border border-slate-100 hover:border-slate-300 transition-all duration-300 shadow-md overflow-hidden"
-                    >
-                      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 p-4 sm:p-6">
-                        {/* LEFT COLUMN: Module Info (Number + Title/Desc) */}
-                        <div className="lg:col-span-8 flex gap-4 sm:gap-6">
-                          {/* Week/Module Number */}
-                          <div className="flex-shrink-0">
-                            <span
-                              className={`inline-flex items-center justify-center h-12 w-12 sm:h-16 sm:w-16 rounded-full text-lg font-bold shadow-sm ${currentVariant.activeBg} ${currentVariant.activeText}`}
-                            >
-                              {w.number || String(idx + 1)}
-                            </span>
-                          </div>
-
-                          {/* Module Title and Description */}
-                          <div className="flex-grow min-w-0 pt-1">
-                            <h3 className="text-xl sm:text-2xl font-bold text-slate-900 leading-tight mb-3">
-                              {w.title}
-                            </h3>
-                            <p className="text-base text-slate-600 leading-relaxed">
-                              {w.description}
-                            </p>
-                          </div>
-                        </div>
-
-                        {/* RIGHT COLUMN: Deliverables */}
-                        <div className="lg:col-span-4">
-                          <div className="h-full bg-slate-50/80 rounded-xl border border-slate-100 p-4 sm:p-5">
-                            <div className="flex items-center gap-2 mb-3 pb-2 border-b border-slate-200/60">
-                              <CheckCircle2 className="h-4 w-4 text-slate-400" />
-                              <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                                Key Takeaways
-                              </span>
-                            </div>
-
-                            {Array.isArray(w.deliverables) && w.deliverables.length > 0 ? (
-                              <ul className="space-y-3">
-                                {w.deliverables.map((d: string, i: number) => (
-                                  <li key={i} className="flex items-start gap-2.5 text-sm font-medium text-slate-700">
-                                    <div className={`mt-1.5 h-1.5 w-1.5 rounded-full flex-shrink-0 ${currentVariant.activeBg}`} />
-                                    <span className="leading-snug">{d}</span>
-                                  </li>
-                                ))}
-                              </ul>
-                            ) : (
-                              <p className="text-sm italic text-slate-400 py-2">
-                                No specific deliverables listed.
-                              </p>
-                            )}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-            </div>
-          ) : (
-            <div
-              key="empty"
-              className="rounded-xl border border-slate-200 bg-slate-50 p-8 text-center text-slate-600"
-            >
-              <Zap className="mx-auto h-10 w-10 text-cyan-600 mb-4" />
-              <p className="text-lg font-medium">Select a track to view its detailed curriculum.</p>
-            </div>
-          )}
-        </div>
+        )}
       </div>
-    </section>
+
+      <div className="mt-8">
+        {/* key remounts the panel on tab switch */}
+        {current ? (
+          <ol
+            key={current.id ?? activeTrack}
+            id={`track-panel-${current.id ?? activeTrack}`}
+            role="tabpanel"
+            aria-labelledby={`track-tab-${current.id ?? activeTrack}`}
+            className="space-y-4"
+          >
+            {current.weeks.map((w: Week, idx: number) => (
+              <li key={idx} className={`${CARD} grid grid-cols-1 gap-5 p-5 sm:p-6 lg:grid-cols-12`}>
+                <div className="flex gap-4 lg:col-span-8">
+                  <span
+                    className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-orange-50 text-lg font-bold text-orange-600 ring-1 ring-orange-100"
+                    aria-hidden="true"
+                  >
+                    {w.number || String(idx + 1)}
+                  </span>
+                  <div className="min-w-0">
+                    <h3 className="text-lg font-bold leading-snug text-slate-900 sm:text-xl">{w.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">{w.description}</p>
+                  </div>
+                </div>
+
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 lg:col-span-4">
+                  <p className="flex items-center gap-2 border-b border-slate-200 pb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600" aria-hidden="true" />
+                    Key Takeaways
+                  </p>
+                  {Array.isArray(w.deliverables) && w.deliverables.length > 0 ? (
+                    <ul className="mt-3 space-y-2.5">
+                      {w.deliverables.map((d: string, i: number) => (
+                        <li key={i} className="flex items-start gap-2.5 text-sm font-medium text-slate-700">
+                          <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand" aria-hidden="true" />
+                          <span className="leading-snug">{d}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="mt-3 text-sm italic text-slate-400">No specific deliverables listed.</p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <div className={`${CARD} p-8 text-center text-slate-600`}>
+            <p className="text-lg font-medium">Select a track to view its detailed curriculum.</p>
+          </div>
+        )}
+      </div>
+    </CourseSection>
   );
 };
 
