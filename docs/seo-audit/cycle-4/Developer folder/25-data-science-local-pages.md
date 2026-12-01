@@ -4,6 +4,12 @@
 **Scope:** the Data Science city pages. **Three pages are kept and rewritten** (Mira Road, Mumbai, Thane). **Eight are redirected** (seven non-campus cities plus Mumbai Central).
 **Evidence:** live crawl and Search Console API, 1 Dec 2026 — 16 months to 28 Nov. Course facts come from `CDPL course Details & Fees.xlsx` (V7), and the GST and same-fee decisions from [19 §0](19-pricing-and-batches-spec.md).
 
+> ### Revision 2 — 1 Dec 2026: AEO · GEO · SXO · AIO pass
+>
+> Each page now has a **Key facts box** (the block AI answers and featured snippets lift first), **question-phrased H2s**, a **classroom-vs-online table**, a full **`Course` / `ItemList` schema** spec, **jump links**, a **sticky mobile CTA**, a **"Last reviewed" line** and **`llms.txt`** entries — §6b–§6f. What still needs people, not writing: trainer names and consent, batch dates, campus photos, the Google rating.
+>
+> ⚠ **Every "same syllabus / same trainers / same batch online and in class" statement is marked [CONFIRM A6].** Only the *same fee* is confirmed. Decision A6 in [21](21-open-decisions.md) asks whether delivery is genuinely identical — get that answer before publishing those lines.
+
 > ### How to use this document
 >
 > - **Content team:** §3–§5 are ready-to-publish copy. Anything in **[CONFIRM: …]** is a fact we do not have yet — **get it confirmed or delete the sentence. Do not publish a guess.**
@@ -73,17 +79,29 @@ Each keyword belongs to **one** page. A page may mention the others' terms natur
 | **URL** | unchanged |
 | **H1** | Data Science Course in Mira Road, Opposite the Station |
 
+### Key facts box *(directly under the H1 — rendered from Sanity/config, not typed)*
+
+| | |
+|---|---|
+| **Where** | Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, opposite Mira Road station (E), Mira Bhayandar 401107 |
+| **Modes** | Classroom or live online — same fee |
+| **Programmes** | 6, from 20 hours (R) to 255 hours (Master Program) |
+| **Fees** | Inclusive of GST, one-time payment *(from Sanity)* |
+| **Hours** | Mon–Fri 9 AM–6 PM · Sat 9 AM–3 PM |
+| **Phone** | +91 84889 88984 |
+| **Next batch** | *from Sanity* — or "Call for the next date" |
+
 ### Opening (answer block)
 
-> CDPL runs its data science course in Mira Road from one classroom campus: Office 203 & 204, B-Wing, Shanti Shopping Centre, directly opposite Mira Road station (East). You can learn Python, statistics, machine learning and generative AI in a classroom batch, or join the same batch live online. The fee is the same either way, and it includes GST.
+> CDPL runs its data science course in Mira Road from one classroom campus: Office 203 & 204, B-Wing, Shanti Shopping Centre, directly opposite Mira Road station (East). You can learn Python, statistics, machine learning and generative AI in a classroom batch, or join the same batch live online. [CONFIRM A6] The fee is the same either way, and it includes GST.
 
-### H2 — Why learn data science in a classroom
+### H2 — Why learn data science in a classroom rather than online?
 
 > Data science is learned by doing — writing code, getting it wrong and fixing it with someone beside you. A classroom gives you that: a trainer who can see your screen, classmates working on the same dataset, and a fixed time each week that keeps you moving when self-paced videos would stall.
 >
 > Sessions run for two hours, and most learners spend six to eight hours a week on the course, including practice. If a train is late or a meeting runs over, you can join that day's session live online instead of missing it. [CONFIRM: switching a single session to online is allowed — the current Mumbai page says so.]
 
-### H2 — What you can study at the Mira Road campus
+### H2 — Which data science courses can you take at the Mira Road campus?
 
 > Every data science programme below runs in classroom batches here as well as online. Start with the one that matches where you are today.
 
@@ -100,7 +118,7 @@ Each keyword belongs to **one** page. A page may mention the others' terms natur
 
 > **Not sure which to pick?** Most beginners start with the Hero Program. If you already work with data in Excel and want dashboards rather than models, our [Business Intelligence course in Mira Road](/business-intelligence-course-in-mira-road) is the better fit.
 
-### H2 — Finding the campus
+### H2 — Where is the data science institute in Mira Road?
 
 > **Address:** Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar, Maharashtra 401107
 > **Hours:** Monday to Friday 9 AM – 6 PM · Saturday 9 AM – 3 PM · Sunday closed
@@ -112,19 +130,19 @@ Each keyword belongs to **one** page. A page may mention the others' terms natur
 
 ➕ Map embed (as on the campus page).
 
-### H2 — What a week on the course looks like
+### H2 — What does a week on the course look like?
 
 > Each week mixes short concept sessions with hands-on work in Jupyter notebooks. A typical module covers one idea — cleaning a messy dataset, building a regression model, or testing whether a result is real or chance — and ends with you applying it to a dataset of your own.
 >
 > By the end of the Hero Program you will have built projects you can show an employer, covering data cleaning and exploration, visualisation with Matplotlib and Seaborn, statistics, and machine learning with scikit-learn. You also earn CDPL certificates in Python Programming, Data Visualisation in Python, Statistics & Probability, and Machine Learning Algorithms.
 
-### H2 — Who this course suits
+### H2 — Who is this course for?
 
 - **Graduates and final-year students** who want a first data role. No coding is needed for the Hero Program.
 - **Working professionals** in finance, operations or marketing who already work with data and want to model it.
 - **Software testers and developers** moving into machine learning — you can start with the ML Algorithms course if you already know Python.
 
-### H2 — Career paths after the course
+### H2 — What jobs can you get after the course?
 
 > The roles our programmes prepare you for include **Data Analyst, Data Scientist, Machine Learning Engineer, Python Developer** and — after the Deep Learning and Master programmes — **NLP Engineer** and **Generative AI specialist**. CDPL's placement cell helps with your résumé, mock interviews and introductions to openings. [CONFIRM: exactly what placement assistance includes.] We do not guarantee a job — nobody honestly can.
 
@@ -140,7 +158,7 @@ Yes. CDPL's campus is in Shanti Shopping Centre, B-Wing, directly opposite the E
 Not for the Hero Program — it starts from Python basics. The ML Algorithms course expects you to know Python already.
 
 **Is the classroom course more expensive than online?**
-No. The fee is the same for both, inclusive of GST. The syllabus, hours and certificates are identical.
+No. The fee is the same for both, inclusive of GST. The syllabus, hours and certificates are identical. [CONFIRM A6]
 
 **What if I miss a classroom session?**
 You can join that day's session live online instead. [CONFIRM: are sessions recorded?]
@@ -167,11 +185,22 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 | **Meta description** (152) | `Data science course in Mumbai: Python, machine learning and AI. Classroom batches in Mira Road or live online, same fee incl. GST. See fees and batches.` |
 | **H1** | Data Science Course in Mumbai: Classroom in Mira Road or Live Online |
 
+### Key facts box *(directly under the H1 — rendered from Sanity/config, not typed)*
+
+| | |
+|---|---|
+| **Where you learn** | Classroom in Mira Road (Western Line) or live online |
+| **Campus** | Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, opposite Mira Road station (E), Mira Bhayandar 401107 |
+| **Programmes** | 6, from 20 to 255 hours |
+| **Fees** | Inclusive of GST, one-time payment, same in both modes *(from Sanity)* |
+| **Beginner start** | ML & Data Science with Python — Hero Program, 95 hours, no coding needed |
+| **Next batch** | *from Sanity* |
+
 ### Opening (answer block)
 
-> CDPL's data science course in Mumbai is taught in two ways: in a classroom at our Mira Road campus on the Western Line, or live online with the same trainers and the same batch. Programmes run from a 20-hour R course to a 255-hour Master Program covering Python, machine learning and generative AI. Fees are inclusive of GST and identical in both modes.
+> CDPL's data science course in Mumbai is taught in two ways: in a classroom at our Mira Road campus on the Western Line, or live online in the same batch. [CONFIRM A6] Programmes run from a 20-hour R course to a 255-hour Master Program covering Python, machine learning and generative AI. Fees are inclusive of GST and identical in both modes.
 
-### H2 — How to choose a data science course in Mumbai
+### H2 — How do you choose a data science course in Mumbai?
 
 > Most data science courses in Mumbai teach the same core — Python, statistics, machine learning. The differences that matter are in how you learn it:
 >
@@ -182,24 +211,37 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 >
 > We publish our fees, our hours and our syllabus for exactly that reason.
 
-### H2 — Data science programmes and fees
+### H2 — What are the data science course fees in Mumbai?
 
 *(the same programme table as §3, rendered from Sanity, with fees, hours and duration)*
 
 > **Fees are inclusive of GST, paid once.** EMI may be available — [CONFIRM: provider and terms] — and the fee does not change between classroom and online. *Contact us to get the final price.*
 
-### H2 — Studying from different parts of Mumbai
+### H2 — Should you study in the classroom or online from your part of Mumbai?
 
 > Our only classroom is in Mira Road, directly opposite the station. Whether to travel or study online depends mostly on which line you live on:
 >
 > - **Western Line — Borivali, Kandivali, Malad, Goregaon, Andheri:** Mira Road is a direct Western Line local, with no change of train.
 > - **Mira-Bhayandar, Vasai and Virar:** the campus is a short ride away — see our [Mira Road data science course](/data-science-course-in-mira-road).
 > - **Thane and Ghodbunder Road:** road access via Ghodbunder Road, or learn online — see [Data science for Thane learners](/data-science-course-in-thane).
-> - **Central Mumbai, Harbour Line and Navi Mumbai:** the commute is long, and most learners from these areas choose live online. You get the same trainers, the same live sessions and the same certificates.
+> - **Central Mumbai, Harbour Line and Navi Mumbai:** the commute is long, and most learners from these areas choose live online. You get the same live sessions and the same certificates. [CONFIRM A6]
 >
 > You can switch an individual session between classroom and online when your week demands it.
 
-### H2 — What the Mumbai job market looks for
+### H2 — Classroom or online: what is the difference?
+
+| | Classroom (Mira Road) | Live online |
+|---|---|---|
+| Fee | Same — inclusive of GST | Same — inclusive of GST |
+| Syllabus, hours, certificates | Same [CONFIRM A6] | Same [CONFIRM A6] |
+| Trainer contact | In the room | Live, in real time — not recorded videos |
+| Travel | To Mira Road station (E) | None |
+| Best if you… | live on the Western Line or learn better face to face | live off the Western Line or work long hours |
+| Switch a session to the other mode | [CONFIRM] | [CONFIRM] |
+
+> If you cannot decide, attend one demo session in each mode. [CONFIRM: demo availability]
+
+### H2 — What skills do Mumbai employers look for in data roles?
 
 > Mumbai's demand for data skills is spread across banking, insurance, capital markets, media and e-commerce. Across those employers, entry-level data roles tend to ask for the same core: **SQL and Python for working with data, statistics to judge whether a result is meaningful, and the ability to explain a finding to someone who is not technical.** Our programmes are built around those three things, with machine learning and generative AI on top.
 >
@@ -207,7 +249,7 @@ You can join that day's session live online instead. [CONFIRM: are sessions reco
 
 *(No salary figures: the workbook has none, and unsourced ranges are on the removal list in §7. If salaries are added later, cite the source and month.)*
 
-### H2 — What you build during the course
+### H2 — What will you build during the course?
 
 > In the Hero Program you work through data cleaning and exploratory analysis, visualisation, statistics and hypothesis testing, and core machine-learning algorithms with model validation — each applied to a dataset rather than a slide. The Masterclass adds SQL, Excel and BI dashboards in Power BI and Tableau; the Master Program adds R, deep learning, NLP, generative AI and prompt engineering.
 
@@ -250,23 +292,34 @@ Yes — CDPL certificates for each module you complete, listed on each course pa
 | **Meta description** (146) | `Data science course for Thane learners: join live online, or study in our Mira Road classroom via Ghodbunder Road. Same fee either way, incl. GST.` |
 | **H1** | Data Science Course in Thane: Learn Live Online or at Our Mira Road Classroom |
 
+### Key facts box *(directly under the H1 — rendered from Sanity/config, not typed)*
+
+| | |
+|---|---|
+| **Thane centre** | **None** — CDPL's only classroom is in Mira Road |
+| **Options** | Live online, or the Mira Road classroom via Ghodbunder Road |
+| **Fees** | Inclusive of GST, same online or in class *(from Sanity)* |
+| **Beginner start** | Hero Program — 95 hours, no coding needed |
+| **Weekly time** | 6–8 hours |
+| **Next batch** | *from Sanity* |
+
 ### Opening (answer block)
 
-> If you are looking for a data science course in Thane, here is the honest answer first: CDPL does not have a centre in Thane. Learners from Thane take our course in one of two ways: live online, in the same real-time batch as our classroom students, or in person at our Mira Road campus, reachable from Thane by road via Ghodbunder Road. The syllabus, trainers, certificates and fee are the same either way.
+> If you are looking for a data science course in Thane, here is the honest answer first: CDPL does not have a centre in Thane. Learners from Thane take our course in one of two ways: live online, in the same real-time batch as our classroom students, or in person at our Mira Road campus, reachable from Thane by road via Ghodbunder Road. The fee is the same either way; the syllabus and certificates are too. [CONFIRM A6]
 
-### H2 — Live online: how it actually works for Thane learners
+### H2 — How does the live online data science course work from Thane?
 
-> Online here means live, not recorded videos. You join the same session as the classroom batch, at the same time, and can ask the trainer questions as they come up. You write code in your own notebook while the trainer works through the same problem.
+> Online here means live, not recorded videos. You join the same session as the classroom batch, at the same time [CONFIRM A6], and can ask the trainer questions as they come up. You write code in your own notebook while the trainer works through the same problem.
 >
 > If you live in Thane, Kalwa, Mumbra or along the Central Line, this saves a long weekly commute without losing the trainer contact that makes a classroom worth it. [CONFIRM: are sessions recorded for revision?]
 
-### H2 — Or come to the classroom in Mira Road
+### H2 — Can you attend the classroom in Mira Road from Thane?
 
 > If you prefer to learn in a room with other people, our campus is opposite Mira Road station (East). From Ghodbunder Road and the Thane West side it is a road journey — [CONFIRM: typical travel time]. One option is to attend weekend batches in person and weekday sessions online. [CONFIRM: mixing modes is allowed.]
 >
 > **Campus:** Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar 401107 · [Directions →](/mira-road-campus)
 
-### H2 — Which data science programme fits you
+### H2 — Which data science programme should you choose?
 
 *(Shorter than the Mumbai table. Show three options, with links to all six.)*
 
@@ -276,7 +329,9 @@ Yes — CDPL certificates for each module you complete, listed on each course pa
 >
 > Fees are inclusive of GST and the same online or in the classroom. *(Fee block from Sanity, §6.)*
 
-### H2 — Studying data science from Thane while working
+*(Show the same classroom-vs-online table as the Mumbai page — one shared component.)*
+
+### H2 — Can you study data science from Thane while working full time?
 
 > If you work full time, plan for six to eight hours a week. Studying online removes the travel time that usually makes that hard to sustain. [CONFIRM: evening/weekend batch timings, shown from Sanity.]
 
@@ -289,7 +344,7 @@ No. CDPL's only classroom is in Mira Road. Thane learners study live online or t
 No — the fee is the same as the classroom course, inclusive of GST.
 
 **Is online data science training as good as classroom training?**
-The content, trainers and certificates are identical. What you trade is the in-room experience against the commute. If you are unsure, try a demo session in both modes.
+The content and certificates are identical. [CONFIRM A6] What you trade is the in-room experience against the commute. If you are unsure, try a demo session in both modes.
 
 **How do I get from Thane to the Mira Road campus?**
 By road via Ghodbunder Road. [CONFIRM: typical travel time and public transport option.]
@@ -324,6 +379,84 @@ Each fee shows **inclusive of GST · one-time payment · same fee online or clas
 **Campus block:** address, hours, phone, map and the "Book a Campus Visit" button — shared with `/mira-road-campus`. ⚠ The button must open a real visit form, not "Book a Free Demo" ([23 C4-06 follow-ups](23-developer-handover.md)).
 
 **Schema on each page:** `BreadcrumbList` + `FAQPage` (that page's own FAQs) + a `Course` with `offers.priceSpecification.minPrice` and `valueAddedTaxIncluded: true`, `offers` once on the `Course`, and `CourseInstance` per real batch. `LocalBusiness` with the Mira Road address **only** — never a Thane or Mumbai address. **No `AggregateRating`.**
+
+---
+
+## 6b. Schema — full spec for all three pages *(AIO / GEO)*
+
+One JSON-LD graph per page, rendered from Sanity so it always matches the visible copy:
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "BreadcrumbList", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.cinutedigital.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Data Science Courses", "item": "https://www.cinutedigital.com/courses/ds-ml-courses" },
+      { "@type": "ListItem", "position": 3, "name": "Data Science Course in Mira Road" } ] },
+    { "@type": "ItemList", "name": "Data science programmes at CDPL", "itemListElement": [
+      { "@type": "ListItem", "position": 1, "item": {
+        "@type": "Course",
+        "name": "Machine Learning and Data Science with Python — Hero Program",
+        "url": "https://www.cinutedigital.com/courses/ds-ml-courses/machine-learning-course",
+        "description": "95-hour programme from Python basics to machine learning, for beginners.",
+        "provider": { "@id": "https://www.cinutedigital.com/#organization" },
+        "timeRequired": "PT95H",
+        "coursePrerequisites": "None — suitable for beginners",
+        "educationalCredentialAwarded": "CDPL certificates: Python Programming; Data Visualisation in Python; Statistics & Probability; Machine Learning Algorithms",
+        "inLanguage": "en",
+        "offers": { "@type": "Offer", "priceCurrency": "INR",
+          "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "INR", "minPrice": 48000, "valueAddedTaxIncluded": true },
+          "url": "https://www.cinutedigital.com/courses/ds-ml-courses/machine-learning-course" },
+        "hasCourseInstance": [
+          { "@type": "CourseInstance", "courseMode": "Onsite", "location": { "@id": "https://www.cinutedigital.com/mira-road-campus#place" } },
+          { "@type": "CourseInstance", "courseMode": "Online" } ] } }
+      ] },
+    { "@type": "FAQPage", "mainEntity": [ "…this page's own FAQs…" ] }
+  ]
+}
+```
+
+**Rules:**
+- **One `ListItem` per programme in the page's table**, with values from Sanity (§6). Hours → `timeRequired` (`PT95H`), prerequisite → `coursePrerequisites`, certificates → `educationalCredentialAwarded`.
+- **`hasCourseInstance` carries real batch dates** (`courseSchedule` with `startDate`) as soon as they exist in Sanity. Until then, mode only — **never invented dates.**
+- **`location` only on `Onsite` instances**, and only the Mira Road `Place`. **The Thane page must not carry a Thane address in any schema.**
+- **No `AggregateRating`, no firm `Offer.price`** — §6 and [23 C4-02](23-developer-handover.md).
+- `FAQPage` holds only the questions that are visible on that page.
+
+## 6c. Jump links *(SXO)*
+
+A short "On this page" list under the Key facts box, linking to the H2s: **Courses & fees · Where we are · Classroom or online · FAQ.** Real `<a href="#…">` anchors, so Google can show them as sitelinks.
+
+## 6d. Sticky mobile CTA *(SXO)*
+
+76% of the Google Business Profile's actions come from mobile ([22 §6](22-measurement-baseline.md)). On screens under 768 px, show a bottom bar with **Call · WhatsApp · Book a visit**. It must not cover content or the cookie banner, and it must not shift layout (CLS).
+
+## 6e. "Last reviewed" line *(GEO / E-E-A-T)*
+
+Under the H1 or at the end of the page: *"Course details last reviewed on [date] by [name, role]."* — the date comes from Sanity's `_updatedAt`, the name from a real reviewer. [CONFIRM: who reviews — once trainer consent is given (B5), a named trainer is the strongest choice.] AI engines and readers both weigh a dated, attributed fact over an undated one.
+
+## 6f. `llms.txt` entries *(GEO)*
+
+Add under the courses section of `/llms.txt`:
+
+```
+- [Data Science Course in Mira Road](https://www.cinutedigital.com/data-science-course-in-mira-road): Classroom data science programmes opposite Mira Road station (E); also live online; fees inclusive of GST and the same in both modes.
+- [Data Science Course in Mumbai](https://www.cinutedigital.com/data-science-course-in-mumbai): How Mumbai learners choose between the Mira Road classroom and live online; programmes, fees and FAQs.
+- [Data Science Course in Thane](https://www.cinutedigital.com/data-science-course-in-thane): CDPL has no Thane centre; Thane learners study live online or at the Mira Road classroom.
+```
+
+The Thane line states plainly that there is no Thane centre. That is exactly the fact an AI assistant should repeat when someone asks.
+
+### What these additions cover
+
+| | Covered by |
+|---|---|
+| **AEO** | Answer-first openings, question-phrased H2s, `FAQPage` |
+| **GEO** | Key facts box, consistent NAP, no unverifiable claims, `llms.txt`, "Last reviewed" line |
+| **AIO** (Google AI Overviews) | Key facts box, `ItemList` + `Course` schema with hours, prerequisites and credentials |
+| **SXO** | Programme table, classroom-vs-online table, jump links, sticky mobile CTA, real visit form |
+| **Still needs people** | Trainer names + consent (B5) · batch dates (B4) · campus photos · Google rating (B2) · A6 delivery equivalence |
 
 ---
 
