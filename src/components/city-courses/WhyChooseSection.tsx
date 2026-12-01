@@ -31,9 +31,9 @@ const REASON_ICONS: Record<string, LucideIcon> = { Award, Users, Clock, MapPin }
 
 const STATS = [
   { number: "{studentsPlaced}", label: "Students Placed" },
-  { number: "92%", label: "Job Placement" },
-  { number: "10+", label: "Years Experience" },
-  { number: "24/7", label: "Mentor Support" },
+  { number: "{rating}", label: "Average Rating" },
+  { number: "Live", label: "Trainer-Led Classes" },
+  { number: "Same Fee", label: "Online or Classroom" },
 ];
 
 const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data }) => {
