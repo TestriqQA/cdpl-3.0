@@ -11,7 +11,7 @@ interface CareerPath {
   role: string;
   description: string;
   trending: boolean;
-  salaryRange: string;
+  salaryRange?: string;
   skills: string[];
   opportunities: string[];
 }
@@ -69,10 +69,12 @@ const CareerPathSection: React.FC<CareerPathSectionProps> = ({ data }) => {
 
             <p className="mt-3 text-sm leading-relaxed text-slate-600">{path.description}</p>
 
-            <p className="mt-3 flex items-baseline gap-2">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Salary Range</span>
-              <span className="text-base font-bold text-emerald-700">{path.salaryRange}</span>
-            </p>
+            {path.salaryRange && (
+              <p className="mt-3 flex items-baseline gap-2">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Salary Range</span>
+                <span className="text-base font-bold text-emerald-700">{path.salaryRange}</span>
+              </p>
+            )}
 
             <div className="mt-3">
               <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Core Skills</p>
