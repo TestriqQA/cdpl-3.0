@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/data-science.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const dataScienceTemplate: CityCourseTemplate = {
   courseName: "Data Science",
@@ -694,7 +695,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
     contactInfo: {
       phone: "+91 84-889-889-84",
       email: "contact@cinutedigital.com",
-      address: "{{city}} Station, Mumbai, {{state}}, India",
+      address: CAMPUS_ADDRESS,
     },
   },
 };

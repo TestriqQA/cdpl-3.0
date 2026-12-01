@@ -117,7 +117,7 @@ export const dataScienceOverrides: CityOverrides = {
   },
   csmt: {
     ctaContent: {
-      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "CSMT, Maharashtra, India" },
+      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
     use: {
       "metadata.title": "v4",
@@ -1069,7 +1069,7 @@ export const dataScienceOverrides: CityOverrides = {
       contactInfo: {
         phone: "+91 84-889-889-84",
         email: "contact@cinutedigital.com",
-        address: "Bhayandar, Mumbai, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
     use: { "metadata.keywords": "v2" },
@@ -1177,7 +1177,7 @@ export const dataScienceOverrides: CityOverrides = {
     },
     heroContent: { landmarks: ["Rock Garden", "Sukhna Lake", "Sector 17 Market"] },
     ctaContent: {
-      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "Chandigarh, India" },
+      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
     use: {
       "metadata.title": "v4",

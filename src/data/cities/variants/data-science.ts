@@ -4,6 +4,7 @@
 // Placeholders work the same as in the template.
 
 import type { CourseVariants } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const dataScienceVariants: CourseVariants = {
   metadata: {
@@ -118,13 +119,13 @@ export const dataScienceVariants: CourseVariants = {
       v2: {
         phone: "+91 84-889-889-84",
         email: "contact@cinutedigital.com",
-        address: "{{city}}, {{state}}, {{state}}",
+        address: CAMPUS_ADDRESS,
       },
-      v3: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "{{city}}, India, India" },
+      v3: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
       v4: {
         phone: "+91 84-889-889-84",
         email: "contact@cinutedigital.com",
-        address: "{{city}}, Mumbai, {{state}}",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
