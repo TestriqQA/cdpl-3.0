@@ -19,7 +19,7 @@ function Inline({ text }: { text: string }) {
         const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
         if (link) {
           return (
-            <Link key={i} href={link[2]} className="font-semibold text-indigo-700 underline-offset-2 hover:underline">
+            <Link key={i} href={link[2]} className="font-semibold text-brand underline-offset-2 hover:underline">
               {link[1]}
             </Link>
           );
@@ -49,7 +49,7 @@ function ProgrammeTable({ programmes }: { programmes: GuideProgramme[] }) {
           {programmes.map((p) => (
             <tr key={p.url}>
               <td className={TD}>
-                <Link href={p.url} className="font-semibold text-indigo-700 underline-offset-2 hover:underline">
+                <Link href={p.url} className="font-semibold text-brand underline-offset-2 hover:underline">
                   {p.name}
                 </Link>
               </td>
@@ -102,14 +102,14 @@ function CampusBlock({ map, source }: { map?: boolean; source: string }) {
     <div className="mt-6 grid gap-6 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:grid-cols-2">
       <div className="space-y-4 text-sm text-slate-700">
         <div className="flex gap-3">
-          <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-indigo-600" aria-hidden="true" />
+          <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
           <div>
             <p className="font-semibold text-slate-900">CDPL campus, Mira Road East</p>
             <address className="not-italic">{CAMPUS_ADDRESS}</address>
           </div>
         </div>
         <div className="flex gap-3">
-          <Clock className="mt-0.5 h-5 w-5 shrink-0 text-indigo-600" aria-hidden="true" />
+          <Clock className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
           <ul>
             {openingHours().map(({ days, time }) => (
               <li key={days}>
@@ -119,8 +119,8 @@ function CampusBlock({ map, source }: { map?: boolean; source: string }) {
           </ul>
         </div>
         <p className="flex gap-3">
-          <Phone className="mt-0.5 h-5 w-5 shrink-0 text-indigo-600" aria-hidden="true" />
-          <a href={`tel:${BUSINESS_INFO.phone}`} className="font-semibold text-indigo-700 hover:underline">
+          <Phone className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
+          <a href={`tel:${BUSINESS_INFO.phone}`} className="font-semibold text-brand hover:underline">
             {PHONE_DISPLAY}
           </a>
         </p>
@@ -160,7 +160,7 @@ function Block({ block, programmes, source }: { block: GuideBlock; programmes: G
       );
     case "ul":
       return (
-        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-700 marker:text-indigo-500">
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-700 marker:text-brand">
           {block.items.map((item) => (
             <li key={item}>
               <Inline text={item} />
@@ -191,7 +191,7 @@ export function LocalGuideIntro({ guide }: { guide: LocalGuide }) {
   return (
     <section aria-labelledby="key-facts" className="bg-white">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-indigo-100 bg-indigo-50/50 p-6 shadow-sm">
+        <div className="rounded-2xl border border-orange-100 bg-orange-50/60 p-6 shadow-sm">
           <h2 id="key-facts" className="text-lg font-bold text-slate-900">{guide.name}: key facts</h2>
           <dl className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
             {guide.facts.map((f) => (
@@ -213,7 +213,7 @@ export function LocalGuideIntro({ guide }: { guide: LocalGuide }) {
               <li key={l.id}>
                 <a
                   href={`#${l.id}`}
-                  className="inline-flex rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700"
+                  className="inline-flex rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700 transition hover:border-orange-300 hover:text-brand"
                 >
                   {l.label}
                 </a>
@@ -257,7 +257,7 @@ export function LocalGuideClosing({ guide, source }: { guide: LocalGuide; source
   return (
     <section aria-labelledby="guide-closing" className="bg-white">
       <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
-        <div className="rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 p-8 text-white shadow-md">
+        <div className="rounded-2xl bg-brand p-8 text-white shadow-md">
           <h2 id="guide-closing" className="text-2xl font-bold">{guide.closing.title}</h2>
           <p className="mt-2 text-white/90">{guide.closing.text}</p>
           <div className="mt-6 flex flex-wrap gap-3">
