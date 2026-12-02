@@ -39,7 +39,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
     name: "Advanced Software Testing Course (SDET)",
     description:
       "Master Selenium, Appium, API, Cypress, and Performance Testing. Become a full-stack SDET with real projects and ISTQB certification.",
-    duration: "PT25H",
+    duration: "PT95H",
     howTo: {
       name: "How to Enroll in CDPL Advanced Software Testing Course",
       description: "A step-by-step guide to enrolling in our specialized SDET Automation program.",
@@ -320,7 +320,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
       { label: "Book Free Demo", kind: "careerSession" },
     ],
     highlights: [
-      { icon: "clock", title: "25-Hour Live Training", description: "Weekend batches • Lifetime recordings" },
+      { icon: "clock", title: "95-Hour Live Training", description: "Weekend batches • Lifetime recordings" },
       { icon: "award", title: "ISTQB + Automation Cert", description: "Globally recognized • QR-verified" },
       { icon: "check", title: "Job Assistance", description: "Resume, mock interviews & referrals" },
     ],

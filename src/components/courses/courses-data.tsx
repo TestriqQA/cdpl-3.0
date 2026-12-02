@@ -93,7 +93,7 @@ export const coursesData: Category[] = [
                 href: '/courses/software-testing-course/dbms-course',
                 category: 'Software Testing',
                 description: 'Master SQL queries, database design, and management with MySQL. Learn to build scalable and efficient database solutions.',
-                duration: '40 Hours',
+                duration: '30 Hours',
                 students: '500+',
                 rating: SITE_STATS.rating,
                 level: 'Beginner',

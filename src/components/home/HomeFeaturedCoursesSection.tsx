@@ -86,7 +86,7 @@ const COURSES: Course[] = [
     title: 'Database Management System using MySQL',
     category: 'Software Testing',
     description: 'Master SQL queries, database design, and management with MySQL. Learn to build scalable and efficient database solutions.',
-    duration: '40 Hours',
+    duration: '30 Hours',
     students: '500+',
     level: 'Beginner',
     popular: false,

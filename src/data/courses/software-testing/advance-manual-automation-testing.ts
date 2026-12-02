@@ -46,7 +46,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
   schema: {
     name: "Advanced Manual & Automation Testing Master Program",
     description: "Master ISTQB Manual Testing + Selenium, Cypress, API, Mobile. Get dual certified and placed in top QA roles.",
-    duration: "P4M",
+    duration: "PT180H",
     howTo: {
       name: "How to Enroll in CDPL Advance Manual & Automation Testing Program",
       description: "A step-by-step guide to enrolling in our specialized Selenium and API Automation Master Program.",

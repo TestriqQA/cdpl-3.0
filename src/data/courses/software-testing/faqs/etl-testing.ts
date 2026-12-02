@@ -24,7 +24,7 @@ export const ETL_TESTING_FAQS: QA[] = [
     },
     {
         question: "What is the course duration?",
-        answer: "18 hours of live, mentor-led training with lifetime access to recordings and updates. This ETL testing course is focused and intensive.",
+        answer: "100 hours of live, mentor-led training with lifetime access to recordings and updates. This ETL testing course is focused and intensive.",
         category: "Curriculum",
     },
     {

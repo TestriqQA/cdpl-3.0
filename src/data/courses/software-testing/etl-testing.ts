@@ -39,7 +39,7 @@ export const etlTestingCourse: CourseContent = {
   schema: {
     name: "ETL Testing Course",
     description: "Master ETL testing with SQL, data validation, and real projects. Get certified and placed in top data companies.",
-    duration: "PT18H",
+    duration: "PT100H",
     howTo: {
       name: "How to Enroll in CDPL ETL Testing Course",
       description: "A step-by-step guide to enrolling in our specialized Data Validation program.",
@@ -54,7 +54,7 @@ export const etlTestingCourse: CourseContent = {
   hero: {
     breadcrumb: "ETL Testing",
     badges: [
-      { icon: "clock", text: "18-Hour Master Program" },
+      { icon: "clock", text: "100-Hour Master Program" },
       { icon: "calendar", text: "Weekend & Evening Slots" },
     ],
     h1: "Master [[ETL Testing]] with SQL & Enterprise Tools – Placement Support",
@@ -323,7 +323,7 @@ export const etlTestingCourse: CourseContent = {
     eyebrow: "Mentor-led • Job Assistance • QR-Verified Certificate",
     heading: "Become an [[ETL Testing]] Expert",
     intro:
-      "Master **what is ETL testing**, **SQL for data validation**, and **ETL tools** in 18 hours. Limited seats. Join our **ETL testing training** in Mumbai/Thane.",
+      "Master **what is ETL testing**, **SQL for data validation**, and **ETL tools** in 100 hours. Limited seats. Join our **ETL testing training** in Mumbai/Thane.",
     actions: [
       { label: "Call Admissions", kind: "tel", ariaLabel: "Call admissions" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email admissions" },
@@ -335,7 +335,7 @@ export const etlTestingCourse: CourseContent = {
       },
     ],
     highlights: [
-      { icon: "clock", title: "18-Hour Live Training", description: "Weekend batches with recordings and post-class practice tasks." },
+      { icon: "clock", title: "100-Hour Live Training", description: "Weekend batches with recordings and post-class practice tasks." },
       { icon: "award", title: "Global Certification", description: "QR-verified digital credential accepted by top employers." },
       { icon: "check", title: "Job Assistance", description: "Resume support, mock interviews, referrals, and portfolio review." },
     ],

@@ -31,7 +31,7 @@ export const machineLearningCourse: CourseContent = {
     name: "Machine Learning & Data Science with Python Hero Program",
     description:
       "95-Hour Hero Program in Machine Learning and Data Science with Python. Hands-on projects, job assistance, global certificates.",
-    duration: "P2M1W",
+    duration: "P3M",
     howTo: {
       name: "How to Enroll in CDPL Machine Learning Hero Program",
       description: "A step-by-step guide to enrolling in our specialized Machine Learning and Data Science program.",
@@ -276,7 +276,7 @@ export const machineLearningCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 10–14 Weeks", label: "Program Duration", note: "95+ hours guided learning" },
+          { value: "~ 3 Months", label: "Program Duration", note: "95+ hours guided learning" },
           { value: "3+", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹8–15 LPA", label: "Target CTC", note: "Role & location vary" },
         ],

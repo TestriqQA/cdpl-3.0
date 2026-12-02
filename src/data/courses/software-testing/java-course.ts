@@ -31,7 +31,7 @@ export const javaCourse: CourseContent = {
     name: "Java Programming Master Course",
     description:
       "Comprehensive Java course in Mumbai with Core Java, Spring Boot, Microservices, AWS. placement. Live projects, global certificate.",
-    duration: "P2M2W",
+    duration: "PT30H",
     howTo: {
       name: "How to Enroll in CDPL Java Master Course",
       // The old schema text trailed off into ~25 repeated adverbs ("safely safely natively…"); trimmed to the sentence.
@@ -116,7 +116,7 @@ export const javaCourse: CourseContent = {
     intro:
       "Job-ready Java training covering Core Java, Spring Boot, REST APIs, Microservices, SQL, and Cloud fundamentals-designed for high-growth engineering careers.",
     cards: [
-      { icon: "timer", title: "Total Duration", description: "80 Hours" },
+      { icon: "timer", title: "Total Duration", description: "30 Hours" },
       { icon: "github", title: "Hands-on Projects", description: "50+ Projects" },
       { icon: "calendar", title: "Weekly Schedule", description: "6 hrs / week" },
       { icon: "userCheck", title: "Eligibility", description: "No Exp. Needed" },
@@ -281,7 +281,7 @@ export const javaCourse: CourseContent = {
       "Follow these **4 proven steps** to move from learner to **job-ready Java professional** with a portfolio recruiters trust.",
     steps: [
       {
-        title: "Complete the 80-Hour Java Master Program",
+        title: "Complete the 30-Hour Java Master Program",
         badge: "Job-Ready Foundations",
         description:
           "Master Core Java, OOP, Collections, Multithreading, Spring Boot, Microservices, Hibernate, and AWS Cloud deployment.",
@@ -309,7 +309,7 @@ export const javaCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 10 Weeks", label: "Program Duration", note: "80 hours guided learning" },
+          { value: "30 Hours", label: "Program Duration", note: "About 6 hours a week" },
           { value: "3+", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹6–18 LPA", label: "Target CTC", note: "Role & location vary" },
         ],
@@ -481,7 +481,7 @@ export const javaCourse: CourseContent = {
       { label: "Email", kind: "mailto", ariaLabel: "Email us for course details and syllabus" },
     ],
     highlights: [
-      { icon: "clock", title: "80 Hrs", description: "Hands-on" },
+      { icon: "clock", title: "30 Hrs", description: "Hands-on" },
       { icon: "layers", title: "3+", description: "Live Projects" },
       { icon: "users", title: "Mentor", description: "Guided" },
       { icon: "briefcase", title: "Placement", description: "Assistance" },

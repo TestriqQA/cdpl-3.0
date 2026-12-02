@@ -31,7 +31,7 @@ export const dataAnalyticsCourse: CourseContent = {
     name: "Advanced Data Analytics Hero Program: Full Course in Mumbai",
     description:
       "Master the data analyst full course in Mumbai with 110 hours of intensive training. Advanced data analytics, Python, SQL & Power BI with job placement.",
-    duration: "P3M",
+    duration: "P4M",
     howTo: {
       name: "How to Enroll in CDPL Advanced Data Analytics Program",
       description: "A step-by-step guide to enrolling in our 110-hour intensive Data Analytics training program.",
@@ -262,7 +262,7 @@ export const dataAnalyticsCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 12–14 Weeks", label: "Program Duration", note: "110 hours guided learning" },
+          { value: "~ 4 Months", label: "Program Duration", note: "110 hours guided learning" },
           { value: "3+", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹7–14 LPA", label: "Target CTC", note: "Role & location vary" },
         ],

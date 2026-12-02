@@ -32,7 +32,7 @@ export const aiCourse: CourseContent = {
   schema: {
     name: "Comprehensive Data Science & AI Master Program",
     description: "255-Hour Master Program in Comprehensive Data Science and AI. Hands-on projects, job assistance, global certificates.",
-    duration: "P5M",
+    duration: "P9M",
     howTo: {
       name: "How to Enroll in CDPL AI Master Program",
       description: "A step-by-step guide to enrolling in our 255 hours intensive AI and ML training program.",
@@ -384,7 +384,7 @@ export const aiCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 12–16 Weeks", label: "Program Duration", note: "255 hours guided learning" },
+          { value: "~ 9 Months", label: "Program Duration", note: "255 hours guided learning" },
           { value: "3–5", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹9–18 LPA", label: "Target CTC", note: "Role & location vary" },
         ],

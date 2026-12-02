@@ -86,7 +86,7 @@ const RAW_COURSES: RawCourse[] = [
         id: 5,
         title: 'Database Management System using MySQL',
         description: 'Master SQL for QA. Learn complex queries, database design, and backend validation techniques essential for software testers.',
-        duration: '40 Hours',
+        duration: '30 Hours',
         students: '500+',
         level: 'Beginner',
         popular: false,

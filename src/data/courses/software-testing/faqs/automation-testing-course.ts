@@ -14,7 +14,7 @@ export const AUTOMATION_TESTING_FAQS: QA[] = [
     },
     {
         question: 'Duration?',
-        answer: '30 hours of live, mentor-led classes plus lifetime access to recordings, handouts, and code repositories.',
+        answer: '85 hours of live, mentor-led classes plus lifetime access to recordings, handouts, and code repositories.',
         category: 'Schedule',
     },
     {

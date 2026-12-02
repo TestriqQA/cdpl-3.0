@@ -10,7 +10,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "General",
         question: "What is the duration of the manual testing training?",
-        answer: "The standard program is 12 weeks with 90+ hours of live classes. Fast-track batches complete in 6 weeks (intensive schedule).",
+        answer: "The standard program is 12 weeks with 50 hours of live classes. Fast-track batches complete in 6 weeks (intensive schedule).",
     },
     {
         category: "Career",

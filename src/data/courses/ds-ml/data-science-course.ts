@@ -36,7 +36,7 @@ export const dataScienceCourse: CourseContent = {
     name: "Advanced Data Science and Machine Learning Masterclass",
     description:
       "Master the data science full course in Mumbai with 200 hours of intensive training. Advanced data science, machine learning & AI with placement support.",
-    duration: "P4M",
+    duration: "P7M15D",
     howTo: {
       name: "How to Enroll in CDPL Advanced Data Science Masterclass",
       description: "A step-by-step guide to enrolling in our 200 hours intensive Data Science training program.",
