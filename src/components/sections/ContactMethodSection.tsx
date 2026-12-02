@@ -5,6 +5,7 @@ import { IoMdMailUnread } from "react-icons/io";
 import { RiPresentationLine } from "react-icons/ri";
 import { IoBookSharp } from "react-icons/io5";
 import { BUSINESS_INFO } from "@/lib/seo-config";
+import { WHATSAPP_URL } from "@/lib/campus-info";
 
 type Card = {
   title: string;
@@ -23,7 +24,7 @@ export function ContactMethodsSection() {
       title: "WhatsApp Us",
       desc: "Quick answers on courses, fees, syllabus & career guidance. Get help from our admissions team instantly.",
       cta: "Chat on WhatsApp",
-      href: "https://wa.me/917888383788",
+      href: WHATSAPP_URL,
       target: "_blank",
       icon: <FaWhatsappSquare className="h-13 w-13 text-green-600" />,
       badges: ["Fastest response", "Live advisor"],
@@ -33,7 +34,7 @@ export function ContactMethodsSection() {
       title: "Admissions Helpline",
       desc: "Talk to an academic counselor about eligibility, batch schedules, and application deadlines.",
       cta: "Call Admissions",
-      href: "tel:+917888383788",
+      href: `tel:${BUSINESS_INFO.phoneAlt}`,
       target: "_self",
       icon: <FaSquarePhone className="h-13 w-13 text-indigo-600" />,
       badges: ["9am–8pm IST", "Priority support"],
@@ -93,7 +94,7 @@ export function ContactMethodsSection() {
       title: "Placement Cell",
       desc: "Resume reviews, mock interviews, and hiring drives with our partner companies.",
       cta: "Talk to Placement",
-      href: "tel:+917888383788",
+      href: `tel:${BUSINESS_INFO.phoneAlt}`,
       target: "_blank",
       icon: <FaCaretSquareUp className="h-10 w-10 text-fuchsia-700" />,
       badges: ["Job-ready", "Career support"],

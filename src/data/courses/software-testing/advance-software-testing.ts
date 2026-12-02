@@ -315,7 +315,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
     intro:
       "Master **Selenium**, **Appium**, and **Cypress** in our comprehensive **SDET training**. Next batch starts soon. Enroll now for **placement support**.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admission helpdesk" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admission helpdesk" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email admission team" },
       { label: "Book Free Demo", kind: "careerSession" },
     ],

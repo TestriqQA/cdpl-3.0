@@ -760,8 +760,8 @@ export const softwareTestingVariants: CourseVariants = {
       v3: "Enroll now and get 33% discount for limited time.",
     },
     contactInfo: {
-      v2: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
-      v3: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
+      v2: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
+      v3: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
   },
 };

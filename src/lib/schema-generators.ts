@@ -4198,7 +4198,7 @@ export function generatePrivacyPolicyPageAllSchemas(): WithContext<
     {
       question: "How can I contact the Data Controller?",
       answer:
-        "You can contact Cinute Digital Private Limited at contact@cinutedigital.com or +91 788-83-83-788 for any privacy-related inquiries.",
+        "You can contact Cinute Digital Private Limited at contact@cinutedigital.com or +91 78883 83788 for any privacy-related inquiries.",
     },
   ]);
 

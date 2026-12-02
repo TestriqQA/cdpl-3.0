@@ -301,7 +301,7 @@ export const dbmsCourse: CourseContent = {
     heading: "Become a [[MySQL]] Expert Today",
     intro: "Talk to a mentor, get the full syllabus & fees, and reserve your seat for the upcoming cohort.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email us for course details" },
     ],
     highlights: [

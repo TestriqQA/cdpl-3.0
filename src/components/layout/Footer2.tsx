@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BUSINESS_INFO } from "@/lib/seo-config";
+import { PHONE_ALT_DISPLAY, PHONE_DISPLAY } from "@/lib/campus-info";
 
 /** Minimal X (formerly Twitter) logo */
 function XLogo(props: React.SVGProps<SVGSVGElement>) {
@@ -80,19 +81,19 @@ const Footer: React.FC = () => {
                   <Phone className="h-5 w-5 text-brand mt-0.5" aria-hidden="true" />
                   <div className="flex flex-row flex-wrap items-center gap-2">
                     <Link
-                      href="tel:+917888383788"
+                      href={`tel:${BUSINESS_INFO.phoneAlt}`}
                       title="Call Head Office"
                       className="hover:text-brand transition-colors whitespace-nowrap"
                     >
-                      +91 78-883-837-88
+                      {PHONE_ALT_DISPLAY}
                     </Link>
                     <span className="text-slate-300 whitespace-nowrap">|</span>
                     <Link
-                      href="tel:+918488988984"
+                      href={`tel:${BUSINESS_INFO.phone}`}
                       title="Call Vasai Office"
                       className="hover:text-brand transition-colors whitespace-nowrap"
                     >
-                      +91 84-889-889-84
+                      {PHONE_DISPLAY}
                     </Link>
                   </div>
                 </div>

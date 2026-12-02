@@ -6,6 +6,7 @@ import Script from "next/script";
 import { Mail, Navigation, Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { BUSINESS_INFO, SITE_CONFIG, SOCIAL_PROFILES } from "@/lib/seo-config";
+import { WHATSAPP_URL } from "@/lib/campus-info";
 import { CAMPUS_ADDRESS, PHONE_DISPLAY, openingHours } from "@/lib/campus-info";
 
 type Office = {
@@ -28,7 +29,7 @@ const OFFICES: Office[] = [
     headOffice: CAMPUS_ADDRESS,
     phone: `tel:${BUSINESS_INFO.phone}`,
     phoneDisplay: PHONE_DISPLAY,
-    whatsapp: "https://wa.me/917888383788",
+    whatsapp: WHATSAPP_URL,
     email: `mailto:${BUSINESS_INFO.email}`,
     hours: openingHours()
       .filter((r) => r.time !== "Closed")

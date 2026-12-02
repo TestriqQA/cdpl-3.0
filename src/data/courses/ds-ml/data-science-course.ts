@@ -477,7 +477,7 @@ export const dataScienceCourse: CourseContent = {
     intro:
       "Enroll today and get **job assistance**, **mentor-led projects**, and a **verifiable global certificate**.",
     actions: [
-      { label: "Call Admissions: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 788-83-83-788" },
+      { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply for the Data Science course" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the course syllabus" },
       { label: "Chat on WhatsApp", kind: "whatsapp", ariaLabel: "Open WhatsApp chat with admissions" },

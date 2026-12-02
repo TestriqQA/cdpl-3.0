@@ -693,7 +693,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       "Interview preparation",
     ],
     contactInfo: {
-      phone: "+91 84-889-889-84",
+      phone: "+91 84889 88984",
       email: "contact@cinutedigital.com",
       address: CAMPUS_ADDRESS,
     },

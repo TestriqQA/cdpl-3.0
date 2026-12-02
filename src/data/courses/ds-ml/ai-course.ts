@@ -518,7 +518,7 @@ export const aiCourse: CourseContent = {
     actions: [
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply Now" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Data Science & AI syllabus" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 7888383788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
     ],
     highlights: [
       { icon: "award", title: "International Certification", description: "QR-verifiable" },

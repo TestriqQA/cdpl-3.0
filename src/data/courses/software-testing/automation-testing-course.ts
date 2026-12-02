@@ -292,7 +292,7 @@ export const automationTestingCourse: CourseContent = {
     intro:
       "Cohort starts in **1 day** — only **15 seats** left. Live, mentor-led classes, ISTQB + AI automation, and **placement assistance**.",
     actions: [
-      { label: "Call Admissions: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions for enrollment" },
+      { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions for enrollment" },
       { label: "Email Your Questions", kind: "mailto", ariaLabel: "Email us your questions" },
     ],
     highlights: [

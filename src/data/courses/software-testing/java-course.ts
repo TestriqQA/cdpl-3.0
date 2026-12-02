@@ -477,7 +477,7 @@ export const javaCourse: CourseContent = {
     intro:
       "Enroll now for mentor-led, job-ready training in Core Java, Spring Boot, Microservices, Docker, and AWS—with interview prep and portfolio projects.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 788-83-83-788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Email", kind: "mailto", ariaLabel: "Email us for course details and syllabus" },
     ],
     highlights: [

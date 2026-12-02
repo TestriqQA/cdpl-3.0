@@ -9,10 +9,12 @@ import BrochureButton from "@/components/course-islands/BrochureButton";
 import VideoButton from "@/components/course-islands/VideoButton";
 import ScrollToButton from "./ScrollToButton";
 import type { CtaAction } from "@/types/course-page";
+import { BUSINESS_INFO } from "@/lib/seo-config";
+import { WHATSAPP_URL } from "@/lib/campus-info";
 
-export const PHONE = "tel:+917888383788";
+export const PHONE = `tel:${BUSINESS_INFO.phoneAlt}`;
 const EMAIL = "mailto:contact@cinutedigital.com";
-export const WHATSAPP = "https://wa.me/917888383788";
+export const WHATSAPP = WHATSAPP_URL;
 
 // Orange is kept for the hero and the closing band; buttons inside the body
 // sections are dark/neutral so the page isn't orange from top to bottom.

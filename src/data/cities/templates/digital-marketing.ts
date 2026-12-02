@@ -418,6 +418,6 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
       "Real-world projects",
       "Interview preparation",
     ],
-    contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
+    contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
   },
 };

@@ -443,10 +443,10 @@ export const machineLearningCourse: CourseContent = {
     intro:
       "Enroll now to get **job assistance**, **4 global certificates**, and a portfolio recruiters love — built with **Python, SQL, Machine Learning,** and **real projects**.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll in the Data Science course" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll in the Data Science course" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email Cinute Digital to get the course brochure" },
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply now for the Data Science program" },
-      { label: "WhatsApp +91 788-83-83-788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
+      { label: "WhatsApp +91 78883 83788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
     ],
     highlights: [
       { icon: "briefcase", title: "Job Assistance", description: "Resume, mock interviews, referrals" },

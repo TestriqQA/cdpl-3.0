@@ -836,7 +836,7 @@ export default function PrivacyPolicyPage() {
                     Contact Us
                   </a>
                 </li>
-                <li>By phone number: +91 788-83-83-788</li>
+                <li>By phone number: +91 78883 83788</li>
               </ul>
               <p className={P}>
                 Only You, or a person registered with the California Secretary of State that You authorize to act on Your behalf, may make a verifiable request
@@ -979,7 +979,7 @@ export default function PrivacyPolicyPage() {
                   Contact Us
                 </a>
               </li>
-              <li>By phone number: +91 788-83-83-788</li>
+              <li>By phone number: +91 78883 83788</li>
             </ul>
           </section>
 

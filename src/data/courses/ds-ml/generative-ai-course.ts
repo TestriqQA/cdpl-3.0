@@ -404,10 +404,10 @@ export const generativeAiCourse: CourseContent = {
     intro:
       "Enroll now to get **job assistance**, mentor-led guidance, and a **portfolio of real AI projects** using **Python, PyTorch, LLMs**, and **Transformers**.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call to enroll in the Deep Learning & AI course" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call to enroll in the Deep Learning & AI course" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email to request the Deep Learning & AI brochure" },
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply now for the Deep Learning & AI program" },
-      { label: "WhatsApp +91 788-83-83-788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
+      { label: "WhatsApp +91 78883 83788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
     ],
     highlights: [
       { icon: "users", title: "Mentor-Led", description: "Live support & feedback" },

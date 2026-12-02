@@ -230,7 +230,7 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
     subtitle: "Enroll now and get a 20% early bird discount!",
     benefits: ["Free Demo Class", "EMI Options Available", "Dedicated Career Coach"],
     contactInfo: {
-      phone: "+91 84-889-889-84",
+      phone: "+91 84889 88984",
       email: "contact@cinutedigital.com",
       address: CAMPUS_ADDRESS,
     },

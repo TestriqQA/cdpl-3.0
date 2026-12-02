@@ -403,7 +403,7 @@ export const dataAnalyticsCourse: CourseContent = {
     intro:
       "Don't get left behind in the data revolution. Join the **Hero Program** today and secure your future with **placement assistance** and hands-on tool mastery covering **Power BI**, **Tableau**, **SQL**, and **Python**.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 7888383788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email admissions at contact@cinutedigital.com" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Advanced Data Analytics syllabus" },
     ],

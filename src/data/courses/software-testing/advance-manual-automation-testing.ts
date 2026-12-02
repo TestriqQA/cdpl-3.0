@@ -309,7 +309,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
     intro:
       "Learn **what is selenium testing**, **what is ui testing**, and **mobile automation testing** in our 180-hour Master Program. Next cohort starts in **2 days**. Limited seats in Mumbai/Thane.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call +91 788-83-83-788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call +91 78883 83788" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email contact@cinutedigital.com" },
     ],
     highlights: [

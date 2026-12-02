@@ -129,7 +129,7 @@ export default function TermsOfServicePage() {
             <p className={P}><strong>Contact Information:</strong> For any inquiries or support, you can contact us through the following:</p>
             <ul className={UL}>
               <li>Email: contact@cinutedigital.com</li>
-              <li>Phone:+91 788-83-83-788</li>
+              <li>Phone:+91 78883 83788</li>
             </ul>
           </section>
 

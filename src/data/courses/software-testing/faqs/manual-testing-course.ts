@@ -95,7 +95,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Admissions",
         question: "How do I enroll in the testing course with placement?",
-        answer: "Click 'Enroll Now', call +91 78-883-837-88, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date!",
+        answer: "Click 'Enroll Now', call +91 78883 83788, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date!",
     },
     {
         category: "Certification",

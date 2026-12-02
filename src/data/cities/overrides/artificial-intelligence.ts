@@ -10,7 +10,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
   delhi: {
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -72,7 +72,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -109,7 +109,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -146,7 +146,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -183,7 +183,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -220,7 +220,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -256,7 +256,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -293,7 +293,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -329,7 +329,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -365,7 +365,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -402,7 +402,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -439,7 +439,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -475,7 +475,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -512,7 +512,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -548,7 +548,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -585,7 +585,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -621,7 +621,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -657,7 +657,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -693,7 +693,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -729,7 +729,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -765,7 +765,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -801,7 +801,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -837,7 +837,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -874,7 +874,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -909,7 +909,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -945,7 +945,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -982,7 +982,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1018,7 +1018,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1054,7 +1054,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1091,7 +1091,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1130,7 +1130,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1166,7 +1166,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1202,7 +1202,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1238,7 +1238,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1274,7 +1274,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1310,7 +1310,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1346,7 +1346,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1382,7 +1382,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1418,7 +1418,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1454,7 +1454,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1490,7 +1490,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1526,7 +1526,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1562,7 +1562,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1599,7 +1599,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1636,7 +1636,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1673,7 +1673,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1710,7 +1710,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1750,7 +1750,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1786,7 +1786,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1823,7 +1823,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1859,7 +1859,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1895,7 +1895,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1931,7 +1931,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -1967,7 +1967,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -2003,7 +2003,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -2040,7 +2040,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
@@ -2076,7 +2076,7 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
         address: CAMPUS_ADDRESS,
       },
