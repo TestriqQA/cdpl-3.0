@@ -5,7 +5,8 @@ import Link from "next/link";
 import Script from "next/script";
 import { Mail, Navigation, Phone } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
-import { BUSINESS_INFO } from "@/lib/seo-config";
+import { BUSINESS_INFO, SITE_CONFIG, SOCIAL_PROFILES } from "@/lib/seo-config";
+import { CAMPUS_ADDRESS, PHONE_DISPLAY, openingHours } from "@/lib/campus-info";
 
 type Office = {
   id: "mumbai" | "pune" | "bengaluru";
@@ -24,13 +25,15 @@ const OFFICES: Office[] = [
   {
     id: "mumbai",
     label: "Mumbai",
-    headOffice:
-      "Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mumbai, Maharashtra, 401107",
-    phone: "tel:+918488988984",
-    phoneDisplay: "+91 84-889-889-84",
+    headOffice: CAMPUS_ADDRESS,
+    phone: `tel:${BUSINESS_INFO.phone}`,
+    phoneDisplay: PHONE_DISPLAY,
     whatsapp: "https://wa.me/917888383788",
-    email: "mailto:contact@cinutedigital.com",
-    hours: "Mon–Sat • 9:00 AM – 8:00 PM IST",
+    email: `mailto:${BUSINESS_INFO.email}`,
+    hours: openingHours()
+      .filter((r) => r.time !== "Closed")
+      .map((r) => `${r.days} • ${r.time}`)
+      .join(" · "),
     mapSrc: BUSINESS_INFO.maps.embed,
     directions: BUSINESS_INFO.maps.directions,
   },
@@ -192,12 +195,14 @@ export function ContactOfficeMapSection() {
         {JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Organization",
-          name: "Cinute Digital",
+          name: SITE_CONFIG.name,
           url: "https://www.cinutedigital.com",
           sameAs: [
-            "https://www.facebook.com/",
-            "https://www.instagram.com/",
-            "https://www.linkedin.com/",
+            SOCIAL_PROFILES.facebook,
+            SOCIAL_PROFILES.instagram,
+            SOCIAL_PROFILES.linkedin,
+            SOCIAL_PROFILES.twitter,
+            SOCIAL_PROFILES.youtube,
           ],
           contactPoint: OFFICES.map((o) => ({
             "@type": "ContactPoint",
@@ -207,12 +212,7 @@ export function ContactOfficeMapSection() {
             areaServed: "IN",
             availableLanguage: ["English", "Hindi"],
           })),
-          address: OFFICES.map((o) => ({
-            "@type": "PostalAddress",
-            name: `${o.label} Head Office`,
-            streetAddress: o.headOffice,
-            addressCountry: "IN",
-          })),
+          address: { "@type": "PostalAddress", ...BUSINESS_INFO.address },
         })}
       </Script>
     </section>

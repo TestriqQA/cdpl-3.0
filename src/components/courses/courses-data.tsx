@@ -546,28 +546,6 @@ export const coursesData: Category[] = [
                 syllabusLink: 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp-digital-marketing-with-ai-bootcamp.pdf',
                 price: "$299"
             },
-            {
-                id: "dm-4",
-                title: "Digital Marketing and Analytics - Master Program",
-                href: "/courses/digital-marketing-courses/digital-marketing-course",
-                description:
-                    "End-to-end training in SEO, Google & Meta Ads, social media strategy, GA4, and Looker Studio—learn to plan, execute, and measure ROI with real projects.",
-                duration: "20 weeks",
-                level: "Beginner–Advanced",
-                students: "2,900+",
-                rating: SITE_STATS.rating,
-                price: "$599",
-                skills: [
-                    "SEO",
-                    "Google Ads (SEM)",
-                    "Meta Ads",
-                    "GA4",
-                    "Looker Studio",
-                    "Content Strategy",
-                    "A/B Testing"
-                ],
-                icon: <BarChart3 className="w-5 h-5" />,
-            },
         ],
     },
     // {

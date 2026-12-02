@@ -2190,7 +2190,7 @@ export function generateContactPageAllSchemas(): WithContext<
       },
       {
         name: "Contact Us",
-        text: "Reach out via phone (+91 98208 53250), email (info@cinutedigital.com), or fill out the inquiry form on our Contact page.",
+        text: `Reach out via phone (${BUSINESS_INFO.phone}), email (${BUSINESS_INFO.email}), or fill out the inquiry form on our Contact page.`,
       },
       {
         name: "Book a Counseling Session",

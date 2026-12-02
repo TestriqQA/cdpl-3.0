@@ -67,7 +67,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       {
         icon: "ml",
         trending: true,
-        name: "Deep Learning, NLP and GenerativeAI",
+        name: "Deep Learning, NLP and Generative AI",
         description: "Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects. Enroll now & lead the AI revolution!",
         topics: ["Deep Learning Basics", "NLP Mastery Course", "Clustering", "Generative AI Skills"],
         link: "generative-ai-course",
@@ -180,7 +180,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       },
       {
         id: "dl-nlp-genai",
-        title: "Deep Learning, NLP and GenerativeAI",
+        title: "Deep Learning, NLP and Generative AI",
         weeks: [
           {
             number: "01-04",

@@ -251,7 +251,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
 
   testimonials: {
     heading: "Student [[Success Stories]]",
-    intro: "Join 6000+ QA engineers placed in top firms",
+    intro: "Join {studentsPlaced} CDPL learners placed in top firms",
     outro:
       "All reviews cite **job outcomes**, **real project work**, and **automation-first skills** (Selenium, Cypress, Playwright, API, CI/CD)-the exact keywords hiring managers search for.",
   },

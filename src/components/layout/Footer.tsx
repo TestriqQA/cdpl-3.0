@@ -158,10 +158,6 @@ const Footer = () => {
                     Advanced Manual and Automation Testing
                   </FooterLink>
 
-                  <FooterLink href="/courses/software-testing-course/advance-manual-automation-testing">
-                    Advanced Manual and Automation Testing
-                  </FooterLink>
-
 
                   <FooterLink href="/courses/software-testing-course/java-course">
                     Java Programming

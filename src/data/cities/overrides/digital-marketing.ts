@@ -4,6 +4,7 @@
 // Cities with nothing different are not listed.
 
 import type { CityOverrides } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const digitalMarketingOverrides: CityOverrides = {
   mumbai: {
@@ -57,7 +58,7 @@ export const digitalMarketingOverrides: CityOverrides = {
       },
     },
     ctaContent: {
-      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "Delhi, Delhi, India" },
+      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
   },
   bengaluru: {

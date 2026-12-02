@@ -60,7 +60,7 @@ const Footer: React.FC = () => {
                   <div className="flex items-start mt-1 gap-3">
                     <MapPin className="h-5 w-5 text-brand mt-0.5" aria-hidden="true" />
                     <Link className="hover:text-blue-700 transition" title="View Head Office Location on Google Maps" href={BUSINESS_INFO.maps.place}>
-                      Office 203 &amp; 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mumbai, Maharashtra, 401107
+                      Office 203 &amp; 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar, Maharashtra, 401107
                     </Link>
                   </div>
                 </div>
