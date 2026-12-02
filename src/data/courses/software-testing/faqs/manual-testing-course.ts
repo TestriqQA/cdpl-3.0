@@ -30,7 +30,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Payments",
         question: "What is the manual testing course fees structure?",
-        answer: "Online: ₹15,000 + GST. Classroom: ₹18,000 + GST. Pay After Placement available for eligible candidates. EMI: 3 installments (0% interest).",
+        answer: "Contact our admissions team for the current fee. Pay After Placement is available for eligible candidates, and you can pay in 3 EMI installments (0% interest).",
     },
     {
         category: "Certification",
