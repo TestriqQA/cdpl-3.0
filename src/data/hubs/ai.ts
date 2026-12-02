@@ -36,7 +36,7 @@ const RAW_COURSES: RawCourse[] = [
         category: 'Artificial Intelligence',
         description: 'Become an AI Expert in Mumbai. Master the fundamentals of AI, deep learning, NLP, and intelligent automation systems with hands-on projects and industry certifications.',
         duration: '20 Hours',
-        students: '10,000+',
+        students: '',
         level: 'Master',
         popular: true,
         link: '/courses/artificial-intelligence-courses/prompt-engineering-course',

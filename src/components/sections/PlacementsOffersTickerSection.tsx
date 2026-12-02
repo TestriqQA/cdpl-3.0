@@ -2,11 +2,12 @@
 
 import { useMemo } from "react";
 import { Briefcase } from "lucide-react";
+import { PLACEMENTS } from "@/lib/placement-shared";
 
 type Chip = { label: string };
 
 type Props = {
-    /** Optional: pass your own chips. If omitted, demo chips are shown. */
+    /** Optional: pass your own chips. If omitted, the placed students' companies are shown. */
     chips?: Chip[];
     /** Pixels per second for marquee speed (approx). */
     speed?: number;
@@ -15,13 +16,8 @@ type Props = {
 export default function PlacementsJobTitlesRow({ chips, speed = 60 }: Props) {
     const CHIPS = useMemo<Chip[]>(
         () =>
-            chips ?? [
-                { label: "SDE @ CloudSprint (10 LPA)" },
-                { label: "Data Analyst @ InsightIQ (6.5 LPA)" },
-                { label: "Automation Engg @ TestHub (7.2 LPA)" },
-                { label: "DevOps Intern @ BuildFlow (20k/mo)" },
-                { label: "QA Engineer @ AccuTest (6 LPA)" },
-            ],
+            chips ??
+            [...new Set(PLACEMENTS.map((p) => `${p.role ?? "QA"} @ ${p.company}`))].map((label) => ({ label })),
         [chips]
     );
 
