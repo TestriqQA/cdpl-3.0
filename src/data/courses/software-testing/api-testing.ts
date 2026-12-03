@@ -303,7 +303,7 @@ export const apiTestingCourse: CourseContent = {
     heading: "Start Your [[API Testing]] Career Today",
     intro: "Master **what is API testing**, **Postman**, and **Automation** in 15 hours.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email us for course details" },
     ],
     highlights: [

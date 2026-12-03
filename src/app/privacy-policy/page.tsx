@@ -67,7 +67,7 @@ export default function PrivacyPolicyPage() {
                   consumers’ personal information, that does business in the State of California.
                 </li>
                 <li>
-                  <strong>Company</strong> (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to Cinute Digital Private Limited.  Office 203 &amp; 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mumbai, Maharashtra, 401107<br />
+                  <strong>Company</strong> (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to Cinute Digital Private Limited.  Office 203 &amp; 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar, Maharashtra, 401107<br />
                   For the purpose of the GDPR, the Company is the Data Controller.
                 </li>
                 <li>
@@ -836,7 +836,7 @@ export default function PrivacyPolicyPage() {
                     Contact Us
                   </a>
                 </li>
-                <li>By phone number: +91 788-83-83-788</li>
+                <li>By phone number: +91 78883 83788</li>
               </ul>
               <p className={P}>
                 Only You, or a person registered with the California Secretary of State that You authorize to act on Your behalf, may make a verifiable request
@@ -979,7 +979,7 @@ export default function PrivacyPolicyPage() {
                   Contact Us
                 </a>
               </li>
-              <li>By phone number: +91 788-83-83-788</li>
+              <li>By phone number: +91 78883 83788</li>
             </ul>
           </section>
 

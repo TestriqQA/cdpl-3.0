@@ -16,7 +16,7 @@ export const AI_FAQS: QA[] = [
     },
     {
         question: "What is the total duration of the Data Science and AI Master Program?",
-        answer: "Approximately 255 hours of guided learning with 80% hands-on labs, capstone projects, and weekly mentor check-ins, spread over 5 months.",
+        answer: "Approximately 255 hours of guided learning with 80% hands-on labs, capstone projects, and weekly mentor check-ins, spread over 9 months.",
         category: "Schedule",
     },
     {

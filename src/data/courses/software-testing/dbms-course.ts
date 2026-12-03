@@ -11,7 +11,7 @@ export const dbmsCourse: CourseContent = {
   sourceName: "DBMS Course Page",
 
   seo: {
-    title: "MySQL Database Course | Job Placement | 20-Hour Training",
+    title: "MySQL Database Course | Job Placement | 30-Hour Training",
     description:
       "Master MySQL, SQL queries, database design, and optimization. Build real projects. Get certified and placed in top companies.",
     keywords: [
@@ -32,7 +32,7 @@ export const dbmsCourse: CourseContent = {
     name: "MySQL Database Management System Course",
     description:
       "Master MySQL, SQL queries, database design, and optimization. Build real projects. Get certified and placed in top companies.",
-    duration: "PT20H",
+    duration: "PT30H",
     howTo: {
       name: "How to Enroll in CDPL MySQL DBMS Course",
       description: "A step-by-step guide to enrolling in our specialized Database Management program.",
@@ -301,11 +301,11 @@ export const dbmsCourse: CourseContent = {
     heading: "Become a [[MySQL]] Expert Today",
     intro: "Talk to a mentor, get the full syllabus & fees, and reserve your seat for the upcoming cohort.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email us for course details" },
     ],
     highlights: [
-      { icon: "clock", title: "20-Hour Live Training", description: "Weekend & evening batches" },
+      { icon: "clock", title: "30-Hour Live Training", description: "Weekend & evening batches" },
       { icon: "award", title: "Global Certification", description: "QR-verified digital certificate" },
       { icon: "check", title: "Job Assistance", description: "Resume, mock interviews & referrals" },
     ],

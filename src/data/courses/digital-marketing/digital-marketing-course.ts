@@ -422,7 +422,7 @@ export const digitalMarketingCourse: CourseContent = {
     intro:
       "Join successful learners at our Digital Marketing institute in Mumbai. Get **placement assistance** and master AI-driven marketing today.",
     actions: [
-      { label: "Call Now: +91 788-83-83-788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll" },
+      { label: "Call Now: +91 78883 83788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email Cinute Digital" },
     ],
     highlights: [

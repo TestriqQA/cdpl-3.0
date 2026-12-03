@@ -4,6 +4,7 @@
 // Cities with nothing different are not listed.
 
 import type { CityOverrides } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const softwareTestingOverrides: CityOverrides = {
   mumbai: {
@@ -50,7 +51,7 @@ export const softwareTestingOverrides: CityOverrides = {
       },
     },
     ctaContent: {
-      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "Delhi, India" },
+      contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
     use: { "metadata.keywords": "v5", "curriculumContent.tracks": "v2" },
   },
@@ -166,9 +167,9 @@ export const softwareTestingOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "Chandigarh, Chandigarh, India",
+        address: CAMPUS_ADDRESS,
       },
     },
     use: { "metadata.keywords": "v5", "courseDetails.language": "v7", "curriculumContent.tracks": "v2" },
@@ -1002,7 +1003,7 @@ export const softwareTestingOverrides: CityOverrides = {
   fujairah: {
     heroContent: { landmarks: ["Fujairah Fort", "Al Bidyah Mosque", "Fujairah Beach", "Hajar Mountains"] },
     ctaContent: {
-      contactInfo: { phone: "+971 50 123 4567", email: "contact@cinutedigital.ae", address: "Fujairah, Fujairah, UAE" },
+      contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
     use: {
       "metadata.keywords": "v2",

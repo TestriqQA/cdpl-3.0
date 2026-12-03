@@ -9,7 +9,7 @@ export const MACHINE_LEARNING_FAQS: QA[] = [
     },
     {
         question: "What is the duration of the program?",
-        answer: "The program spans ~95 guided hours, typically completed over 8–10 weeks with live sessions, labs, code reviews, and a capstone project.",
+        answer: "The program spans ~95 guided hours, typically completed over about 3 months with live sessions, labs, code reviews, and a capstone project.",
         category: "Schedule",
     },
     {

@@ -208,8 +208,7 @@ export const trainers: Trainer[] = [
         specialties: ["Manual Testing", "DBMS", "MySQL", "CI/CD", "Test Strategy"],
         certifications: ["ISTQB CTFL", "Certified Scrum Master"],
         languages: ["English", "Hindi"],
-        successStories: 120,
-        slug: "aarav-mehta",
+        slug: "vaibhav-kakade",
         linkedin: "https://www.linkedin.com/in/vaibhav-kakade-565bb6207",
     },
     {
@@ -223,8 +222,7 @@ export const trainers: Trainer[] = [
         specialties: ["Data Science", "Analytics", "Training Programs"],
         certifications: ["ISTQB CTFL", "Certified Scrum Master"],
         languages: ["English", "Hindi"],
-        successStories: 120,
-        slug: "aarav-mehta",
+        slug: "rehmat-shaikh",
         linkedin: "https://www.linkedin.com/in/rehmat-shaikh-60a023324",
     },
     {
@@ -238,8 +236,7 @@ export const trainers: Trainer[] = [
         specialties: ["Data Science", "Python", "SQL", "Power BI", "Tableau "],
         certifications: ["ISTQB CTFL", "Certified Scrum Master"],
         languages: ["English", "Hindi"],
-        successStories: 120,
-        slug: "aarav-mehta",
+        slug: "cezzane-khan",
         linkedin: "https://www.linkedin.com/in/khan-cezzane",
     },
 ];

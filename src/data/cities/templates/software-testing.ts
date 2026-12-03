@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/software-testing.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const softwareTestingTemplate: CityCourseTemplate = {
   courseName: "Software Testing",
@@ -527,6 +528,6 @@ export const softwareTestingTemplate: CityCourseTemplate = {
       "Real-world projects",
       "Interview preparation",
     ],
-    contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "{{city}}, {{state}}, India" },
+    contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
   },
 };

@@ -32,7 +32,11 @@ export function openingHours(): { days: string; time: string }[] {
 }
 
 /** "+918488988984" -> "+91 84889 88984" */
-export const PHONE_DISPLAY = BUSINESS_INFO.phone.replace(/^\+91(\d{5})(\d{5})$/, "+91 $1 $2");
+export const formatPhone = (phone: string) => phone.replace(/^\+91(\d{5})(\d{5})$/, "+91 $1 $2");
+
+export const PHONE_DISPLAY = formatPhone(BUSINESS_INFO.phone);
+export const PHONE_ALT_DISPLAY = formatPhone(BUSINESS_INFO.phoneAlt);
+export const WHATSAPP_URL = `https://wa.me/${BUSINESS_INFO.phoneAlt.slice(1)}`;
 
 const a = BUSINESS_INFO.address;
 

@@ -62,14 +62,15 @@ import type { SiteStats } from '@/lib/site-stats'
 // content without filesystem reads inside the serverless function.
 const frame = (s: SiteStats) => `# Cinute Digital Private Limited (CDPL)
 
-> Industry-ready IT training and certification institute based in Mira Road, Mumbai, India. Hands-on, mentor-led courses in Software Testing, Data Science, Machine Learning, Business Intelligence, Artificial Intelligence and Digital Marketing, with placement assistance.
+> Industry-ready IT training and certification institute based in Mira Road East, Mira Bhayandar, Maharashtra, India. Hands-on, mentor-led courses in Software Testing, Data Science, Machine Learning, Business Intelligence, Artificial Intelligence and Digital Marketing, with placement assistance.
 
 ## About Cinute Digital
 Cinute Digital Private Limited (CDPL) is an EdTech institute that bridges the gap between academic education and industry demand. Founded in 2018 by Sandeep Maske, CDPL delivers practical, project-based training designed by industry practitioners so students and working professionals gain skills that are immediately applicable on the job. CDPL is an ISTQB Training Partner with AAA and ACTD accreditation and provides placement assistance, including resume support, mock interviews and referrals to hiring partners.
 
 ## Contact & Location (NAP)
 - **Legal name**: Cinute Digital Private Limited
-- **Address**: Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mumbai, Maharashtra, 401107, India
+- **Address**: Office 203 & 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar, Maharashtra, 401107, India
+- **Campus**: [Mira Road campus](https://www.cinutedigital.com/mira-road-campus), opposite Mira Road station (E)
 - **Phone**: +91 8488988984
 - **Email**: contact@cinutedigital.com
 - **Founded**: 2018
@@ -128,6 +129,10 @@ Quality Assurance training covering the full testing lifecycle, from fundamental
 
 ## City-Specific Course Pages
 CDPL publishes localized course pages for learners across many Indian cities (for example, manual testing, automation testing, data science and digital marketing courses tailored to a specific city). These follow the pattern \`https://www.cinutedigital.com/{course}-course-in-{city}\` and are listed in the sitemap at https://www.cinutedigital.com/sitemap.xml.
+
+- [Data Science Course in Mira Road](https://www.cinutedigital.com/data-science-course-in-mira-road): Classroom data science programmes opposite Mira Road station (E); also live online; fees inclusive of GST and the same in both modes.
+- [Data Science Course in Mumbai](https://www.cinutedigital.com/data-science-course-in-mumbai): How Mumbai learners choose between the Mira Road classroom and live online; programmes and FAQs.
+- [Data Science Course in Thane](https://www.cinutedigital.com/data-science-course-in-thane): CDPL has no Thane centre; Thane learners study live online or at the Mira Road classroom.
 
 ## Why Choose CDPL?
 - **Mentor-led learning**: Courses taught by working industry professionals.

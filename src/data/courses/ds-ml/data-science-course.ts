@@ -36,7 +36,7 @@ export const dataScienceCourse: CourseContent = {
     name: "Advanced Data Science and Machine Learning Masterclass",
     description:
       "Master the data science full course in Mumbai with 200 hours of intensive training. Advanced data science, machine learning & AI with placement support.",
-    duration: "P4M",
+    duration: "P7M15D",
     howTo: {
       name: "How to Enroll in CDPL Advanced Data Science Masterclass",
       description: "A step-by-step guide to enrolling in our 200 hours intensive Data Science training program.",
@@ -477,7 +477,7 @@ export const dataScienceCourse: CourseContent = {
     intro:
       "Enroll today and get **job assistance**, **mentor-led projects**, and a **verifiable global certificate**.",
     actions: [
-      { label: "Call Admissions: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 788-83-83-788" },
+      { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply for the Data Science course" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the course syllabus" },
       { label: "Chat on WhatsApp", kind: "whatsapp", ariaLabel: "Open WhatsApp chat with admissions" },

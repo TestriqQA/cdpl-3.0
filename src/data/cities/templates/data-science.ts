@@ -67,7 +67,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       {
         icon: "ml",
         trending: true,
-        name: "Deep Learning, NLP and GenerativeAI",
+        name: "Deep Learning, NLP and Generative AI",
         description: "Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects. Enroll now & lead the AI revolution!",
         topics: ["Deep Learning Basics", "NLP Mastery Course", "Clustering", "Generative AI Skills"],
         link: "generative-ai-course",
@@ -180,7 +180,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       },
       {
         id: "dl-nlp-genai",
-        title: "Deep Learning, NLP and GenerativeAI",
+        title: "Deep Learning, NLP and Generative AI",
         weeks: [
           {
             number: "01-04",
@@ -693,7 +693,7 @@ export const dataScienceTemplate: CityCourseTemplate = {
       "Interview preparation",
     ],
     contactInfo: {
-      phone: "+91 84-889-889-84",
+      phone: "+91 84889 88984",
       email: "contact@cinutedigital.com",
       address: CAMPUS_ADDRESS,
     },

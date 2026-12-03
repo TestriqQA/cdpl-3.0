@@ -60,6 +60,8 @@ export const SITE_CONFIG = {
 export const BUSINESS_INFO = {
   // Contact Details
   phone: '+918488988984',
+  // Second line; also on WhatsApp. Used by the course-page call/WhatsApp buttons.
+  phoneAlt: '+917888383788',
   email: 'contact@cinutedigital.com',
   supportEmail: 'contact@cinutedigital.com',
   admissionsEmail: 'contact@cinutedigital.com',
