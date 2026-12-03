@@ -10,7 +10,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "General",
         question: "What is the duration of the manual testing training?",
-        answer: "The standard program is 12 weeks with 90+ hours of live classes. Fast-track batches complete in 6 weeks (intensive schedule).",
+        answer: "The standard program is 12 weeks with 50 hours of live classes. Fast-track batches complete in 6 weeks (intensive schedule).",
     },
     {
         category: "Career",
@@ -30,7 +30,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Payments",
         question: "What is the manual testing course fees structure?",
-        answer: "Online: ₹15,000 + GST. Classroom: ₹18,000 + GST. Pay After Placement available for eligible candidates. EMI: 3 installments (0% interest).",
+        answer: "Contact our admissions team for the current fee. Pay After Placement is available for eligible candidates, and you can pay in 3 EMI installments (0% interest).",
     },
     {
         category: "Certification",
@@ -95,7 +95,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Admissions",
         question: "How do I enroll in the testing course with placement?",
-        answer: "Click 'Enroll Now', call +91 78-883-837-88, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date!",
+        answer: "Click 'Enroll Now', call +91 78883 83788, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date!",
     },
     {
         category: "Certification",

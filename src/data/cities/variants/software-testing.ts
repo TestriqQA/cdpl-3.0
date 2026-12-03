@@ -4,6 +4,7 @@
 // Placeholders work the same as in the template.
 
 import type { CourseVariants } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const softwareTestingVariants: CourseVariants = {
   metadata: {
@@ -35,7 +36,7 @@ export const softwareTestingVariants: CourseVariants = {
   heroContent: {
     stats: {
       v2: [
-        { number: "500+", label: "Students Trained", description: "Successfully completed the course" },
+        { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
         { number: "95%", label: "Job Placement", description: "Within 3 months of completion" },
         { number: "12", label: "Weeks Duration", description: "Intensive learning program" },
         { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },
@@ -759,8 +760,8 @@ export const softwareTestingVariants: CourseVariants = {
       v3: "Enroll now and get 33% discount for limited time.",
     },
     contactInfo: {
-      v2: { phone: "+971 50 123 4567", email: "contact@cinutedigital.ae", address: "{{city}}, {{state}}, UAE" },
-      v3: { phone: "+971 50 123 4567", email: "contact@cinutedigital.ae", address: "{{city}}, UAE" },
+      v2: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
+      v3: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
   },
 };

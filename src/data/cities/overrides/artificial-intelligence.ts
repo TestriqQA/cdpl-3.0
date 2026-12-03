@@ -4,14 +4,15 @@
 // Cities with nothing different are not listed.
 
 import type { CityOverrides } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const artificialIntelligenceOverrides: CityOverrides = {
   delhi: {
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Delhi, Delhi, India",
+        address: CAMPUS_ADDRESS,
       },
     },
     use: { heroImage: "v2", "metadata.keywords": "v2", "heroContent.landmarks": "v2" },
@@ -71,9 +72,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Churchgate, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -108,9 +109,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Marine Lines, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -145,9 +146,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Charni Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -182,9 +183,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Grant Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -219,9 +220,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Mumbai Central, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -255,9 +256,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Mahalaxmi, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -292,9 +293,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Lower Parel, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -328,9 +329,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Elphinstone Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -364,9 +365,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Dadar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -401,9 +402,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Matunga Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -438,9 +439,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Mahim Junction, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -474,9 +475,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Bandra, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -511,9 +512,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Khar Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -547,9 +548,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Santacruz, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -584,9 +585,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Vile Parle, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -620,9 +621,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Andheri, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -656,9 +657,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Jogeshwari, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -692,9 +693,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Goregaon, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -728,9 +729,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Malad, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -764,9 +765,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Kandivali, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -800,9 +801,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Borivali, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -836,9 +837,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Dahisar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -873,9 +874,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Mira Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -908,9 +909,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Bhayandar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -944,9 +945,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Naigaon, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -981,9 +982,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Vasai Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1017,9 +1018,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Virar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1053,9 +1054,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Palghar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1090,9 +1091,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Dahanu Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1129,9 +1130,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Chhatrapati Shivaji Maharaj Terminus, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1165,9 +1166,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Byculla, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1201,9 +1202,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Kurla, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1237,9 +1238,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Ghatkopar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1273,9 +1274,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Vikhroli, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1309,9 +1310,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Thane, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1345,9 +1346,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Dombivli, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1381,9 +1382,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Kalyan Junction, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1417,9 +1418,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Ulhasnagar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1453,9 +1454,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Ambernath, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1489,9 +1490,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Badlapur, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1525,9 +1526,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Karjat, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1561,9 +1562,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Khopoli, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1598,9 +1599,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Sandhurst Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1635,9 +1636,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Dockyard Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1672,9 +1673,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Reay Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1709,9 +1710,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Wadala Road, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1749,9 +1750,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Guru Tegh Bahadur Nagar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1785,9 +1786,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Chunabhatti, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1822,9 +1823,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Tilak Nagar, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1858,9 +1859,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Chembur, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1894,9 +1895,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Govandi, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1930,9 +1931,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Mankhur, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -1966,9 +1967,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Vashi, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -2002,9 +2003,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Nerul, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -2039,9 +2040,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Belapur CBD, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },
@@ -2075,9 +2076,9 @@ export const artificialIntelligenceOverrides: CityOverrides = {
     },
     ctaContent: {
       contactInfo: {
-        phone: "+91 84-889-889-84",
+        phone: "+91 84889 88984",
         email: "contact@cinutedigital.com",
-        address: "AI Training Center, Panvel, Maharashtra, India",
+        address: CAMPUS_ADDRESS,
       },
     },
   },

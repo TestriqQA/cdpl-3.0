@@ -4,7 +4,7 @@
 // Cities with nothing different are not listed.
 
 import type { CityOverrides } from "../types";
-import { STAT_TEXT } from "@/lib/site-stats";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const digitalMarketingOverrides: CityOverrides = {
   mumbai: {
@@ -21,14 +21,14 @@ export const digitalMarketingOverrides: CityOverrides = {
       certifications: ["Google Ads & Analytics Certified", "Meta Marketing Associate", "ISTQB & Industry-Recognized"],
       stats: [
         {
-          number: STAT_TEXT.studentsPlaced,
+          number: "{studentsPlaced}",
           label: "Placements Achieved",
           description: "Successfully placed in top agencies",
         },
         {
-          number: STAT_TEXT.rating,
+          number: "{rating}",
           label: "Student Rating",
-          description: `Based on ${STAT_TEXT.reviews} Google reviews`,
+          description: "Based on {reviews} Google reviews",
         },
         { number: "90+", label: "Real-World Projects", description: "Hands-on industry experience" },
         { number: "24/7", label: "Mentor Support", description: "Job-outcome focused mentorship" },
@@ -58,7 +58,7 @@ export const digitalMarketingOverrides: CityOverrides = {
       },
     },
     ctaContent: {
-      contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "Delhi, Delhi, India" },
+      contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
   },
   bengaluru: {

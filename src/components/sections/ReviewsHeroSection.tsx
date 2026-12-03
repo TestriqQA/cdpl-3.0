@@ -8,14 +8,13 @@ import {
   ArrowRight,
   Quote,
   MessageSquareQuote,
-  CheckCircle2,
   TrendingUp,
   ShieldCheck,
   Home,
   ChevronRight,
 } from "lucide-react";
 import { useState, useEffect } from "react";
-import { getAllReviews } from "@/data/reviews";
+import type { Review } from "@/lib/reviews";
 import SafeAvatar from "@/components/sections/SafeAvatar";
 import { useSiteStats } from "@/components/stats/SiteStatsProvider";
 import { REVIEW_PROFILES } from "@/lib/seo-config";
@@ -33,15 +32,17 @@ const PLATFORMS = [
 
 const ROTATE_MS = 6000;
 
+const STARS: Record<string, number> = { ONE: 1, TWO: 2, THREE: 3, FOUR: 4, FIVE: 5 };
+
 /**
  * Reviews hero, in the site's hero style (About / Home): breadcrumbs, orange
  * pill, dark heading with an orange key phrase, brand CTAs. The right side
- * rotates through learner reviews; it pauses on hover or focus, and stays on
+ * rotates through the Google reviews; it pauses on hover or focus, and stays on
  * the first review under reduced motion (the dots still switch it).
  */
-export default function ReviewsHeroSection() {
+export default function ReviewsHeroSection({ reviews }: { reviews: Review[] }) {
   const siteStats = useSiteStats();
-  const allReviews = getAllReviews();
+  const allReviews = reviews.filter((r) => r.comment.trim());
 
   const [activeIndex, setActiveIndex] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
@@ -64,12 +65,12 @@ export default function ReviewsHeroSection() {
   }, [allReviews.length, isPaused, reducedMotion]);
 
   const review = allReviews[activeIndex];
-  const stars = Math.round(review.rating);
+  const stars = review ? STARS[review.starRating] ?? 5 : 5;
 
   const STATS = [
     { label: "Learner Rating", val: siteStats.text.rating, Icon: Star, tile: "bg-brand", text: "text-brand" },
-    { label: "Active Learners", val: "12k+", Icon: TrendingUp, tile: "bg-sky-600", text: "text-sky-700" },
-    { label: "Completion Rate", val: "94%", Icon: CheckCircle2, tile: "bg-emerald-600", text: "text-emerald-700" },
+    { label: "Google Reviews", val: siteStats.text.reviews, Icon: MessageSquareQuote, tile: "bg-sky-600", text: "text-sky-700" },
+    { label: "Students Placed", val: siteStats.text.studentsPlaced, Icon: TrendingUp, tile: "bg-emerald-600", text: "text-emerald-700" },
   ];
 
   return (
@@ -114,8 +115,8 @@ export default function ReviewsHeroSection() {
             </h1>
 
             <p className="mt-4 max-w-xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
-              Join thousands of professionals who accelerated their careers with Cinute Digital.
-              Real feedback from real students, verified by top platforms.
+              What CDPL learners say about their courses, trainers and placement support, in the
+              reviews they posted on Google, Sulekha and Justdial.
             </p>
 
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
@@ -148,7 +149,7 @@ export default function ReviewsHeroSection() {
 
             {/* Platforms */}
             <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-slate-200/70 pt-5">
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Verified on</span>
+              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500">Reviewed on</span>
               {PLATFORMS.map(({ src, name, w, h, href }) => (
                 <a
                   key={name}
@@ -170,6 +171,7 @@ export default function ReviewsHeroSection() {
           </div>
 
           {/* RIGHT — rotating review */}
+          {review && (
           <div
             className="relative lg:col-span-6"
             onMouseEnter={() => setIsPaused(true)}
@@ -197,12 +199,12 @@ export default function ReviewsHeroSection() {
                     </div>
                     <div>
                       <p className="text-lg font-bold text-slate-900">{review.name}</p>
-                      <p className="text-sm text-slate-600">{review.role}</p>
+                      <p className="text-sm text-slate-600">Google review</p>
                     </div>
                   </figcaption>
-                  <div className="flex shrink-0 items-center gap-1" role="img" aria-label={`Rated ${review.rating} out of 5`}>
+                  <div className="flex shrink-0 items-center gap-1" role="img" aria-label={`Rated ${stars} out of 5`}>
                     <Star className="h-4 w-4 fill-amber-400 stroke-amber-400" aria-hidden="true" />
-                    <span className="text-sm font-bold text-slate-800">{review.rating.toFixed(1)}</span>
+                    <span className="text-sm font-bold text-slate-800">{stars.toFixed(1)}</span>
                   </div>
                 </div>
 
@@ -214,19 +216,8 @@ export default function ReviewsHeroSection() {
 
                 {/* Fixed height so the card does not jump between reviews */}
                 <blockquote className="mt-4 min-h-[9rem] text-base font-medium leading-relaxed text-slate-700 sm:min-h-[10.5rem] sm:text-lg">
-                  <p className="line-clamp-6 sm:line-clamp-5">&ldquo;{review.quote}&rdquo;</p>
+                  <p className="line-clamp-6 sm:line-clamp-5">&ldquo;{review.comment}&rdquo;</p>
                 </blockquote>
-
-                <div className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
-                  <span className="rounded-lg bg-orange-50 px-3 py-1 text-xs font-semibold text-orange-700 ring-1 ring-orange-100">
-                    {review.course}
-                  </span>
-                  {review.company && (
-                    <span className="rounded-lg bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600 ring-1 ring-slate-200">
-                      Placed at {review.company}
-                    </span>
-                  )}
-                </div>
               </figure>
 
               {/* Rating badge */}
@@ -248,7 +239,7 @@ export default function ReviewsHeroSection() {
             <div className="relative mt-10 flex flex-wrap justify-center gap-1.5" role="group" aria-label="Choose a review">
               {allReviews.map((r, i) => (
                 <button
-                  key={r.id}
+                  key={`${r.name}-${i}`}
                   type="button"
                   onClick={() => setActiveIndex(i)}
                   aria-label={`Show review ${i + 1} of ${allReviews.length}, by ${r.name}`}
@@ -258,6 +249,7 @@ export default function ReviewsHeroSection() {
               ))}
             </div>
           </div>
+          )}
         </div>
       </div>
     </section>

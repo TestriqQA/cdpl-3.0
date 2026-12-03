@@ -206,7 +206,7 @@ export default function CityCourseLeadForm({
 
             <div
                 ref={formRef}
-                className={`bg-white/92 backdrop-blur-xl rounded-2xl shadow-2xl border border-slate-200 p-6 sm:p-8 ${className}`}
+                className={`rounded-2xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/60 sm:p-8 ${className}`}
             >
                 {/* Form Header */}
                 <div className="mb-6">
@@ -214,8 +214,8 @@ export default function CityCourseLeadForm({
                         <h2 className="text-xl font-bold text-slate-900">
                             Talk to an Advisor
                         </h2>
-                        <div className="flex items-center gap-1 px-3 py-1 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full">
-                            <span className="text-xs font-bold text-white">FREE</span>
+                        <div className="flex items-center gap-1 rounded-full bg-orange-50 px-3 py-1 ring-1 ring-orange-200">
+                            <span className="text-xs font-bold text-orange-700">FREE</span>
                         </div>
                     </div>
                     <p className="text-sm font-semibold text-brand">
@@ -261,7 +261,7 @@ export default function CityCourseLeadForm({
                                 onChange={handleInputChange}
                                 onBlur={() => validateFullName(formData.fullName)}
                                 required
-                                className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-[#ff8c00] focus:outline-none transition-all duration-300 ${fullNameError ? "border-red-500" : "border-gray-300"
+                                className={`w-full pl-10 pr-4 py-3 border rounded-xl focus:border-brand focus:ring-2 focus:ring-orange-200 focus:outline-none transition-all duration-300 ${fullNameError ? "border-red-500" : "border-gray-300"
                                     }`}
                                 placeholder="Enter your full name"
                                 style={{ color: "#1e293b" }}
@@ -286,7 +286,7 @@ export default function CityCourseLeadForm({
                                 onChange={handleInputChange}
                                 onBlur={() => validateEmail(formData.email)}
                                 required
-                                className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-[#ff8c00] focus:outline-none transition-all duration-300 ${emailError ? "border-red-500" : "border-gray-300"
+                                className={`w-full pl-10 pr-4 py-3 border rounded-xl focus:border-brand focus:ring-2 focus:ring-orange-200 focus:outline-none transition-all duration-300 ${emailError ? "border-red-500" : "border-gray-300"
                                     }`}
                                 placeholder="Enter your email address"
                                 style={{ color: "#1e293b" }}
@@ -324,7 +324,7 @@ export default function CityCourseLeadForm({
                     <button
                         type="submit"
                         disabled={isSubmitting}
-                        className="w-full py-3 px-6 bg-gradient-to-r from-[#ff8c00] to-[#ff6b00] text-white font-semibold rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 cursor-pointer"
+                        className="flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-brand px-6 py-3 font-semibold text-white shadow-md shadow-orange-200 transition hover:brightness-95 focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-200 disabled:cursor-not-allowed disabled:opacity-50"
                     >
                         {isSubmitting ? (
                             <>

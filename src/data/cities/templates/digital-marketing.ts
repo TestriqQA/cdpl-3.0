@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/digital-marketing.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const digitalMarketingTemplate: CityCourseTemplate = {
   courseName: "Digital Marketing",
@@ -36,7 +37,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
     description: "Learn comprehensive digital marketing skills from industry experts in {{city}}. Master SEO, social media, PPC, analytics, and growth strategies to launch your career in digital.",
     certifications: ["Google Analytics Certified", "Industry-Recognized", "Hands-on Projects"],
     stats: [
-      { number: "5000+", label: "Students Trained", description: "Successfully completed the course" },
+      { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
       { number: "92%", label: "Job Placement", description: "Within 3 months of completion" },
       { number: "12", label: "Weeks Duration", description: "Intensive learning program" },
       { number: "24/7", label: "Mentor Support", description: "Dedicated mentorship available" },
@@ -417,6 +418,6 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
       "Real-world projects",
       "Interview preparation",
     ],
-    contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "{{city}}, {{state}}, India" },
+    contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
   },
 };

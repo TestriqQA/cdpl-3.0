@@ -70,6 +70,7 @@ export type CourseCardIcon = keyof typeof COURSE_CARD_ICONS;
 export type CourseCardData = {
   title: string;
   description: string;
+  /** An empty string leaves the fact out, like a missing students value. */
   duration: string;
   level: string;
   /** e.g. "2,200+"; left out when it has no number ("Not specified"). */
@@ -99,6 +100,7 @@ export default function CourseCard({
   subgrid = false,
   className = "",
   source,
+  location,
 }: {
   course: CourseCardData;
   /** Position among visible cards; picks the header colour. */
@@ -112,6 +114,8 @@ export default function CourseCard({
   className?: string;
   /** Lead source for the syllabus form. */
   source?: string;
+  /** City sent with the syllabus lead (city course pages). */
+  location?: string;
 }) {
   const variant = VARIANTS[index % VARIANTS.length];
   const Icon = COURSE_CARD_ICONS[(course.icon ?? "BookOpen") as CourseCardIcon] ?? BookOpen;
@@ -119,8 +123,8 @@ export default function CourseCard({
   const facts = [
     { label: "Duration", value: course.duration },
     { label: "Level", value: course.level },
-    ...(hasStudents ? [{ label: "Learners", value: course.students! }] : []),
-  ];
+    { label: "Learners", value: hasStudents ? course.students : undefined },
+  ].filter((f): f is { label: string; value: string } => !!f.value);
 
   return (
     <article
@@ -155,6 +159,8 @@ export default function CourseCard({
         </ul>
 
         {/* mt-auto pins the facts and buttons to the bottom, so they line up across a row. */}
+        {facts.length === 0 && <div className="mt-auto" />}
+        {facts.length > 0 && (
         <dl className={`mt-auto grid ${facts.length === 3 ? "grid-cols-3" : "grid-cols-2"} gap-2 border-t border-slate-100 pt-3`}>
           {facts.map((f) => (
             <div key={f.label}>
@@ -163,6 +169,7 @@ export default function CourseCard({
             </div>
           ))}
         </dl>
+        )}
 
         <div className="flex flex-col gap-1 pt-1">
           <Link
@@ -183,6 +190,7 @@ export default function CourseCard({
             courseTitle={course.title}
             syllabusLink={course.syllabusLink}
             source={source}
+            location={location}
             buttonText={
               <span className="flex items-center justify-center gap-1.5">
                 <Download className="h-4 w-4" aria-hidden="true" />

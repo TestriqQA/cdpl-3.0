@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CircleCheck, MessageCircle, Phone } from "lucide-react";
 import AdvisorModal from "@/components/ui/AdvisorModal";
+import { WHATSAPP_URL } from "@/lib/campus-info";
 
 const POINTS = ["Free career counseling", "EMI & milestone-based payment plans", "Scholarship options"];
 
@@ -52,7 +53,7 @@ export default function AboutCtaSection() {
                                 Get Counseling <ArrowRight className="h-4 w-4" aria-hidden="true" />
                             </button>
                             <Link
-                                href="https://wa.me/917888383788"
+                                href={WHATSAPP_URL}
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white/80 px-5 py-2.5 font-semibold text-white transition hover:bg-white/10"

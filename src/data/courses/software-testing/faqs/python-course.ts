@@ -24,7 +24,7 @@ export const PYTHON_FAQS: QA[] = [
     },
     {
         question: "What’s the duration and weekly effort?",
-        answer: "The program is ~10 weeks (~80 hours). Plan ~6 hours/week including live classes, labs, and project time.",
+        answer: "The program is 30 hours of live, mentor-led training. At about 6 hours a week, including live classes, labs and project time, that is roughly 5 weeks.",
         category: "Schedule",
     },
     {

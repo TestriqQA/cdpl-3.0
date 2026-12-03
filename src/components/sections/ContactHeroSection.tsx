@@ -141,7 +141,7 @@ export function ContactHeroSection() {
                     <span className="flex min-w-0 flex-1 flex-col">
                       <span className="text-base font-semibold text-slate-900">Call Now</span>
                       <span className="text-[12px] text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
-                        +91 84-889-889-84
+                        +91 84889 88984
                       </span>
                     </span>
                   </Link>

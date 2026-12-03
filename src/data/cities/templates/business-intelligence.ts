@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/business-intelligence.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const businessIntelligenceTemplate: CityCourseTemplate = {
   courseName: "Business Intelligence",
@@ -403,6 +404,6 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
     description: "Unlock your potential in the world of data. Enroll now to get a free demo class and a personalized career consultation.",
     subtitle: "Limited Seats Available for the Next Batch!",
     benefits: ["Expert-Led Live Classes", "1:1 Mentorship", "Job Placement Assistance"],
-    contactInfo: { phone: "+91 84-889-889-84", email: "contact@cinutedigital.com", address: "India" },
+    contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
   },
 };

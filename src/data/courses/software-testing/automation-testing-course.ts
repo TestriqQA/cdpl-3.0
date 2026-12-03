@@ -33,7 +33,7 @@ export const automationTestingCourse: CourseContent = {
   schema: {
     name: "Advanced Automation Testing Course (SDET)",
     description: "Master Cypress, Playwright, AI Testing, CI/CD. Become a future-ready SDET with elite projects and FAANG placement.",
-    duration: "PT30H",
+    duration: "PT85H",
     howTo: {
       name: "How to Enroll in CDPL Automation Testing SDET Course",
       description: "A step-by-step guide to enrolling in our specialized Automation AI program.",
@@ -48,7 +48,7 @@ export const automationTestingCourse: CourseContent = {
   hero: {
     breadcrumb: "Advanced Automation Testing",
     badges: [
-      { icon: "clock", text: "30-Hour Elite Program" },
+      { icon: "clock", text: "85-Hour Elite Program" },
       { icon: "globe2", text: "Live Online & Classroom" },
       { icon: "users", text: "Mentor-Led SDET Coaches" },
       { icon: "briefcase", text: "Placement Assistance" },
@@ -292,11 +292,11 @@ export const automationTestingCourse: CourseContent = {
     intro:
       "Cohort starts in **1 day** — only **15 seats** left. Live, mentor-led classes, ISTQB + AI automation, and **placement assistance**.",
     actions: [
-      { label: "Call Admissions: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions for enrollment" },
+      { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions for enrollment" },
       { label: "Email Your Questions", kind: "mailto", ariaLabel: "Email us your questions" },
     ],
     highlights: [
-      { icon: "clock", title: "30-Hour Live Training", description: "Weekend & evening batches" },
+      { icon: "clock", title: "85-Hour Live Training", description: "Weekend & evening batches" },
       { icon: "award", title: "ISTQB + AI Certification", description: "QR-verified credential" },
       { icon: "check", title: "Placement Support", description: "Resume, mock interviews, referrals" },
     ],

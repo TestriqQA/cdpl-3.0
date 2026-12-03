@@ -4,6 +4,8 @@ import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Mail, Phone, Plus } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
+import { WHATSAPP_URL } from "@/lib/campus-info";
+import { BUSINESS_INFO } from "@/lib/seo-config";
 import { Rich } from "@/components/ui/Rich";
 
 export type FAQItem = { question: string; answer: string; category?: string };
@@ -21,8 +23,8 @@ type Props = {
 };
 
 const CONTACT_LINKS = [
-  { label: "WhatsApp Us", href: "https://wa.me/917888383788", Icon: FaWhatsapp, tile: "bg-[#25D366] text-white", external: true },
-  { label: "Call Us", href: "tel:+917888383788", Icon: Phone, tile: "bg-sky-600 text-white", external: false },
+  { label: "WhatsApp Us", href: WHATSAPP_URL, Icon: FaWhatsapp, tile: "bg-[#25D366] text-white", external: true },
+  { label: "Call Us", href: `tel:${BUSINESS_INFO.phoneAlt}`, Icon: Phone, tile: "bg-sky-600 text-white", external: false },
   { label: "Email Us", href: "mailto:contact@cinutedigital.com", Icon: Mail, tile: "bg-indigo-600 text-white", external: false },
 ];
 

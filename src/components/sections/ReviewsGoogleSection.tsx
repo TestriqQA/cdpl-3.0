@@ -8,7 +8,7 @@ import ReviewsMarquee from "@/components/sections/ReviewMarque";
  */
 export default function ReviewsGoogleSection() {
   return (
-    <section aria-labelledby="reviews-google-heading" className="bg-white py-12 lg:py-16">
+    <section id="all-reviews" aria-labelledby="reviews-google-heading" className="scroll-mt-20 bg-white py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
@@ -18,7 +18,7 @@ export default function ReviewsGoogleSection() {
             Loved by students, <span className="text-brand">trusted by professionals</span>
           </h2>
           <p className="mt-4 text-lg text-gray-600">
-            Join thousands of successful graduates who transformed their careers with us.
+            Reviews posted by CDPL learners on our Google Business Profile.
           </p>
         </div>
       </div>

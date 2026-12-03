@@ -31,7 +31,7 @@ export const machineLearningCourse: CourseContent = {
     name: "Machine Learning & Data Science with Python Hero Program",
     description:
       "95-Hour Hero Program in Machine Learning and Data Science with Python. Hands-on projects, job assistance, global certificates.",
-    duration: "P2M1W",
+    duration: "P3M",
     howTo: {
       name: "How to Enroll in CDPL Machine Learning Hero Program",
       description: "A step-by-step guide to enrolling in our specialized Machine Learning and Data Science program.",
@@ -276,7 +276,7 @@ export const machineLearningCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 10–14 Weeks", label: "Program Duration", note: "95+ hours guided learning" },
+          { value: "~ 3 Months", label: "Program Duration", note: "95+ hours guided learning" },
           { value: "3+", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹8–15 LPA", label: "Target CTC", note: "Role & location vary" },
         ],
@@ -443,10 +443,10 @@ export const machineLearningCourse: CourseContent = {
     intro:
       "Enroll now to get **job assistance**, **4 global certificates**, and a portfolio recruiters love — built with **Python, SQL, Machine Learning,** and **real projects**.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll in the Data Science course" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call Cinute Digital to enroll in the Data Science course" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email Cinute Digital to get the course brochure" },
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply now for the Data Science program" },
-      { label: "WhatsApp +91 788-83-83-788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
+      { label: "WhatsApp +91 78883 83788", kind: "whatsapp", ariaLabel: "Message us on WhatsApp for quick guidance" },
     ],
     highlights: [
       { icon: "briefcase", title: "Job Assistance", description: "Resume, mock interviews, referrals" },
