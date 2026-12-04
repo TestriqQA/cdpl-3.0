@@ -964,7 +964,7 @@ export const aiBootcampCourse: CourseContent = {
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Free Curriculum", kind: "syllabus" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
     ],
     highlights: [
       { icon: "clock", title: "30 Hours", description: "Intensive Training" },

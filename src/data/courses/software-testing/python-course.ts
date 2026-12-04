@@ -421,7 +421,7 @@ export const pythonCourse: CourseContent = {
     intro:
       "Enroll now in the **30-hour, mentor-led** program with **placement assistance**, portfolio projects, and a **QR-verified certificate**.",
     actions: [
-      { label: "Call Admissions: +91 788-83-83-788", kind: "tel", ariaLabel: "Call CDPL admissions" },
+      { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call CDPL admissions" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email CDPL" },
     ],
     highlights: [

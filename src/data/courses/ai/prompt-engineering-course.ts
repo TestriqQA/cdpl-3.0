@@ -503,7 +503,7 @@ export const promptEngineeringCourse: CourseContent = {
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Prompt Engineering syllabus" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 7888383788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
     ],
     highlights: [
       { icon: "award", title: "Certification", description: "International • QR-verifiable" },

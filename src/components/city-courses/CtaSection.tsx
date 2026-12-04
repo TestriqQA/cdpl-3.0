@@ -44,7 +44,7 @@ const CtaSection: React.FC<CTASectionProps> = ({ data }) => {
   };
 
   const contacts = [
-    { Icon: Phone, label: "Phone", value: ctaContent.contactInfo.phone, href: `tel:${ctaContent.contactInfo.phone}` },
+    { Icon: Phone, label: "Phone", value: ctaContent.contactInfo.phone, href: `tel:${ctaContent.contactInfo.phone.replace(/[^+\d]/g, "")}` },
     { Icon: Mail, label: "Email", value: ctaContent.contactInfo.email, href: `mailto:${ctaContent.contactInfo.email}` },
     { Icon: MapPin, label: "Location", value: ctaContent.contactInfo.address },
   ];

@@ -1,8 +1,8 @@
 // /src/components/sections/SafeAvatar.tsx
 "use client";
 import Image from "next/image";
-// NOTE: keeping only the constants you actually use right now.
-import { /* avatarFor, */ AVATAR_FALLBACK } from "@/data/reviews";
+
+const AVATAR_FALLBACK = "/placement_images/anonymous_student.png";
 
 export default function SafeAvatar({
   name,

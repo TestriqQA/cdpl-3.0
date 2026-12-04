@@ -36,7 +36,7 @@ const RAW_COURSES: RawCourse[] = [
         category: 'Artificial Intelligence',
         description: 'Become an AI Expert in Mumbai. Master the fundamentals of AI, deep learning, NLP, and intelligent automation systems with hands-on projects and industry certifications.',
         duration: '20 Hours',
-        students: '10,000+',
+        students: '',
         level: 'Master',
         popular: true,
         link: '/courses/artificial-intelligence-courses/prompt-engineering-course',
@@ -402,7 +402,7 @@ export const aiHub: CategoryHubContent = {
       { icon: "message", title: "Interview preparation" },
     ],
     footnotes: [
-      { icon: "phone", text: "+91 84-889-889-84" },
+      { icon: "phone", text: "+91 84889 88984" },
       { icon: "mail", text: "contact@cinutedigital.com" },
       { icon: "mapPin", text: "Mumbai, Maharashtra, India" },
     ],

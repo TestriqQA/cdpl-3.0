@@ -644,7 +644,7 @@ export const dsMlHub: CategoryHubContent = {
       { icon: "message", title: "Interview preparation" },
     ],
     footnotes: [
-      { icon: "phone", text: "+91 84-889-889-84" },
+      { icon: "phone", text: "+91 84889 88984" },
       { icon: "mail", text: "contact@cinutedigital.com" },
       { icon: "mapPin", text: "Mumbai, Maharashtra, India" },
     ],

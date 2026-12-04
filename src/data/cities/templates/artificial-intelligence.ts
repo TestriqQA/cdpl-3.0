@@ -5,6 +5,7 @@
 // A city that needs something different gets it in ../overrides/artificial-intelligence.ts.
 
 import type { CityCourseTemplate } from "../types";
+import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const artificialIntelligenceTemplate: CityCourseTemplate = {
   courseName: "Artificial Intelligence",
@@ -229,9 +230,9 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
     subtitle: "Enroll now and get a 20% early bird discount!",
     benefits: ["Free Demo Class", "EMI Options Available", "Dedicated Career Coach"],
     contactInfo: {
-      phone: "+91 84-889-889-84",
+      phone: "+91 84889 88984",
       email: "contact@cinutedigital.com",
-      address: "AI Training Center, {{city}}, {{state}}, India",
+      address: CAMPUS_ADDRESS,
     },
   },
   courseDetails: {
