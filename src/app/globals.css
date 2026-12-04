@@ -150,31 +150,8 @@ a[role="button"] {
   /* teal-700 */
 }
 
-/* Page scrollbar: thin and on-brand. Orange thumb on a visible light-grey
-   rail (so the bar never disappears into the page), brand orange on hover.
-   Only the root (page) scrollbar is styled, so inner scroll areas keep their
-   own look. Firefox gets the standard thin bar;
-   Chrome/Edge/Safari use the webkit rules (Chrome 121+ would let
-   scrollbar-width override them, hence the @supports guard). */
-@supports not selector(::-webkit-scrollbar) {
-  html {
-    scrollbar-width: thin;
-    scrollbar-color: #fb923c #e2e8f0;
-  }
-}
-html::-webkit-scrollbar {
-  width: 10px;
-}
-html::-webkit-scrollbar-track {
-  background: #e2e8f0;
-}
-html::-webkit-scrollbar-thumb {
-  background: #fb923c;
-  border: 2px solid #e2e8f0;
-  border-radius: 9999px;
-}
-html::-webkit-scrollbar-thumb:hover {
-  background: #ff8c00;
+html {
+  scrollbar-width: thin;
 }
 
 /* Thin horizontal scrollbar for overflowing pill rows (sticky course nav). */
