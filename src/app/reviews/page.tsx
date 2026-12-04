@@ -19,6 +19,7 @@ export const revalidate = 120;
 // BLG-010 for Header/Footer/SpecialOfferBanner in app/layout.tsx.
 import ReviewsHeroSection from "@/components/sections/ReviewsHeroSection";
 import ReviewsVideoSection from "@/components/sections/ReviewsVideoSection";
+import ReviewsByCourseSection from "@/components/sections/ReviewsByCourseSection";
 import ReviewsGoogleSection from "@/components/sections/ReviewsGoogleSection";
 import ReviewsCtaJoinSection from "@/components/sections/ReviewsCtaJoinSection";
 import { SITE_STATS, STAT_TEXT } from "@/lib/site-stats";
@@ -63,6 +64,7 @@ export default async function Page() {
 
       <ReviewsHeroSection reviews={reviews} />
       <ReviewsVideoSection />
+      <ReviewsByCourseSection />
       <ReviewsGoogleSection />
       <ReviewsCtaJoinSection />
     </div>
