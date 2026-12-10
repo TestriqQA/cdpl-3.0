@@ -76,8 +76,8 @@ export default function JobsCareersJobsGridSection({ jobs }: { jobs: SanityJob[]
                     <Briefcase className="h-5 w-5" aria-hidden="true" />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block text-base font-bold leading-snug text-slate-900">{job.title}</span>
-                    <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-slate-600">
+                    <span className="block text-title-sm text-slate-900">{job.title}</span>
+                    <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-600">
                       <span className="inline-flex items-center gap-1"><Building2 className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />{job.team}</span>
                       <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />{job.location}</span>
                       <span className="inline-flex items-center gap-1"><Calendar className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />{job.type} · {job.experience}</span>

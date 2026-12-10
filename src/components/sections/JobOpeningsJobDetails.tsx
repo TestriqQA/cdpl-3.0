@@ -112,7 +112,7 @@ export default function JobOpeningsJobDetails({
         return names.map((name, i) => (
             <span
                 key={`${detail?.job_id ?? "job"}-skill-${i}-${name}`}
-                className="rounded-md bg-slate-50 px-2 py-1 text-[11px] text-slate-700 ring-1 ring-slate-200"
+                className="rounded-md bg-slate-50 px-2 py-1 text-xs text-slate-700 ring-1 ring-slate-200"
             >
                 {name}
             </span>
@@ -221,13 +221,13 @@ export default function JobOpeningsJobDetails({
                                                         <div className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
                                                             <div className="rounded-md border border-slate-200 bg-slate-50 p-3">
                                                                 <span className="block text-xs text-slate-500">Experience</span>
-                                                                <span className="font-medium text-slate-800">
+                                                                <span className="font-semibold text-slate-800">
                                                                     {detail.min_experience}–{detail.max_experience} yrs
                                                                 </span>
                                                             </div>
                                                             <div className="rounded-md border border-slate-200 bg-slate-50 p-3">
                                                                 <span className="block text-xs text-slate-500">Comp</span>
-                                                                <span className="font-medium text-slate-800">
+                                                                <span className="font-semibold text-slate-800">
                                                                     {detail.min_charge} – {detail.max_charge}
                                                                 </span>
                                                             </div>

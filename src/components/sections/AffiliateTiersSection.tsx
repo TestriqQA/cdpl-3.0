@@ -64,9 +64,9 @@ export default function AffiliateTiersSection() {
               </div>
               <p className="mt-5 flex items-baseline gap-2">
                 <span className="text-5xl font-extrabold tracking-tight text-brand">{t.rate}</span>
-                <span className="text-sm font-medium text-slate-500">commission</span>
+                <span className="text-sm font-semibold text-slate-500">commission</span>
               </p>
-              <ul className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 text-[15px] text-slate-600">
+              <ul className="mt-6 space-y-2.5 border-t border-slate-100 pt-5 text-base text-slate-600">
                 {t.bullets.map((b) => (
                   <li key={b} className="flex items-start gap-2.5">
                     <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" aria-hidden="true" />

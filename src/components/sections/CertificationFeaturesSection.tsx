@@ -24,7 +24,7 @@ export default function CertificationFeaturesSection() {
                         <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
                             How it works
                         </span>
-                        <h2 id="cert-steps-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                        <h2 id="cert-steps-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
                             Verify in <span className="text-brand">five steps</span>
                         </h2>
                     </div>
@@ -50,7 +50,7 @@ export default function CertificationFeaturesSection() {
                         <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
                             Why CDPL
                         </span>
-                        <h2 id="cert-features-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                        <h2 id="cert-features-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
                             Why verify with <span className="text-brand">CDPL</span>?
                         </h2>
                     </div>

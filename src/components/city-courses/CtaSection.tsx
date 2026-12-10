@@ -72,7 +72,7 @@ const CtaSection: React.FC<CTASectionProps> = ({ data }) => {
               {ctaContent.benefits && ctaContent.benefits.length > 0 && (
                 <ul className="mx-auto mt-6 grid max-w-2xl gap-2.5 text-left sm:grid-cols-2">
                   {ctaContent.benefits.map((benefit, index) => (
-                    <li key={index} className="flex items-start gap-2.5 text-sm font-medium text-white sm:text-base">
+                    <li key={index} className="flex items-start gap-2.5 text-sm font-semibold text-white sm:text-base">
                       <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-white text-orange-600" aria-hidden="true">
                         <Check className="h-3.5 w-3.5" />
                       </span>

@@ -83,7 +83,7 @@ export default function ServicesHeroSection() {
                 <span className="text-brand">Industry-Ready Programs</span>
               </h1>
 
-              <p className="mx-auto mt-6 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg lg:mx-0">
+              <p className="mx-auto mt-6 max-w-3xl text-body text-slate-700 sm:text-lg lg:mx-0">
                 End-to-end workshops, bootcamps, and academic collaborations across{" "}
                 <strong>Software Testing</strong>, <strong>Automation</strong>, <strong>Data Science</strong>, and{" "}
                 <strong>AI/ML</strong>. Live projects, expert mentors, and placement assistance, designed for real impact.

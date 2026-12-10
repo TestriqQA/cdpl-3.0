@@ -114,7 +114,7 @@ export default function ReviewsHeroSection({ reviews }: { reviews: Review[] }) {
               Stories that <span className="text-brand">inspire action</span>
             </h1>
 
-            <p className="mt-4 max-w-xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
+            <p className="mt-4 max-w-xl text-body text-slate-600 md:text-lg md:leading-8">
               What CDPL learners say about their courses, trainers and placement support, in the
               reviews they posted on Google, Sulekha and Justdial.
             </p>
@@ -142,7 +142,7 @@ export default function ReviewsHeroSection({ reviews }: { reviews: Review[] }) {
                     <Icon className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <p className={`mt-2 text-xl font-extrabold leading-none sm:text-2xl ${text}`}>{val}</p>
-                  <p className="mt-1 text-xs font-medium text-slate-600 sm:text-sm">{label}</p>
+                  <p className="mt-1 text-xs font-semibold text-slate-600 sm:text-sm">{label}</p>
                 </li>
               ))}
             </ul>
@@ -215,7 +215,7 @@ export default function ReviewsHeroSection({ reviews }: { reviews: Review[] }) {
                 </div>
 
                 {/* Fixed height so the card does not jump between reviews */}
-                <blockquote className="mt-4 min-h-[9rem] text-base font-medium leading-relaxed text-slate-700 sm:min-h-[10.5rem] sm:text-lg">
+                <blockquote className="mt-4 min-h-[9rem] text-base font-semibold leading-relaxed text-slate-700 sm:min-h-[10.5rem] sm:text-lg">
                   <p className="line-clamp-6 sm:line-clamp-5">&ldquo;{review.comment}&rdquo;</p>
                 </blockquote>
               </figure>

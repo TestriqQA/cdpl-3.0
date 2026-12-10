@@ -454,17 +454,17 @@ export default function HomeFeaturedCoursesSection() {
   });
 
   return (
-    <section className="py-12 lg:py-16 bg-gray-50" aria-labelledby="featured-courses-heading">
+    <section className="py-12 lg:py-16 bg-slate-50" aria-labelledby="featured-courses-heading">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mx-auto mb-8 max-w-3xl text-center">
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Our Courses
           </span>
-          <h2 id="featured-courses-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="featured-courses-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Explore Our <span className="text-brand">Industry-Ready</span> Courses
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             Software testing,{" "}
             <Link href="/courses/ds-ml-courses" className="font-semibold text-brand underline-offset-2 hover:underline">
               data science
@@ -527,7 +527,7 @@ export default function HomeFeaturedCoursesSection() {
           <Link
             href="/courses"
             title="View All Courses"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-gray-50 text-gray-800 font-bold rounded-xl shadow-md border-2 border-gray-200 hover:border-brand transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-slate-50 text-slate-800 font-bold rounded-xl shadow-md border-2 border-slate-200 hover:border-brand transition-all duration-300"
           >
             <span>View All Courses</span>
             <ArrowRight className="w-5 h-5" />

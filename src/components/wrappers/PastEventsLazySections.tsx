@@ -9,7 +9,7 @@ function SectionLoader({ label }: { label: string }) {
         <div className="flex h-96 w-full items-center justify-center rounded-3xl bg-slate-50/50">
             <div className="flex flex-col items-center gap-2">
                 <div className="h-8 w-8 animate-spin rounded-full border-4 border-slate-200 border-t-indigo-600" />
-                <p className="text-sm font-medium text-slate-500">{label}</p>
+                <p className="text-sm font-semibold text-slate-500">{label}</p>
             </div>
         </div>
     );

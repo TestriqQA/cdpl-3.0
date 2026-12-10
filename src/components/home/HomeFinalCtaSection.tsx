@@ -23,7 +23,7 @@ import Link from 'next/link';
 // Same four benefits as before, each with a solid icon tile like the hero stats.
 const BENEFITS = [
   { text: 'Start learning within 48 hours', Icon: Zap, tile: 'bg-brand' },
-  { text: 'Live interactive classes with experts', Icon: Video, tile: 'bg-blue-600' },
+  { text: 'Live interactive classes with experts', Icon: Video, tile: 'bg-sky-600' },
   { text: 'Placement support', Icon: Briefcase, tile: 'bg-emerald-600' },
   { text: 'Flexible payment options available', Icon: Wallet, tile: 'bg-indigo-600' },
 ];
@@ -159,11 +159,11 @@ export default function HomeFinalCtaSection() {
     // dark heading with the key word in brand orange, solid icon tiles,
     // white cards and a brand-orange primary action.
     <section
-      className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12 lg:py-16"
+      className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-sky-50 py-12 lg:py-16"
       aria-labelledby="final-cta-heading"
     >
       <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-10 h-96 w-96 rounded-full bg-gradient-to-br from-orange-200 to-orange-100 opacity-40 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-gradient-to-tr from-blue-200 to-blue-100 opacity-30 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-gradient-to-tr from-sky-200 to-sky-100 opacity-30 blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
@@ -172,10 +172,10 @@ export default function HomeFinalCtaSection() {
             <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
               Get Started
             </span>
-            <h2 id="final-cta-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+            <h2 id="final-cta-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
               Ready to <span className="text-brand">Transform</span> Your Career?
             </h2>
-            <p className="mt-4 text-lg text-gray-600">
+            <p className="mt-4 text-lg text-slate-600">
               Join learners who have successfully launched their careers in Software Testing, Data Science, and AI/ML with CDPL&apos;s industry-ready training.
             </p>
 
@@ -195,7 +195,7 @@ export default function HomeFinalCtaSection() {
 
             <Link
               href="/courses"
-              className="mt-8 inline-flex items-center gap-2 rounded-xl border-2 border-gray-200 bg-white px-6 py-3 font-bold text-gray-800 shadow-md transition-all duration-300 hover:border-brand hover:text-brand"
+              className="mt-8 inline-flex items-center gap-2 rounded-xl border-2 border-slate-200 bg-white px-6 py-3 font-bold text-slate-800 shadow-md transition-all duration-300 hover:border-brand hover:text-brand"
             >
               Explore courses <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
@@ -204,19 +204,19 @@ export default function HomeFinalCtaSection() {
           {/* Lead form, styled like the hero's "Talk to an Advisor" card */}
           <div ref={formRef} className="rounded-2xl border border-slate-200 bg-white/95 p-6 shadow-2xl backdrop-blur-xl sm:p-8 lg:col-span-5">
             <div className="mb-6">
-              <h3 className="text-2xl font-bold text-gray-900">Get Started Today</h3>
-              <p className="mt-1 text-sm text-gray-600">
+              <h3 className="text-2xl font-bold text-slate-900">Get Started Today</h3>
+              <p className="mt-1 text-sm text-slate-600">
                 Fill the form below and our team will contact you within 24 hours.
               </p>
             </div>
 
             {isSubmitted && (
-              <div className="mb-6 rounded-lg border border-green-200 bg-green-50 p-4">
+              <div className="mb-6 rounded-lg border border-emerald-200 bg-emerald-50 p-4">
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="h-5 w-5 text-green-600" />
+                  <CheckCircle2 className="h-5 w-5 text-emerald-600" />
                   <div>
-                    <div className="text-sm font-semibold text-green-900">Thank You!</div>
-                    <div className="text-xs text-green-700">We&apos;ll contact you within 2 hours.</div>
+                    <div className="text-sm font-semibold text-emerald-900">Thank You!</div>
+                    <div className="text-xs text-emerald-700">We&apos;ll contact you within 2 hours.</div>
                   </div>
                 </div>
               </div>
@@ -224,9 +224,9 @@ export default function HomeFinalCtaSection() {
 
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
-                <label className="mb-1 block text-sm font-medium text-gray-700">Full Name *</label>
+                <label className="mb-1 block text-sm font-semibold text-slate-700">Full Name *</label>
                 <div className="relative">
-                  <User className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
+                  <User className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                   <input
                     type="text"
                     maxLength={35}
@@ -235,18 +235,18 @@ export default function HomeFinalCtaSection() {
                     onChange={handleChange}
                     onBlur={() => validateFullName(formData.fullName)}
                     required
-                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.fullName ? 'border-red-500' : 'border-gray-300'}`}
+                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.fullName ? 'border-rose-500' : 'border-slate-300'}`}
                     placeholder="Enter your full name"
                     style={{ color: '#1e293b' }}
                   />
                 </div>
-                {errors.fullName && <p className="mt-1 text-xs text-red-500">{errors.fullName}</p>}
+                {errors.fullName && <p className="mt-1 text-xs text-rose-500">{errors.fullName}</p>}
               </div>
 
               <div>
-                <label className="mb-1 block text-sm font-medium text-gray-700">Email Address *</label>
+                <label className="mb-1 block text-sm font-semibold text-slate-700">Email Address *</label>
                 <div className="relative">
-                  <Mail className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
+                  <Mail className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                   <input
                     type="email"
                     name="email"
@@ -254,16 +254,16 @@ export default function HomeFinalCtaSection() {
                     onChange={handleChange}
                     onBlur={() => validateEmail(formData.email)}
                     required
-                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.email ? 'border-red-500' : 'border-gray-300'}`}
+                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.email ? 'border-rose-500' : 'border-slate-300'}`}
                     placeholder="Enter your email address"
                     style={{ color: '#1e293b' }}
                   />
                 </div>
-                {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
+                {errors.email && <p className="mt-1 text-xs text-rose-500">{errors.email}</p>}
               </div>
 
               <div>
-                <label className="mb-1 block text-sm font-medium text-gray-700">Mobile Number *</label>
+                <label className="mb-1 block text-sm font-semibold text-slate-700">Mobile Number *</label>
                 <div className="relative">
                   <PhoneInput
                     international
@@ -277,7 +277,7 @@ export default function HomeFinalCtaSection() {
                     placeholder="Enter phone number"
                   />
                 </div>
-                {errors.phone && <p className="mt-1 text-xs text-red-500">{errors.phone}</p>}
+                {errors.phone && <p className="mt-1 text-xs text-rose-500">{errors.phone}</p>}
               </div>
 
               <button
@@ -299,10 +299,10 @@ export default function HomeFinalCtaSection() {
               </button>
             </form>
 
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-gray-200 pt-5 text-sm text-gray-600">
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-slate-200 pt-5 text-sm text-slate-600">
               {['100% Privacy', 'No Spam', 'Quick Response'].map((t) => (
                 <span key={t} className="flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-green-600" />
+                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
                   {t}
                 </span>
               ))}

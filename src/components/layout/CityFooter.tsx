@@ -11,7 +11,7 @@ const FooterLink = ({ href, children, title }: { href: string; children: React.R
         <Link
             href={href}
             title={title || (typeof children === 'string' ? children : undefined)}
-            className={`hover:text-orange-400 hover:translate-x-2 active:text-orange-400 active:translate-x-2 transition-all duration-300 ease-in-out text-sm inline-block py-2 px-3 ${isActive ? "text-orange-400 translate-x-2" : "text-gray-300"}`}
+            className={`hover:text-orange-400 hover:translate-x-2 active:text-orange-400 active:translate-x-2 transition-all duration-300 ease-in-out text-sm inline-block py-2 px-3 ${isActive ? "text-orange-400 translate-x-2" : "text-slate-300"}`}
         >
             {children}
         </Link>
@@ -21,7 +21,7 @@ const FooterLink = ({ href, children, title }: { href: string; children: React.R
 const CityFooter = () => {
     const pathname = usePathname();
     return (
-        <section className="bg-gray-800 text-white">
+        <section className="bg-slate-800 text-white">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
                 <div className="mb-8">
                     <h2 className="text-2xl font-bold text-orange-400">City Wise</h2>

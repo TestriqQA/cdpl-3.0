@@ -154,13 +154,13 @@ function Block({ block, programmes, source }: { block: GuideBlock; programmes: G
   switch (block.kind) {
     case "p":
       return (
-        <p className="mt-4 text-base leading-7 text-slate-700">
+        <p className="mt-4 text-body text-slate-700">
           <Inline text={block.text} />
         </p>
       );
     case "ul":
       return (
-        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-7 text-slate-700 marker:text-brand">
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-body text-slate-700 marker:text-brand">
           {block.items.map((item) => (
             <li key={item}>
               <Inline text={item} />
@@ -213,7 +213,7 @@ export function LocalGuideIntro({ guide }: { guide: LocalGuide }) {
               <li key={l.id}>
                 <a
                   href={`#${l.id}`}
-                  className="inline-flex rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700 transition hover:border-orange-300 hover:text-brand"
+                  className="inline-flex rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-semibold text-slate-700 transition hover:border-orange-300 hover:text-brand"
                 >
                   {l.label}
                 </a>

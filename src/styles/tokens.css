@@ -1,0 +1,133 @@
+/*
+ * CDPL design tokens: the one place to change brand colour, the palette,
+ * type roles and the site font. Rules: docs/ui-standards.md
+ * (visual reference: docs/ui-standards.html). Layout recipes (section
+ * spacing, card, icon tiles) live in src/components/course-page/parts/.
+ */
+
+@theme {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Brand */
+  --color-brand: #ff8c00;
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #f97316;
+  --color-brand-600: #ff8c00;
+  --color-brand-700: #ff8c00;
+  --color-brand-800: #ff8c00;
+  --color-brand-900: #ff8c00;
+  /* Dark on-hue orange: 4.8:1 on white, for small orange text. */
+  --color-brand-ink: #b35900;
+
+  /*
+   * Palette budget: slate (the only grey), orange/brand, emerald, amber,
+   * rose for status, sky / indigo / violet for icon tiles. Every other
+   * Tailwind family is switched off, so it can't creep back in.
+   */
+  --color-gray-*: initial;
+  --color-neutral-*: initial;
+  --color-zinc-*: initial;
+  --color-stone-*: initial;
+  --color-red-*: initial;
+  --color-pink-*: initial;
+  --color-green-*: initial;
+  --color-teal-*: initial;
+  --color-lime-*: initial;
+  --color-yellow-*: initial;
+  --color-blue-*: initial;
+  --color-cyan-*: initial;
+  --color-purple-*: initial;
+  --color-fuchsia-*: initial;
+}
+
+/*
+ * Type roles. Size, line height, weight and tracking; colour stays separate
+ * (text-slate-900 etc.). Breakpoints: sm 40rem, md 48rem, xl 80rem.
+ */
+@utility text-display {
+  font-size: 1.875rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  @media (width >= 48rem) {
+    font-size: 2.25rem;
+  }
+  @media (width >= 80rem) {
+    font-size: 3rem;
+  }
+}
+
+@utility text-headline {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  @media (width >= 40rem) {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+  }
+}
+
+@utility text-title {
+  font-size: 1.125rem;
+  line-height: 1.375;
+  font-weight: 700;
+}
+
+@utility text-title-sm {
+  font-size: 1rem;
+  line-height: 1.375;
+  font-weight: 700;
+}
+
+@utility text-lead {
+  font-size: 1rem;
+  line-height: 1.75rem;
+  @media (width >= 40rem) {
+    font-size: 1.125rem;
+  }
+}
+
+@utility text-body {
+  font-size: 1rem;
+  line-height: 1.75rem;
+}
+
+@utility text-body-sm {
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+@utility text-label {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+@utility text-caption {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+@utility text-figure {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+@utility text-figure-lg {
+  font-size: 3rem;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  @media (width >= 40rem) {
+    font-size: 3.75rem;
+  }
+}

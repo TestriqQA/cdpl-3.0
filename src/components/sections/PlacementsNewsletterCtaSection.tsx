@@ -21,7 +21,7 @@ export default function PlacementsNewsletterCtaSection({ contained = false }: Pr
             <Wrapper contained={contained}>
                 <div
                     className={[
-                        "rounded-3xl border border-gray-200/60 shadow-sm",
+                        "rounded-3xl border border-slate-200/60 shadow-sm",
                         "bg-white", // gradient removed
                         "p-6 sm:p-8",
                     ].join(" ")}
@@ -60,15 +60,15 @@ export default function PlacementsNewsletterCtaSection({ contained = false }: Pr
                                     onChange={(e) => setEmail(e.target.value)}
                                     placeholder="you@domain.com"
                                     aria-label="Email address"
-                                    className="w-full rounded-xl border border-gray-200/80 bg-white/90 pl-9 pr-3 py-3 text-slate-900 placeholder:text-slate-400 outline-none ring-0
-                             focus:border-[#ff8c00]/50 focus:ring-2 focus:ring-[#ff8c00]/30"
+                                    className="w-full rounded-xl border border-slate-200/80 bg-white/90 pl-9 pr-3 py-3 text-slate-900 placeholder:text-slate-400 outline-none ring-0
+                             focus:border-brand/50 focus:ring-2 focus:ring-brand/30"
                                 />
                             </div>
                             <button
                                 type="submit"
                                 className="rounded-xl bg-brand px-4 py-3 text-white transition-transform duration-200
                            hover:opacity-95 hover:-translate-y-0.5
-                           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#ff8c00]
+                           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand
                            max-[325px]:w-full"
                             >
                                 Subscribe

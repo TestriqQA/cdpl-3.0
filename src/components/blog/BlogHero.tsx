@@ -28,7 +28,7 @@ const BlogHero = ({ post }: BlogHeroProps) => {
   });
 
   return (
-    <section className="bg-gradient-to-br from-slate-50 via-white to-blue-50 py-8">
+    <section className="bg-gradient-to-br from-slate-50 via-white to-sky-50 py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumbs for SEO & UX */}
         <nav aria-label="Breadcrumb" className="mb-6">
@@ -57,34 +57,34 @@ const BlogHero = ({ post }: BlogHeroProps) => {
         </nav>
 
         {/* Featured Article Card */}
-        <article className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-gray-100">
+        <article className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-slate-100">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center p-8 md:p-12">
             {/* Left Column - Content */}
             <div className="space-y-6">
               {/* Category Badge */}
               <span
-                className={`inline-block px-3 py-1 ${category.color?.bg || 'bg-blue-100'} ${category.color?.text || 'text-blue-800'} text-xs font-semibold rounded-md`}
+                className={`inline-block px-3 py-1 ${category.color?.bg || 'bg-sky-100'} ${category.color?.text || 'text-sky-800'} text-xs font-semibold rounded-md`}
               >
                 {category.name}
               </span>
 
               {/* Title - Optimized for readability */}
               <Link href={`/blog/${post.slug}`}>
-                <h2 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight hover:text-indigo-600 transition-colors duration-300">
+                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 leading-tight hover:text-indigo-600 transition-colors duration-300">
                   {post.title}
                 </h2>
               </Link>
 
               {/* Description - Optimal reading color */}
-              <p className="mt-5 text-gray-700 text-lg leading-relaxed">
+              <p className="mt-5 text-slate-700 text-lg leading-relaxed">
                 {post.excerpt}
               </p>
 
               {/* Meta Information - Subtle but readable */}
-              <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-gray-600">
+              <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-slate-600">
                 <div className="flex items-center gap-2">
                   <User className="w-4 h-4 text-indigo-600" />
-                  <span className="font-medium">{author.name}</span>
+                  <span className="font-semibold">{author.name}</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Calendar className="w-4 h-4 text-indigo-600" />
@@ -109,7 +109,7 @@ const BlogHero = ({ post }: BlogHeroProps) => {
 
             {/* Right Column - Featured Image */}
             <div className="flex items-center justify-center">
-              <div className="relative w-full aspect-video rounded-xl shadow-md overflow-hidden border border-gray-200 bg-gradient-to-br from-indigo-50 to-blue-50">
+              <div className="relative w-full aspect-video rounded-xl shadow-md overflow-hidden border border-slate-200 bg-gradient-to-br from-indigo-50 to-sky-50">
                 {post.featuredImage ? (
                   <Image
                     src={post.featuredImage}

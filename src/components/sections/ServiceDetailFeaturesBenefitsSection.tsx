@@ -14,7 +14,7 @@ const COLUMNS = [
 
 export default function ServiceDetailFeaturesBenefitsSection({ service }: { service: ServiceClient }) {
   return (
-    <section className="bg-gray-50 py-12 lg:py-16" aria-labelledby="features-benefits-heading">
+    <section className="bg-slate-50 py-12 lg:py-16" aria-labelledby="features-benefits-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ServiceSectionHeader
           id="features-benefits-heading"
@@ -34,7 +34,7 @@ export default function ServiceDetailFeaturesBenefitsSection({ service }: { serv
                 <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tile} text-white shadow-md`} aria-hidden="true">
                   <Icon className="h-5 w-5" />
                 </span>
-                <h3 className="text-xl font-bold text-gray-900 sm:text-2xl">{title}</h3>
+                <h3 className="text-xl font-bold text-slate-900 sm:text-2xl">{title}</h3>
               </div>
 
               <ul className="mt-6 space-y-3.5">

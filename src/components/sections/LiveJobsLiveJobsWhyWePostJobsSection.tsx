@@ -48,7 +48,7 @@ const KPIS = [
 
 export default function JobsLiveJobsWhyWePostJobsSection() {
   return (
-    <section aria-labelledby="why-cdpl-posts-jobs" className="bg-gray-50 py-12 lg:py-16">
+    <section aria-labelledby="why-cdpl-posts-jobs" className="bg-slate-50 py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           id="why-cdpl-posts-jobs"
@@ -73,7 +73,7 @@ export default function JobsLiveJobsWhyWePostJobsSection() {
                 <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tile} text-white shadow-md`} aria-hidden="true">
                   <Icon className="h-5 w-5" />
                 </span>
-                <h3 className="text-lg font-bold text-gray-900">{title}</h3>
+                <h3 className="text-lg font-bold text-slate-900">{title}</h3>
               </div>
               <p className="mt-3 leading-relaxed text-slate-600">{desc}</p>
               <ul className="mt-4 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">

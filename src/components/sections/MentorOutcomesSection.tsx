@@ -17,10 +17,10 @@ type Case = {
 };
 
 const KPIS = [
-  { num: "92%", label: "Offer rate post mock rounds", gradient: "from-amber-600 via-brand to-red-600" },
-  { num: "1.5x", label: "Avg. salary jump (select tracks)", gradient: "from-rose-600 via-pink-600 to-fuchsia-600" },
-  { num: "30–90 days", label: "Typical time-to-offer", gradient: "from-emerald-600 via-teal-600 to-cyan-600" },
-  { num: "50+", label: "Active hiring partners", gradient: "from-cyan-600 via-sky-600 to-blue-600" },
+  { num: "92%", label: "Offer rate post mock rounds", gradient: "from-amber-600 via-brand to-rose-600" },
+  { num: "1.5x", label: "Avg. salary jump (select tracks)", gradient: "from-rose-600 via-rose-600 to-violet-600" },
+  { num: "30–90 days", label: "Typical time-to-offer", gradient: "from-emerald-600 via-emerald-600 to-sky-600" },
+  { num: "50+", label: "Active hiring partners", gradient: "from-sky-600 via-sky-600 to-sky-600" },
 ];
 
 const ANONYMOUS = "/placement_images/anonymous_student.png";
@@ -72,14 +72,14 @@ export default function MentorOutcomesSection() {
   return (
     <section
       id="mentor-outcomes"
-      className="relative isolate overflow-hidden bg-white text-zinc-900"
+      className="relative isolate overflow-hidden bg-white text-slate-900"
       aria-labelledby="mentor-outcomes-title"
     >
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-3xl text-center">
           <h2
             id="mentor-outcomes-title"
-            className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+            className="text-headline text-slate-900"
           >
             Featured <span className="text-brand">Learner Outcomes</span>
           </h2>
@@ -115,21 +115,21 @@ export default function MentorOutcomesSection() {
                 loading="lazy"
                 className="mx-auto h-20 w-20 rounded-full object-cover ring-1 ring-slate-200"
               />
-              <h3 className="mt-3 text-lg font-bold leading-snug text-slate-900">{c.name}</h3>
+              <h3 className="mt-3 text-title text-slate-900">{c.name}</h3>
               <p className="text-sm text-slate-600">{c.role}</p>
-              <p className="text-sm font-medium text-slate-800">{c.company}</p>
+              <p className="text-sm font-semibold text-slate-800">{c.company}</p>
 
               <div className="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-600">
                 <span>{c.before}</span>
                 <ArrowRight className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
-                <span className="font-medium text-slate-800">{c.after}</span>
+                <span className="font-semibold text-slate-800">{c.after}</span>
               </div>
 
               <div className="mt-auto flex flex-wrap justify-center gap-1.5 pt-4 text-xs">
-                <span className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 font-medium text-brand ring-1 ring-inset ring-orange-200">
+                <span className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 font-semibold text-brand ring-1 ring-inset ring-orange-200">
                   {c.outcome}
                 </span>
-                <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 font-medium text-slate-700 ring-1 ring-inset ring-slate-200">
+                <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 font-semibold text-slate-700 ring-1 ring-inset ring-slate-200">
                   {c.domain}
                 </span>
               </div>

@@ -17,10 +17,10 @@ export default function CourseCurriculum({ id, tone, data, courseName, sourceNam
           <li key={m.title} className={`${CARD} flex flex-col p-6`}>
             {/* Title on the left, week chip on the right of the same line. */}
             <div className="flex items-start justify-between gap-3">
-              <h3 className="pt-1 text-lg font-bold leading-snug text-slate-900">{m.title}</h3>
+              <h3 className="pt-1 text-title text-slate-900">{m.title}</h3>
               {m.duration && (
-                <p className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-slate-900 px-3 py-1.5 text-sm font-bold uppercase tracking-wide text-white">
-                  <CalendarDays className="h-4 w-4" aria-hidden="true" />
+                <p className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-white">
+                  <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
                   {m.duration}
                 </p>
               )}
@@ -28,7 +28,7 @@ export default function CourseCurriculum({ id, tone, data, courseName, sourceNam
             {m.topics.length > 0 && (
               <ul className="mt-5 grid gap-y-2.5 border-t border-slate-100 pt-5">
                 {m.topics.map((t) => (
-                  <li key={t} className="flex items-start gap-2.5 text-sm leading-relaxed text-slate-600">
+                  <li key={t} className="flex items-start gap-2.5 text-body-sm text-slate-600">
                     <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                     {/* **bold** marks the key terms in a topic. */}
                     <span>

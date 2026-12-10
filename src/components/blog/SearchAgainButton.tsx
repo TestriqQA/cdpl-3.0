@@ -14,7 +14,7 @@ export const SearchAgainButton = () => {
     return (
         <button
             onClick={handleSearchAgain}
-            className="inline-flex items-center gap-2 px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium shadow-sm hover:shadow-md border border-purple-600"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition-colors font-semibold shadow-sm hover:shadow-md border border-violet-600"
         >
             <Search className="w-4 h-4" />
             Search Again

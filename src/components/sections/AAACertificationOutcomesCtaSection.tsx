@@ -37,7 +37,7 @@ export default function AAACertificationOutcomesCtaSection() {
             <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
               How it works
             </span>
-            <h2 id="aaa-flow-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+            <h2 id="aaa-flow-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
               From enrolment to <span className="text-brand">certified</span>
             </h2>
           </div>
@@ -93,7 +93,7 @@ export default function AAACertificationOutcomesCtaSection() {
                 <p className="mt-3 text-white/90">
                   Limited seats with mentor bandwidth. Early applicants receive capstone prep material.
                 </p>
-                <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
+                <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
                   {CTA_POINTS.map((item) => (
                     <li key={item} className="inline-flex items-center gap-1.5">
                       <CircleCheck className="h-4 w-4" aria-hidden="true" />

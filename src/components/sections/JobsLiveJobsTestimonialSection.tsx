@@ -139,7 +139,7 @@ function ShortsCard({
           </h3>
           <span className="inline-flex items-center gap-1 text-amber-500 shrink-0">
             <Star className="h-4 w-4 fill-current" />
-            <span className="text-xs font-medium">{(v.rating ?? 4.8).toFixed(1)}</span>
+            <span className="text-xs font-semibold">{(v.rating ?? 4.8).toFixed(1)}</span>
           </span>
         </div>
       </div>
@@ -173,7 +173,7 @@ function ShortsCard({
           )}
 
           {v.duration && (
-            <span className="absolute left-2 top-2 text-[11px] px-2 py-0.5 rounded-full bg-black/70 text-white">
+            <span className="absolute left-2 top-2 text-xs px-2 py-0.5 rounded-full bg-black/70 text-white">
               <Clock className="inline-block h-3 w-3 mr-1" />
               {v.duration}
             </span>
@@ -203,7 +203,7 @@ function ShortsCard({
               {v.person}
               {v.role ? " • " + v.role : ""}
             </div>
-            <div className="text-[11px] opacity-90">
+            <div className="text-xs opacity-90">
               {v.company ? "@ " + v.company : ""}
               {v.city ? " • " + v.city : ""}
             </div>
@@ -217,7 +217,7 @@ function ShortsCard({
             {v.tags.slice(0, 3).map((t) => (
               <span
                 key={t}
-                className="text-[11px] px-2 py-0.5 rounded-full bg-slate-100 border border-black/10 text-slate-700 transition-colors hover:bg-orange-100 active:bg-orange-200"
+                className="text-xs px-2 py-0.5 rounded-full bg-slate-100 border border-black/10 text-slate-700 transition-colors hover:bg-orange-100 active:bg-orange-200"
               >
                 {t}
               </span>
@@ -366,12 +366,12 @@ export default function JobsLiveJobsTestimonialSection(
             CDPL Success Stories
           </span>
 
-          <h2 className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             <span>{split.left}</span>{" "}
             <span className={BRAND_TEXT}>{split.right}</span>
           </h2>
 
-          <p className="mt-4 text-lg leading-relaxed text-gray-600">{subheading}</p>
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">{subheading}</p>
         </div>
 
         {/* Shorts Carousel */}

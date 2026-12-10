@@ -72,12 +72,12 @@ export default function ServicesWhyChooseUsSection() {
                                 </span>
                                 <h3 className="text-lg font-semibold leading-snug text-slate-900">{title}</h3>
                             </div>
-                            <p className="mt-4 text-[15px] leading-6 text-slate-600">{desc}</p>
+                            <p className="mt-4 text-base leading-6 text-slate-600">{desc}</p>
                         </li>
                     ))}
                 </ul>
 
-                <p className="mt-10 flex items-center justify-center gap-2 text-sm font-medium text-slate-500">
+                <p className="mt-10 flex items-center justify-center gap-2 text-sm font-semibold text-slate-500">
                     <BadgeCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                     Trusted by teams for measurable outcomes
                 </p>

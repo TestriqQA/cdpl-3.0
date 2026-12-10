@@ -93,7 +93,7 @@ export const pastEvents: PastEvent[] = [
     location: "Aldel Institute of Management, Palghar",
     attendees: 65,
     category: "Course Conducted",
-    categoryColor: "bg-blue-600",
+    categoryColor: "bg-sky-600",
     serviceType: "Lecture Series",
     purpose: "Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, successfully conducted a 30-hour Business Analytics Course at Aldel Institute of Management. Led by Ashish Shetty, Assistant Manager - Learning and Development, this course was designed to equip students with industry-relevant business analytics skills, helping them gain practical expertise in data visualization, analytics, and decision-making. The program aimed to provide hands-on experience with leading analytics tools such as Power BI and Tableau, ensuring participants develop data-driven problem-solving skills essential for careers in business intelligence and analytics.",
     trainingDuration: "The 30-hour intensive training program covered",
@@ -170,7 +170,7 @@ export const pastEvents: PastEvent[] = [
     location: "St. Francis Institute of Technology, Mumbai",
     attendees: 50,
     category: "MoU Signing",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
     purpose: "Testriq QA Lab has proudly signed a Memorandum of Understanding (MoU) with St. Francis Institute of Technology (SFIT) to strengthen industry-academia collaboration in the field of software testing and quality assurance. This strategic partnership aims to bridge the gap between theoretical education and practical industry demands by providing students with hands-on experience, expert guidance, and career-building opportunities. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play a crucial role in delivering specialized training programs, workshops, and live projects to ensure students acquire industry-relevant skills.",
     trainingDuration: "The MoU signing ceremony was attended by distinguished representatives from both institutions",
@@ -248,7 +248,7 @@ export const pastEvents: PastEvent[] = [
     location: "St. John Institute of Management and Research, Mumbai",
     attendees: 56,
     category: "MoU Signing",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
     purpose: "Testriq QA Lab has officially signed an Institutional Memorandum of Understanding (MoU) with St. John College of Engineering and Management (SJCEM) to foster industry-academic collaboration in the field of software testing, quality assurance, and business intelligence applications. This partnership aims to provide students with hands-on training, industry exposure, and career development opportunities, bridging the gap between academic learning and industry demands. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play a vital role in delivering specialized training programs, workshops, and live projects, ensuring students gain practical, job-ready skills in the rapidly evolving IT industry.",
     trainingDuration: "The MoU signing ceremony was attended by",
@@ -318,7 +318,7 @@ export const pastEvents: PastEvent[] = [
     location: "Vidyavardhini College of Engineering, Vasai West, Vasai-Virar, Maharashtra 401202",
     attendees: 57,
     category: "MoU Signing",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
     purpose: "Testriq QA Lab proudly signed a Memorandum of Understanding (MoU) with Vidyavardhini College of Engineering, marking a significant step toward strengthening industry-academic collaboration in the field of software testing and quality assurance. The MoU aims to facilitate knowledge sharing, skill development, and career opportunities for engineering students, ensuring they are equipped with the latest industry-relevant expertise. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play a key role in delivering training, workshops, and hands-on learning experiences under this collaboration.",
     trainingDuration: "The formal MoU signing ceremony was graced by esteemed dignitaries, including",
@@ -392,7 +392,7 @@ export const pastEvents: PastEvent[] = [
     location: "Ismail Yusuf College Arts, Science and Commerce",
     attendees: 62,
     category: "MoU Signing",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
     purpose: "Cinute Digital Pvt. Ltd. (CDPL) had the privilege of hosting students from the Department of Statistics, B.Sc., Government of Maharashtra’s Ismail Yusuf College, for a site visit and an insightful seminar on Careers in Software Testing and Data Science. The visit aimed to bridge the gap between academic learning and industry expectations, offering students a deeper understanding of career opportunities in the IT sector. Guided by their faculty, students explored the dynamic world of software testing and data science, gaining valuable industry insights.",
     trainingDuration: "The seminar was structured to provide a comprehensive overview of software testing and data science, covering",
@@ -466,7 +466,7 @@ export const pastEvents: PastEvent[] = [
     location: "Bhavan’s College Andheri",
     attendees: 111,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Business Intelligence",
     purpose: "In the evolving digital landscape, data analytics and visualization are no longer just technical skills-they are essential competencies for professionals across industries. The Faculty Development Program (FDP) on Power BI & Tableau, organized by Bhavan’s College, Andheri (West), Department of Computer Science in collaboration with IQAC and CDPL, aimed to equip educators and professionals with cutting-edge knowledge of Business Intelligence (BI) tools to enhance their teaching and research capabilities.",
     trainingDuration: "The FDP provided an interactive and hands-on learning experience, covering",
@@ -531,7 +531,7 @@ export const pastEvents: PastEvent[] = [
     location: "MKES Trust Nagindas Khandwala College",
     attendees: 85,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Artificial Intelligence and Machine Learning (AI-ML)",
     purpose: "Artificial Intelligence (AI) is no longer just a futuristic concept—it is transforming industries, businesses, and human interactions in real time. However, with rapid advancements in AI, new challenges arise, including ethical concerns, bias, and governance issues.",
     trainingDuration: "The session covered a comprehensive overview of AI and its industrial impact",
@@ -604,7 +604,7 @@ export const pastEvents: PastEvent[] = [
     location: "Online Event",
     attendees: 87,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Artificial Intelligence and Machine Learning (AI-ML)",
     purpose: "Civil engineering projects generate vast amounts of data, from site surveys to material procurement and project timelines. Yet, this data often remains underutilized due to the lack of proper analytical tools. The session aimed to introduce Business Intelligence (BI) in Civil Engineering, focusing on how data visualization and analytics can help professionals make better decisions.",
     trainingDuration: "The session covered several key aspects of BI in Civil Engineering",
@@ -682,7 +682,7 @@ export const pastEvents: PastEvent[] = [
     location: "Lords Universal College - Goregaon, Mumbai",
     attendees: 50,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Data Science",
     purpose: "The Navigating the World of Data Science session provided a comprehensive overview of the rapidly growing field of data science and its potential for transformative career opportunities. This one-day event aimed to demystify data science concepts, showcase emerging trends, and guide participants in building a robust career roadmap in this exciting domain.",
     trainingDuration: "The event featured an engaging mix of expert-led discussions, interactive activities, and real-world case studies",
@@ -762,7 +762,7 @@ export const pastEvents: PastEvent[] = [
     location: "SVKM’s Dwarkadas J. Sanghvi College of Engineering (DJSCE) - Vile Parle, Mumbai",
     attendees: 34,
     category: "Internship Program",
-    categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-700",  // Green for partnership/collaboration theme
     serviceType: "Data Science",
     purpose: "The Internship Program at DJ Sanghvi College of Engineering was designed to bridge the gap between theoretical education and real-world industry practices. With 105 participants, this initiative aimed to equip students with the skills, knowledge, and confidence required to excel in the dynamic IT and engineering sectors. The program provided a comprehensive overview of industry demands while fostering hands-on learning experiences to prepare students for future careers.",
     trainingDuration: "The program was crafted to ensure a balance of technical knowledge, practical exposure, and career readiness",
@@ -842,7 +842,7 @@ export const pastEvents: PastEvent[] = [
     location: "Nirmala Memorial Foundation College of Commerce and Science (NMFC) - Kandivali (East), Mumbai",
     attendees: 45,
     category: "Placement Drive",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
     purpose: "The Job Fair at Nirmala College was a remarkable initiative to connect B.Sc. students with potential employers, bridging the gap between academia and industry. With 150 participants, the event aimed to provide a platform for graduates to explore exciting career opportunities, understand industry requirements, and secure their first step toward a successful professional journey.",
     trainingDuration: "The job fair was meticulously organized to provide students with valuable insights, direct interactions with employers, and hands-on learning opportunities",
@@ -922,7 +922,7 @@ export const pastEvents: PastEvent[] = [
     location: "Nirmala Memorial Foundation College of Commerce and Science (NMFC) - Kandivali (East), Mumbai",
     attendees: 48,
     category: "Placement Drive",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
     purpose: "TechoUtsav, the highly anticipated technical fest of Nirmala College, brought together a diverse group of students and tech enthusiasts to celebrate the spirit of innovation and technology. The event aimed to ignite curiosity, foster creativity, and provide participants with opportunities to explore the latest trends in technology. With 717 participants, the fest served as a platform for knowledge sharing, hands-on learning, and showcasing talent in the evolving tech landscape.",
     trainingDuration: "TechoUtsav was packed with engaging activities, expert sessions, and interactive experiences tailored to fuel the technological aspirations of students",
@@ -1002,7 +1002,7 @@ export const pastEvents: PastEvent[] = [
     location: "Shankar Narayan College of Arts and Commerce - Bhayandar (East), Mumbai",
     attendees: 32,
     category: "Career Guidance",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
     purpose: "The leap from postgraduate education to a thriving career in IT can be challenging without the right guidance and resources. Cinute Digital Pvt. Ltd. conducted a Career Guidance Session at S N College, Bhayander East, to equip postgraduates with actionable insights and strategies to secure rewarding opportunities in the ever-evolving IT industry. This session aimed to demystify the transition from academia to industry by providing personalized career advice and introducing participants to the skills most in demand today.",
     trainingDuration: "The session was tailored to address the unique needs of postgraduate students, offering a mix of insights, strategies, and practical takeaways",
@@ -1082,7 +1082,7 @@ export const pastEvents: PastEvent[] = [
     location: "Online event",
     attendees: 46,
     category: "Seminar",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "",
     purpose: "Navigating career choices in today’s fast-paced world can be daunting, especially with the evolving demands of the IT industry. To address this, Cinute Digital Pvt. Ltd. organized an Online Career Guidance Session to help participants explore their career options, identify strengths, and chart a successful professional roadmap. This webinar aimed to provide clarity, actionable advice, and valuable resources for career planning, empowering individuals to take confident steps toward achieving their goals.",
     trainingDuration: "The session was carefully curated to offer participants a comprehensive career-planning experience, focusing on",
@@ -1170,7 +1170,7 @@ export const pastEvents: PastEvent[] = [
     location: "Universal MSG-SGKM College of Arts, Science & Commerce - Naigaon East",
     attendees: 32,
     category: "Career Guidance",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
     purpose: "This One-Day Strategy Session aimed to enlighten participants about the ever-evolving IT landscape and equip them with actionable strategies to navigate and excel in the industry. The session focused on identifying key trends, exploring career opportunities, and understanding the skills required to thrive in today’s competitive IT sector. Through an engaging and interactive agenda, the program empowered 65 participants to envision a future aligned with industry demands and emerging technologies.",
     trainingDuration: "The strategy session featured dynamic discussions, expert insights, and hands-on learning experiences",
@@ -1262,7 +1262,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 27,
     category: "Corporate Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "",
     purpose: "The Corporate & Institute Meet brought together representatives from Andhra Loyola Institute of Engineering and Technology (ALIET) and Nirmala Memorial Foundation College of Commerce & Science to foster collaboration between academia and the corporate world. The event aimed to explore avenues for mutual growth, enhance student employability, and discuss strategies to align academic curricula with industry standards. By creating a platform for dialogue and exchange, the meet set the stage for meaningful partnerships that empower students and strengthen institutional networks.",
     trainingDuration: "The meet featured engaging discussions, presentations, and activities to achieve its objectives",
@@ -1338,7 +1338,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 39,
     category: "Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Automation Testing",
     purpose: "The One-Day Program on Mastering Automation Testing was designed to equip participants with the knowledge and practical skills needed to excel in the rapidly growing field of automation testing. With 25 participants from Royal College, this focused program provided an in-depth understanding of automation tools, industry practices, and career opportunities in the QA domain. The session aimed to bridge the gap between theoretical knowledge and real-world application, enabling attendees to craft a strong path toward proficiency in software testing.",
     trainingDuration: "The program was meticulously structured to deliver both conceptual clarity and hands-on experience",
@@ -1418,7 +1418,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 36,
     category: "Corporate Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "Industrial visits bridge the gap between theoretical knowledge and practical experience. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP hosted an industrial visit for 52 students from VIVA Institute of Technology, aiming to provide a real-world understanding of software testing, quality assurance, and their significance in the IT industry. This visit was designed to inspire innovation, enhance career readiness, and empower students with insights into the ever-evolving IT landscape.",
     trainingDuration: "The visit featured a blend of knowledge-sharing and interactive experiences, offering students an immersive learning opportunity",
@@ -1494,7 +1494,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 37,
     category: "Corporate Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "Industrial visits offer students a unique opportunity to connect classroom theories with industry practices. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP hosted an industrial visit for 40 students from Thakur College of Science & Commerce to provide them with a firsthand understanding of the IT sector, specifically focusing on software testing and quality assurance processes. This visit aimed to ignite curiosity, encourage innovation, and help students explore career opportunities in the thriving IT industry.",
     trainingDuration: "The visit was structured to combine education and engagement, allowing students to gain a holistic view of the IT and QA industries",
@@ -1574,7 +1574,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 41,
     category: "Corporate Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "An industrial visit provides students with valuable exposure to real-world operations, bridging the gap between academic learning and industry practices. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP were delighted to host 40 students from SDSM College, Palghar at our office in Miraroad East. The visit aimed to offer students firsthand insights into software testing and quality assurance processes, along with an overview of the daily operations and career opportunities in the tech and IT industries.",
     trainingDuration: "The visit was a blend of informative sessions and live demonstrations, offering a comprehensive look at our operations and services",
@@ -1650,7 +1650,7 @@ export const pastEvents: PastEvent[] = [
     location: "Malad West",
     attendees: 35,
     category: "Career Guidance",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
     purpose: "Celebrating the spirit of innovation and technical excellence, Cinute Digital Pvt. Ltd. organized a special Engineering Day event at Atharva College of Engineering. This initiative aimed to inspire the next generation of engineers by providing a comprehensive understanding of the IT industry, emerging trends, and actionable career guidance. The session encouraged students to embrace innovation, build industry-relevant skills, and seize opportunities in the dynamic world of information technology.",
     trainingDuration: "The event was carefully structured to enlighten and empower participants through engaging discussions and activities, including",
@@ -1727,7 +1727,7 @@ export const pastEvents: PastEvent[] = [
     location: "Virar East",
     attendees: 46,
     category: "Seminar",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "",
     purpose: "In today’s dynamic IT landscape, staying updated on emerging trends is essential for professionals and students alike. Cinute Digital Pvt. Ltd. hosted a One-Day Seminar at VIVA College of Engineering to provide an in-depth understanding of current IT industry trends and strategies to seize new opportunities. The seminar aimed to bridge the knowledge gap between academic learning and industry requirements, empowering participants to make informed career decisions and stay ahead in the competitive IT sector.",
     trainingDuration: "This immersive seminar covered a range of topics, offering a perfect blend of knowledge-sharing, skill-building, and actionable insights, including",
@@ -1808,7 +1808,7 @@ export const pastEvents: PastEvent[] = [
     location: "Malad West",
     attendees: 32,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "With software quality assurance becoming an indispensable part of the IT industry, the demand for skilled software test engineers has skyrocketed. Cinute Digital Pvt. Ltd. conducted a transformative session, 'Exploring Career Opportunities as a Software Test Engineer: A Roadmap for Success,' at Atharva College of Engineering. The session aimed to guide students toward building a successful career in software testing by providing them with the tools, knowledge, and insights needed to thrive in this rewarding field.",
     trainingDuration: "The session was meticulously designed to give participants a 360-degree view of the software testing profession, covering",
@@ -1881,7 +1881,7 @@ export const pastEvents: PastEvent[] = [
     location: "Naigaon East",
     attendees: 32,
     category: "Career Guidance Seminar",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "",
     purpose: "The IT industry evolves at lightning speed, making it crucial for students to stay updated on emerging trends and opportunities. Cinute Digital Pvt. Ltd. organized an insightful session on 'IT Trends and Opportunities' to equip the next generation of professionals with the knowledge and skills required to excel in this dynamic domain. This event aimed to bridge the gap between academic learning and real-world industry demands, ensuring students are prepared to seize opportunities in the ever-changing IT landscape.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -1955,7 +1955,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 88,
     category: "Placement Drive",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
     purpose: "Cinute Digital Pvt. Ltd. recently hosted a highly successful placement drive in collaboration with Tech Mahindra and TransUnion Cibil. This event was a significant milestone in our commitment to connecting top talent with leading companies in the tech industry.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2011,7 +2011,7 @@ export const pastEvents: PastEvent[] = [
     location: "MiraRoad East",
     attendees: 50,
     category: "Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "Cinute Digital Pvt. Ltd., in collaboration with Testriq QA Lab, hosted an inspiring industrial visit for students from the Computer Engineering department of VIVA Institute of Technology, Virar. This event was a fantastic opportunity to bridge the gap between academia and industry, providing students with real-world insights into the field of software testing.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2063,7 +2063,7 @@ export const pastEvents: PastEvent[] = [
     location: "St. John Institute of Management and Research",
     attendees: 120,
     category: "Workshop",
-    categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-emerald-600",  // Green for partnership/collaboration theme
     serviceType: "Machine Learning",
     purpose: "Equip participants with practical experience in data preparation, analysis, and machine learning modeling for predicting material strength in engineering contexts. Emphasize the significance of understanding factors that influence compressive strength in cement, a core material in construction.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2127,7 +2127,7 @@ export const pastEvents: PastEvent[] = [
     location: "VIVA Institute of Technology",
     attendees: 90,
     category: "Short Term Training Program",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Machine Learning",
     purpose: "Equip faculty with practical knowledge on building machine learning models for load demand forecasting. Emphasize the significance of accurate forecasting in the power industry for improved efficiency and reliability.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2203,7 +2203,7 @@ export const pastEvents: PastEvent[] = [
     location: "Thane",
     attendees: 67,
     category: "Seminar",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Artificial Intelligence and Machine Learning (AI-ML)",
     purpose: "Introduced students to the application of machine learning (ML) algorithms in civil engineering. Focused on the prediction of compressive strength, a critical factor in material performance and construction quality.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2260,7 +2260,7 @@ export const pastEvents: PastEvent[] = [
     location: "Bhayandar East",
     attendees: 50,
     category: "Seminar",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Data Science",
     purpose: "Introduced students to the fundamentals of data visualization, focusing on the finance and accounting sectors. Emphasized the importance of visualizing data to improve decision-making and understand business trends.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2317,7 +2317,7 @@ export const pastEvents: PastEvent[] = [
     location: "Ghatkophar",
     attendees: 49,
     category: "Placement Drive",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
     purpose: "Cinute Digital Pvt. Ltd., in association with Testriq QA Lab, proudly participated in a successful placement drive at MSG-SGKM College of Arts, Science, and Commerce. This event marked a significant milestone in our ongoing efforts to connect with talented individuals and facilitate their entry into the professional world.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2369,7 +2369,7 @@ export const pastEvents: PastEvent[] = [
     location: "Vasai West",
     attendees: 56,
     category: "Seminar",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Business Intelligence",
     purpose: "Cinute Digital Pvt. Ltd. is excited to share the success of our recent guest session on 'The Application of Power BI' held at Vidyavardhini's College of Engineering and Technology. This event was a significant opportunity to engage with the next generation of engineers and equip them with essential data visualization and analytics skills.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2425,7 +2425,7 @@ export const pastEvents: PastEvent[] = [
     location: "Jio World Convention Centre",
     attendees: 80,
     category: "Workshop",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "",
     purpose: "Cinute Digital Pvt. Ltd. in association with Testriq QA Lab recently participated in the prestigious Cmpl Expo held at BKC's Jio World Center in Mumbai. This event was a remarkable opportunity for us to connect with industry peers, explore new collaborations, and uncover exciting opportunities for growth and innovation.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
@@ -2481,7 +2481,7 @@ export const pastEvents: PastEvent[] = [
     location: "Juhu, Mumbai",
     attendees: 80,
     category: "Career Counselling",
-    categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
+    categoryColor: "bg-sky-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
     purpose: "Testriq QA Lab recently had the pleasure of participating in a vibrant job fair at DJ Sanghavi College of Engineering. The event was an incredible opportunity for us to connect with the talented and ambitious students from one of the premier engineering institutions in the country.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",

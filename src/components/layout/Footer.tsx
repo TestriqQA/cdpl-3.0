@@ -36,7 +36,7 @@ const FooterLink = ({ href, children, title }: { href: string; children: React.R
     <Link
       href={href}
       title={title || (typeof children === 'string' ? children : undefined)}
-      className="hover:text-brand hover:translate-x-2 active:textColor-orange-500 active:text-orange-500 focus-visible:text-orange-500 active:translate-x-2 active:transition-none focus-visible:transition-none transition-all duration-300 ease-in-out text-sm outline-none text-gray-300 inline-block py-2 px-3"
+      className="hover:text-brand hover:translate-x-2 active:textColor-orange-500 active:text-orange-500 focus-visible:text-orange-500 active:translate-x-2 active:transition-none focus-visible:transition-none transition-all duration-300 ease-in-out text-sm outline-none text-slate-300 inline-block py-2 px-3"
     >
       {children}
     </Link>
@@ -49,7 +49,7 @@ const InstituteLink = ({ href, children, title }: { href: string; children: Reac
     <Link
       href={href}
       title={title || (typeof children === 'string' ? children : undefined)}
-      className="hover:text-brand active:text-orange-500 focus-visible:text-orange-500 transition-colors duration-300 ease-in-out text-sm outline-none text-gray-300 inline-block py-2 px-3"
+      className="hover:text-brand active:text-orange-500 focus-visible:text-orange-500 transition-colors duration-300 ease-in-out text-sm outline-none text-slate-300 inline-block py-2 px-3"
     >
       {children}
     </Link>
@@ -58,7 +58,7 @@ const InstituteLink = ({ href, children, title }: { href: string; children: Reac
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white" role="contentinfo">
+    <footer className="bg-slate-900 text-white" role="contentinfo">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 lg:grid-rows-[auto_auto_auto] gap-8">
           {/* Data Science, AI - ML & BI Courses */}
@@ -381,23 +381,23 @@ const Footer = () => {
               <h2 className="text-lg font-semibold text-brand">Follow Us On</h2>
               <ul className="space-y-2">
                 <li className='flex flex-wrap items-center gap-2.5 xl:gap-5'>
-                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
+                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
                     <Facebook />
                   </Link>
 
-                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
+                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
                     <XLogo />
                   </Link>
 
-                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
+                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
                     <Youtube />
                   </Link>
 
-                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
                     <Linkedin />
                   </Link>
 
-                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
+                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
                     <Instagram />
                   </Link>
                 </li>
@@ -409,23 +409,23 @@ const Footer = () => {
               <h2 className="text-lg font-semibold text-brand">Follow Us On</h2>
               <ul className="space-y-2">
                 <li className='flex items-center gap-5'>
-                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
+                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
                     <Facebook />
                   </Link>
 
-                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
+                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
                     <XLogo />
                   </Link>
 
-                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
+                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
                     <Youtube />
                   </Link>
 
-                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
                     <Linkedin />
                   </Link>
 
-                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-gray-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
+                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
                     <Instagram />
                   </Link>
                 </li>
@@ -435,7 +435,7 @@ const Footer = () => {
         </div>
 
         {/* Institute - Separate Horizontal Row Below Grid */}
-        <div className="mt-8 pt-8 border-t border-gray-700/50">
+        <div className="mt-8 pt-8 border-t border-slate-700/50">
           <h2 className="text-lg font-semibold text-brand mb-4">Institute</h2>
           <ul>
             <li className='flex flex-wrap'>

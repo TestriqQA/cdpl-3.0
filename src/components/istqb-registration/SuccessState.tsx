@@ -4,12 +4,12 @@ import Link from 'next/link';
 export default function SuccessState() {
     return (
         <div
-            className="max-w-xl mx-auto bg-white rounded-3xl shadow-2xl border border-green-100 p-10 text-center relative overflow-hidden"
+            className="max-w-xl mx-auto bg-white rounded-3xl shadow-2xl border border-emerald-100 p-10 text-center relative overflow-hidden"
         >
             {/* Confetti/Bg effect */}
-            <div className="absolute top-0 inset-x-0 h-40 bg-gradient-to-b from-green-50 to-transparent -z-10" />
+            <div className="absolute top-0 inset-x-0 h-40 bg-gradient-to-b from-emerald-50 to-transparent -z-10" />
 
-            <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+            <div className="w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <CheckCircle2 className="w-10 h-10" />
             </div>
 
@@ -28,7 +28,7 @@ export default function SuccessState() {
                 </Link>
                 <Link
                     href="/courses"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-green-50 text-green-700 font-semibold hover:bg-green-100 transition-colors w-full sm:w-auto"
+                    className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-100 transition-colors w-full sm:w-auto"
                 >
                     Browse Courses
                     <ChevronRight className="w-4 h-4" />

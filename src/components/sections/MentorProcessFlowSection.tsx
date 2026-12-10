@@ -12,7 +12,7 @@ export default function MentorProcessFlowSection() {
     <section aria-labelledby="mentor-process-title" className="relative bg-white">
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 id="mentor-process-title" className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+          <h2 id="mentor-process-title" className="text-headline text-slate-900">
             How <span className="text-brand">Mentorship</span> Works
           </h2>
           <p className="mt-4 text-lg text-slate-600">A simple, outcomes-focused, 4-step path.</p>

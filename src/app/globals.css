@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
 @config "../../tailwind.config.ts";
 
 /* Tailwind v4's Preflight sets `button { cursor: default }` - v3 used `pointer`.
@@ -69,7 +70,7 @@ html {
 body {
   /* color: var(--foreground); */
   background: #f8fafc;
-  /* Equivalent to bg-gray-50 from reference page */
+  /* slate-50 */
   font-family: Arial, Helvetica, sans-serif;
   color: #1e293b;
   /* Enforce dark text (slate-800) for visibility in all modes */

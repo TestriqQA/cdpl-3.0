@@ -17,10 +17,10 @@ export default function AAACertificationCurriculumSection() {
           <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Curriculum
           </span>
-          <h2 id="aaa-curriculum-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="aaa-curriculum-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             What you&apos;ll <span className="text-brand">learn</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             A focused syllabus driving demonstrable competence and AAA exam readiness.
           </p>
         </div>

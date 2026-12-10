@@ -86,7 +86,7 @@ export default function BenefitsSection() {
                 <h3 className="mt-4 text-xl font-bold text-slate-900" itemProp="name">
                   {b.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-slate-700" itemProp="description">
+                <p className="mt-2 text-body-sm text-slate-700" itemProp="description">
                   {b.desc}
                 </p>
 

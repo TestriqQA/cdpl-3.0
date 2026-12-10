@@ -74,7 +74,7 @@ export default function CourseHero({
             )}
             <h1
               id="course-hero-heading"
-              className="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-4xl xl:text-5xl"
+              className="text-display text-slate-900"
             >
               <Heading text={hero.h1} />
             </h1>
@@ -97,11 +97,11 @@ export default function CourseHero({
           </aside>
 
           <div className="md:col-span-7 md:row-start-2 lg:col-span-8">
-            <p className="max-w-3xl text-base leading-relaxed text-slate-700 sm:text-lg">
+            <p className="max-w-3xl text-lead text-slate-700">
               <Rich text={hero.subtitle} />
             </p>
             {hero.description && (
-              <p className="mt-4 max-w-3xl text-sm leading-relaxed text-slate-600">
+              <p className="mt-4 max-w-3xl text-body-sm text-slate-600">
                 <Rich text={hero.description} />
               </p>
             )}

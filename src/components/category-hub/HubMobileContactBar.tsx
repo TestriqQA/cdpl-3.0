@@ -20,7 +20,7 @@ export default function HubMobileContactBar() {
           href={WHATSAPP}
           target="_blank"
           rel="noopener noreferrer"
-          className={`${BUTTON} bg-emerald-600 text-white hover:bg-emerald-700`}
+          className={`${BUTTON} bg-emerald-700 text-white hover:bg-emerald-800`}
         >
           <FaWhatsapp className="h-5 w-5 shrink-0" aria-hidden="true" />
           Fees on WhatsApp

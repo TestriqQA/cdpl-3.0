@@ -19,46 +19,46 @@ const colorPalette = [
     hoverBorder: 'hover:border-orange-300',
   },
   {
-    bg: 'bg-blue-600',
-    text: 'text-blue-600',
-    ring: 'ring-blue-500',
-    hoverBorder: 'hover:border-blue-300',
+    bg: 'bg-sky-600',
+    text: 'text-sky-700',
+    ring: 'ring-sky-500',
+    hoverBorder: 'hover:border-sky-300',
   },
   {
-    bg: 'bg-green-600',
-    text: 'text-green-600',
-    ring: 'ring-green-500',
-    hoverBorder: 'hover:border-green-300',
+    bg: 'bg-emerald-600',
+    text: 'text-emerald-600',
+    ring: 'ring-emerald-500',
+    hoverBorder: 'hover:border-emerald-300',
   },
   {
-    bg: 'bg-purple-600',
-    text: 'text-purple-600',
-    ring: 'ring-purple-500',
-    hoverBorder: 'hover:border-purple-300',
+    bg: 'bg-violet-600',
+    text: 'text-violet-600',
+    ring: 'ring-violet-500',
+    hoverBorder: 'hover:border-violet-300',
   },
   {
-    bg: 'bg-red-600',
-    text: 'text-red-600',
-    ring: 'ring-red-500',
-    hoverBorder: 'hover:border-red-300',
+    bg: 'bg-rose-600',
+    text: 'text-rose-600',
+    ring: 'ring-rose-500',
+    hoverBorder: 'hover:border-rose-300',
   },
   {
-    bg: 'bg-yellow-500',
-    text: 'text-yellow-600',
-    ring: 'ring-yellow-500',
-    hoverBorder: 'hover:border-yellow-300',
+    bg: 'bg-amber-500',
+    text: 'text-amber-600',
+    ring: 'ring-amber-500',
+    hoverBorder: 'hover:border-amber-300',
   },
   {
-    bg: 'bg-pink-600',
-    text: 'text-pink-600',
-    ring: 'ring-pink-500',
-    hoverBorder: 'hover:border-pink-300',
+    bg: 'bg-rose-600',
+    text: 'text-rose-600',
+    ring: 'ring-rose-500',
+    hoverBorder: 'hover:border-rose-300',
   },
   {
-    bg: 'bg-cyan-600',
-    text: 'text-cyan-600',
-    ring: 'ring-cyan-500',
-    hoverBorder: 'hover:border-cyan-300',
+    bg: 'bg-sky-600',
+    text: 'text-sky-700',
+    ring: 'ring-sky-500',
+    hoverBorder: 'hover:border-sky-300',
   },
 ];
 
@@ -107,17 +107,17 @@ export default function HomeWhyChooseSection() {
   ];
 
   return (
-    <section className="py-12 lg:py-16 bg-gray-50" aria-labelledby="why-choose-cdpl-heading">
+    <section className="py-12 lg:py-16 bg-slate-50" aria-labelledby="why-choose-cdpl-heading">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="mx-auto mb-10 max-w-3xl text-center lg:mb-12">
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Your Career Advantage
           </span>
-          <h2 id="why-choose-cdpl-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="why-choose-cdpl-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Why <span className="text-brand">Choose CDPL</span> for Your Future?
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             We are committed to transforming your career with a unique blend of expert-led training, personalized support, and placement assistance.
           </p>
         </div>
@@ -148,11 +148,11 @@ export default function HomeWhyChooseSection() {
                     `}>
                       <benefit.icon className="w-5 h-5 text-white" strokeWidth={2.5} />
                     </div>
-                    <h3 className="text-lg font-bold leading-snug text-gray-900">
+                    <h3 className="text-title text-slate-900">
                       {benefit.title}
                     </h3>
                   </div>
-                  <p className="text-base text-gray-600 leading-relaxed flex-grow">
+                  <p className="text-base text-slate-600 leading-relaxed flex-grow">
                     {benefit.description}
                   </p>
                 </div>

@@ -80,7 +80,7 @@ export default function TeamTrainersSection({
       {/* SEO Headings */}
       <div className="mx-auto max-w-5xl text-center">
         <span
-          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/90 px-3 py-1 text-xs font-medium text-slate-700 shadow-sm"
+          className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/90 px-3 py-1 text-xs font-semibold text-slate-700 shadow-sm"
           aria-hidden="true"
         >
           <Sparkles className="h-3.5 w-3.5" />
@@ -88,7 +88,7 @@ export default function TeamTrainersSection({
         </span>
         <h2
           id="trainers-heading"
-          className="mt-6 md:mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
+          className="mt-6 md:mt-4 text-headline text-slate-900"
         >
           {heading}{" "}
           <span className="text-brand">
@@ -123,23 +123,23 @@ export default function TeamTrainersSection({
                 />
               </div>
               <div className="min-w-0 flex-1">
-                <h3 className="truncate text-center text-lg font-bold leading-snug text-slate-900 md:text-start">
+                <h3 className="truncate text-center text-title text-slate-900 md:text-start">
                   {t.name}
                 </h3>
                 <p className="truncate text-center text-sm text-slate-600 md:text-start">{t.role}</p>
                 <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5 text-xs md:justify-start">
-                  <span className="inline-flex items-center gap-1 rounded-full bg-orange-50 px-2 py-0.5 font-medium text-brand ring-1 ring-inset ring-orange-200">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-orange-50 px-2 py-0.5 font-semibold text-brand ring-1 ring-inset ring-orange-200">
                     <GraduationCap className="h-3.5 w-3.5" />
                     {t.yearsExp}+ yrs exp
                   </span>
                   {typeof t.rating === "number" && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-yellow-50 px-2 py-0.5 font-medium text-yellow-800 ring-1 ring-inset ring-yellow-200">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 font-semibold text-amber-800 ring-1 ring-inset ring-amber-200">
                       <Star className="h-3.5 w-3.5" />
                       {t.rating.toFixed(1)}
                     </span>
                   )}
                   {t.languages && t.languages.length > 0 && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-slate-50 px-2 py-0.5 font-medium text-slate-700 ring-1 ring-inset ring-slate-200">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-slate-50 px-2 py-0.5 font-semibold text-slate-700 ring-1 ring-inset ring-slate-200">
                       <Globe2 className="h-3.5 w-3.5" />
                       {t.languages.slice(0, 2).join(", ")}
                       {t.languages.length > 2 ? " +" : ""}
@@ -158,7 +158,7 @@ export default function TeamTrainersSection({
               {t.specialties.slice(0, 5).map((sp) => (
                 <span
                   key={sp}
-                  className="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-xs font-medium text-slate-700 ring-1 ring-inset ring-slate-200"
+                  className="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-xs font-semibold text-slate-700 ring-1 ring-inset ring-slate-200"
                 >
                   <Check className="h-3 w-3" style={{ color: BRAND }} />
                   {sp}
@@ -214,7 +214,7 @@ export default function TeamTrainersSection({
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${t.name} on LinkedIn`}
-                  className="inline-flex shrink-0 items-center rounded-xl bg-blue-900 px-3 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:translate-y-[-1px] hover:bg-brand"
+                  className="inline-flex shrink-0 items-center rounded-xl bg-sky-900 px-3 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:translate-y-[-1px] hover:bg-brand"
                 >
                   LinkedIn
                 </Link>

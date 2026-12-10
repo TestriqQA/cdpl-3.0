@@ -51,10 +51,10 @@ export default function HomePlacementSupportSection() {
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Placement Support
           </span>
-          <h2 id="placement-support-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="placement-support-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             We Don&apos;t Stop at <span className="text-brand">Training</span>
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             Our dedicated placement cell works tirelessly to ensure you land your dream job with comprehensive support at every step.
           </p>
         </div>
@@ -75,9 +75,9 @@ export default function HomePlacementSupportSection() {
                 >
                   <s.icon className="h-5 w-5" />
                 </span>
-                <h3 className="text-lg font-bold leading-snug text-gray-900">{s.title}</h3>
+                <h3 className="text-title text-slate-900">{s.title}</h3>
               </div>
-              <p className="mt-3 leading-relaxed text-gray-600">{s.description}</p>
+              <p className="mt-3 leading-relaxed text-slate-600">{s.description}</p>
             </div>
           ))}
         </div>
@@ -85,7 +85,7 @@ export default function HomePlacementSupportSection() {
         {/* How: 5 steps as connected cards, in the same card language as the
             services above and the band below. */}
         <div className="mt-12 lg:mt-14">
-          <h3 className="text-center text-2xl font-bold text-gray-900 sm:text-3xl">Our 5-Step Placement Process</h3>
+          <h3 className="text-center text-2xl font-bold text-slate-900 sm:text-3xl">Our 5-Step Placement Process</h3>
 
           <ol className="mt-6 grid gap-3 sm:mt-8 md:grid-cols-5 md:gap-5">
             {PROCESS.map((step, i) => (
@@ -97,8 +97,8 @@ export default function HomePlacementSupportSection() {
                   {i + 1}
                 </span>
                 <div>
-                  <h4 className="font-bold text-gray-900">{step.title}</h4>
-                  <p className="mt-0.5 text-sm text-gray-600">{step.desc}</p>
+                  <h4 className="font-bold text-slate-900">{step.title}</h4>
+                  <p className="mt-0.5 text-sm text-slate-600">{step.desc}</p>
                 </div>
                 {/* Chevron to the next step (md and up) */}
                 {i < PROCESS.length - 1 && (

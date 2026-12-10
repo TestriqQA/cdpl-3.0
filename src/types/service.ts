@@ -40,5 +40,5 @@ export interface ServiceEvent {
     attendees: number;
     purpose: string;
     category: string;
-    categoryColor: string; // Tailwind class e.g. "bg-purple-600"
+    categoryColor: string; // Tailwind class e.g. "bg-violet-600"
 }

@@ -9,7 +9,7 @@ const stats = [
 ];
 
 /** Per-card number colour — cycles if more cards are added */
-const VALUE_COLORS: string[] = ["text-[#ff8c00]", "text-[#2563eb]", "text-[#10b981]", "text-[#7c3aed]", "text-[#e11d48]", "text-[#06b6d4]"];
+const VALUE_COLORS: string[] = ["text-brand", "text-indigo-600", "text-emerald-500", "text-violet-600", "text-rose-600", "text-sky-500"];
 
 type Props = {
   contained?: boolean;
@@ -56,7 +56,7 @@ export default function PlacementsHighlightsStatsSection({ contained = false }: 
                     <span className="inline-flex h-6 w-6 items-center justify-center transition-transform duration-200 group-hover:scale-105 group-hover:rotate-2">
                       <s.icon className="h-5 w-5 text-brand" />
                     </span>
-                    <div className="text-center text-sm sm:text-base font-medium text-slate-900">{s.label}</div>
+                    <div className="text-center text-sm sm:text-base font-semibold text-slate-900">{s.label}</div>
                   </div>
 
                   {/* Number — distinct gradient per card */}
@@ -68,7 +68,7 @@ export default function PlacementsHighlightsStatsSection({ contained = false }: 
                     </div>
                   </div>
 
-                  <div className="h-[2px] w-full rounded-full bg-transparent transition-colors duration-200 group-hover:bg-gradient-to-r group-hover:from-[#ff8c00]/70 group-hover:to-[#ffd19e]/70" />
+                  <div className="h-[2px] w-full rounded-full bg-transparent transition-colors duration-200 group-hover:bg-gradient-to-r group-hover:from-brand/70 group-hover:to-orange-200/70" />
                 </div>
               </div>
             );

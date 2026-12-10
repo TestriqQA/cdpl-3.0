@@ -60,7 +60,7 @@ export default function CourseTools({ id, tone, data, courseName, sourceName }: 
             {data.items.map((tool) => (
               <li
                 key={tool.name}
-                className={`${CARD} p-5 transition duration-300 hover:-translate-y-0.5 hover:border-orange-200 hover:shadow-md`}
+                className={`${CARD} p-5 transition-colors duration-300 hover:border-orange-200`}
               >
                 <ToolRow tool={tool} itemTag={data.itemTag} />
               </li>
@@ -90,13 +90,13 @@ function ToolRow({ tool, itemTag }: { tool: Tool; itemTag?: string }) {
       </IconTile>
       <div className="min-w-0">
         {itemTag && (
-          <span className="mb-1 inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-slate-600">
+          <span className="mb-1 inline-block rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-slate-600">
             {itemTag}
           </span>
         )}
         <h3 className="text-sm font-bold text-slate-900 sm:text-base">{tool.name}</h3>
         {tool.description && (
-          <p className="mt-1 text-sm leading-relaxed text-slate-600">
+          <p className="mt-1 text-body-sm text-slate-600">
             <Rich text={tool.description} />
           </p>
         )}

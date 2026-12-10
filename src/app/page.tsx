@@ -139,10 +139,10 @@ export default async function HomePage(): Promise<React.ReactElement> {
                   <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
                     Our Network
                   </span>
-                  <h2 className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                  <h2 className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
                     Hiring <span className="text-brand">Partners</span>
                   </h2>
-                  <p className="mt-4 text-lg text-gray-600">
+                  <p className="mt-4 text-lg text-slate-600">
                     Companies that hire from our training programs.
                   </p>
                 </div>

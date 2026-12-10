@@ -33,11 +33,11 @@ export default function HomeTrustBarSection() {
   };
 
   return (
-    <section className="mt-4 py-4 bg-gray-50 border-y border-gray-200" aria-label="Our Partners">
+    <section className="mt-4 py-4 bg-slate-50 border-y border-slate-200" aria-label="Our Partners">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-4">
-          <p className="text-sm font-semibold text-gray-600 uppercase tracking-wide mb-2">
+          <p className="text-sm font-semibold text-slate-600 uppercase tracking-wide mb-2">
             Trusted by Learners & Teams From
           </p>
         </div>

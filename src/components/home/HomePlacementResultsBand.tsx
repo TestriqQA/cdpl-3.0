@@ -24,13 +24,13 @@ export default function HomePlacementResultsBand() {
   return (
     <section aria-label="Placement results" className="pb-10 pt-2 lg:pb-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#dc7000] via-[#e67a00] to-brand p-6 text-white shadow-2xl sm:p-8 lg:p-10">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-ink via-brand to-brand p-6 text-white shadow-2xl sm:p-8 lg:p-10">
           <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="grid flex-1 grid-cols-2 gap-x-6 gap-y-6 md:grid-cols-4">
               {STATS.map((stat) => (
                 <div key={stat.label}>
                   <p className="text-3xl font-extrabold tracking-tight tabular-nums md:text-4xl"><CountUp value={stat.number} /></p>
-                  <p className="mt-1 text-sm font-medium text-orange-50 md:text-base">{stat.label}</p>
+                  <p className="mt-1 text-sm font-semibold text-orange-50 md:text-base">{stat.label}</p>
                 </div>
               ))}
             </div>

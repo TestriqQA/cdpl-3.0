@@ -23,7 +23,7 @@ function Destination({ blocks }: { blocks: TextOrList[] }) {
       {blocks.map((b, i) => {
         const Icon = b.kind === "list" ? ClipboardCheck : Briefcase;
         return (
-          <div key={i} className="p-6 sm:p-7">
+          <div key={i} className="p-6">
             {b.title && (
               <h3 className="mb-4 flex items-center gap-3 text-lg font-bold text-slate-900">
                 <span
@@ -36,7 +36,7 @@ function Destination({ blocks }: { blocks: TextOrList[] }) {
               </h3>
             )}
             {b.kind === "text" ? (
-              <p className="text-sm leading-relaxed text-slate-600 sm:text-base sm:leading-7">
+              <p className="text-body-sm text-slate-600 sm:text-base sm:leading-7">
                 <Rich text={b.text} />
               </p>
             ) : (
@@ -113,13 +113,13 @@ export default function CourseRoadmap({ id, tone, data, courseName, sourceName }
                   {last ? <Flag className="h-4 w-4" /> : i + 1}
                 </span>
 
-                <div className={`${CARD} flex flex-1 flex-col p-5 transition duration-300 hover:border-orange-200 hover:shadow-md ${across ? "lg:mt-5" : ""}`}>
+                <div className={`${CARD} flex flex-1 flex-col p-5 transition-colors duration-300 hover:border-orange-200 ${across ? "lg:mt-5" : ""}`}>
                   {s.badge && (
                     <span className="mb-3 w-fit rounded-full bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-orange-700 ring-1 ring-orange-100">
                       {s.badge}
                     </span>
                   )}
-                  <h3 className="text-lg font-bold leading-snug text-slate-900">{s.title}</h3>
+                  <h3 className="text-title text-slate-900">{s.title}</h3>
                   {s.duration && (
                     <p className="mt-2 inline-flex w-fit items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-white">
                       <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
@@ -127,7 +127,7 @@ export default function CourseRoadmap({ id, tone, data, courseName, sourceName }
                     </p>
                   )}
                   {s.description && (
-                    <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                    <p className="mt-3 text-body-sm text-slate-600">
                       <Rich text={s.description} />
                     </p>
                   )}

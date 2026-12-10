@@ -19,10 +19,10 @@ export default function HomeReviewsSection() {
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Student Reviews
           </span>
-          <h2 id="home-reviews-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="home-reviews-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             What Our <span className="text-brand">Learners</span> Say
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             Real reviews from learners who trained with us, straight from Google.
           </p>
         </div>

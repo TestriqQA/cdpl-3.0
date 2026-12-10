@@ -97,7 +97,7 @@ export default function CourseStats({ id, tone, data, courseName, sourceName }: 
                 {/* Same markup order as the other tiles (value, label, note);
                     the label is lifted to the top with flex order. */}
                 <dd className="flex h-full flex-col">
-                  <span className="block text-5xl font-extrabold tracking-tight text-slate-900 tabular-nums sm:text-6xl">
+                  <span className="block text-figure-lg text-slate-900">
                     <StatValue value={s.value} />
                   </span>
                   <span className="order-first mb-8 text-sm font-semibold text-slate-600 lg:mb-auto">{s.label}</span>
@@ -122,10 +122,10 @@ export default function CourseStats({ id, tone, data, courseName, sourceName }: 
             >
               <dt className="sr-only">{s.label}</dt>
               <dd>
-                <span className="block text-3xl font-extrabold tracking-tight text-slate-900 tabular-nums">
+                <span className="block text-figure text-slate-900">
                   <StatValue value={s.value} />
                 </span>
-                <span className="mt-1.5 block text-sm font-medium text-slate-600">{s.label}</span>
+                <span className="mt-1.5 block text-sm font-semibold text-slate-600">{s.label}</span>
                 {s.note && (
                   <span className="mt-1 block text-xs text-slate-500">
                     <Rich text={s.note} />

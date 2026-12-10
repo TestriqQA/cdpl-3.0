@@ -50,17 +50,17 @@ const BlogCard: React.FC<{ post: SanityPost; index: number }> = ({ post, index }
           {/* Content */}
           <div className="p-6 flex-1 flex flex-col">
             {/* Title */}
-            <h3 className="text-xl font-bold text-gray-900 mb-3 line-clamp-2 group-hover:text-brand transition-colors duration-300">
+            <h3 className="text-xl font-bold text-slate-900 mb-3 line-clamp-2 group-hover:text-brand transition-colors duration-300">
               {post.title}
             </h3>
 
             {/* Excerpt */}
-            <p className="text-gray-600 mb-4 line-clamp-3 flex-1">
+            <p className="text-slate-600 mb-4 line-clamp-3 flex-1">
               {post.excerpt}
             </p>
 
             {/* Meta Info */}
-            <div className="flex items-center gap-4 text-sm text-gray-500 mb-4">
+            <div className="flex items-center gap-4 text-sm text-slate-500 mb-4">
               <div className="flex items-center gap-1">
                 <User className="w-4 h-4" />
                 <span>{post.author?.name}</span>
@@ -74,8 +74,8 @@ const BlogCard: React.FC<{ post: SanityPost; index: number }> = ({ post, index }
             </div>
 
             {/* Date & CTA */}
-            <div className="flex items-center justify-between pt-4 border-t border-gray-100">
-              <div className="flex items-center gap-1 text-sm text-gray-500">
+            <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+              <div className="flex items-center gap-1 text-sm text-slate-500">
                 <Calendar className="w-4 h-4" />
                 <span>{formattedDate}</span>
               </div>
@@ -115,10 +115,10 @@ export default function HomeLatestBlogSection({ posts = [] }: HomeLatestBlogSect
           <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Latest Insights
           </span>
-          <h2 id="home-blog-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="home-blog-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             From Our <span className="text-brand">Blog</span>
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             Stay updated with the latest trends, tutorials, and insights in software testing, data science, and technology.
           </p>
         </div>
@@ -137,7 +137,7 @@ export default function HomeLatestBlogSection({ posts = [] }: HomeLatestBlogSect
           <Link
             href="/blog" // Link to the main blog page
             title="View All Articles"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-gray-50 text-gray-800 font-bold rounded-xl shadow-md border-2 border-gray-200 hover:border-brand transition-all duration-300"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-slate-50 text-slate-800 font-bold rounded-xl shadow-md border-2 border-slate-200 hover:border-brand transition-all duration-300"
           >
             <span>View All Articles</span>
             <ArrowRight className="w-5 h-5" />

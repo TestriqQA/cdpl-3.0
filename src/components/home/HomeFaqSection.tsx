@@ -12,7 +12,7 @@ export default function HomeFaqSection() {
       title={<>Frequently Asked <span className="text-brand">Questions</span></>}
       subtitle="Find everything you need to know about our courses, placements, and training methodology."
       items={HOME_FAQS}
-      className="bg-gray-50"
+      className="bg-slate-50"
     />
   );
 }

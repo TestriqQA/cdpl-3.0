@@ -41,7 +41,7 @@ export default function JobsCareersBenefitsSection() {
     const TINT = (hex: string) => mix(hex, "#ffffff", 0.55);
 
     return (
-        <section className="relative w-full overflow-hidden bg-white text-neutral-900 dark:bg-white dark:text-neutral-900" aria-labelledby="benefits-title">
+        <section className="relative w-full overflow-hidden bg-white text-slate-900 dark:bg-white dark:text-slate-900" aria-labelledby="benefits-title">
             <div aria-hidden className="pointer-events-none absolute inset-0">
                 <div className="absolute left-1/2 top-0 -z-10 -translate-x-1/2 h-full w-[140vw] sm:w-[120vw] md:w-[110vw] lg:w-[100vw] max-w-none">
                     <div className="absolute left-1/2 top-[15%] -translate-x-1/2 h-[56vh] sm:h-[62vh] md:h-[68vh] lg:h-[72vh] w-[140vw] sm:w-[120vw] md:w-[110vw] lg:w-[100vw]"
@@ -62,7 +62,7 @@ export default function JobsCareersBenefitsSection() {
             </div>
 
             <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-10 mx-auto h-20 max-w-7xl [mask-image:linear-gradient(to_bottom,black,transparent)]">
-                <div className="mx-4 sm:mx-6 lg:mx-8 h-[2px] rounded-full bg-gradient-to-r from-[#ff8c00]/30 via-[#ffb558]/30 to-[#ffd19e]/30" />
+                <div className="mx-4 sm:mx-6 lg:mx-8 h-[2px] rounded-full bg-gradient-to-r from-brand/30 via-orange-300/30 to-orange-200/30" />
             </div>
 
             <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8 lg:py-16">
@@ -76,10 +76,10 @@ export default function JobsCareersBenefitsSection() {
                     </p>
                 </header>
 
-                <div className="relative mb-8 overflow-hidden rounded-xl border border-neutral-200 bg-white">
+                <div className="relative mb-8 overflow-hidden rounded-xl border border-slate-200 bg-white">
                     {/* Global cdpl-marquee (a styled-jsx scoped keyframe never matched, so this never moved).
                         4 copies with no outer gap (each copy's px-4 spaces the seam) so the -50% loop is seamless. */}
-                    <div className="flex w-max whitespace-nowrap py-3 text-sm font-medium text-neutral-700 [animation:cdpl-marquee_60s_linear_infinite] motion-reduce:[animation:none] will-change-transform">
+                    <div className="flex w-max whitespace-nowrap py-3 text-sm font-semibold text-slate-700 [animation:cdpl-marquee_60s_linear_infinite] motion-reduce:[animation:none] will-change-transform">
                         <TickerItems />
                         <TickerItems ariaHidden />
                         <TickerItems ariaHidden />
@@ -161,7 +161,7 @@ export default function JobsCareersBenefitsSection() {
                                             {b.title}
                                         </h3>
                                         <span aria-hidden className="mt-1 block h-[2px] w-8 rounded-full" style={{ background: `linear-gradient(90deg, ${accent} 0%, ${accentTint} 100%)` }} />
-                                        <div className="mt-2 text-sm leading-relaxed text-neutral-700 break-words" itemProp="description">
+                                        <div className="mt-2 text-body-sm text-slate-700 break-words" itemProp="description">
                                             {b.desc}
                                         </div>
                                     </div>
@@ -169,7 +169,7 @@ export default function JobsCareersBenefitsSection() {
 
                                 <div className="mt-4 sm:mt-6 lg:mt-8" />
 
-                                <Link href="/about-us" className="mt-auto inline-flex items-center gap-1 text-xs font-medium text-neutral-600">
+                                <Link href="/about-us" className="mt-auto inline-flex items-center gap-1 text-xs font-semibold text-slate-600">
                                     <span className="relative">
                                         <span className="relative z-10">Learn more</span>
                                         <span
@@ -195,7 +195,7 @@ export default function JobsCareersBenefitsSection() {
                     })}
                 </ul>
 
-                <div className="mt-8 text-xs text-neutral-500">
+                <div className="mt-8 text-xs text-slate-500">
                     CDPL is product-led. We value clarity, craft, and measurable learner outcomes.
                 </div>
             </div>

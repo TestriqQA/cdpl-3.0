@@ -26,7 +26,7 @@ export function ContactMethodsSection() {
       cta: "Chat on WhatsApp",
       href: WHATSAPP_URL,
       target: "_blank",
-      icon: <FaWhatsappSquare className="h-13 w-13 text-green-600" />,
+      icon: <FaWhatsappSquare className="h-13 w-13 text-emerald-600" />,
       badges: ["Fastest response", "Live advisor"],
       aria: "Chat with Cinute Digital on WhatsApp",
     },
@@ -56,7 +56,7 @@ export function ContactMethodsSection() {
       cta: "Enquire for Teams",
       href: "/services/corporate-training",
       target: "_blank",
-      icon: <RiPresentationLine className="h-10 w-10 p-1 rounded-lg text-white bg-blue-950" />,
+      icon: <RiPresentationLine className="h-10 w-10 p-1 rounded-lg text-white bg-sky-950" />,
       badges: ["Custom syllabus", "Hands-on labs"],
       aria: "Corporate training enquiry",
     },
@@ -66,7 +66,7 @@ export function ContactMethodsSection() {
       cta: "Get Brochure PDF",
       href: "https://www.cinutedigital.com/downloads/cdpl-brochure.pdf",
       target: "_blank",
-      icon: <IoBookSharp className="h-10 w-10 text-red-700" />,
+      icon: <IoBookSharp className="h-10 w-10 text-rose-700" />,
       badges: ["Updated"],
       aria: "Download CDPL Brochure PDF",
     },
@@ -96,7 +96,7 @@ export function ContactMethodsSection() {
       cta: "Talk to Placement",
       href: `tel:${BUSINESS_INFO.phoneAlt}`,
       target: "_blank",
-      icon: <FaCaretSquareUp className="h-10 w-10 text-fuchsia-700" />,
+      icon: <FaCaretSquareUp className="h-10 w-10 text-violet-700" />,
       badges: ["Job-ready", "Career support"],
       aria: "Connect with Cinute Digital Placement Cell",
     },
@@ -155,7 +155,7 @@ export function ContactMethodsSection() {
                       {item.badges.map((b) => (
                         <span
                           key={b}
-                          className="rounded-full border border-slate-200 bg-white px-2 py-1 text-[11px] font-medium text-slate-600"
+                          className="rounded-full border border-slate-200 bg-white px-2 py-1 text-xs font-semibold text-slate-600"
                         >
                           {b}
                         </span>
@@ -171,7 +171,7 @@ export function ContactMethodsSection() {
                   href={item.href}
                   target={item.target}
                   title={item.aria || item.title}
-                  className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-sky-700 hover:text-sky-800"
+                  className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-sky-700 hover:text-sky-800"
                   aria-label={item.aria}
                 >
                   {item.cta} <span aria-hidden>→</span>

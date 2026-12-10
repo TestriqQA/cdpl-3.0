@@ -11,10 +11,10 @@ const FEATURES = ["Real-time Scoring", "Adaptive Difficulty", "Instant Certifica
  */
 export default function MockTestHero({ testCount, domainCount }: { testCount: number; domainCount: number }) {
     return (
-        <section aria-labelledby="mock-test-heading" className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50">
+        <section aria-labelledby="mock-test-heading" className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-sky-50">
             <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
                 <div className="absolute right-10 top-10 h-96 w-96 rounded-full bg-gradient-to-br from-orange-200 to-orange-100 opacity-30 blur-3xl" />
-                <div className="absolute bottom-0 left-10 h-80 w-80 rounded-full bg-gradient-to-tr from-blue-200 to-blue-100 opacity-20 blur-3xl" />
+                <div className="absolute bottom-0 left-10 h-80 w-80 rounded-full bg-gradient-to-tr from-sky-200 to-sky-100 opacity-20 blur-3xl" />
             </div>
 
             <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-8 sm:px-6 lg:px-8 lg:pb-20">
@@ -55,7 +55,7 @@ export default function MockTestHero({ testCount, domainCount }: { testCount: nu
 
                     <ul className="mt-8 flex flex-wrap items-center justify-center gap-3">
                         {FEATURES.map((f) => (
-                            <li key={f} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm">
+                            <li key={f} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow-sm">
                                 <CheckCircle2 className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                                 {f}
                             </li>

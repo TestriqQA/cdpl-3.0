@@ -82,7 +82,7 @@ export default function CourseProjects({
                   })()}
                 </IconTile>
                 <div className="min-w-0">
-                  <h3 className="text-lg font-bold leading-snug text-slate-900">{p.title}</h3>
+                  <h3 className="text-title text-slate-900">{p.title}</h3>
                   {p.meta && <MetaRow meta={p.meta} />}
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function CourseProjects({
                   {p.tags.map((t) => (
                     <li
                       key={t}
-                      className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2 py-1 text-xs font-medium text-slate-700"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2 py-1 text-xs font-semibold text-slate-700"
                     >
                       {logoFor(t) && (
                         <Image src={logoFor(t)!} alt="" width={14} height={14} className="h-3.5 w-3.5 object-contain" />
@@ -104,7 +104,7 @@ export default function CourseProjects({
                   ))}
                 </ul>
               )}
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              <p className="mt-3 text-body-sm text-slate-600">
                 <Rich text={p.description} />
               </p>
               {p.features && p.features.length > 0 && (

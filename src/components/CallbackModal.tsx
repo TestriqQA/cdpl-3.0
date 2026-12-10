@@ -48,7 +48,7 @@ export default function CallbackModal({ isOpen, onClose, source }: CallbackModal
                             {/* Close Button */}
                             <button
                                 onClick={onClose}
-                                className="absolute right-4 top-4 z-10 rounded-full bg-white/80 p-2 text-gray-500 hover:bg-white hover:text-gray-700 transition-colors"
+                                className="absolute right-4 top-4 z-10 rounded-full bg-white/80 p-2 text-slate-500 hover:bg-white hover:text-slate-700 transition-colors"
                                 aria-label="Close modal"
                             >
                                 <X className="h-5 w-5" />

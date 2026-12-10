@@ -50,15 +50,15 @@ export function SectionHeader({
   return (
     <header className="mx-auto max-w-3xl text-center">
       {eyebrow && (
-        <span className="mb-3 inline-block rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-600">
+        <span className="mb-3 inline-block rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">
           {eyebrow}
         </span>
       )}
-      <h2 id={`${id}-heading`} className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
+      <h2 id={`${id}-heading`} className="text-headline text-slate-900">
         <Heading text={heading} />
       </h2>
       {intro && (
-        <p className="mt-4 text-base leading-7 text-slate-600 sm:text-lg">
+        <p className="mt-4 text-lead text-slate-600">
           <Rich text={intro} />
         </p>
       )}
@@ -80,7 +80,7 @@ export function SectionNote({ text }: { text?: string }) {
 export function SectionOutro({ text }: { text?: string }) {
   if (!text) return null;
   return (
-    <p className={`mx-auto ${SPACE.block} max-w-4xl text-center text-base leading-7 text-slate-600`}>
+    <p className={`mx-auto ${SPACE.block} max-w-4xl text-center text-body text-slate-600`}>
       <Rich text={text} />
     </p>
   );

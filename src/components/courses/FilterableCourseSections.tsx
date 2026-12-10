@@ -45,7 +45,7 @@ const ACCENTS = [
   { chip: "bg-emerald-50 text-emerald-700 border border-emerald-200", ring: "ring-emerald-300", dot: "bg-emerald-400" },
   { chip: "bg-sky-50 text-sky-700 border border-sky-200", ring: "ring-sky-300", dot: "bg-sky-400" },
   { chip: "bg-violet-50 text-violet-700 border border-violet-200", ring: "ring-violet-300", dot: "bg-violet-400" },
-  { chip: "bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200", ring: "ring-fuchsia-300", dot: "bg-fuchsia-400" },
+  { chip: "bg-violet-50 text-violet-700 border border-violet-200", ring: "ring-violet-300", dot: "bg-violet-400" },
 ];
 
 /** Course data from coursesData in the shape the shared CourseCard takes. */

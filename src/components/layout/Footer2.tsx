@@ -42,7 +42,7 @@ const Footer: React.FC = () => {
                   title="Cinute Digital logo"
                   width={48}
                   height={48}
-                  className="rounded"
+                  className="rounded-md"
                   priority
                 />
                 <p className="text-2xl font-semibold tracking-tight text-slate-900">
@@ -54,13 +54,13 @@ const Footer: React.FC = () => {
                 Get In Touch
               </h2>
 
-              <div className="space-y-4 text-[15px] leading-relaxed">
+              <div className="space-y-4 text-base leading-relaxed">
 
                 <div>
-                  <p className="font-bold">Head Office (<span className="text-blue-700">CDPL</span>)</p>
+                  <p className="font-bold">Head Office (<span className="text-sky-700">CDPL</span>)</p>
                   <div className="flex items-start mt-1 gap-3">
                     <MapPin className="h-5 w-5 text-brand mt-0.5" aria-hidden="true" />
-                    <Link className="hover:text-blue-700 transition" title="View Head Office Location on Google Maps" href={BUSINESS_INFO.maps.place}>
+                    <Link className="hover:text-sky-700 transition" title="View Head Office Location on Google Maps" href={BUSINESS_INFO.maps.place}>
                       Office 203 &amp; 204, B-Wing, 1st Floor, Shanti Shopping Centre, Opposite Mira Road Station (E), Mira Bhayandar, Maharashtra, 401107
                     </Link>
                   </div>
@@ -100,23 +100,23 @@ const Footer: React.FC = () => {
 
                 {/* Social Media Icons */}
                 <div className="flex items-center gap-5 mt-4">
-                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-400 hover:text-blue-700 transition-all duration-300 ease-in-out" aria-label="Facebook">
+                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-400 hover:text-sky-700 transition-all duration-300 ease-in-out" aria-label="Facebook">
                     <Facebook className="h-5 w-5" />
                   </Link>
 
-                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-400 hover:text-blue-700 transition-all duration-300 ease-in-out" aria-label="X">
+                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-400 hover:text-sky-700 transition-all duration-300 ease-in-out" aria-label="X">
                     <XLogo className="h-5 w-5" />
                   </Link>
 
-                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-400 hover:text-blue-700 transition-all duration-300 ease-in-out" aria-label="YouTube">
+                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-400 hover:text-sky-700 transition-all duration-300 ease-in-out" aria-label="YouTube">
                     <Youtube className="h-5 w-5" />
                   </Link>
 
-                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-400 hover:text-blue-700 transition-all duration-300 ease-in-out" aria-label="LinkedIn">
+                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-400 hover:text-sky-700 transition-all duration-300 ease-in-out" aria-label="LinkedIn">
                     <Linkedin className="h-5 w-5" />
                   </Link>
 
-                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-400 hover:text-blue-700 transition-all duration-300 ease-in-out" aria-label="Instagram">
+                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-400 hover:text-sky-700 transition-all duration-300 ease-in-out" aria-label="Instagram">
                     <Instagram className="h-5 w-5" />
                   </Link>
                 </div>
@@ -246,7 +246,7 @@ const Footer: React.FC = () => {
                     the brand orange is 2.33:1 on white and fails WCAG AA for
                     body text. This keeps the brand hue at 5.18:1. */}
                 <h3 className="text-xl font-semibold text-brand">Powered By</h3>
-                <Link href="https://www.testriq.com/" title="Powered by TestRiq QA Lab" className="text-gray-300 hover:text-blue-400 hover:translate-x-2 transition-all duration-300 ease-in-out text-sm">
+                <Link href="https://www.testriq.com/" title="Powered by TestRiq QA Lab" className="text-slate-300 hover:text-sky-400 hover:translate-x-2 transition-all duration-300 ease-in-out text-sm">
                   {/* Real image is 1445x513 (2.82:1). It was declared 100x100
                       with width/height:auto, so the reserved 1:1 box collapsed
                       to the true ratio on load — a ~65px shift on every page

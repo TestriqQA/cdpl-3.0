@@ -25,10 +25,10 @@ export default function SectionHeader({
       <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
         {pill}
       </span>
-      <h2 id={id} className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+      <h2 id={id} className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
         {title}
       </h2>
-      {intro && <p className="mt-4 text-lg leading-relaxed text-gray-600">{intro}</p>}
+      {intro && <p className="mt-4 text-lg leading-relaxed text-slate-600">{intro}</p>}
     </div>
   );
 }

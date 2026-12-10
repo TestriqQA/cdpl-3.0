@@ -47,7 +47,7 @@ const HeroHeadline = (
   <>
     <div className="hidden lg:inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50 px-4 py-2 mb-5 shadow-sm">
       <Sparkles className="h-3.5 w-3.5 shrink-0 text-indigo-500" aria-hidden="true" />
-      <span className="text-[11px] sm:text-xs font-semibold text-indigo-700">
+      <span className="text-xs sm:text-xs font-semibold text-indigo-700">
         India&apos;s comprehensive Software Testing & Data Science Training Institute
       </span>
     </div>
@@ -60,7 +60,7 @@ const HeroHeadline = (
       <span className="hidden lg:inline"> with <span className="text-brand">Placement</span></span>
     </h1>
 
-    <p className="mt-3 text-[15px] sm:text-base leading-7 text-slate-600 lg:mt-5 lg:text-lg">
+    <p className="mt-3 text-base sm:text-base leading-7 text-slate-600 lg:mt-5 lg:text-lg">
       Launch your tech career with industry-leading courses, live projects, and job interviews. Join our successful graduates today.
     </p>
   </>
@@ -75,12 +75,12 @@ const STATS = [
 
 // Each tick keeps its own colour, as on the original hero.
 const FEATURES = [
-  { text: '100% Live Interactive Classes', color: 'text-green-600' },
-  { text: '90+ Real-World Projects', color: 'text-blue-600' },
-  { text: 'ISTQB & Industry Certifications', color: 'text-purple-600' },
+  { text: '100% Live Interactive Classes', color: 'text-emerald-600' },
+  { text: '90+ Real-World Projects', color: 'text-sky-700' },
+  { text: 'ISTQB & Industry Certifications', color: 'text-violet-600' },
   { text: 'Job Support with Interview Prep', color: 'text-indigo-600' },
   { text: 'Flexible Weekend & Weekday Batches', color: 'text-brand' },
-  { text: 'Lifetime Access to Course Materials', color: 'text-teal-600' },
+  { text: 'Lifetime Access to Course Materials', color: 'text-emerald-600' },
 ];
 
 // Shared shape for the three hero buttons; each keeps its own colour.
@@ -109,7 +109,7 @@ const HeroDetails: React.FC<HeroDetailsProps> = ({ onOpenBrochure, onOpenVideo }
           <div className="min-w-0">
             <p className="text-base font-bold leading-tight text-slate-900 sm:text-lg">{value}</p>
             <p className="text-xs text-slate-500">{label}</p>
-            {note && <p className="text-[11px] text-slate-400">{note}</p>}
+            {note && <p className="text-xs text-slate-400">{note}</p>}
           </div>
         </div>
       ))}
@@ -134,13 +134,13 @@ const HeroDetails: React.FC<HeroDetailsProps> = ({ onOpenBrochure, onOpenVideo }
       <Link
         href="/jobs/placements"
         title="View Placement Success Stories"
-        className={`${CTA} bg-blue-600`}
+        className={`${CTA} bg-sky-600`}
       >
         <Eye className="h-5 w-5" />
         View Placement Stories
       </Link>
 
-      <button type="button" onClick={onOpenVideo} className={`${CTA} bg-purple-600`}>
+      <button type="button" onClick={onOpenVideo} className={`${CTA} bg-violet-600`}>
         <Play className="h-5 w-5 fill-white" />
         Watch CDPL
       </button>
@@ -341,14 +341,14 @@ const HomeHeroSection: React.FC = () => {
 
           {/* Success Message */}
           {isSubmitted && (
-            <div className="mb-6 p-4 bg-green-50 border border-green-200 rounded-lg">
+            <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
               <div className="flex items-center gap-2">
-                <CheckCircle2 className="h-5 w-5 text-green-600" />
+                <CheckCircle2 className="h-5 w-5 text-emerald-600" />
                 <div>
-                  <div className="text-sm font-semibold text-green-900">
+                  <div className="text-sm font-semibold text-emerald-900">
                     Thank You!
                   </div>
-                  <div className="text-xs text-green-700">
+                  <div className="text-xs text-emerald-700">
                     We&apos;ll contact you within 2 hours.
                   </div>
                 </div>
@@ -361,11 +361,11 @@ const HomeHeroSection: React.FC = () => {
 
             {/* Full Name Input - TestRiq Style */}
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
+              <label className="block text-sm font-semibold text-slate-700 mb-1">
                 Full Name *
               </label>
               <div className="relative">
-                <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4" />
+                <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-4 h-4" />
                 <input
                   type="text"
                   maxLength={35}
@@ -374,24 +374,24 @@ const HomeHeroSection: React.FC = () => {
                   onChange={handleInputChange}
                   onBlur={() => validateFullName(formData.fullName)}
                   required
-                  className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-brand focus:outline-none transition-all duration-300 ${fullNameError ? 'border-red-500' : 'border-gray-300'
+                  className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-brand focus:outline-none transition-all duration-300 ${fullNameError ? 'border-rose-500' : 'border-slate-300'
                     }`}
                   placeholder="Enter your full name"
                   style={{ color: '#1e293b' }}
                 />
               </div>
               {fullNameError && (
-                <p className="text-red-500 text-xs mt-1">{fullNameError}</p>
+                <p className="text-rose-500 text-xs mt-1">{fullNameError}</p>
               )}
             </div>
 
             {/* Email Input - TestRiq Style */}
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
+              <label className="block text-sm font-semibold text-slate-700 mb-1">
                 Email Address *
               </label>
               <div className="relative">
-                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4" />
+                <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-4 h-4" />
                 <input
                   type="email"
                   name="email"
@@ -399,20 +399,20 @@ const HomeHeroSection: React.FC = () => {
                   onChange={handleInputChange}
                   onBlur={() => validateEmail(formData.email)}
                   required
-                  className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-brand focus:outline-none transition-all duration-300 ${emailError ? 'border-red-500' : 'border-gray-300'
+                  className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-brand focus:outline-none transition-all duration-300 ${emailError ? 'border-rose-500' : 'border-slate-300'
                     }`}
                   placeholder="Enter your email address"
                   style={{ color: '#1e293b' }}
                 />
               </div>
               {emailError && (
-                <p className="text-red-500 text-xs mt-1">{emailError}</p>
+                <p className="text-rose-500 text-xs mt-1">{emailError}</p>
               )}
             </div>
 
             {/* Phone Input - TestRiq Style with react-phone-number-input */}
             <div>
-              <label className="block text-sm font-medium text-gray-700 mb-1">
+              <label className="block text-sm font-semibold text-slate-700 mb-1">
                 Mobile Number *
               </label>
               <div className="relative">
@@ -424,13 +424,13 @@ const HomeHeroSection: React.FC = () => {
                   value={formData.phone}
                   onChange={handlePhoneChange}
                   onBlur={() => validatePhoneNumber(formData.phone)}
-                  className={`${styles['phone-input-container']} ${phoneError ? 'border-red-500' : ''
+                  className={`${styles['phone-input-container']} ${phoneError ? 'border-rose-500' : ''
                     }`}
                   placeholder="Enter phone number"
                 />
               </div>
               {phoneError && (
-                <p className="text-red-500 text-xs mt-1">{phoneError}</p>
+                <p className="text-rose-500 text-xs mt-1">{phoneError}</p>
               )}
             </div>
 
@@ -457,15 +457,15 @@ const HomeHeroSection: React.FC = () => {
             <div className="pt-4 border-t border-slate-200">
               <div className="flex items-center justify-center gap-4 text-xs text-slate-600">
                 <div className="flex items-center gap-1">
-                  <CheckCircle2 className="h-3.5 w-3.5 text-green-600" />
+                  <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
                   <span>Instant Access</span>
                 </div>
                 <div className="flex items-center gap-1">
-                  <CheckCircle2 className="h-3.5 w-3.5 text-green-600" />
+                  <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
                   <span>No Spam</span>
                 </div>
                 <div className="flex items-center gap-1">
-                  <CheckCircle2 className="h-3.5 w-3.5 text-green-600" />
+                  <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
                   <span>100% Secure</span>
                 </div>
               </div>
@@ -477,7 +477,7 @@ const HomeHeroSection: React.FC = () => {
 
   return (
     <>
-      <section className="relative bg-gradient-to-br from-slate-50 via-white to-blue-50 lg:py-4 py-4 overflow-hidden" aria-labelledby="home-heading">
+      <section className="relative bg-gradient-to-br from-slate-50 via-white to-sky-50 lg:py-4 py-4 overflow-hidden" aria-labelledby="home-heading">
         {/* Background decorative elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           {/* Static gradient orbs (Optimized for Main Thread) */}
@@ -485,7 +485,7 @@ const HomeHeroSection: React.FC = () => {
             className="absolute top-20 right-10 w-96 h-96 bg-gradient-to-br from-orange-200 to-orange-100 rounded-full blur-3xl opacity-30 contains-strict"
           />
           <div
-            className="absolute bottom-20 left-10 w-96 h-96 bg-gradient-to-tr from-blue-200 to-blue-100 rounded-full blur-3xl opacity-20 contains-strict"
+            className="absolute bottom-20 left-10 w-96 h-96 bg-gradient-to-tr from-sky-200 to-sky-100 rounded-full blur-3xl opacity-20 contains-strict"
           />
         </div>
 

@@ -8,8 +8,8 @@
   display: flex;
   align-items: center;
   width: 100%;
-  border: 1px solid #d1d5db;
-  /* border-gray-300 */
+  border: 1px solid #cad5e2;
+  /* border-slate-300 */
   border-radius: 0.5rem;
   /* rounded-lg */
   /* transition removed for performance - eliminates forced reflows */
@@ -24,9 +24,9 @@
   /* focus:ring-2 focus:ring-orange-500/50 */
 }
 
-.phone-input-container.border-red-500 {
-  border-color: #ef4444;
-  /* border-red-500 */
+.phone-input-container.border-rose-500 {
+  border-color: #ff2056;
+  /* border-rose-500 */
 }
 
 /* Style for the country select dropdown */
@@ -34,10 +34,10 @@
   /* Remove default margin/padding */
   margin: 0;
   padding: 0;
-  border-right: 1px solid #d1d5db;
+  border-right: 1px solid #cad5e2;
   /* Separator */
-  background-color: #f9fafb;
-  /* bg-gray-50 */
+  background-color: #f8fafc;
+  /* bg-slate-50 */
   border-top-left-radius: 0.5rem;
   border-bottom-left-radius: 0.5rem;
 }
@@ -56,8 +56,8 @@
 
 /* Style for the dropdown arrow */
 .phone-input-container .PhoneInputCountrySelectArrow {
-  color: #6b7280;
-  /* text-gray-500 */
+  color: #62748e;
+  /* text-slate-500 */
   margin-right: 0.5rem;
 }
 
@@ -107,7 +107,7 @@
 .phone-input-container .PhoneInputInput {
   width: 100%;
   padding: 0.75rem 1rem;
-  border: 1px solid #d1d5db;
+  border: 1px solid #cad5e2;
   border-radius: 0.5rem;
   font-size: 0.875rem;
   color: #1e293b;
@@ -124,8 +124,8 @@
   box-shadow: 0 0 0 2px rgba(255, 140, 0, 0.2);
 }
 
-.phone-input-container.border-red-500 .PhoneInputInput {
-  border-color: #ef4444;
+.phone-input-container.border-rose-500 .PhoneInputInput {
+  border-color: #ff2056;
 }
 
 .phone-input-container .PhoneInputCountry {

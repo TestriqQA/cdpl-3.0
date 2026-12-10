@@ -45,7 +45,7 @@ const CareerPathSection: React.FC<CareerPathSectionProps> = ({ data }) => {
     <CourseSection id={id} tone="muted">
       <SectionHeader id={id} eyebrow="Your Future Awaits" heading={careerPathContent.title} intro={careerPathContent.description} />
       {careerPathContent.subtitle && (
-        <p className="mt-3 flex items-center justify-center gap-2 text-center text-base font-medium text-slate-700">
+        <p className="mt-3 flex items-center justify-center gap-2 text-center text-base font-semibold text-slate-700">
           <Target className="h-5 w-5 shrink-0 text-brand" aria-hidden="true" />
           {careerPathContent.subtitle}
         </p>
@@ -58,29 +58,29 @@ const CareerPathSection: React.FC<CareerPathSectionProps> = ({ data }) => {
               <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${tileColour(index)}`} aria-hidden="true">
                 <Briefcase className="h-4 w-4" />
               </span>
-              <h3 className="min-w-0 text-base font-bold leading-snug text-slate-900">{path.role}</h3>
+              <h3 className="min-w-0 text-title-sm text-slate-900">{path.role}</h3>
               {path.trending && (
-                <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-orange-50 px-2 py-0.5 text-[11px] font-bold text-orange-700 ring-1 ring-orange-200">
+                <span className="ml-auto inline-flex shrink-0 items-center gap-1 rounded-full bg-orange-50 px-2 py-0.5 text-xs font-bold text-orange-700 ring-1 ring-orange-200">
                   <TrendingUp className="h-3 w-3" aria-hidden="true" />
                   Hot
                 </span>
               )}
             </div>
 
-            <p className="mt-3 text-sm leading-relaxed text-slate-600">{path.description}</p>
+            <p className="mt-3 text-body-sm text-slate-600">{path.description}</p>
 
             {path.salaryRange && (
               <p className="mt-3 flex items-baseline gap-2">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Salary Range</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-slate-500">Salary Range</span>
                 <span className="text-base font-bold text-emerald-700">{path.salaryRange}</span>
               </p>
             )}
 
             <div className="mt-3">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Core Skills</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Core Skills</p>
               <ul className="mt-1.5 flex flex-wrap gap-1">
                 {path.skills.map((skill, i) => (
-                  <li key={i} className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+                  <li key={i} className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
                     {skill}
                   </li>
                 ))}
@@ -88,10 +88,10 @@ const CareerPathSection: React.FC<CareerPathSectionProps> = ({ data }) => {
             </div>
 
             <div className="mt-3">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-slate-500">Career Opportunities</p>
+              <p className="text-xs font-bold uppercase tracking-wider text-slate-500">Career Opportunities</p>
               <ul className="mt-1.5 flex flex-wrap gap-1">
                 {path.opportunities.map((opportunity, i) => (
-                  <li key={i} className="rounded-full border border-orange-100 bg-orange-50/60 px-2 py-0.5 text-xs font-medium text-slate-700">
+                  <li key={i} className="rounded-full border border-orange-100 bg-orange-50/60 px-2 py-0.5 text-xs font-semibold text-slate-700">
                     {opportunity}
                   </li>
                 ))}

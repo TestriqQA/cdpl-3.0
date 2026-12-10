@@ -30,44 +30,44 @@ const CategoryHero: React.FC<CategoryHeroProps> = ({ category, post }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Category Title */}
         <div className="mb-6">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-3">
+          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-3">
             {category.name}
           </h1>
-          <p className="text-lg text-gray-700 leading-relaxed">
+          <p className="text-lg text-slate-700 leading-relaxed">
             {category.description}
           </p>
         </div>
 
         {/* Featured Article Card */}
-        <article className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-gray-100">
+        <article className="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-slate-100">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center p-8 md:p-12">
             {/* Left Column - Content */}
             <div className="space-y-6">
               {/* Category Badge */}
               <div className="flex items-center gap-3">
                 <span
-                  className={`inline-block px-3 py-1 ${category.color?.bg || 'bg-gray-100'} ${category.color?.text || 'text-gray-800'} text-xs font-semibold rounded-md`}
+                  className={`inline-block px-3 py-1 ${category.color?.bg || 'bg-slate-100'} ${category.color?.text || 'text-slate-800'} text-xs font-semibold rounded-md`}
                 >
                   Latest in {category.name}
                 </span>
               </div>
 
               {/* Title - Optimized for readability */}
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 leading-tight">
                 {featuredPost.title}
               </h2>
 
               {/* Description - Optimal reading color */}
-              <p className="text-gray-700 text-lg leading-relaxed">
+              <p className="text-slate-700 text-lg leading-relaxed">
                 {featuredPost.excerpt}
               </p>
 
               {/* Meta Information - Subtle but readable */}
-              <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-gray-600">
+              <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-slate-600">
                 {author?.name && (
                   <div className="flex items-center gap-2">
                     <User className="w-4 h-4 text-indigo-600" />
-                    <span className="font-medium">{author.name}</span>
+                    <span className="font-semibold">{author.name}</span>
                   </div>
                 )}
                 {featuredPost.publishDate && (
@@ -97,7 +97,7 @@ const CategoryHero: React.FC<CategoryHeroProps> = ({ category, post }) => {
 
             {/* Right Column - Featured Image */}
             <div className="flex items-center justify-center">
-              <div className="w-full h-80 bg-gradient-to-br from-gray-50 to-gray-100 rounded-xl shadow-md overflow-hidden flex items-center justify-center border border-gray-200">
+              <div className="w-full h-80 bg-gradient-to-br from-slate-50 to-slate-100 rounded-xl shadow-md overflow-hidden flex items-center justify-center border border-slate-200">
                 {featuredPost.featuredImage ? (
                   <Image
                     src={featuredPost.featuredImage}
@@ -108,7 +108,7 @@ const CategoryHero: React.FC<CategoryHeroProps> = ({ category, post }) => {
                     priority
                   />
                 ) : (
-                  <div className="flex flex-col items-center justify-center text-gray-400">
+                  <div className="flex flex-col items-center justify-center text-slate-400">
                     <svg
                       className="w-20 h-20 mb-4"
                       fill="none"
@@ -122,7 +122,7 @@ const CategoryHero: React.FC<CategoryHeroProps> = ({ category, post }) => {
                         d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
                       />
                     </svg>
-                    <p className="text-gray-600 text-sm font-medium">Featured Article Image</p>
+                    <p className="text-slate-600 text-sm font-semibold">Featured Article Image</p>
                   </div>
                 )}
               </div>

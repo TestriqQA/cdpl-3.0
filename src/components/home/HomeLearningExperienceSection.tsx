@@ -16,17 +16,17 @@ const STEPS = [
     icon: Video,
     title: 'Live Interactive Classes',
     description: 'Attend live sessions with industry experts, ask questions in real-time, and collaborate with peers.',
-    tile: 'bg-blue-600',
-    text: 'text-blue-600',
-    hover: 'hover:border-blue-200',
+    tile: 'bg-sky-600',
+    text: 'text-sky-700',
+    hover: 'hover:border-sky-200',
   },
   {
     icon: FileText,
     title: 'Comprehensive Materials',
     description: 'Access to detailed study materials, recorded sessions, and lifetime learning resources.',
-    tile: 'bg-purple-600',
-    text: 'text-purple-600',
-    hover: 'hover:border-purple-200',
+    tile: 'bg-violet-600',
+    text: 'text-violet-600',
+    hover: 'hover:border-violet-200',
   },
   {
     icon: Code,
@@ -40,17 +40,17 @@ const STEPS = [
     icon: Users,
     title: '1:1 Mentorship',
     description: 'Personal guidance from mentors with extensive industry experience at top companies.',
-    tile: 'bg-green-600',
-    text: 'text-green-600',
-    hover: 'hover:border-green-200',
+    tile: 'bg-emerald-600',
+    text: 'text-emerald-600',
+    hover: 'hover:border-emerald-200',
   },
   {
     icon: Award,
     title: 'Industry Certifications',
     description: 'Prepare for globally recognized certifications like ISTQB, AWS, and more with expert guidance.',
-    tile: 'bg-red-600',
-    text: 'text-red-600',
-    hover: 'hover:border-red-200',
+    tile: 'bg-rose-600',
+    text: 'text-rose-600',
+    hover: 'hover:border-rose-200',
   },
   {
     icon: Headphones,
@@ -76,7 +76,7 @@ export default function HomeLearningExperienceSection() {
       aria-labelledby="learning-experience-heading"
     >
       {/* Soft colour wash behind the timeline */}
-      <div aria-hidden="true" className="pointer-events-none absolute -right-32 top-24 h-96 w-96 rounded-full bg-gradient-to-br from-purple-200 to-blue-100 opacity-30 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-32 top-24 h-96 w-96 rounded-full bg-gradient-to-br from-violet-200 to-sky-100 opacity-30 blur-3xl" />
 
       <div className="relative mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
         {/* Intro + outcome (sticky on desktop) */}
@@ -87,11 +87,11 @@ export default function HomeLearningExperienceSection() {
             </span>
             <h2
               id="learning-experience-heading"
-              className="mt-4 text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl lg:leading-tight"
+              className="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl lg:text-5xl lg:leading-tight"
             >
               How We Make You <span className="text-brand">Job-Ready</span>
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-gray-600">
+            <p className="mt-4 text-lg leading-relaxed text-slate-600">
               Our proven methodology combines live training, hands-on projects, and expert mentorship to ensure you&apos;re ready for the industry from day one.
             </p>
 
@@ -136,8 +136,8 @@ export default function HomeLearningExperienceSection() {
                 <p className={`text-xs font-bold uppercase tracking-wider ${step.text}`}>
                   Step {String(i + 1).padStart(2, '0')}
                 </p>
-                <h3 className="mt-1 text-lg font-bold text-gray-900 sm:text-xl">{step.title}</h3>
-                <p className="mt-1.5 leading-relaxed text-gray-600">{step.description}</p>
+                <h3 className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">{step.title}</h3>
+                <p className="mt-1.5 leading-relaxed text-slate-600">{step.description}</p>
               </div>
             </li>
           ))}

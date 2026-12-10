@@ -12,7 +12,7 @@ export default function AffiliateFaqSection() {
             subtitle="Commission, payouts, approval and what you can promote: everything you need to know before you apply."
             items={AFFILIATE_FAQS}
             categories={AFFILIATE_FAQ_CATEGORIES}
-            className="bg-gray-50"
+            className="bg-slate-50"
         />
     );
 }

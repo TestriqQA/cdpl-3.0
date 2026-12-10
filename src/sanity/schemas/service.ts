@@ -93,7 +93,7 @@ export default defineType({
             title: 'Card Gradient',
             type: 'string',
             group: 'meta',
-            description: 'Tailwind gradient utilities for the listing card header, e.g. "from-purple-500 to-blue-600".',
+            description: 'Tailwind gradient utilities for the listing card header, e.g. "from-violet-500 to-sky-600".',
         }),
         defineField({
             name: 'features',

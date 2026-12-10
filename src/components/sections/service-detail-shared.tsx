@@ -23,7 +23,7 @@ export const TILE_COLOURS = [
   'bg-sky-600',
   'bg-rose-600',
   'bg-amber-500',
-  'bg-purple-600',
+  'bg-violet-600',
 ] as const;
 
 export const tileColour = (i: number) => TILE_COLOURS[i % TILE_COLOURS.length];
@@ -47,10 +47,10 @@ export function ServiceSectionHeader({
       <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
         {pill}
       </span>
-      <h2 id={id} className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+      <h2 id={id} className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
         {title}
       </h2>
-      {intro && <p className="mt-4 text-lg leading-relaxed text-gray-600">{intro}</p>}
+      {intro && <p className="mt-4 text-lg leading-relaxed text-slate-600">{intro}</p>}
     </div>
   );
 }

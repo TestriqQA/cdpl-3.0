@@ -116,7 +116,7 @@ export default function CourseCareer({ id, tone, data, courseName, sourceName }:
           {data.rolesBadges && data.rolesBadges.length > 0 && (
             <ul className="mt-5 flex flex-wrap gap-2">
               {data.rolesBadges.map((b) => (
-                <li key={b} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700">
+                <li key={b} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-semibold text-slate-700">
                   <BadgeCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                   {b}
                 </li>
@@ -146,13 +146,13 @@ export default function CourseCareer({ id, tone, data, courseName, sourceName }:
                     className="flex h-20 flex-col items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 text-center transition hover:border-orange-200 hover:shadow-sm"
                   >
                     {logo && <Image src={logo} alt="" width={96} height={28} className="h-7 w-auto max-w-[6rem] object-contain" />}
-                    <span className={logo ? "text-xs font-medium text-slate-500" : "text-sm font-semibold text-slate-800"}>{c}</span>
+                    <span className={logo ? "text-xs font-semibold text-slate-500" : "text-sm font-semibold text-slate-800"}>{c}</span>
                   </li>
                 );
               })}
             </ul>
             {data.companiesNote && (
-              <p className="mt-5 text-center text-sm font-medium text-slate-600">{data.companiesNote}</p>
+              <p className="mt-5 text-center text-sm font-semibold text-slate-600">{data.companiesNote}</p>
             )}
           </section>
         )}

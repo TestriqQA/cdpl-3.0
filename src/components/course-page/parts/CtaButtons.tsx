@@ -28,7 +28,7 @@ const STYLES = {
     secondary: "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
   },
   band: {
-    primary: "bg-white text-orange-600 shadow-md hover:bg-orange-50",
+    primary: "bg-white text-orange-700 shadow-md hover:bg-orange-50",
     secondary: "border-2 border-white/80 text-white hover:bg-white/10",
   },
 };

@@ -30,7 +30,7 @@ const BlogAuthorInfo: React.FC<BlogAuthorInfoProps> = ({ author, publishDate, re
                         src={author.avatar || "/images/user1.jpg"}
                         alt={author.name}
                         fill
-                        className="rounded-full border-2 border-blue-600 object-cover"
+                        className="rounded-full border-2 border-sky-600 object-cover"
                         sizes="(max-width: 640px) 64px, (max-width: 768px) 80px, (max-width: 1024px) 96px, 112px"
                     />
                 </Link>
@@ -40,29 +40,29 @@ const BlogAuthorInfo: React.FC<BlogAuthorInfoProps> = ({ author, publishDate, re
                         src={author.avatar || "/images/user1.jpg"}
                         alt={author.name}
                         fill
-                        className="rounded-full border-2 border-blue-600 object-cover"
+                        className="rounded-full border-2 border-sky-600 object-cover"
                     />
                 </div>
             )}
             <div className="text-center sm:text-left">
                 {author.slug ? (
-                    <Link href={`/blog/author/${author.slug}`} className="font-semibold text-base sm:text-lg text-gray-600 hover:text-blue-600 transition-colors">
+                    <Link href={`/blog/author/${author.slug}`} className="font-semibold text-base sm:text-lg text-slate-600 hover:text-sky-700 transition-colors">
                         {author.name}
                     </Link>
                 ) : (
-                    <span className="font-semibold text-base sm:text-lg text-gray-600">
+                    <span className="font-semibold text-base sm:text-lg text-slate-600">
                         {author.name}
                     </span>
                 )}
                 {author.bio && (
-                    <p className="text-xs sm:text-sm text-gray-700">
+                    <p className="text-xs sm:text-sm text-slate-700">
                         {author.bio}
                     </p>
                 )}
                 <div className="flex items-center gap-2 mt-2 justify-center sm:justify-start">
-                    <span className="text-xs text-gray-500">{formattedDate}</span>
-                    <span className="text-gray-400">•</span>
-                    <span className="text-xs text-gray-500">{displayReadTime}</span>
+                    <span className="text-xs text-slate-500">{formattedDate}</span>
+                    <span className="text-slate-400">•</span>
+                    <span className="text-xs text-slate-500">{displayReadTime}</span>
                 </div>
             </div>
         </div>

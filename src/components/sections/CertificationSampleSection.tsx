@@ -11,10 +11,10 @@ export default function CertificationSampleSection() {
                         <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
                         Gold Standard Verification
                     </span>
-                    <h2 id="cert-sample-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                    <h2 id="cert-sample-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
                         Authenticity you can <span className="text-brand">trust</span>
                     </h2>
-                    <p className="mt-4 text-lg leading-relaxed text-gray-600">
+                    <p className="mt-4 text-lg leading-relaxed text-slate-600">
                         Our certificates are more than just images. They are digital assets backed by a secure, real-time
                         registry. Recruiters can verify credentials instantly, ensuring that every CDPL scholar gets the
                         recognition they deserve.
@@ -39,7 +39,7 @@ export default function CertificationSampleSection() {
                             sizes="(max-width: 640px) 95vw, (max-width: 1024px) 80vw, 640px"
                             quality={50}
                         />
-                        <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-slate-600">
+                        <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-semibold text-slate-600">
                             <ShieldCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                             Every certificate carries a unique, verifiable ID
                         </figcaption>
