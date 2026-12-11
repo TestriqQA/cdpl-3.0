@@ -27,6 +27,7 @@ import {
     refreshMetaCookies,
     savePrefill,
     gaEvent,
+    markPostRegistration,
     trackPixel,
     type Attribution,
 } from '@/lib/landing-pages/attribution';
@@ -231,6 +232,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                 whatsapp_number: whatsapp,
                 email: email.trim(),
             });
+            markPostRegistration();
             go('done', 'forward');
         } catch {
             setErrors({

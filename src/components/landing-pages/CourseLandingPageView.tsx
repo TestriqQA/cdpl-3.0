@@ -36,7 +36,6 @@ const cssVar = (name: string, value: string | number) => ({ [`--${name}`]: value
 
 export default function CourseLandingPageView({ page, reviews }: { page: CourseLandingPage; reviews: Review[] }) {
     const workshopPath = `/workshop/${page.workshopSlug}`;
-    const postRegistrationHref = `${workshopPath}?track=${page.workshopSlug}&source=post_registration`;
     const stops = page.curriculum.modules;
 
     return (
@@ -76,7 +75,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             trackLabel={page.form.trackLabel}
                             trackOptions={page.form.trackOptions}
                             statusOptions={page.form.statusOptions}
-                            workshopHref={postRegistrationHref}
+                            workshopHref={workshopPath}
                             workshopHeading={page.workshopBridge.heading}
                             workshopCta={page.workshopBridge.cta}
                             workshopBody={page.workshopBridge.body}
