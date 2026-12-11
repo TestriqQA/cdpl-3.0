@@ -1,13 +1,7 @@
 import type { Metadata } from "next";
 import { generateStaticPageMetadata } from "@/lib/metadata-generator";
-import {
-  generateReviewSchema,
-  generateBreadcrumbSchema,
-  generateWebPageSchema,
-  generateReviewsPageAllSchemas
-} from "@/lib/schema-generators";
-import { STATISTICS } from "@/lib/seo-config";
-import { getAllReviews } from "src/data/reviews";
+import { generateBreadcrumbSchema, generateReviewsPageAllSchemas } from "@/lib/schema-generators";
+import { getGoogleReviews } from "@/lib/reviews";
 import JsonLd from "@/components/JsonLd";
 
 // Revalidate content periodically (change to 0 if you fetch SSR)
@@ -25,7 +19,6 @@ export const revalidate = 120;
 // BLG-010 for Header/Footer/SpecialOfferBanner in app/layout.tsx.
 import ReviewsHeroSection from "@/components/sections/ReviewsHeroSection";
 import ReviewsVideoSection from "@/components/sections/ReviewsVideoSection";
-import ReviewsFeedbackSection from "@/components/sections/ReviewsFeedbackSection";
 import ReviewsGoogleSection from "@/components/sections/ReviewsGoogleSection";
 import ReviewsCtaJoinSection from "@/components/sections/ReviewsCtaJoinSection";
 import { SITE_STATS, STAT_TEXT } from "@/lib/site-stats";
@@ -50,24 +43,15 @@ export const metadata: Metadata = generateStaticPageMetadata({
   image: "/og-images/reviews-og.webp",
 });
 
-export default function Page() {
-  // 1. Get all reviews data
-  const allReviews = getAllReviews();
-
-  // 2. Prepare data for schema consolidation
-  const reviewSchemaInput = allReviews.map(review => ({
-    author: review.name,
-    rating: review.rating,
-    text: review.quote,
-    role: review.role
-  }));
+export default async function Page() {
+  const { reviews } = await getGoogleReviews();
 
   const breadcrumbItems = [
     { name: "Home", url: "/" },
     { name: "Reviews", url: "/reviews" },
   ];
 
-  const consolidatedSchemas = generateReviewsPageAllSchemas(reviewSchemaInput);
+  const consolidatedSchemas = generateReviewsPageAllSchemas();
 
   return (
     <div className="bg-white text-neutral-900">
@@ -77,9 +61,8 @@ export default function Page() {
         <JsonLd key={`reviews-schema-${index}`} id={`reviews-schema-${index}`} schema={schema} />
       ))}
 
-      <ReviewsHeroSection />
+      <ReviewsHeroSection reviews={reviews} />
       <ReviewsVideoSection />
-      <ReviewsFeedbackSection />
       <ReviewsGoogleSection />
       <ReviewsCtaJoinSection />
     </div>

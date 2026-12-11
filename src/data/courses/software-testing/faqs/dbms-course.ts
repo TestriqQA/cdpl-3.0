@@ -14,7 +14,7 @@ export const DBMS_FAQS: QA[] = [
     },
     {
         question: "What is the duration?",
-        answer: "20 hours of live, mentor-led training plus lifetime access to recordings and resources.",
+        answer: "30 hours of live, mentor-led training plus lifetime access to recordings and resources.",
         category: "Curriculum",
     },
     {

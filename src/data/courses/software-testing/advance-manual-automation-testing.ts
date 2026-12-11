@@ -46,7 +46,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
   schema: {
     name: "Advanced Manual & Automation Testing Master Program",
     description: "Master ISTQB Manual Testing + Selenium, Cypress, API, Mobile. Get dual certified and placed in top QA roles.",
-    duration: "P4M",
+    duration: "PT180H",
     howTo: {
       name: "How to Enroll in CDPL Advance Manual & Automation Testing Program",
       description: "A step-by-step guide to enrolling in our specialized Selenium and API Automation Master Program.",
@@ -251,7 +251,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
 
   testimonials: {
     heading: "Student [[Success Stories]]",
-    intro: "Join 6000+ QA engineers placed in top firms",
+    intro: "Join {studentsPlaced} CDPL learners placed in top firms",
     outro:
       "All reviews cite **job outcomes**, **real project work**, and **automation-first skills** (Selenium, Cypress, Playwright, API, CI/CD)-the exact keywords hiring managers search for.",
   },
@@ -309,7 +309,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
     intro:
       "Learn **what is selenium testing**, **what is ui testing**, and **mobile automation testing** in our 180-hour Master Program. Next cohort starts in **2 days**. Limited seats in Mumbai/Thane.",
     actions: [
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call +91 788-83-83-788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call +91 78883 83788" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email contact@cinutedigital.com" },
     ],
     highlights: [

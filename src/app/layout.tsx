@@ -38,6 +38,7 @@ import { draftMode } from "next/headers";
 import { VisualEditing } from "next-sanity/visual-editing";
 import { SiteStatsProvider } from "@/components/stats/SiteStatsProvider";
 import { getSiteStats } from "@/lib/live-stats";
+import DevEmailNotice from "@/components/DevEmailNotice";
 
 const inter = localFont({
   src: './fonts/inter-variable.woff2',
@@ -152,9 +153,10 @@ export default async function RootLayout({
 
       <body className={`${inter.variable} font-sans antialiased`}>
         <SiteStatsProvider value={siteStats}>
-        <SiteChrome>
+        <SiteChrome keepOnLanding>
           <MetaPixel />
-
+        </SiteChrome>
+        <SiteChrome>
           <div className="sticky top-0 z-[100] w-full">
             <SpecialOfferBanner />
             <Header />
@@ -165,12 +167,15 @@ export default async function RootLayout({
 
         <SiteChrome>
           <Footer />
+        </SiteChrome>
+        <SiteChrome keepOnLanding>
           <GoogleAnalytics />
         </SiteChrome>
 
         {/* BLG-139: only mounted inside the Sanity Presentation tool —
             connects the previewed page to the Studio. */}
         {isDraftMode && <VisualEditing />}
+        {process.env.NODE_ENV === "development" && process.env.EMAIL_DEV_LOG === "true" && <DevEmailNotice />}
         </SiteStatsProvider>
       </body>
     </html>

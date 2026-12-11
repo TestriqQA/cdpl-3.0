@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
-import { ArrowRight, Phone, Mail, MapPin, Check, Zap } from "lucide-react";
 import Link from "next/link";
+import { ArrowRight, Check, Mail, MapPin, Phone, Zap } from "lucide-react";
 import EnrollModal from "@/components/EnrollModal";
-import Image from "next/image";
+import { GRID_GAP, SPACE, TONE_BG } from "@/components/course-page/parts/Section";
+import { buttonClass } from "@/components/course-page/parts/CtaButtons";
 
 interface CTASectionProps {
   data: {
@@ -24,183 +25,95 @@ interface CTASectionProps {
   };
 }
 
+/**
+ * Closing band in the course pages' two tones: an orange top with the ask and
+ * the benefits, and a black base with the phone, email and address.
+ */
 const CtaSection: React.FC<CTASectionProps> = ({ data }) => {
   const { ctaContent } = data;
   const courseName = data.courseName || "Course";
+  const id = "cta-section";
 
   const [isPopupOpen, setIsPopupOpen] = useState(false);
   const [popupSource, setPopupSource] = useState("");
 
+  const sourcePrefix = `(${data.location || "City"} ${data.courseName || "Course"}) - CTA Section`;
   const openPopup = (source: string) => {
     setPopupSource(source);
     setIsPopupOpen(true);
   };
 
-  return (
-    <section id="cta-section" className="relative overflow-hidden bg-gradient-to-br from-white via-indigo-50 to-violet-50">
-      {/* Soft background shapes */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-20 -left-24 h-80 w-80 rounded-full bg-indigo-200/40 blur-3xl" />
-        <div className="absolute -bottom-28 -right-28 h-96 w-96 rounded-full bg-violet-200/40 blur-3xl" />
-        <div className="absolute top-1/2 left-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-pink-200/30 blur-3xl" />
-      </div>
+  const contacts = [
+    { Icon: Phone, label: "Phone", value: ctaContent.contactInfo.phone, href: `tel:${ctaContent.contactInfo.phone.replace(/[^+\d]/g, "")}` },
+    { Icon: Mail, label: "Email", value: ctaContent.contactInfo.email, href: `mailto:${ctaContent.contactInfo.email}` },
+    { Icon: MapPin, label: "Location", value: ctaContent.contactInfo.address },
+  ];
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div
-          className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12" // Changed items-start to items-center for better image alignment visually
-        >
-          {/* LEFT: Content + Benefits */}
-          <div className="lg:col-span-7">
-            {/* Special offer badge */}
-            <div
-              className="mb-4 inline-flex items-center gap-2 rounded-full border border-amber-200 bg-gradient-to-r from-amber-50 to-orange-50 px-3 py-1.5 shadow-sm"
-            >
-              <Zap className="h-4 w-4 fill-amber-500 text-amber-500" />
-              <span className="text-xs font-semibold text-amber-900">
+  return (
+    <section id={id} aria-labelledby={`${id}-heading`} className={`scroll-mt-32 ${TONE_BG.muted}`}>
+      <div className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 ${SPACE.section}`}>
+        <div className="overflow-hidden rounded-3xl text-white shadow-lg">
+          {/* Orange top: the ask */}
+          <div className="relative overflow-hidden bg-gradient-to-br from-orange-500 via-orange-500 to-amber-500 px-6 py-10 sm:px-10 lg:py-12">
+            <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/15 blur-2xl" />
+            <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-amber-300/30 blur-2xl" />
+
+            <div className="relative mx-auto max-w-3xl text-center">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white">
+                <Zap className="h-3.5 w-3.5 fill-white" aria-hidden="true" />
                 Limited Time: 20% Discount Available!
               </span>
-            </div>
+              <h2 id={`${id}-heading`} className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+                {ctaContent.title}
+              </h2>
+              <p className="mt-3 text-lg font-semibold text-white">{ctaContent.subtitle}</p>
+              <p className="mt-3 text-base leading-relaxed text-white/90">{ctaContent.description}</p>
 
-            <h2
-              className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl"
-            >
-              {ctaContent.title}
-            </h2>
-
-            <p
-              className="mt-3 text-lg font-semibold text-indigo-700"
-            >
-              {ctaContent.subtitle}
-            </p>
-
-            <p
-              className="mt-4 max-w-2xl text-base leading-relaxed text-slate-700"
-            >
-              {ctaContent.description}
-            </p>
-
-            {/* Benefits List */}
-            {ctaContent.benefits && ctaContent.benefits.length > 0 && (
-              <div
-                className="mt-8 space-y-3"
-              >
-                {ctaContent.benefits.map((benefit, index) => (
-                  <div
-                    key={index}
-                    className="flex items-start gap-3"
-                  >
-                    <div className="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-green-400 to-emerald-500">
-                      <Check className="h-4 w-4 text-white" />
-                    </div>
-                    <span className="text-base font-medium text-slate-800">
+              {ctaContent.benefits && ctaContent.benefits.length > 0 && (
+                <ul className="mx-auto mt-6 grid max-w-2xl gap-2.5 text-left sm:grid-cols-2">
+                  {ctaContent.benefits.map((benefit, index) => (
+                    <li key={index} className="flex items-start gap-2.5 text-sm font-medium text-white sm:text-base">
+                      <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-white text-orange-600" aria-hidden="true">
+                        <Check className="h-3.5 w-3.5" />
+                      </span>
                       {benefit}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
+                    </li>
+                  ))}
+                </ul>
+              )}
 
-            <div
-              className="mt-8 flex flex-col gap-3 sm:flex-row"
-            >
-              <button
-                onClick={() => openPopup(`(${data.location || 'City'} ${data.courseName || 'Course'}) - CTA Section - Enroll Now`)}
-                className="group inline-flex items-center justify-center cursor-pointer rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-8 py-3.5 font-semibold text-white shadow-lg transition hover:shadow-xl"
-              >
-                Enroll Now
-                <ArrowRight className="ml-2 h-5 w-5 transition group-hover:translate-x-0.5" />
-              </button>
-
-              <button
-                onClick={() => openPopup(`(${data.location || 'City'} ${data.courseName || 'Course'}) - CTA Section - Get Free Demo`)}
-                className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-8 py-3.5 font-semibold text-slate-800 shadow-sm transition hover:border-slate-400 hover:shadow-md cursor-pointer"
-              >
-                Get Free Demo
-              </button>
-            </div>
-
-            {/* Contact Info Cards */}
-            <div
-              className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3"
-            >
-              {/* Phone */}
-              <div className="group rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:shadow-md">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-violet-500">
-                  <Phone className="h-5 w-5 text-white" />
-                </div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                  Phone
-                </p>
-                <Link
-                  href={`tel:${ctaContent.contactInfo.phone}`}
-                  className="mt-1 block text-sm font-semibold text-slate-900 transition group-hover:text-indigo-600"
-                >
-                  {ctaContent.contactInfo.phone}
-                </Link>
-              </div>
-
-              {/* Email */}
-              <div className="group rounded-xl border border-slate-200 bg-white p-4 lg:p-2 xl:p-4 shadow-sm transition hover:shadow-md">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-violet-500">
-                  <Mail className="h-5 w-5 text-white" />
-                </div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                  Email
-                </p>
-                <Link
-                  href={`mailto:${ctaContent.contactInfo.email}`}
-                  className="mt-1 block text-sm lg:text-xs xl:text-sm font-semibold text-slate-900 transition group-hover:text-indigo-600"
-                >
-                  {ctaContent.contactInfo.email}
-                </Link>
-              </div>
-
-              {/* Location */}
-              <div className="group rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition hover:shadow-md">
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-violet-500">
-                  <MapPin className="h-5 w-5 text-white" />
-                </div>
-                <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                  Location
-                </p>
-                <p className="mt-1 text-sm font-semibold text-slate-900">
-                  {ctaContent.contactInfo.address}
-                </p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
+                <button type="button" onClick={() => openPopup(`${sourcePrefix} - Enroll Now`)} className={buttonClass("band")}>
+                  Enroll Now
+                  <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                </button>
+                <button type="button" onClick={() => openPopup(`${sourcePrefix} - Get Free Demo`)} className={buttonClass("band", false)}>
+                  Get Free Demo
+                </button>
               </div>
             </div>
           </div>
 
-          {/* RIGHT: Illustration */}
-          <div className="lg:col-span-5 relative mt-8 lg:mt-0">
-            <div className="relative mx-auto max-w-md lg:max-w-none">
-              {/* Background accent - reduced opacity/blur for cleaner look behind illustration */}
-              <div className="absolute -top-10 -right-10 h-64 w-64 rounded-full bg-gradient-to-br from-indigo-400 to-violet-400 opacity-20 blur-3xl"></div>
-              <div className="absolute -bottom-10 -left-10 h-64 w-64 rounded-full bg-gradient-to-br from-emerald-400 to-cyan-400 opacity-20 blur-3xl"></div>
-
-              <div className="relative overflow-hidden rounded-2xl shadow-2xl border border-white/20">
-                {/* Embed the generated illustration here. I will use the path of the generated image.
-                    Wait, I can't hardcode the dynamic generated path unless I know it.
-                    I should use the artifact mechanism or move the file to public/images
-                    for direct Next.js usage.
-                    Since I cannot move files to 'public' easily without exact path knowledge of where 'public' is relative to here
-                    (it is usually src/../public or similar).
-                    I will check file structure for public folder.
-                 */}
-                {/* For now I'll use a placeholder or assume I'm copying the image.
-                      Let's check if I can just reference a local public image.
-                      I generated the image in artifacts. I should probably move it to the project.
-                   */}
-                {/* I'll use a standard path and assume I'll copy the file in next step. */}
-                <Image
-                  src="/images/tech-career-illustration.png"
-                  alt="Tech Career Success"
-                  width={600}
-                  height={800}
-                  className="w-full h-auto object-cover"
-                />
-              </div>
-            </div>
-          </div>
+          {/* Black base: how to reach us */}
+          <ul className={`grid ${GRID_GAP} bg-slate-950 px-6 py-8 sm:grid-cols-3 sm:px-10`}>
+            {contacts.map(({ Icon, label, value, href }) => (
+              <li key={label} className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand text-white" aria-hidden="true">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">{label}</p>
+                  {href ? (
+                    <Link href={href} className="mt-0.5 block break-words text-sm font-semibold text-white hover:text-orange-300">
+                      {value}
+                    </Link>
+                  ) : (
+                    <p className="mt-0.5 text-sm font-semibold text-white">{value}</p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

@@ -8,7 +8,7 @@ export type AiBootcampFaq = {
 export const AI_BOOTCAMP_FAQS: AiBootcampFaq[] = [
     {
         question: "What is the total duration of the bootcamp?",
-        answer: "The program is an intensive 3-month cohort with 30 hours of core learning, requiring a 6-8 hour weekly commitment. You can complete it at your own pace while maintaining flexibility.",
+        answer: "The program is an intensive 1-month cohort with 30 hours of core learning, requiring a 6-8 hour weekly commitment. You can complete it at your own pace while maintaining flexibility.",
     },
     {
         question: "What is the mode of learning?",

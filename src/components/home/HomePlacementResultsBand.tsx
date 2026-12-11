@@ -3,6 +3,7 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
+import { STAT_TEXT } from '@/lib/site-stats';
 
 /**
  * HomePlacementResultsBand - placement numbers + "View All Success Stories".
@@ -12,9 +13,8 @@ import CountUp from '@/components/ui/CountUp';
  * be the last block of HomePlacementSupportSection.
  */
 
-// Hard-coded figures; the stats branch swaps "Learners Placed" for <SiteStat>.
 const STATS = [
-  { number: '500+', label: 'Learners Placed' },
+  { number: STAT_TEXT.studentsPlaced, label: 'Learners Placed' },
   { number: '1.5×', label: 'Avg Package Growth' },
   { number: '50+', label: 'Cities Covered' },
   { number: '50+', label: 'Hiring Partners' },

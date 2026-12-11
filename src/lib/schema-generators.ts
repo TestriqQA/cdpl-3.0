@@ -507,7 +507,7 @@ export function generateCourseSchema(
   const defaultCourseInstance: Record<string, unknown> = {
     "@type": "CourseInstance",
     courseMode: ["online", "onsite"],
-    courseWorkload: course.duration || "P3M", // Use course duration or default to 3 months
+    ...(course.duration && { courseWorkload: course.duration }),
     ...(course.instructor && {
       instructor: {
         "@type": "Person",
@@ -1575,6 +1575,37 @@ export type HubCourseSchemaItem = {
 };
 
 /**
+ * An ItemList of real courses, each with its own hours. No `offers`: every
+ * price in markup must also be visible on the page (fees arrive with R7).
+ */
+export function generateCourseListSchema(
+  courses: HubCourseSchemaItem[],
+  name: string,
+): WithContext<Record<string, unknown>> | undefined {
+  return generateItemListSchema(
+    courses.map((c) => ({
+      name: c.name,
+      url: c.url,
+      itemSchema: {
+        "@type": "Course",
+        name: c.name,
+        description: c.description,
+        url: getFullUrl(c.url),
+        provider: { "@id": getOrganizationId() },
+        educationalLevel: c.level,
+        hasCourseInstance: {
+          "@type": "CourseInstance",
+          courseMode: ["online", "onsite"],
+          courseWorkload: `PT${c.hours}H`,
+          location: "Mira Road, Mumbai",
+        },
+      },
+    })),
+    name,
+  );
+}
+
+/**
  * The hub describes the courses it actually lists: one ItemList of Course
  * entries built from the hub's own cards.
  *
@@ -1603,27 +1634,7 @@ export function generateDataScienceMachineLearningCategoryPageSchema(
     about: { "@id": getOrganizationId() },
   });
 
-  const itemListSchema = generateItemListSchema(
-    page.courses.map((c) => ({
-      name: c.name,
-      url: c.url,
-      itemSchema: {
-        "@type": "Course",
-        name: c.name,
-        description: c.description,
-        url: getFullUrl(c.url),
-        provider: { "@id": getOrganizationId() },
-        educationalLevel: c.level,
-        hasCourseInstance: {
-          "@type": "CourseInstance",
-          courseMode: ["online", "onsite"],
-          courseWorkload: `PT${c.hours}H`,
-          location: "Mira Road, Mumbai",
-        },
-      },
-    })),
-    "Data Science Courses at CDPL",
-  );
+  const itemListSchema = generateCourseListSchema(page.courses, "Data Science Courses at CDPL");
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 
@@ -2179,7 +2190,7 @@ export function generateContactPageAllSchemas(): WithContext<
       },
       {
         name: "Contact Us",
-        text: "Reach out via phone (+91 98208 53250), email (info@cinutedigital.com), or fill out the inquiry form on our Contact page.",
+        text: `Reach out via phone (${BUSINESS_INFO.phone}), email (${BUSINESS_INFO.email}), or fill out the inquiry form on our Contact page.`,
       },
       {
         name: "Book a Counseling Session",
@@ -3076,7 +3087,7 @@ export function generateOurTeamPageAllSchemas(
     {
       question: "Who are the trainers at CDPL?",
       answer:
-        "CDPL trainers are industry veterans with extensive experience in Software Testing, Data Science, and AI/ML, having worked with top-tier tech companies.",
+        "CDPL's trainers teach Software Testing, Data Science and Business Intelligence. The Our Team page lists each trainer's experience and specialties.",
     },
     {
       question: "Can I get 1-on-1 mentorship from the team?",
@@ -4187,7 +4198,7 @@ export function generatePrivacyPolicyPageAllSchemas(): WithContext<
     {
       question: "How can I contact the Data Controller?",
       answer:
-        "You can contact Cinute Digital Private Limited at contact@cinutedigital.com or +91 788-83-83-788 for any privacy-related inquiries.",
+        "You can contact Cinute Digital Private Limited at contact@cinutedigital.com or +91 78883 83788 for any privacy-related inquiries.",
     },
   ]);
 
@@ -4625,16 +4636,14 @@ export function generateCancellationRefundPolicyPageAllSchemas(): WithContext<
  * Generate a complete 8-point schema set for the Reviews & Testimonials page.
  * Includes: Organization, WebSite, WebPage, FAQPage, ItemList, Review/AggregateRating, HowTo, and SiteNavigation.
  */
-export function generateReviewsPageAllSchemas(
-  reviews: { author: string; rating: number; text: string; role?: string }[],
-): WithContext<Record<string, unknown>>[] {
+export function generateReviewsPageAllSchemas(): WithContext<Record<string, unknown>>[] {
   // NOTE: Organization and WebSite schemas are handled by Root Layout
 
   // 1. WebPage Schema
   const webPageSchema = generateWebPageSchema({
-    name: "Authentic Student Reviews & Testimonials | CDPL",
+    name: "Student Reviews & Testimonials | CDPL",
     description:
-      `Read ${STATISTICS.reviewCount}+ authentic student reviews and success stories for CDPL's software testing, data science, and AI/ML courses.`,
+      `Read ${STATISTICS.reviewCount}+ Google reviews and success stories for CDPL's software testing, data science, and AI/ML courses.`,
     url: "/reviews",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -4643,33 +4652,15 @@ export function generateReviewsPageAllSchemas(
   // 4. FAQPage Schema
   const faqSchema = generateFAQSchema([
     {
-      question: "Are CDPL student reviews authentic?",
+      question: "Where do CDPL's reviews come from?",
       answer:
-        "Yes, 100% of our reviews come from verified students who have completed our training programs and achieved career breakthroughs.",
-    },
-    {
-      question: "How are CDPL reviews collected?",
-      answer:
-        "We collect feedback through post-course surveys, placement success interviews, and direct student submissions to ensure transparency.",
+        "Learners post them on CDPL's Google Business Profile, Sulekha and Justdial. The reviews on this page are taken from those platforms.",
     },
     {
       question: "What is CDPL's overall student rating?",
-      answer: `CDPL is proudly rated ${STATISTICS.rating}/5 based on ${STATISTICS.reviewCount} verified student reviews.`,
+      answer: `CDPL is rated ${STATISTICS.rating}/5 based on ${STATISTICS.reviewCount} Google reviews.`,
     },
   ]);
-
-  // 5. ItemList Schema (Featured Success Stories)
-  const itemListSchema = generateItemListSchema(
-    reviews.slice(0, 15).map((r) => ({
-      name: `Success Story: ${r.author} (${r.role || "Student"})`,
-      description: r.text.substring(0, 150) + "...",
-      url: "/reviews",
-      type: "Review",
-      author: r.author,
-      rating: r.rating,
-    })),
-    "Top Student Success Stories and Testimonials",
-  );
 
   // 6. Review / Aggregate Rating Schema — BLG-060: scoped to a dedicated
   // Service entity so the rating never lands on the Organization @id.
@@ -4679,11 +4670,6 @@ export function generateReviewsPageAllSchemas(
     itemType: "Service",
     itemName: "CDPL Professional Training Services",
     itemId: `${SITE_CONFIG.url}/#training-services`,
-    reviews: reviews.slice(0, 10).map((r) => ({
-      author: r.author,
-      rating: r.rating,
-      text: r.text,
-    })),
   });
 
   // 7. HowTo Schema (How to share your experience)
@@ -4713,7 +4699,6 @@ export function generateReviewsPageAllSchemas(
   return [
     webPageSchema,
     faqSchema,
-    itemListSchema,
     reviewAggregateSchema,
     howToSchema,
     siteNavigationSchema,
@@ -4776,12 +4761,13 @@ export function generateCityLocalBusinessSchema(
 
 /**
  * Generate a complete 8-point schema set for city-specific course pages.
- * Includes: Organization, WebSite, WebPage, FAQPage, ItemList, Course (AggregateRating), HowTo, and SiteNavigation.
+ * Includes: WebPage, FAQPage, ItemList, Course, SiteNavigation, and LocalBusiness on the campus city only.
  */
 export function generateCityCoursePageSchema(
   courseInput: CourseSchemaInput,
   faqs: { question: string; answer: string }[],
   city: string,
+  programmes?: { listName: string; courses: HubCourseSchemaItem[] },
 ): WithContext<Record<string, unknown>>[] {
   // NOTE: Organization and WebSite schemas are handled by Root Layout
 
@@ -4797,38 +4783,20 @@ export function generateCityCoursePageSchema(
   // 4. FAQPage Schema
   const faqSchema = generateFAQSchema(faqs);
 
-  // 5. ItemList Schema (Course Features/Outcomes)
-  const itemListSchema = generateItemListSchema(
-    (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
-      name: outcome,
-      url: courseInput.url,
-      type: "Thing",
-    })),
-    `${courseInput.name} Key Features & Learning Outcomes`,
-  );
+  // A page that lists real programmes describes those programmes, each with
+  // its own hours, instead of one composite course with outcome bullets.
+  const itemListSchema = programmes
+    ? generateCourseListSchema(programmes.courses, programmes.listName)
+    : generateItemListSchema(
+        (courseInput.learningOutcomes || []).slice(0, 8).map((outcome) => ({
+          name: outcome,
+          url: courseInput.url,
+          type: "Thing",
+        })),
+        `${courseInput.name} Key Features & Learning Outcomes`,
+      );
 
-  // 6. Course Schema (contains Aggregate Rating)
-  const courseSchema = generateCourseSchema(courseInput);
-
-  // 7. HowTo Schema (Enrollment Steps)
-  const howToSchema = generateHowToSchema({
-    name: `How to Enroll for ${courseInput.name} in ${city}`,
-    description: `Follow these simple steps to start your ${courseInput.name} training in ${city}.`,
-    steps: [
-      {
-        name: "Inquire Now",
-        text: "Fill out the lead form on this page or call our counselor for course details and batch timings.",
-      },
-      {
-        name: "Free Counseling",
-        text: "Speak with our expert career mentors to understand the curriculum and placement support.",
-      },
-      {
-        name: "Enroll & Start",
-        text: "Secure your seat, access the learning portal, and begin your journey towards a high-paying tech career.",
-      },
-    ],
-  });
+  const courseSchema = programmes ? undefined : generateCourseSchema(courseInput);
 
   // 8. Site Navigation Schema
   const siteNavigationSchema = generateSiteNavigationSchema();
@@ -4856,7 +4824,6 @@ export function generateCityCoursePageSchema(
     faqSchema,
     itemListSchema,
     courseSchema,
-    howToSchema,
     siteNavigationSchema,
     cityLocalBusinessSchema,
   ].filter(
@@ -4877,7 +4844,7 @@ export function generateLocationsPageAllSchemas(
   const webPageSchema = generateWebPageSchema({
     name: "Our Global Presence & Training Locations | CDPL",
     description:
-      "Explore CDPL's 50+ training centers across India and the UAE. Find the nearest hub for software testing, data science, and programming courses in your city.",
+      "CDPL teaches learners across India and the UAE: in the classroom at its own campus, and live online for every other city. Find software testing, data science and programming courses for your city.",
     url: "/locations-we-serve",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -4901,8 +4868,8 @@ export function generateLocationsPageAllSchemas(
         type = "State";
 
       return {
-        name: `CDPL Training Center in ${loc}`,
-        description: `Comprehensive tech education and placement support available in ${loc}.`,
+        name: `CDPL Courses for ${loc}`,
+        description: `Live-online training and placement support for learners in ${loc}.`,
         url: "/locations-we-serve",
         type: type,
       };
@@ -4921,7 +4888,7 @@ export function generateLocationsPageAllSchemas(
       question:
         "Does CDPL provide physical classroom training in all these locations?",
       answer:
-        "We offer a mix of physical centers for collaborative learning and a robust 'Online-Live' infrastructure that serves students in 50+ cities across India and the UAE.",
+        "Classroom batches run at CDPL's own campus. Learners in other cities join the same batches live online.",
     },
     {
       question: "Are the course certifications valid globally?",

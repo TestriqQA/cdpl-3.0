@@ -704,7 +704,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Free Syllabus", kind: "syllabus" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
     ],
     highlights: [
       {

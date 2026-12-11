@@ -39,7 +39,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
     name: "Master Program in Data Engineering: BI & Big Data Engineering Course",
     description:
       "155-hour intensive master program in Mumbai covering SQL for data analytics, BI tools, and Big Data engineering with Spark and Hadoop. placement.",
-    duration: "P3M",
+    duration: "PT155H",
     howTo: {
       name: "How to Enroll in CDPL Masters in Data Engineering Program",
       description: "A step-by-step guide to enrolling in our 155-hour intensive Masters in Data Engineering program.",
@@ -55,7 +55,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
         },
       ],
     },
-    program: { programType: "Master's Program", timeToComplete: "P3M", occupationalCategory: "Data Engineer" },
+    program: { programType: "Master's Program", timeToComplete: "P5M15D", occupationalCategory: "Data Engineer" },
   },
 
   hero: {

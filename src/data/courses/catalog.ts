@@ -130,7 +130,7 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: "Deep Learning, NLP and GenerativeAI",
+                name: "Deep Learning, NLP and Generative AI",
                 slug: "courses/ds-ml-courses/generative-ai-course",
                 description: "Master neural networks, NLP, transformers, LLMs, RAG & generative-AI workflows with hands-on projects.",
                 rightColumnImages: [
@@ -204,7 +204,7 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: " Advanced Data Analytics with Python Libraries",
+                name: "Advanced Data Analytics with Python Libraries",
                 slug: "courses/bi-courses/data-analytics-python",
                 description: "Master Python for data analytics — pandas, NumPy, matplotlib, seaborn & end-to-end analytics pipelines.",
                 rightColumnImages: [
@@ -299,7 +299,7 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: " Digital Marketing and AI (For Business Owners)",
+                name: "Digital Marketing and AI (For Business Owners)",
                 slug: "courses/digital-marketing-courses/ai-in-digital-marketing",
                 description: "Digital marketing & AI for entrepreneurs — leads, content, ad optimization & growth playbooks using AI tools.",
                 rightColumnImages: [
@@ -345,7 +345,7 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: "Advanced Data Science and Machine Learning - Masterclass",
+                name: "Advanced Data Science and Machine Learning Masterclass",
                 slug: "courses/ds-ml-courses/data-science-course",
                 description: "Advanced data science masterclass — Python, EDA, ML algorithms, model deployment & end-to-end ML pipelines.",
                 rightColumnImages: [
@@ -354,7 +354,7 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: "Data Analysis with BI & Big Data Engineering - Master Program",
+                name: "Data Analytics with BI & Big Data Engineering - Master Program",
                 slug: "courses/bi-courses/masters-in-data-engineering",
                 description: "Master program — BI tools, Power BI, Tableau, SQL, Python, big data & data engineering for senior analytics roles.",
                 rightColumnImages: [

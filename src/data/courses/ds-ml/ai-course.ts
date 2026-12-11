@@ -32,7 +32,7 @@ export const aiCourse: CourseContent = {
   schema: {
     name: "Comprehensive Data Science & AI Master Program",
     description: "255-Hour Master Program in Comprehensive Data Science and AI. Hands-on projects, job assistance, global certificates.",
-    duration: "P5M",
+    duration: "P9M",
     howTo: {
       name: "How to Enroll in CDPL AI Master Program",
       description: "A step-by-step guide to enrolling in our 255 hours intensive AI and ML training program.",
@@ -384,7 +384,7 @@ export const aiCourse: CourseContent = {
       {
         kind: "stats",
         items: [
-          { value: "~ 12–16 Weeks", label: "Program Duration", note: "255 hours guided learning" },
+          { value: "~ 9 Months", label: "Program Duration", note: "255 hours guided learning" },
           { value: "3–5", label: "Portfolio Projects", note: "Deployed & documented" },
           { value: "₹9–18 LPA", label: "Target CTC", note: "Role & location vary" },
         ],
@@ -518,7 +518,7 @@ export const aiCourse: CourseContent = {
     actions: [
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply Now" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Data Science & AI syllabus" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call admissions at +91 7888383788" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
     ],
     highlights: [
       { icon: "award", title: "International Certification", description: "QR-verifiable" },

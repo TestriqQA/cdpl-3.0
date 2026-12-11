@@ -734,7 +734,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Schedule Free Demo", kind: "careerSession" },
-      { label: "Call: +91 788-83-83-788", kind: "tel", ariaLabel: "Call us to enroll" },
+      { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call us to enroll" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email contact@cinutedigital.com" },
     ],
     highlights: [
