@@ -1,0 +1,22 @@
+import { NextResponse } from 'next/server';
+import { z } from 'zod';
+import { verifyPaymentSignature } from '@/lib/landing-pages/razorpay';
+
+const VerifySchema = z.object({
+    razorpay_order_id: z.string().min(1).max(60),
+    razorpay_payment_id: z.string().min(1).max(60),
+    razorpay_signature: z.string().min(1).max(200),
+});
+
+/**
+ * Confirms the checkout handler's result so the browser can show the thank-you page.
+ * Fulfilment (sheet, CRM, email, Purchase via CAPI) happens in the webhook, which
+ * still runs if the visitor closes the tab before this call.
+ */
+export async function POST(request: Request) {
+    const parsed = VerifySchema.safeParse(await request.json().catch(() => null));
+    if (!parsed.success) return NextResponse.json({ ok: false }, { status: 400 });
+    const { razorpay_order_id, razorpay_payment_id, razorpay_signature } = parsed.data;
+    const ok = verifyPaymentSignature(razorpay_order_id, razorpay_payment_id, razorpay_signature);
+    return NextResponse.json({ ok }, { status: ok ? 200 : 400 });
+}
