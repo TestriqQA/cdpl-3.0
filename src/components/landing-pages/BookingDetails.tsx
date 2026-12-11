@@ -51,8 +51,8 @@ export default function BookingDetails({ slug, workshopName }: { slug: string; w
 
             <p className="mt-5 text-left leading-relaxed text-slate-600">Our team will contact you on these details with the next steps.</p>
 
-            <div className="mt-6 flex items-start gap-3 rounded-2xl bg-[#193d6d]/[0.06] p-5 text-left ring-1 ring-[#193d6d]/15">
-                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-[#193d6d]" aria-hidden />
+            <div className="mt-6 flex items-start gap-3 rounded-2xl bg-[#fff5e8] p-5 text-left ring-1 ring-brand/25">
+                <Mail className="mt-0.5 h-5 w-5 shrink-0 text-brand" aria-hidden />
                 <p className="leading-relaxed text-slate-700">
                     <span className="block font-semibold text-slate-900">Something doesn&apos;t look right?</span>
                     Email us at{' '}

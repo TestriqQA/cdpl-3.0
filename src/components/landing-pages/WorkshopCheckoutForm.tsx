@@ -218,15 +218,15 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
 
     return (
         <div className="grid overflow-hidden rounded-3xl bg-white shadow-[0_30px_80px_-20px_rgb(15_23_42/0.35)] ring-1 ring-slate-200 lg:grid-cols-[0.85fr_1.15fr]">
-            <aside className="relative overflow-hidden bg-[#193d6d] p-6 text-white sm:p-8">
-                <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-brand/20 blur-3xl" />
-                <p className="relative text-sm font-medium text-blue-100/70">Your booking</p>
+            <aside className="relative overflow-hidden bg-brand p-6 text-slate-900 sm:p-8">
+                <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-white/25 blur-3xl" />
+                <p className="relative text-sm font-medium text-slate-900/70">Your booking</p>
                 <p className={`${styles.display} relative mt-1 text-2xl font-bold leading-tight`}>{trackName} workshop</p>
 
                 <ul className="relative mt-6 space-y-3">
                     {includes.map((item) => (
-                        <li key={item} className="flex items-center gap-3 text-[15px] text-blue-50">
-                            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand text-slate-900">
+                        <li key={item} className="flex items-center gap-3 text-[15px] text-slate-900">
+                            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#193d6d] text-white">
                                 <Check className="h-3.5 w-3.5" strokeWidth={3.5} aria-hidden />
                             </span>
                             {item}
@@ -234,22 +234,22 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                     ))}
                 </ul>
 
-                <div className="relative mt-8 flex items-end justify-between border-t border-white/10 pt-6">
+                <div className="relative mt-8 flex items-end justify-between border-t border-slate-900/15 pt-6">
                     <div>
-                        <p className="text-sm text-blue-100/70">Total</p>
-                        <p className="text-xs text-blue-100/60">One-time fee</p>
+                        <p className="text-sm text-slate-900/70">Total</p>
+                        <p className="text-xs text-slate-900/60">One-time fee</p>
                     </div>
-                    <p className={`${styles.display} text-4xl font-extrabold text-white`}>₹{WORKSHOP_PRICE_RUPEES}</p>
+                    <p className={`${styles.display} text-4xl font-extrabold text-slate-900`}>₹{WORKSHOP_PRICE_RUPEES}</p>
                 </div>
 
                 <div className="relative mt-6 flex flex-wrap gap-2">
                     {['UPI', 'Cards', 'Net banking'].map((method) => (
-                        <span key={method} className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-blue-50">
+                        <span key={method} className="rounded-full bg-white/35 px-3 py-1 text-xs font-semibold text-slate-900">
                             {method}
                         </span>
                     ))}
                 </div>
-                <p className="relative mt-4 flex items-center gap-1.5 text-xs text-blue-100/70">
+                <p className="relative mt-4 flex items-center gap-1.5 text-xs text-slate-900/70">
                     <LockKeyhole className="h-3.5 w-3.5" aria-hidden />
                     Secure payment by Razorpay
                 </p>

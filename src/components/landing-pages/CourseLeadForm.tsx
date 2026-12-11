@@ -206,11 +206,11 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         <div
             ref={topRef}
             id="hero-form"
-            className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(255_140_0/0.12),0_30px_80px_-16px_rgb(255_140_0/0.65),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-brand/60"
+            className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(25_61_109/0.1),0_30px_80px_-16px_rgb(25_61_109/0.5),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-[#193d6d]/50"
         >
             {screen !== 'done' && (
-                <div className="flex items-center gap-3 border-b border-brand/20 bg-[#fff5e8] px-4 py-3 sm:px-6 sm:py-4">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand text-slate-900">
+                <div className="flex items-center gap-3 border-b border-[#193d6d]/15 bg-[#eef3f9] px-4 py-3 sm:px-6 sm:py-4">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-white">
                         <FileText className="h-5 w-5" strokeWidth={2.2} aria-hidden />
                     </span>
                     <div>
@@ -245,7 +245,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     go(2, 'back');
                                 }}
                             />
-                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
+                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-brand sm:text-2xl`}>
                                 Where should we send the syllabus?
                             </h2>
                             <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -341,7 +341,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 <CheckCircle2 className={`${styles.pop} mt-px h-5 w-5 shrink-0 text-emerald-600`} aria-hidden />
                                 Request received. We'll send the {props.trackName} syllabus, and a career advisor will call you.
                             </p>
-                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
+                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-brand sm:text-2xl`}>
                                 {props.workshopHeading}
                             </h2>
                             <p className="mt-2 leading-relaxed text-slate-600">
@@ -352,7 +352,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     const Icon = WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
                                     return (
                                         <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
-                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
+                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#193d6d]/[0.08] text-[#193d6d]">
                                                 <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
                                             </span>
                                             {perk}
@@ -392,7 +392,7 @@ function QuestionScreen({
         <fieldset>
             {onBack && <BackButton onClick={onBack} />}
             <legend className="sr-only">{label}</legend>
-            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
+            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-brand sm:text-2xl`}>
                 {label}
             </h2>
             <div className="mt-4 grid gap-2 sm:grid-cols-2 sm:gap-2.5">

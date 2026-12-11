@@ -7,7 +7,7 @@ import styles from './landing.module.css';
 export default function ToolsSection({ tools }: { tools: CourseLandingPage['tools'] }) {
     return (
         <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-            <h2 className={`${styles.display} text-center text-3xl font-extrabold text-slate-900 sm:text-4xl`}>{tools.heading}</h2>
+            <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>{tools.heading}</h2>
             <p className="mx-auto mt-2 max-w-[55ch] text-center text-lg text-slate-600">{tools.intro}</p>
             <div className="mt-10 grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
                 <div>
@@ -35,7 +35,7 @@ export default function ToolsSection({ tools }: { tools: CourseLandingPage['tool
                                                 ) : (
                                                     <span
                                                         aria-hidden
-                                                        className="flex h-8 w-8 items-center justify-center rounded-full bg-brand text-[11px] font-bold text-slate-900"
+                                                        className="flex h-8 w-8 items-center justify-center rounded-full bg-[#193d6d] text-[11px] font-bold text-white"
                                                     >
                                                         {tool.name
                                                             .split(' ')
