@@ -49,15 +49,15 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
         heading: 'Who this course is for',
         cards: [
             {
-                title: "I'm a student or fresh graduate",
+                title: 'Student or fresh graduate?',
                 body: 'See how data is used in real companies and build projects you can show recruiters.',
             },
             {
-                title: 'I work with Excel or in an office role',
+                title: 'Working with Excel or in a back office role?',
                 body: 'Go beyond basic spreadsheets to SQL, visual reports, Python and decisions backed by data.',
             },
             {
-                title: 'I already work in tech',
+                title: 'Already working in tech?',
                 body: 'Add data analysis, machine learning models and current AI tools to your skills.',
             },
         ],
