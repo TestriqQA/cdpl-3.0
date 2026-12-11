@@ -1,21 +1,77 @@
 import { NextResponse, after } from 'next/server';
 import { sendMail } from '@/lib/mailer';
-import { WORKSHOP_PRICE_RUPEES, getWorkshopPage } from '@/data/landing-pages';
+import { WORKSHOP_PRICE_RUPEES, getWorkshopPage, type WorkshopPage } from '@/data/landing-pages';
 import { sendGa4Purchase, unpackGaIds } from '@/lib/landing-pages/ga4';
-import { verifyWebhookSignature } from '@/lib/landing-pages/razorpay';
+import { fetchRazorpayOrder, verifyWebhookSignature } from '@/lib/landing-pages/razorpay';
 import { sendCapiEvent } from '@/lib/landing-pages/meta-capi';
-import { appendWorkshopPaymentToSheet } from '@/lib/google-sheets';
+import { appendWorkshopPaymentToSheet, workshopPaymentRecorded, type WorkshopPaymentRow } from '@/lib/google-sheets';
 import { pushLeadToTeleCRM } from '@/lib/telecrm';
 import { getTemplatedEmail } from '@/lib/email-utils';
 
-interface OrderPaidEvent {
+type Notes = Record<string, string>;
+
+interface PaymentEntity {
+    id: string;
+    amount: number;
+    method?: string;
+    order_id?: string;
+    error_code?: string;
+    error_description?: string;
+    error_reason?: string;
+    error_step?: string;
+}
+
+interface RazorpayEvent {
     event: string;
     payload?: {
-        payment?: { entity?: { id: string; amount: number; method?: string; order_id: string } };
-        order?: { entity?: { id: string; amount_paid: number; notes?: Record<string, string> } };
+        payment?: { entity?: PaymentEntity };
+        order?: { entity?: { id: string; amount_paid: number; notes?: Notes } };
+        dispute?: {
+            entity?: { id: string; amount: number; reason_code?: string; reason_description?: string; respond_by?: number; phase?: string };
+        };
     };
 }
 
+const now = () => new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
+
+function sheetRow(input: {
+    status: string;
+    orderId: string;
+    payment: PaymentEntity;
+    amountInr: number;
+    workshop: WorkshopPage;
+    notes: Notes;
+    details?: string;
+}): Partial<WorkshopPaymentRow> {
+    const { notes } = input;
+    return {
+        paid_at: now(),
+        status: input.status,
+        order_id: input.orderId,
+        payment_id: input.payment.id,
+        amount_inr: String(input.amountInr),
+        method: input.payment.method || '',
+        workshop_track: input.workshop.trackName,
+        slot_preference: notes.slot_preference || '',
+        full_name: notes.full_name || '',
+        whatsapp_number: notes.whatsapp_number || '',
+        email: notes.email || '',
+        page_slug: notes.page_slug || '',
+        utm_source: notes.utm_source || '',
+        utm_medium: notes.utm_medium || '',
+        utm_campaign: notes.utm_campaign || '',
+        utm_content: notes.utm_content || '',
+        landing_page_url: notes.landing_page_url || '',
+        details: input.details || '',
+    };
+}
+
+/**
+ * Razorpay calls this for every account event ticked in its dashboard. Handled: order.paid,
+ * payment.failed and payment.dispute.created, for workshop orders only (the ISTQB flow may share
+ * the account). Anything else gets a 200 and is ignored. Work runs after the reply, so Razorpay's
+ * few-second timeout never triggers a retry; retries that do arrive are skipped by the sheet check.
+ */
 export async function POST(request: Request) {
     const rawBody = await request.text();
     const signature = request.headers.get('x-razorpay-signature') || '';
@@ -23,117 +79,187 @@ export async function POST(request: Request) {
         return NextResponse.json({ ok: false }, { status: 400 });
     }
 
-    let event: OrderPaidEvent;
+    let event: RazorpayEvent;
     try {
         event = JSON.parse(rawBody);
     } catch {
         return NextResponse.json({ ok: false }, { status: 400 });
     }
 
-    if (event.event !== 'order.paid') return NextResponse.json({ ok: true });
-
-    const payment = event.payload?.payment?.entity;
-    const order = event.payload?.order?.entity;
-    const notes = order?.notes || {};
-    const workshop = getWorkshopPage(notes.workshop_track || '');
-    if (!payment || !order || !workshop) {
-        console.error('Razorpay order.paid without workshop notes', order?.id);
-        return NextResponse.json({ ok: true });
-    }
-
-    const amountInr = order.amount_paid / 100;
-    const paidAt = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
-
-    after(async () => {
-        const [sheet] = await Promise.allSettled([
-            appendWorkshopPaymentToSheet({
-                paid_at: paidAt,
-                status: '299_paid',
-                order_id: order.id,
-                payment_id: payment.id,
-                amount_inr: String(amountInr),
-                method: payment.method || '',
-                workshop_track: workshop.trackName,
-                slot_preference: notes.slot_preference || '',
-                full_name: notes.full_name || '',
-                whatsapp_number: notes.whatsapp_number || '',
-                email: notes.email || '',
-                page_slug: notes.page_slug || '',
-                utm_source: notes.utm_source || '',
-                utm_medium: notes.utm_medium || '',
-                utm_campaign: notes.utm_campaign || '',
-                utm_content: notes.utm_content || '',
-                landing_page_url: notes.landing_page_url || '',
-            }),
-            sendCapiEvent({
-                eventName: 'Purchase',
-                eventId: `purchase-${order.id}`,
-                eventSourceUrl: notes.landing_page_url,
-                phone: notes.whatsapp_number,
-                email: notes.email,
-                fullName: notes.full_name,
-                fbc: notes.fbc,
-                fbp: notes.fbp,
-                clientIp: notes.client_ip,
-                userAgent: notes.user_agent,
-                customData: { value: amountInr || WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${workshop.trackName} Workshop` },
-            }),
-            sendGa4Purchase({
-                ...unpackGaIds(notes.ga),
-                transactionId: order.id,
-                value: amountInr || WORKSHOP_PRICE_RUPEES,
-                itemId: workshop.slug,
-                itemName: `${workshop.trackName} Workshop`,
-            }),
-            pushLeadToTeleCRM({
-                fullName: notes.full_name || '',
-                email: notes.email,
-                phone: notes.whatsapp_number || '',
-                source: `Workshop 299_paid - ${workshop.trackName}${notes.slot_preference ? ` - ${notes.slot_preference}` : ''}`,
-            }),
-        ]);
-        const sheetSaved = sheet.status === 'fulfilled' && sheet.value;
-        await notifyAdmin({ notes, trackName: workshop.trackName, amountInr, orderId: order.id, paymentId: payment.id, sheetSaved }).catch(
-            (error) => console.error('Workshop payment email failed', error),
-        );
-    });
+    if (event.event === 'order.paid') after(() => handleOrderPaid(event));
+    else if (event.event === 'payment.failed') after(() => handlePaymentFailed(event));
+    else if (event.event === 'payment.dispute.created') after(() => handleDispute(event));
 
     return NextResponse.json({ ok: true });
 }
 
+async function handleOrderPaid(event: RazorpayEvent) {
+    const payment = event.payload?.payment?.entity;
+    const order = event.payload?.order?.entity;
+    const notes = order?.notes || {};
+    const workshop = getWorkshopPage(notes.workshop_track || '');
+    if (!payment || !order || !workshop) return;
+
+    if (await workshopPaymentRecorded('299_paid', order.id)) {
+        console.log('Razorpay order.paid already recorded, skipping', order.id);
+        return;
+    }
+
+    const amountInr = order.amount_paid / 100;
+    const [sheet] = await Promise.allSettled([
+        appendWorkshopPaymentToSheet(sheetRow({ status: '299_paid', orderId: order.id, payment, amountInr, workshop, notes })),
+        sendCapiEvent({
+            eventName: 'Purchase',
+            eventId: `purchase-${order.id}`,
+            eventSourceUrl: notes.landing_page_url,
+            phone: notes.whatsapp_number,
+            email: notes.email,
+            fullName: notes.full_name,
+            fbc: notes.fbc,
+            fbp: notes.fbp,
+            clientIp: notes.client_ip,
+            userAgent: notes.user_agent,
+            customData: { value: amountInr || WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${workshop.trackName} Workshop` },
+        }),
+        sendGa4Purchase({
+            ...unpackGaIds(notes.ga),
+            transactionId: order.id,
+            value: amountInr || WORKSHOP_PRICE_RUPEES,
+            itemId: workshop.slug,
+            itemName: `${workshop.trackName} Workshop`,
+        }),
+        pushLeadToTeleCRM({
+            fullName: notes.full_name || '',
+            email: notes.email,
+            phone: notes.whatsapp_number || '',
+            source: `Workshop 299_paid - ${workshop.trackName}`,
+        }),
+    ]);
+
+    const sheetSaved = sheet.status === 'fulfilled' && sheet.value;
+    await notifyAdmin({
+        subject: `[WORKSHOP PAID] ${notes.full_name} - ${workshop.trackName}`,
+        type: 'Workshop Payment',
+        status: '299_paid',
+        notes,
+        workshop,
+        lines: [
+            `Paid: ₹${amountInr}`,
+            `Razorpay order: ${order.id}`,
+            `Razorpay payment: ${payment.id}`,
+            campaignLine(notes),
+            sheetSaved ? '' : 'NOTE: this payment could not be written to the Workshop Payments sheet.',
+        ],
+    }).catch((error) => console.error('Workshop payment email failed', error));
+}
+
+/** A failed attempt is a warm lead: record it once per order so sales can follow up, unless the order was paid after all. */
+async function handlePaymentFailed(event: RazorpayEvent) {
+    const payment = event.payload?.payment?.entity;
+    if (!payment?.order_id) return;
+
+    const order = await fetchRazorpayOrder(payment.order_id);
+    const notes = order?.notes || {};
+    const workshop = getWorkshopPage(notes.workshop_track || '');
+    if (!order || !workshop || order.status === 'paid') return;
+    if (await workshopPaymentRecorded('payment_failed', order.id)) return;
+
+    const reason = [payment.error_description, payment.error_reason && `(${payment.error_reason})`].filter(Boolean).join(' ');
+    await Promise.allSettled([
+        appendWorkshopPaymentToSheet(
+            sheetRow({
+                status: 'payment_failed',
+                orderId: order.id,
+                payment,
+                amountInr: payment.amount / 100,
+                workshop,
+                notes,
+                details: reason,
+            }),
+        ),
+        pushLeadToTeleCRM({
+            fullName: notes.full_name || '',
+            email: notes.email,
+            phone: notes.whatsapp_number || '',
+            source: `Workshop payment failed - ${workshop.trackName}`,
+        }),
+    ]);
+}
+
+/** Chargebacks have a response deadline; missing it loses the money, so the team gets an email straight away. */
+async function handleDispute(event: RazorpayEvent) {
+    const dispute = event.payload?.dispute?.entity;
+    const payment = event.payload?.payment?.entity;
+    if (!dispute || !payment?.order_id) return;
+
+    const order = await fetchRazorpayOrder(payment.order_id);
+    const notes = order?.notes || {};
+    const workshop = getWorkshopPage(notes.workshop_track || '');
+    if (!order || !workshop) return;
+    if (await workshopPaymentRecorded('dispute', payment.id)) return;
+
+    const respondBy = dispute.respond_by
+        ? new Date(dispute.respond_by * 1000).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', dateStyle: 'medium', timeStyle: 'short' })
+        : 'see the Razorpay dashboard';
+    const reason = dispute.reason_description || dispute.reason_code || 'not given';
+
+    const [sheet] = await Promise.allSettled([
+        appendWorkshopPaymentToSheet(
+            sheetRow({
+                status: 'dispute',
+                orderId: order.id,
+                payment,
+                amountInr: dispute.amount / 100,
+                workshop,
+                notes,
+                details: `Dispute ${dispute.id}: ${reason}. Respond by ${respondBy}`,
+            }),
+        ),
+    ]);
+
+    await notifyAdmin({
+        subject: `[PAYMENT DISPUTE] Respond by ${respondBy} - ${notes.full_name} - ${workshop.trackName}`,
+        type: 'Payment Dispute',
+        status: 'dispute',
+        notes,
+        workshop,
+        lines: [
+            `A buyer has disputed this workshop payment with their bank. Respond in the Razorpay dashboard (Disputes) before ${respondBy}, or the amount is lost.`,
+            `Disputed amount: ₹${dispute.amount / 100}`,
+            `Reason: ${reason}`,
+            `Dispute ID: ${dispute.id}`,
+            `Razorpay order: ${order.id}`,
+            `Razorpay payment: ${payment.id}`,
+            sheet.status === 'fulfilled' && sheet.value ? '' : 'NOTE: this dispute could not be written to the Workshop Payments sheet.',
+        ],
+    }).catch((error) => console.error('Dispute email failed', error));
+}
+
+const campaignLine = (notes: Notes) =>
+    `Campaign: ${[notes.utm_source, notes.utm_campaign, notes.utm_content].filter(Boolean).join(' / ') || '(no UTM)'}`;
+
 async function notifyAdmin(input: {
-    notes: Record<string, string>;
-    trackName: string;
-    amountInr: number;
-    orderId: string;
-    paymentId: string;
-    sheetSaved: boolean;
+    subject: string;
+    type: string;
+    status: string;
+    notes: Notes;
+    workshop: WorkshopPage;
+    lines: string[];
 }) {
     const to = process.env.ADMIN_EMAIL;
     if (!to || !process.env.SMTP_HOST) return;
 
-
-    const { notes } = input;
-    const message = [
-        `Paid: ₹${input.amountInr}`,
-        `Razorpay order: ${input.orderId}`,
-        `Razorpay payment: ${input.paymentId}`,
-        `Campaign: ${[notes.utm_source, notes.utm_campaign, notes.utm_content].filter(Boolean).join(' / ') || '(no UTM)'}`,
-        input.sheetSaved ? '' : 'NOTE: this payment could not be written to the Workshop Payments sheet.',
-    ]
-        .filter(Boolean)
-        .join('\n');
-
+    const { notes, workshop } = input;
     const html = await getTemplatedEmail('admin-notification.html', {
         fullName: notes.full_name || '',
         email: notes.email || '',
         phone: notes.whatsapp_number || '',
-        source: `Workshop - ${input.trackName}`,
-        type: 'Workshop Payment',
-        interest: `${input.trackName} Workshop`,
+        source: `Workshop - ${workshop.trackName}`,
+        type: input.type,
+        interest: `${workshop.trackName} Workshop`,
         timeline: notes.slot_preference || '',
-        currentStatus: '299_paid',
-        message,
+        currentStatus: input.status,
+        message: input.lines.filter(Boolean).join('\n'),
         year: String(new Date().getFullYear()),
     });
 
@@ -141,7 +267,7 @@ async function notifyAdmin(input: {
         from: process.env.SMTP_FROM_EMAIL,
         to,
         cc: process.env.CC_EMAIL || undefined,
-        subject: `[WORKSHOP PAID] ${notes.full_name} - ${input.trackName}`,
+        subject: input.subject,
         html,
     });
 }

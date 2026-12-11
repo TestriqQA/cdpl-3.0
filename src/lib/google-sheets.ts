@@ -278,23 +278,27 @@ export const LP_LEAD_COLUMNS = [
 
 export type LpLeadRow = Record<(typeof LP_LEAD_COLUMNS)[number], string>;
 
+function leadsSheetClient() {
+    const sheetId = process.env.GOOGLE_SHEET_ID_LP || process.env.GOOGLE_SHEET_ID;
+    const clientEmail = process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL;
+    const rawPrivateKey = process.env.GOOGLE_PRIVATE_KEY;
+    if (!sheetId || !clientEmail || !rawPrivateKey) return null;
+    const auth = new google.auth.GoogleAuth({
+        credentials: { client_email: clientEmail, private_key: formatPrivateKey(rawPrivateKey) },
+        scopes: SCOPES,
+    });
+    return { sheetId, sheets: google.sheets({ version: 'v4', auth }) };
+}
+
 async function appendRowToTab(tab: string, values: string[], label: string): Promise<boolean> {
     try {
-        const sheetId = process.env.GOOGLE_SHEET_ID_LP || process.env.GOOGLE_SHEET_ID;
-        const clientEmail = process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL;
-        const rawPrivateKey = process.env.GOOGLE_PRIVATE_KEY;
-        if (!sheetId || !clientEmail || !rawPrivateKey) {
+        const client = leadsSheetClient();
+        if (!client) {
             console.warn(`Google Sheets credentials missing. Skipping ${label} row.`);
             return false;
         }
-
-        const auth = new google.auth.GoogleAuth({
-            credentials: { client_email: clientEmail, private_key: formatPrivateKey(rawPrivateKey) },
-            scopes: SCOPES,
-        });
-        const sheets = google.sheets({ version: 'v4', auth });
-        await sheets.spreadsheets.values.append({
-            spreadsheetId: sheetId,
+        await client.sheets.spreadsheets.values.append({
+            spreadsheetId: client.sheetId,
             range: `'${tab}'!A:Z`,
             valueInputOption: 'RAW',
             requestBody: { values: [values] },
@@ -330,11 +334,30 @@ export const WORKSHOP_PAYMENT_COLUMNS = [
     'utm_campaign',
     'utm_content',
     'landing_page_url',
+    'details',
 ] as const;
 
 export type WorkshopPaymentRow = Record<(typeof WORKSHOP_PAYMENT_COLUMNS)[number], string>;
 
-export function appendWorkshopPaymentToSheet(row: WorkshopPaymentRow): Promise<boolean> {
-    const tab = process.env.GOOGLE_SHEET_WORKSHOP_TAB || 'Workshop Payments';
-    return appendRowToTab(tab, WORKSHOP_PAYMENT_COLUMNS.map((column) => row[column] ?? ''), 'workshop payment');
+const workshopTab = () => process.env.GOOGLE_SHEET_WORKSHOP_TAB || 'Workshop Payments';
+
+export function appendWorkshopPaymentToSheet(row: Partial<WorkshopPaymentRow>): Promise<boolean> {
+    return appendRowToTab(workshopTab(), WORKSHOP_PAYMENT_COLUMNS.map((column) => row[column] ?? ''), 'workshop payment');
+}
+
+/**
+ * Whether "Workshop Payments" already has a row with this status for this order or payment ID.
+ * Razorpay retries webhooks, so this keeps one row (and one email) per event. Returns false when
+ * the sheet can't be read: a rare duplicate is better than a lost payment.
+ */
+export async function workshopPaymentRecorded(status: string, id: string): Promise<boolean> {
+    try {
+        const client = leadsSheetClient();
+        if (!client || !id) return false;
+        const res = await client.sheets.spreadsheets.values.get({ spreadsheetId: client.sheetId, range: `'${workshopTab()}'!B:D` });
+        return (res.data.values ?? []).some(([rowStatus, orderId, paymentId]) => rowStatus === status && (orderId === id || paymentId === id));
+    } catch (error: any) {
+        console.error('Error reading Workshop Payments sheet:', error?.message);
+        return false;
+    }
 }

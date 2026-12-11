@@ -35,6 +35,23 @@ export async function createRazorpayOrder(input: {
     return res.json();
 }
 
+/** Order lookup, used by webhooks whose payload carries the payment but not the order's notes. */
+export async function fetchRazorpayOrder(orderId: string): Promise<RazorpayOrder | null> {
+    if (!orderId || !razorpayConfigured()) return null;
+    const auth = Buffer.from(`${process.env.RAZORPAY_KEY_ID}:${process.env.RAZORPAY_KEY_SECRET}`).toString('base64');
+    try {
+        const res = await fetch(`${API}/orders/${encodeURIComponent(orderId)}`, { headers: { Authorization: `Basic ${auth}` } });
+        if (!res.ok) {
+            console.error('Razorpay order lookup failed', orderId, res.status);
+            return null;
+        }
+        return res.json();
+    } catch (error) {
+        console.error('Razorpay order lookup failed', orderId, error);
+        return null;
+    }
+}
+
 function safeEqualHex(expected: string, received: string): boolean {
     const a = Buffer.from(expected, 'utf8');
     const b = Buffer.from(received, 'utf8');
