@@ -51,6 +51,8 @@ function loadCheckoutScript(): Promise<boolean> {
     });
 }
 
+type CheckoutStep = 'details' | 'checkout' | 'checkout-closed' | 'payment-failed' | 'payment-error';
+
 const INPUT =
     'w-full rounded-xl border-2 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none';
 
@@ -65,9 +67,23 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
     const [errors, setErrors] = useState<Errors>({});
     const [submitting, setSubmitting] = useState(false);
     const attribution = useRef<Attribution | null>(null);
+    const step = useRef<CheckoutStep | null>(null);
+
+    const setStep = (next: CheckoutStep) => {
+        if (step.current === next) return;
+        step.current = next;
+        const url = new URL(window.location.href);
+        url.searchParams.set('step', next);
+        window.history.pushState(null, '', url.toString());
+    };
 
     useEffect(() => {
         attribution.current = captureAttribution('workshop_page');
+        const url = new URL(window.location.href);
+        if (url.searchParams.has('step')) {
+            url.searchParams.delete('step');
+            window.history.replaceState(null, '', url.toString());
+        }
         const prefill = readPrefill();
         if (prefill) {
             setFullName((v) => v || prefill.full_name || '');
@@ -78,7 +94,8 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
 
     const trackName = WORKSHOP_TRACK_OPTIONS.find((o) => o.value === track)?.label || '';
 
-    const fail = (message: string) => {
+    const fail = (message: string, nextStep?: CheckoutStep) => {
+        if (nextStep) setStep(nextStep);
         setErrors({ form: message });
         setSubmitting(false);
     };
@@ -108,6 +125,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         if (Object.keys(next).length > 0 || !whatsapp) return;
 
         setSubmitting(true);
+        setStep('checkout');
         const checkoutEventId = newEventId('checkout');
         const content = { value: WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${trackName} Workshop` };
         trackPixel('InitiateCheckout', content, checkoutEventId);
@@ -179,6 +197,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 if (!res?.ok) {
                     return fail(
                         `We couldn't confirm your payment. If money left your account, email ${SUPPORT_EMAIL} with payment ID ${response.razorpay_payment_id}.`,
+                        'payment-error',
                     );
                 }
                 trackPixel('Purchase', content, `purchase-${response.razorpay_order_id}`);
@@ -196,7 +215,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
             modal: {
                 ondismiss: () => {
                     gtag?.('event', 'checkout_closed', { currency: 'INR', value: WORKSHOP_PRICE_RUPEES, items: [gaItem] });
-                    fail('Payment was not completed. Your seat is not booked yet, so you can try again.');
+                    fail('Payment was not completed. Your seat is not booked yet, so you can try again.', 'checkout-closed');
                 },
             },
         });
@@ -209,7 +228,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 error_reason: response?.error?.reason || '',
                 error_step: response?.error?.step || '',
             });
-            fail('The payment did not go through. No seat was booked. Please try again.');
+            fail('The payment did not go through. No seat was booked. Please try again.', 'payment-failed');
         });
         checkout.open();
     };
@@ -255,7 +274,13 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 </p>
             </aside>
 
-            <form onSubmit={handleSubmit} onKeyDown={moveOnEnter} noValidate className="p-5 sm:p-8">
+            <form
+                onSubmit={handleSubmit}
+                onKeyDown={moveOnEnter}
+                onFocus={() => {
+                    if (!step.current) setStep('details');
+                }}
+                noValidate className="p-5 sm:p-8">
                 <div className="grid gap-4 sm:grid-cols-2">
                     <Field id="ws-name" label={FORM_COPY.nameLabel} error={errors.full_name} className="sm:col-span-2">
                         <input
