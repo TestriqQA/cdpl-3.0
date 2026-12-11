@@ -84,7 +84,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                         />
                     </div>
 
-                    <ul className="mx-auto mt-5 flex max-w-4xl flex-wrap justify-center gap-x-6 gap-y-2.5">
+                    <ul className="mx-auto mt-5 flex w-fit flex-col items-start gap-y-2 sm:w-auto sm:max-w-4xl sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6 sm:gap-y-2.5">
                         {page.hero.bullets.map((bullet, i) => (
                             <li
                                 key={i}
