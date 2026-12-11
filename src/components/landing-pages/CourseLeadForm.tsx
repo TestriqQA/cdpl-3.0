@@ -374,7 +374,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 {props.workshopPerks.map((perk, i) => {
                                     const Icon = WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
                                     return (
-                                        <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
+                                        <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800 sm:last:odd:col-span-2 sm:last:odd:justify-center">
                                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
                                                 <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
                                             </span>
