@@ -137,7 +137,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                                 style={cssVar('i', i)}
                             >
                                 <span
-                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-[#193d6d] text-lg font-extrabold text-brand`}
+                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-brand text-lg font-extrabold text-[#193d6d]`}
                                     aria-hidden
                                 >
                                     {i + 1}
