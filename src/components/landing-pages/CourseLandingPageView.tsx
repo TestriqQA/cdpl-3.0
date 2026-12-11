@@ -174,7 +174,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             const Icon = OUTCOME_ICONS[item.icon];
                             return (
                                 <div key={item.title} className="rounded-3xl bg-[#eef3f9] p-6 sm:p-7">
-                                    <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#193d6d] text-brand">
+                                    <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand text-[#193d6d]">
                                         <Icon className="h-7 w-7" strokeWidth={2.2} aria-hidden />
                                     </span>
                                     <h3 className={`${styles.display} mt-5 text-xl font-bold text-slate-900`}>{item.title}</h3>
