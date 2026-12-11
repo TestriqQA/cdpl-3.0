@@ -45,12 +45,12 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             <LandingHeader ctaLabel={page.headerCta} ctaHref={FORM_ANCHOR} />
 
             <section data-hero className="relative overflow-hidden bg-white">
-                <div className="relative mx-auto max-w-5xl px-4 pb-6 pt-16 sm:px-6 sm:pb-8 sm:pt-20">
+                <div className="relative mx-auto max-w-5xl px-4 pb-6 pt-[3.75rem] sm:px-6 sm:pb-8 sm:pt-16">
                     <h1 className={`${styles.display} ${styles.slide} text-center text-[#193d6d]`}>
                         <span className="inline-block rounded-full bg-[#fff5e8] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-brand/40 sm:text-base">
                             {page.hero.heading.lead}
                         </span>{' '}
-                        <span className="mt-3 block text-[2.1rem] font-extrabold leading-[1.05] sm:text-5xl lg:text-[3.4rem]">
+                        <span className="mt-2 block text-[2.1rem] font-extrabold leading-[1.05] sm:text-5xl lg:text-[3.4rem]">
                             {page.hero.heading.main}
                         </span>{page.hero.heading.tail && (
                             <>
@@ -66,7 +66,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                         <RichTextLine text={page.hero.subheading} />
                     </p>
 
-                    <div className={`${styles.rise} relative mx-auto mt-5 max-w-2xl sm:mt-7`} style={cssVar('delay', '160ms')}>
+                    <div className={`${styles.rise} relative mx-auto mt-3.5 max-w-2xl sm:mt-5`} style={cssVar('delay', '160ms')}>
                         <div aria-hidden className="pointer-events-none absolute -inset-10 rounded-[3rem] bg-[radial-gradient(ellipse_at_center,rgb(25_61_109/0.45),rgb(25_61_109/0.12)_55%,transparent_75%)] blur-2xl" />
                         <CourseLeadForm
                             slug={page.slug}
