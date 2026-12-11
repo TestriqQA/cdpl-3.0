@@ -56,14 +56,14 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24">
                     <PostRegistrationNote text={workshop.postRegistrationNote} />
                     <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
-                        <span className="inline-flex items-center gap-2 rounded-full bg-[#193d6d] px-4 py-2 text-sm font-bold text-white shadow-[0_8px_20px_-8px_rgb(25_61_109/0.6)] sm:text-base">
-                            <Presentation className="h-4 w-4 text-brand sm:h-5 sm:w-5" strokeWidth={2.2} aria-hidden />
+                        <span className="block text-[2.4rem] font-extrabold leading-[1.05] sm:text-6xl lg:text-[4rem]">
                             {workshop.hero.heading.main}
                         </span>{' '}
-                        <span className="mt-4 block text-[2.4rem] font-extrabold leading-[1.05] sm:text-6xl lg:text-[4rem]">
+                        <span className="mt-2 flex items-center justify-center gap-2.5 text-[1.6rem] font-extrabold leading-tight text-brand sm:mt-3 sm:gap-3 sm:text-4xl lg:text-[2.6rem]">
+                            <Presentation className="h-7 w-7 shrink-0 sm:h-9 sm:w-9" strokeWidth={2.2} aria-hidden />
                             {workshop.hero.heading.lead}
                         </span>{' '}
-                        <span className="mt-2 block text-base font-semibold text-slate-600 sm:text-xl">{workshop.hero.heading.tail}</span>
+                        <span className="mt-3 block text-base font-semibold text-slate-600 sm:text-xl">{workshop.hero.heading.tail}</span>
                     </h1>
                     <p
                         className={`${styles.rise} mx-auto mt-4 max-w-[68ch] text-balance text-center text-lg leading-relaxed text-slate-600`}
