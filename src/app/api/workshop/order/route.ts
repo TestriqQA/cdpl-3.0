@@ -51,13 +51,6 @@ export async function POST(request: Request) {
         return NextResponse.json({ message: 'Invalid form data' }, { status: 400 });
     }
 
-    // TEMP: local-only test path. With a test key ID and no secret, there is no server order and
-    // no CRM or Meta call; the browser opens checkout by amount. Never runs on Vercel.
-    const keyId = process.env.RAZORPAY_KEY_ID || '';
-    if (process.env.NODE_ENV === 'development' && keyId.startsWith('rzp_test_') && !process.env.RAZORPAY_KEY_SECRET) {
-        return NextResponse.json({ orderId: null, amount: WORKSHOP_PRICE_RUPEES * 100, currency: 'INR', keyId, devTest: true });
-    }
-
     if (!razorpayConfigured()) {
         console.error('Razorpay keys missing. Cannot create workshop order.');
         return NextResponse.json({ message: 'Online payment is not available right now.' }, { status: 503 });

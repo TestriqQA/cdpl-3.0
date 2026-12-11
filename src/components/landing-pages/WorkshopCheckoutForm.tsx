@@ -117,11 +117,10 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         const tracking = attribution.current ? refreshMetaCookies(attribution.current) : captureAttribution('workshop_page');
 
         let order: {
-            orderId: string | null;
+            orderId: string;
             amount: number;
             currency: string;
             keyId: string;
-            devTest?: boolean;
             gaServerPurchase?: boolean;
         };
         try {
@@ -159,7 +158,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
             key: order.keyId,
             amount: order.amount,
             currency: order.currency,
-            ...(order.orderId ? { order_id: order.orderId } : {}),
+            order_id: order.orderId,
             name: 'Cinute Digital',
             description: `${trackName} Workshop`,
             prefill: { name: fullName.trim(), email: email.trim(), contact: whatsapp.slice(3) },
@@ -172,11 +171,6 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                     email: email.trim(),
                     paymentId: response.razorpay_payment_id,
                 };
-                if (order.devTest) {
-                    saveBooking(booking);
-                    window.location.assign(`/workshop/${track}/booked`);
-                    return;
-                }
                 const res = await fetch('/api/workshop/verify', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
