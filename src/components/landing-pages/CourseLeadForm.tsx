@@ -59,15 +59,7 @@ const STEP_BUTTON =
 const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-brand bg-brand text-slate-900 enabled:hover:border-[#ffa133] enabled:hover:bg-[#ffa133] enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
 
 const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
-const STEP_SLUGS = ['course', 'status', 'start', 'details'];
-const DONE_SLUG = 'thank-you';
-
-function stepUrl(screen: Screen) {
-    const url = new URL(window.location.href);
-    if (screen === 0) url.searchParams.delete('step');
-    else url.searchParams.set('step', screen === 'done' ? DONE_SLUG : STEP_SLUGS[screen]);
-    return url.toString();
-}
+const COMPLETE_STEP = 'registration-complete';
 
 export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [screen, setScreen] = useState<Screen>(0);
@@ -89,12 +81,10 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
     const bodyRef = useRef<HTMLDivElement>(null);
     const [bodyHeight, setBodyHeight] = useState<number | null>(null);
     const screenRef = useRef<Screen>(0);
-    const answersRef = useRef(answers);
 
     useEffect(() => {
         screenRef.current = screen;
-        answersRef.current = answers;
-    }, [screen, answers]);
+    }, [screen]);
 
     useEffect(() => {
         const el = bodyRef.current;
@@ -106,27 +96,20 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
 
     useEffect(() => {
         attribution.current = captureAttribution('course_landing_page');
-        if (new URL(window.location.href).searchParams.has('step')) window.history.replaceState(null, '', stepUrl(0));
+        const url = new URL(window.location.href);
+        if (url.searchParams.has('step')) {
+            url.searchParams.delete('step');
+            window.history.replaceState(null, '', url.toString());
+        }
 
         const onPop = () => {
-            const current = screenRef.current;
-            if (current === 'done') {
-                window.history.replaceState(null, '', stepUrl('done'));
-                return;
-            }
-            const slug = new URL(window.location.href).searchParams.get('step');
-            const target = slug ? STEP_SLUGS.indexOf(slug) : 0;
-            const given = answersRef.current;
-            const reachable = target >= 0 && [given.track, given.status, given.timeline].slice(0, target).every(Boolean);
-            if (!reachable) {
-                window.history.replaceState(null, '', stepUrl(current));
-                return;
-            }
-            if (target !== current) go(target as Screen, target < current ? 'back' : 'forward', false);
+            if (screenRef.current !== 'done') return;
+            const done = new URL(window.location.href);
+            done.searchParams.set('step', COMPLETE_STEP);
+            window.history.replaceState(null, '', done.toString());
         };
         window.addEventListener('popstate', onPop);
         return () => window.removeEventListener('popstate', onPop);
-        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     const keepInView = () => {
@@ -139,11 +122,15 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         });
     };
 
-    const go = (next: Screen, dir: 'forward' | 'back', pushUrl = true) => {
+    const go = (next: Screen, dir: 'forward' | 'back') => {
         setDirection(dir);
         setScreen(next);
         keepInView();
-        if (pushUrl) window.history.pushState(null, '', stepUrl(next));
+        if (next === 'done') {
+            const url = new URL(window.location.href);
+            url.searchParams.set('step', COMPLETE_STEP);
+            window.history.pushState(null, '', url.toString());
+        }
     };
 
     const questions: Array<{
@@ -163,8 +150,6 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             options: START_TIMELINE_OPTIONS,
         },
     ];
-
-    const canReach = (step: number) => questions.slice(0, step).every((q) => answers[q.key]);
 
     const pick = (key: keyof typeof answers, value: string, index: number) => {
         const formName = `lp_${props.slug}`;
@@ -406,55 +391,18 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                 </div>
             </div>
             {screen !== 'done' && (
-                <div className="flex items-center gap-2 border-t border-brand/20 bg-[#fff5e8] px-3 py-2 sm:px-5 sm:py-2.5">
+                <div className="flex items-center justify-between gap-2 border-t border-brand/20 bg-[#fff5e8] px-3 py-2 sm:px-5 sm:py-2.5">
                     <button
                         type="button"
                         onClick={() => {
                             setErrors({});
                             go(((screen as number) - 1) as Screen, 'back');
                         }}
-                        aria-label={FORM_COPY.backLink}
-                        title={FORM_COPY.backLink}
-                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-slate-700 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
+                        className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
                     >
                         <ArrowLeft className="h-4 w-4" aria-hidden />
+                        {FORM_COPY.backLink}
                     </button>
-                    <ol className="flex flex-1 items-center" aria-label="Form steps">
-                        {STEP_LABELS.map((label, i) => {
-                            const current = screen === i;
-                            const answered = i < questions.length && !!answers[questions[i].key];
-                            const open = canReach(i);
-                            return (
-                                <li key={label} className="flex flex-1 items-center last:flex-none">
-                                    <button
-                                        type="button"
-                                        disabled={current || !open}
-                                        aria-current={current ? 'step' : undefined}
-                                        aria-label={`Step ${i + 1}: ${label}`}
-                                        title={label}
-                                        onClick={() => {
-                                            setErrors({});
-                                            go(i as Screen, i < (screen as number) ? 'back' : 'forward');
-                                        }}
-                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 disabled:cursor-default ${
-                                            current
-                                                ? 'border-slate-900 bg-slate-900 text-white'
-                                                : answered
-                                                  ? 'border-brand bg-brand text-slate-900 enabled:hover:border-slate-900 enabled:hover:bg-slate-900 enabled:hover:text-white'
-                                                  : open
-                                                    ? 'border-brand/50 bg-white text-slate-700 enabled:hover:border-brand'
-                                                    : 'border-brand/25 bg-white text-slate-400'
-                                        }`}
-                                    >
-                                        {answered && !current ? <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden /> : i + 1}
-                                    </button>
-                                    {i < STEP_LABELS.length - 1 && (
-                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-brand/20'}`} />
-                                    )}
-                                </li>
-                            );
-                        })}
-                    </ol>
                     {typeof screen === 'number' && screen < questions.length && (
                         <button
                             type="button"
