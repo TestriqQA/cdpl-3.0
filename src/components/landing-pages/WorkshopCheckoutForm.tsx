@@ -239,7 +239,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         <p className="text-sm text-blue-100/70">Total</p>
                         <p className="text-xs text-blue-100/60">One-time fee</p>
                     </div>
-                    <p className={`${styles.display} text-4xl font-extrabold text-white`}>₹{WORKSHOP_PRICE_RUPEES}</p>
+                    <p className={`${styles.display} text-4xl font-extrabold text-brand`}>₹{WORKSHOP_PRICE_RUPEES}</p>
                 </div>
 
                 <div className="relative mt-6 flex flex-wrap gap-2">

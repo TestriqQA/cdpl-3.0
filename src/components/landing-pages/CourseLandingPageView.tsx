@@ -47,7 +47,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             <section data-hero className="relative overflow-hidden bg-white">
                 <div className="relative mx-auto max-w-5xl px-4 pb-6 pt-16 sm:px-6 sm:pb-8 sm:pt-20">
                     <h1 className={`${styles.display} ${styles.slide} text-center text-[#193d6d]`}>
-                        <span className="inline-block rounded-full bg-[#eef3f9] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-[#193d6d]/20 sm:text-base">
+                        <span className="inline-block rounded-full bg-[#fff5e8] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-brand/40 sm:text-base">
                             {page.hero.heading.lead}
                         </span>{' '}
                         <span className="mt-3 block text-[2.1rem] font-extrabold leading-[1.05] sm:text-5xl lg:text-[3.4rem]">
@@ -138,7 +138,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                                 style={cssVar('i', i)}
                             >
                                 <span
-                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-[#193d6d] text-lg font-extrabold text-white`}
+                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-[#193d6d] text-lg font-extrabold text-brand`}
                                     aria-hidden
                                 >
                                     {i + 1}
@@ -175,7 +175,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             const Icon = OUTCOME_ICONS[item.icon];
                             return (
                                 <div key={item.title} className="rounded-3xl bg-[#eef3f9] p-6 sm:p-7">
-                                    <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#193d6d] text-white">
+                                    <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#193d6d] text-brand">
                                         <Icon className="h-7 w-7" strokeWidth={2.2} aria-hidden />
                                     </span>
                                     <h3 className={`${styles.display} mt-5 text-xl font-bold text-slate-900`}>{item.title}</h3>
@@ -209,7 +209,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             <details key={faq.question} className="group rounded-xl bg-white px-5 ring-1 ring-slate-900/10 open:ring-2 open:ring-[#193d6d]">
                                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-left font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
                                     {faq.question}
-                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#193d6d] text-white transition-transform group-open:rotate-45 motion-reduce:transition-none">
+                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand text-white transition-transform group-open:rotate-45 motion-reduce:transition-none">
                                         <Plus className="h-4 w-4" strokeWidth={3} aria-hidden />
                                     </span>
                                 </summary>

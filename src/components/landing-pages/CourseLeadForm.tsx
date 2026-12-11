@@ -210,7 +210,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         >
             {screen !== 'done' && (
                 <div className="flex items-center gap-3 border-b border-[#193d6d]/15 bg-[#eef3f9] px-4 py-3 sm:px-6 sm:py-4">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-white">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-brand">
                         <FileText className="h-5 w-5" strokeWidth={2.2} aria-hidden />
                     </span>
                     <div>
@@ -352,7 +352,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     const Icon = WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
                                     return (
                                         <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
-                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#193d6d]/[0.08] text-[#193d6d]">
+                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
                                                 <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
                                             </span>
                                             {perk}
