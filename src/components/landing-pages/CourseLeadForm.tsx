@@ -50,7 +50,7 @@ type Errors = Partial<Record<FieldName | 'form', string>>;
 type Screen = 0 | 1 | 2 | 3 | 'done';
 
 const PRIMARY_BUTTON =
-    'inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+    'inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
 
 export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [screen, setScreen] = useState<Screen>(0);

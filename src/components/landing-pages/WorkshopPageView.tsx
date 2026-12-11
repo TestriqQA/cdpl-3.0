@@ -30,7 +30,7 @@ const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award, BadgePerce
 const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, BadgePercent, Shuffle];
 
 const BUTTON =
-    'inline-flex items-center justify-center rounded-xl bg-brand px-7 py-4 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
+    'inline-flex items-center justify-center rounded-xl px-7 py-3.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
 const H2 = `${styles.display} text-center text-3xl font-extrabold text-slate-900 sm:text-4xl`;
 
 const cssVar = (name: string, value: string | number) => ({ [`--${name}`]: value }) as React.CSSProperties;
