@@ -10,6 +10,7 @@ import {
     CheckCircle2,
     ClipboardCheck,
     FileText,
+    Gauge,
     Loader2,
     Route,
     type LucideIcon,
@@ -18,7 +19,7 @@ import RichTextLine from './RichTextLine';
 import styles from './landing.module.css';
 import { FORM_COPY, START_TIMELINE_OPTIONS, type LandingPageOption, type RichText } from '@/data/landing-pages';
 
-const WORKSHOP_ICONS: LucideIcon[] = [ClipboardCheck, Route, Award, BadgePercent];
+const WORKSHOP_ICONS: LucideIcon[] = [ClipboardCheck, Route, Award, Gauge];
 import { normalizeIndianMobile, toIndianMobileDigits } from '@/lib/landing-pages/phone';
 import { validateEmail, validateFullName } from '@/lib/form-validation';
 import {
@@ -372,9 +373,9 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                             </p>
                             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
                                 {props.workshopPerks.map((perk, i) => {
-                                    const Icon = WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
+                                    const Icon = perk.includes('%') ? BadgePercent : WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
                                     return (
-                                        <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800 sm:last:odd:col-span-2 sm:last:odd:justify-center">
+                                        <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
                                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
                                                 <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
                                             </span>
