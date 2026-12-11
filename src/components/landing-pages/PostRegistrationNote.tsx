@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
+import { isPostRegistration } from '@/lib/landing-pages/attribution';
 
 export default function PostRegistrationNote({ text }: { text: string }) {
     const [show, setShow] = useState(false);
 
     useEffect(() => {
-        setShow(new URLSearchParams(window.location.search).get('source') === 'post_registration');
+        setShow(isPostRegistration());
     }, []);
 
     if (!show) return null;

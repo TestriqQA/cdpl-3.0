@@ -1,6 +1,5 @@
 import {
     Award,
-    BadgePercent,
     CalendarDays,
     Check,
     CircleCheckBig,
@@ -26,8 +25,8 @@ import InView from './InView';
 import styles from './landing.module.css';
 
 const CHECKOUT_ANCHOR = '#workshop-checkout';
-const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award, BadgePercent];
-const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, BadgePercent, Shuffle];
+const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award];
+const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, Shuffle];
 
 const BUTTON =
     'inline-flex items-center justify-center rounded-xl bg-brand px-7 py-4 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
@@ -44,6 +43,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 gaItem={{ item_id: workshop.slug, item_name: `${workshop.trackName} Workshop`, price: WORKSHOP_PRICE_RUPEES }}
             />
             <LandingHeader
+                variant="workshop"
                 ctaLabel="Book your seat"
                 ctaHref={CHECKOUT_ANCHOR}
                 links={Object.values(WORKSHOP_PAGES)
@@ -55,13 +55,13 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24">
                     <PostRegistrationNote text={workshop.postRegistrationNote} />
                     <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
-                        <span className="inline-block rounded-full bg-[#fff5e8] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-brand/30 sm:text-base">
+                        <span className="block text-[1.6rem] font-extrabold leading-tight text-brand sm:text-4xl lg:text-[2.6rem]">
                             {workshop.hero.heading.lead}
                         </span>{' '}
-                        <span className="mt-3 block text-[2.1rem] font-extrabold leading-[1.05] sm:text-5xl lg:text-[3.4rem]">
+                        <span className="mt-1 block text-[2.4rem] font-extrabold leading-[1.05] sm:mt-2 sm:text-6xl lg:text-[4rem]">
                             {workshop.hero.heading.main}
                         </span>{' '}
-                        <span className="mt-2 block text-base font-semibold text-slate-600 sm:text-xl">{workshop.hero.heading.tail}</span>
+                        <span className="mt-3 block text-base font-semibold text-slate-600 sm:text-xl">{workshop.hero.heading.tail}</span>
                     </h1>
                     <p
                         className={`${styles.rise} mx-auto mt-4 max-w-[68ch] text-balance text-center text-lg leading-relaxed text-slate-600`}
@@ -97,7 +97,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
 
                     <div className={`${styles.rise} mt-10`} style={cssVar('delay', '220ms')}>
                         <h2 className={`${styles.display} text-center text-xl font-bold text-slate-900 sm:text-2xl`}>What you get</h2>
-                        <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-5">
+                        <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
                             {workshop.kit.map((item, i) => {
                                 const Icon = KIT_ICONS[i % KIT_ICONS.length];
                                 return (
@@ -200,7 +200,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
             <section className="bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Why start with the workshop</h2>
-                    <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+                    <div className="mt-10 grid gap-4 md:grid-cols-3 lg:gap-5">
                         {workshop.reasons.map((reason, i) => {
                             const Icon = REASON_ICONS[i % REASON_ICONS.length];
                             return (
@@ -251,7 +251,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <LandingFooter />
+            <LandingFooter variant="workshop" />
         </div>
     );
 }

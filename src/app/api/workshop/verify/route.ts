@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { z } from 'zod';
-import { verifyPaymentSignature } from '@/lib/landing-pages/razorpay';
+import { BOOKED_COOKIE, BOOKED_COOKIE_MAX_AGE, signBookedToken, verifyPaymentSignature } from '@/lib/landing-pages/razorpay';
 
 const VerifySchema = z.object({
     razorpay_order_id: z.string().min(1).max(60),
@@ -18,5 +18,16 @@ export async function POST(request: Request) {
     if (!parsed.success) return NextResponse.json({ ok: false }, { status: 400 });
     const { razorpay_order_id, razorpay_payment_id, razorpay_signature } = parsed.data;
     const ok = verifyPaymentSignature(razorpay_order_id, razorpay_payment_id, razorpay_signature);
-    return NextResponse.json({ ok }, { status: ok ? 200 : 400 });
+    const response = NextResponse.json({ ok }, { status: ok ? 200 : 400 });
+    const token = ok ? signBookedToken(razorpay_order_id) : null;
+    if (token) {
+        response.cookies.set(BOOKED_COOKIE, token, {
+            httpOnly: true,
+            sameSite: 'lax',
+            secure: process.env.NODE_ENV === 'production',
+            path: '/workshop',
+            maxAge: BOOKED_COOKIE_MAX_AGE,
+        });
+    }
+    return response;
 }

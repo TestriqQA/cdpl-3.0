@@ -101,6 +101,22 @@ export function readGaIds(): { ga_client_id: string; ga_session_id: string } {
 
 export const SUPPORT_EMAIL = 'contact@cinutedigital.com';
 
+const POST_REGISTRATION_KEY = 'cdpl_lp_post_registration';
+
+export function markPostRegistration() {
+    try {
+        sessionStorage.setItem(POST_REGISTRATION_KEY, '1');
+    } catch {}
+}
+
+export function isPostRegistration(): boolean {
+    try {
+        return sessionStorage.getItem(POST_REGISTRATION_KEY) === '1';
+    } catch {
+        return false;
+    }
+}
+
 const BOOKING_KEY = 'cdpl_ws_booking';
 
 export interface WorkshopBooking {
