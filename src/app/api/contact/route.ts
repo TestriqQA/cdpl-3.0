@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendEmail, type SendMailOptions } from '@/lib/mailer';
 import { getTemplatedEmail } from '@/lib/email-utils';
 import { pushLeadToTeleCRM } from '@/lib/telecrm';
 import { appendRowToSheet } from '@/lib/google-sheets';
@@ -60,28 +60,6 @@ const SYLLABUS_LINKS: Record<string, string> = {
   'Digital Marketing & Analytics Master Program': 'https://www.cinutedigital.com/downloads/ai-driven-digital-marketing-&-analytics.pdf',
   'AI Bootcamp Course': 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp.pdf',
 };
-
-// --- Nodemailer Transporter ---
-const transporter = nodemailer.createTransport({
-  host: process.env.SMTP_HOST,
-  port: parseInt(process.env.SMTP_PORT || '587'),
-  secure: process.env.SMTP_SECURE === 'true', // Use `true` for port 465, `false` for other ports
-  auth: {
-    user: process.env.SMTP_USER,
-    pass: process.env.SMTP_PASSWORD,
-  },
-});
-
-// --- Helper function to send email ---
-async function sendEmail(mailOptions: nodemailer.SendMailOptions) {
-  try {
-    await transporter.sendMail(mailOptions);
-    return true;
-  } catch (error) {
-    console.error('Error sending email:', error);
-    return false;
-  }
-}
 
 // --- API Handler ---
 export async function POST(request: Request) {
@@ -463,7 +441,7 @@ export async function POST(request: Request) {
       adminSubject = `${subjectPrefix} Free Demo Request from ${fullName}`;
     }
 
-    const adminMailOptions: nodemailer.SendMailOptions = {
+    const adminMailOptions: SendMailOptions = {
       from: SMTP_FROM_EMAIL,
       to: ADMIN_EMAIL,
       cc: CC_EMAIL,
@@ -473,7 +451,7 @@ export async function POST(request: Request) {
     };
 
     // 4. Prepare User Confirmation Email
-    let userMailOptions: nodemailer.SendMailOptions;
+    let userMailOptions: SendMailOptions;
 
     if (isBrochureRequest) {
       const userHtml = await getTemplatedEmail('brochure-confirmation.html', {
