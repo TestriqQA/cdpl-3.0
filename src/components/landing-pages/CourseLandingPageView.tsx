@@ -46,7 +46,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
 
             <section data-hero className="relative overflow-hidden bg-white">
                 <div className="relative mx-auto max-w-5xl px-4 pb-6 pt-16 sm:px-6 sm:pb-8 sm:pt-20">
-                    <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
+                    <h1 className={`${styles.display} ${styles.slide} text-center text-[#193d6d]`}>
                         <span className="inline-block rounded-full bg-[#eef3f9] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-[#193d6d]/20 sm:text-base">
                             {page.hero.heading.lead}
                         </span>{' '}
@@ -101,7 +101,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                 </div>
             </section>
 
-            <section aria-label="What you get" className="bg-slate-900">
+            <section aria-label="What you get" className="bg-[#193d6d]">
                 <ul className="mx-auto flex max-w-6xl gap-x-8 overflow-x-auto whitespace-nowrap px-4 py-3.5 [scrollbar-width:none] sm:px-6 lg:justify-between lg:overflow-visible lg:px-8">
                     {page.hero.trustStrip.map((item) => (
                         <li key={item} className="flex shrink-0 items-center gap-2.5 text-sm font-semibold text-white">
@@ -113,7 +113,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             </section>
 
             <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-                <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>{page.audience.heading}</h2>
+                <h2 className={`${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>{page.audience.heading}</h2>
                 <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-10">
                     {page.audience.cards.map((card) => (
                         <div key={card.title}>
@@ -128,7 +128,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
 
             <section className="bg-[#eef3f9]">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-                    <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>{page.curriculum.heading}</h2>
+                    <h2 className={`${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>{page.curriculum.heading}</h2>
 
                     <InView as="ol" className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-5" threshold={0.1}>
                         {stops.map((stop, i) => (
@@ -150,7 +150,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             </li>
                         ))}
                         <li
-                            className={`${styles.moduleBlock} flex flex-col gap-4 rounded-3xl bg-slate-900 p-6 sm:col-span-2 sm:flex-row sm:items-center sm:gap-6 sm:p-7`}
+                            className={`${styles.moduleBlock} flex flex-col gap-4 rounded-3xl bg-[#193d6d] p-6 sm:col-span-2 sm:flex-row sm:items-center sm:gap-6 sm:p-7`}
                             style={cssVar('i', stops.length)}
                         >
                             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand text-slate-900">
@@ -158,7 +158,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             </span>
                             <div>
                                 <h3 className={`${styles.display} text-xl font-bold text-white sm:text-2xl`}>Internship and job support</h3>
-                                <p className="mt-1.5 leading-relaxed text-slate-300">Real work experience, resume help and mock interviews.</p>
+                                <p className="mt-1.5 leading-relaxed text-blue-100/80">Real work experience, resume help and mock interviews.</p>
                             </div>
                         </li>
                     </InView>
@@ -169,7 +169,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
 
             <section className="border-t border-slate-200 bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-                    <h2 className={`${styles.display} mx-auto max-w-3xl text-center text-3xl font-extrabold text-brand sm:text-4xl`}>{page.outcomes.heading}</h2>
+                    <h2 className={`${styles.display} mx-auto max-w-3xl text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>{page.outcomes.heading}</h2>
                     <InView className="mt-10 grid gap-4 md:grid-cols-3 md:gap-5">
                         {page.outcomes.items.map((item) => {
                             const Icon = OUTCOME_ICONS[item.icon];
@@ -192,7 +192,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             {reviews.length > 0 && (
                 <section className="bg-[#f8fafc] py-16 lg:py-24">
                     <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-                        <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>What our students say</h2>
+                        <h2 className={`${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>What our students say</h2>
                         <p className="mt-2 text-center text-lg text-slate-600">Reviews left by CDPL students on Google.</p>
                     </div>
                     <div className="mt-8">
@@ -201,12 +201,12 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                 </section>
             )}
 
-            <section className="bg-[#eef3f9]">
+            <section className="bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-                    <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>Questions people ask before joining</h2>
+                    <h2 className={`${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>Questions people ask before joining</h2>
                     <div className="mx-auto mt-10 max-w-3xl space-y-3">
                         {page.faqs.map((faq) => (
-                            <details key={faq.question} className="group rounded-xl bg-white px-5 ring-1 ring-slate-900/10 open:ring-2 open:ring-slate-900">
+                            <details key={faq.question} className="group rounded-xl bg-white px-5 ring-1 ring-slate-900/10 open:ring-2 open:ring-[#193d6d]">
                                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-left font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
                                     {faq.question}
                                     <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#193d6d] text-white transition-transform group-open:rotate-45 motion-reduce:transition-none">
@@ -225,7 +225,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             <section className="bg-[#193d6d]">
                 <div className="mx-auto flex max-w-6xl flex-col items-center gap-7 px-4 py-16 text-center sm:px-6 lg:px-8 lg:py-20">
                     <div>
-                        <h2 className={`${styles.display} text-3xl font-extrabold leading-tight text-brand sm:text-4xl lg:whitespace-nowrap lg:text-5xl`}>
+                        <h2 className={`${styles.display} text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:whitespace-nowrap lg:text-5xl`}>
                             {page.finalCta.heading}
                         </h2>
                         <p className="mt-3 text-lg text-white/80">A career advisor will call to help you pick the right course.</p>

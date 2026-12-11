@@ -7,7 +7,7 @@ import styles from './landing.module.css';
 export default function ToolsSection({ tools }: { tools: CourseLandingPage['tools'] }) {
     return (
         <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-            <h2 className={`${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`}>{tools.heading}</h2>
+            <h2 className={`${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`}>{tools.heading}</h2>
             <p className="mx-auto mt-2 max-w-[55ch] text-center text-lg text-slate-600">{tools.intro}</p>
             <div className="mt-10 grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14">
                 <div>
@@ -53,11 +53,11 @@ export default function ToolsSection({ tools }: { tools: CourseLandingPage['tool
                     </div>
                 </div>
 
-                <div className="self-start rounded-2xl bg-slate-900 p-7 text-white sm:p-8 lg:sticky lg:top-24">
+                <div className="self-start rounded-2xl bg-[#193d6d] p-7 text-white sm:p-8 lg:sticky lg:top-24">
                     <h3 className={`${styles.display} text-2xl font-bold leading-tight`}>{tools.skillsHeading}</h3>
                     <ul className="mt-5 space-y-3.5">
                         {tools.skills.map((skill) => (
-                            <li key={skill} className="flex gap-3 leading-relaxed text-slate-200">
+                            <li key={skill} className="flex gap-3 leading-relaxed text-blue-50">
                                 <Check className="mt-1 h-4 w-4 shrink-0 text-brand" strokeWidth={3} aria-hidden />
                                 {skill}
                             </li>

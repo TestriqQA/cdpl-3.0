@@ -31,7 +31,7 @@ const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, BadgePercent, Shuffle];
 
 const BUTTON =
     'inline-flex items-center justify-center rounded-xl px-7 py-3.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
-const H2 = `${styles.display} text-center text-3xl font-extrabold text-brand sm:text-4xl`;
+const H2 = `${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`;
 
 const cssVar = (name: string, value: string | number) => ({ [`--${name}`]: value }) as React.CSSProperties;
 
@@ -54,7 +54,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
             <section data-hero className="relative overflow-hidden bg-white">
                 <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24">
                     <PostRegistrationNote text={workshop.postRegistrationNote} />
-                    <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
+                    <h1 className={`${styles.display} ${styles.slide} text-center text-[#193d6d]`}>
                         <span className="inline-block rounded-full bg-[#eef3f9] px-4 py-1.5 text-sm font-semibold text-slate-800 ring-1 ring-[#193d6d]/20 sm:text-base">
                             {workshop.hero.heading.lead}
                         </span>{' '}
@@ -81,7 +81,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                         ].map(({ Icon, text }) => (
                             <li
                                 key={text}
-                                className="flex items-center gap-2 rounded-full bg-[#fff5e8] px-4 py-2 text-sm font-semibold text-slate-800 ring-1 ring-brand/30"
+                                className="flex items-center gap-2 rounded-full bg-[#193d6d]/[0.06] px-4 py-2 text-sm font-semibold text-[#193d6d] ring-1 ring-[#193d6d]/15"
                             >
                                 <Icon className="h-4 w-4 text-brand" strokeWidth={2.2} aria-hidden />
                                 {text}
@@ -96,7 +96,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                     </div>
 
                     <div className={`${styles.rise} mt-10`} style={cssVar('delay', '220ms')}>
-                        <h2 className={`${styles.display} text-center text-xl font-bold text-brand sm:text-2xl`}>What you get</h2>
+                        <h2 className={`${styles.display} text-center text-xl font-bold text-[#193d6d] sm:text-2xl`}>What you get</h2>
                         <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-5">
                             {workshop.kit.map((item, i) => {
                                 const Icon = KIT_ICONS[i % KIT_ICONS.length];
@@ -121,20 +121,20 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                     <h2 className={H2}>What you will learn</h2>
                     <div className="mt-10 grid gap-4 md:grid-cols-3 md:gap-5">
                         {workshop.learn.map((topic, i) => (
-                            <div key={topic.title} className="rounded-3xl bg-[#fff5e8] p-6 ring-1 ring-brand/25 sm:p-7">
-                                <span className={`${styles.display} text-sm font-bold text-slate-700`}>Module {i + 1}</span>
+                            <div key={topic.title} className="rounded-3xl bg-[#193d6d]/[0.04] p-6 ring-1 ring-[#193d6d]/15 sm:p-7">
+                                <span className={`${styles.display} text-sm font-bold text-[#193d6d]`}>Module {i + 1}</span>
                                 <h3 className={`${styles.display} mt-2 text-xl font-bold text-slate-900`}>{topic.title}</h3>
                                 <p className="mt-2 leading-relaxed text-slate-600">{topic.body}</p>
                             </div>
                         ))}
                     </div>
 
-                    <div className="mt-6 rounded-3xl bg-brand p-6 text-slate-900 sm:p-8">
+                    <div className="mt-6 rounded-3xl bg-[#193d6d] p-6 text-white sm:p-8">
                         <h3 className={`${styles.display} text-xl font-bold`}>Key takeaways</h3>
                         <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
                             {workshop.takeaways.map((item) => (
-                                <li key={item} className="flex gap-2.5 text-[15px] leading-snug text-slate-900">
-                                    <CircleCheckBig className="mt-0.5 h-4 w-4 shrink-0 text-[#193d6d]" strokeWidth={2.4} aria-hidden />
+                                <li key={item} className="flex gap-2.5 text-[15px] leading-snug text-blue-50">
+                                    <CircleCheckBig className="mt-0.5 h-4 w-4 shrink-0 text-brand" strokeWidth={2.4} aria-hidden />
                                     {item}
                                 </li>
                             ))}
@@ -144,7 +144,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
             </section>
 
             {workshop.days && (
-                <section className="bg-[#fff5e8]">
+                <section className="bg-[#eef3f9]">
                     <div className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                         <h2 className={H2}>Your week, day by day</h2>
                         <p className="mt-3 text-center text-lg text-slate-600">Five days, 3 hours each.</p>
@@ -152,9 +152,9 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                             {workshop.days.map((day, i) => (
                                 <li
                                     key={day.title}
-                                    className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-brand/20 sm:gap-5 sm:p-6"
+                                    className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-[#193d6d]/10 sm:gap-5 sm:p-6"
                                 >
-                                    <span className="flex w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-brand py-2 text-slate-900">
+                                    <span className="flex w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-[#193d6d] py-2 text-white">
                                         <span className="text-xs font-semibold">Day</span>
                                         <span className={`${styles.display} text-2xl font-extrabold leading-none`}>{i + 1}</span>
                                     </span>
@@ -169,7 +169,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </section>
             )}
 
-            <section className="bg-[#eef3f9]">
+            <section className="border-t border-slate-200 bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>What happens in the workshop</h2>
                     <InView as="ol" className="mt-10 grid gap-4 md:grid-cols-3 md:gap-5" threshold={0.15}>
@@ -186,7 +186,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                                 <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-5">
                                     {step.points.map((point) => (
                                         <li key={point} className="flex gap-2.5 text-[15px] leading-snug text-slate-700">
-                                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#193d6d]" strokeWidth={3} aria-hidden />
+                                            <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand" strokeWidth={3} aria-hidden />
                                             {point}
                                         </li>
                                     ))}
@@ -197,7 +197,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <section className="bg-white">
+            <section className="bg-[#eef3f9]">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Why start with the workshop</h2>
                     <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
@@ -227,14 +227,14 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <section className="bg-[#eef3f9]">
+            <section className="bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Questions about the workshop</h2>
                     <div className="mx-auto mt-10 max-w-3xl space-y-3">
                         {workshop.faqs.map((faq) => (
                             <details
                                 key={faq.question}
-                                className="group rounded-xl bg-white px-5 ring-1 ring-slate-900/10 open:ring-2 open:ring-brand"
+                                className="group rounded-xl bg-white px-5 ring-1 ring-slate-900/10 open:ring-2 open:ring-[#193d6d]"
                             >
                                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-left font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
                                     {faq.question}

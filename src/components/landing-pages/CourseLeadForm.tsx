@@ -245,7 +245,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     go(2, 'back');
                                 }}
                             />
-                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-brand sm:text-2xl`}>
+                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
                                 Where should we send the syllabus?
                             </h2>
                             <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -341,7 +341,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 <CheckCircle2 className={`${styles.pop} mt-px h-5 w-5 shrink-0 text-emerald-600`} aria-hidden />
                                 Request received. We'll send the {props.trackName} syllabus, and a career advisor will call you.
                             </p>
-                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-brand sm:text-2xl`}>
+                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
                                 {props.workshopHeading}
                             </h2>
                             <p className="mt-2 leading-relaxed text-slate-600">
@@ -392,7 +392,7 @@ function QuestionScreen({
         <fieldset>
             {onBack && <BackButton onClick={onBack} />}
             <legend className="sr-only">{label}</legend>
-            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-brand sm:text-2xl`}>
+            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
                 {label}
             </h2>
             <div className="mt-4 grid gap-2 sm:grid-cols-2 sm:gap-2.5">
