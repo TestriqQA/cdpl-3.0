@@ -7,7 +7,7 @@ import {
     WalletCards,
     type LucideIcon,
 } from 'lucide-react';
-import type { CourseLandingPage, OutcomeIcon } from '@/data/landing-pages';
+import { WORKSHOPS_LIVE, type CourseLandingPage, type OutcomeIcon } from '@/data/landing-pages';
 import type { Review } from '@/lib/reviews';
 import ReviewsMarquee from '@/components/sections/ReviewMarque';
 import LandingHeader from './LandingHeader';
@@ -75,11 +75,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             trackLabel={page.form.trackLabel}
                             trackOptions={page.form.trackOptions}
                             statusOptions={page.form.statusOptions}
-                            workshopHref={workshopPath}
-                            workshopHeading={page.workshopBridge.heading}
-                            workshopCta={page.workshopBridge.cta}
-                            workshopBody={page.workshopBridge.body}
-                            workshopPerks={page.workshopBridge.perks}
+                            workshop={WORKSHOPS_LIVE ? { href: workshopPath, ...page.workshopBridge } : undefined}
                         />
                     </div>
 

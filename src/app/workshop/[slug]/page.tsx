@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { WORKSHOP_PAGES, getWorkshopPage } from '@/data/landing-pages';
+import { WORKSHOP_PAGES, WORKSHOPS_LIVE, getWorkshopPage } from '@/data/landing-pages';
 import WorkshopPageView from '@/components/landing-pages/WorkshopPageView';
 
 export const dynamicParams = false;
@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
     const { slug } = await params;
     const workshop = getWorkshopPage(slug);
-    if (!workshop) return {};
+    if (!workshop || !WORKSHOPS_LIVE) return {};
     return {
         title: { absolute: workshop.meta.title },
         description: workshop.meta.description,
@@ -24,6 +24,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function WorkshopRoute({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params;
     const workshop = getWorkshopPage(slug);
-    if (!workshop) notFound();
+    if (!workshop || !WORKSHOPS_LIVE) notFound();
     return <WorkshopPageView workshop={workshop} />;
 }
