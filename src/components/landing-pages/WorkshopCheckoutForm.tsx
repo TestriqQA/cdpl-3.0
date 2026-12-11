@@ -282,10 +282,6 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         </span>
                     ))}
                 </div>
-                <p className="relative mt-4 flex items-center gap-1.5 text-xs text-blue-100/70">
-                    <LockKeyhole className="h-3.5 w-3.5" aria-hidden />
-                    Secure payment by Razorpay
-                </p>
             </aside>
 
             <form
@@ -394,6 +390,10 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                     {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
                     Pay ₹{WORKSHOP_PRICE_RUPEES} and book my seat
                 </button>
+                <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-500">
+                    <LockKeyhole className="h-3.5 w-3.5" aria-hidden />
+                    Secure payment by Razorpay
+                </p>
             </form>
         </div>
     );
