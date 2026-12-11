@@ -49,15 +49,15 @@ export const softwareTestingLandingPage: CourseLandingPage = {
         heading: 'Who this course is for',
         cards: [
             {
-                title: "I'm a student or fresh graduate",
+                title: 'Student or fresh graduate?',
                 body: 'Build testing skills from scratch and see how real software teams check quality before a launch.',
             },
             {
-                title: 'I work in a non-IT job',
+                title: 'Working in a non-IT job?',
                 body: 'Move into tech in a practical way, starting with simple testing steps, bug reports and mentor support.',
             },
             {
-                title: 'I already work in support or testing',
+                title: 'Already working in support or testing?',
                 body: 'Go from basic testing or support work to database checks, API testing and test automation.',
             },
         ],
