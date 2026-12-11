@@ -118,7 +118,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                     {page.audience.cards.map((card) => (
                         <div key={card.title}>
                             <h3 className={`${styles.display} text-2xl font-bold leading-tight text-slate-900`}>
-                                “{card.title}”
+                                {card.title}
                             </h3>
                             <p className="mt-3 leading-relaxed text-slate-600">{card.body}</p>
                         </div>
