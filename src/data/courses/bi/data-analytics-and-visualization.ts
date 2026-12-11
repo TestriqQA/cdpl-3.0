@@ -592,7 +592,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   },
 
   cta: {
-    eyebrow: "Limited Time Offer - 30% Discount + Free Career Consultation",
+    eyebrow: "Free Career Consultation",
     heading: "Ready to [[Master]] Excel?",
     intro:
       "Join thousands of successful professionals who have transformed their careers with our comprehensive Excel training program.",

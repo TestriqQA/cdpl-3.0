@@ -181,9 +181,9 @@ export const softwareTestingLandingPage: CourseLandingPage = {
     workshopBridge: {
         heading: 'Want to try software testing before you decide?',
         body: [
-            'A hands-on introduction to software testing, followed by a one-on-one career consultation. Participants receive a certificate and 30% off the full course fee.',
+            'A hands-on introduction to software testing, followed by a one-on-one career consultation. Participants receive a certificate.',
         ],
-        perks: ['Hands-on testing tasks', '1-on-1 career roadmap', 'Workshop certificate', '30% off the course fee if you attend'],
+        perks: ['Hands-on testing tasks', '1-on-1 career roadmap', 'Workshop certificate', 'Live career check'],
         cta: 'Book your workshop seat',
     },
     faqs: [

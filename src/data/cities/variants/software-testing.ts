@@ -756,7 +756,7 @@ export const softwareTestingVariants: CourseVariants = {
   },
   ctaContent: {
     subtitle: {
-      v2: "Enroll now and get 30% discount for limited time.",
+      v2: "Enroll now or talk to our team to find the right batch for you.",
       v3: "Enroll now and get 33% discount for limited time.",
     },
     contactInfo: {
