@@ -121,7 +121,10 @@ const PENDING_PAYMENT_KEY = 'cdpl_ws_pending_payment';
 
 export interface PendingPayment {
     orderId: string;
+    track: string;
+    startedAt: number;
     gaServerPurchase?: boolean;
+    redirected?: boolean;
 }
 
 export function savePendingPayment(data: PendingPayment) {

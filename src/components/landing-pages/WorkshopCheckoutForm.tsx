@@ -14,9 +14,9 @@ import {
 import { normalizeIndianMobile, toIndianMobileDigits } from '@/lib/landing-pages/phone';
 import { validateEmail, validateFullName } from '@/lib/form-validation';
 import { suggestEmail } from '@/lib/landing-pages/email-suggest';
+import { inAppPlatform, isInAppBrowser, openInBrowserHref, type InAppPlatform } from '@/lib/landing-pages/in-app-browser';
 import {
     captureAttribution,
-    clearPendingPayment,
     newEventId,
     readPendingPayment,
     readPrefill,
@@ -61,23 +61,16 @@ function loadCheckoutScript(): Promise<boolean> {
     });
 }
 
-const gtagFn = () => (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+const PENDING_POLL_MS = 5000;
+const PENDING_POLL_FOR_MS = 5 * 60 * 1000;
 
 let bookingFinished = false;
+let statusInFlight = false;
 
-function finishBooking(orderId: string, bookedTrack: string, paymentId: string | null | undefined, gaServerPurchase?: boolean) {
+/** Purchase tracking happens on the booked page, so redirect and in-page flows report it the same way. */
+function finishBooking(bookedTrack: string, paymentId: string | null | undefined) {
     if (bookingFinished) return;
     bookingFinished = true;
-    const name = WORKSHOP_TRACK_OPTIONS.find((o) => o.value === bookedTrack)?.label || '';
-    trackPixel('Purchase', { value: WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${name} Workshop` }, `purchase-${orderId}`);
-    if (!gaServerPurchase) {
-        gtagFn()?.('event', 'purchase', {
-            transaction_id: orderId,
-            value: WORKSHOP_PRICE_RUPEES,
-            currency: 'INR',
-            items: [{ item_id: bookedTrack, item_name: `${name} Workshop`, price: WORKSHOP_PRICE_RUPEES, quantity: 1 }],
-        });
-    }
     const prefill = readPrefill();
     saveBooking({
         track: bookedTrack,
@@ -86,21 +79,24 @@ function finishBooking(orderId: string, bookedTrack: string, paymentId: string |
         email: prefill?.email || '',
         paymentId: paymentId || undefined,
     });
-    clearPendingPayment();
+    const pending = readPendingPayment();
+    if (pending) savePendingPayment({ ...pending, redirected: true });
     window.location.assign(`/workshop/${bookedTrack}/booked`);
 }
 
-async function checkPendingPayment(): Promise<'paid' | 'unpaid' | 'none'> {
+async function checkPendingPayment(manual = false): Promise<'paid' | 'unpaid' | 'none'> {
     const pending = readPendingPayment();
-    if (!pending || bookingFinished) return 'none';
+    if (!pending || bookingFinished || statusInFlight || (pending.redirected && !manual)) return 'none';
+    statusInFlight = true;
     const res = await fetch('/api/workshop/status', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ order_id: pending.orderId }),
     }).catch(() => null);
     const body: { paid?: boolean; track?: string; paymentId?: string | null } | null = res?.ok ? await res.json().catch(() => null) : null;
+    statusInFlight = false;
     if (!body?.paid || !body.track) return 'unpaid';
-    finishBooking(pending.orderId, body.track, body.paymentId, pending.gaServerPurchase);
+    finishBooking(body.track, body.paymentId);
     return 'paid';
 }
 
@@ -123,24 +119,49 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
     const step = useRef<CheckoutStep | null>(null);
     const [awaitingPayment, setAwaitingPayment] = useState(false);
     const [checkingPayment, setCheckingPayment] = useState(false);
+    const [inApp, setInApp] = useState<InAppPlatform | null>(null);
+    const [linkCopied, setLinkCopied] = useState(false);
 
     useEffect(() => {
+        if (isInAppBrowser()) setInApp(inAppPlatform());
         if (readPendingPayment()) setAwaitingPayment(true);
         const onReturn = () => {
             if (document.visibilityState === 'visible') void checkPendingPayment();
         };
+        const poll = window.setInterval(() => {
+            const pending = readPendingPayment();
+            if (pending && document.visibilityState === 'visible' && Date.now() - pending.startedAt < PENDING_POLL_FOR_MS) {
+                void checkPendingPayment();
+            }
+        }, PENDING_POLL_MS);
         void checkPendingPayment();
         document.addEventListener('visibilitychange', onReturn);
         window.addEventListener('pageshow', onReturn);
         return () => {
+            window.clearInterval(poll);
             document.removeEventListener('visibilitychange', onReturn);
             window.removeEventListener('pageshow', onReturn);
         };
     }, []);
 
+    const browserLink = () => {
+        const url = new URL(window.location.href);
+        url.searchParams.delete('step');
+        return url.toString();
+    };
+
+    const copyBrowserLink = async () => {
+        try {
+            await navigator.clipboard.writeText(browserLink());
+            setLinkCopied(true);
+        } catch {
+            window.prompt('Copy this link and open it in your browser', browserLink());
+        }
+    };
+
     const checkPaymentNow = async () => {
         setCheckingPayment(true);
-        const result = await checkPendingPayment();
+        const result = await checkPendingPayment(true);
         setCheckingPayment(false);
         if (result === 'unpaid') {
             setErrors({ form: "We haven't received this payment yet. If you just paid, wait a few seconds and check again." });
@@ -158,6 +179,9 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
     useEffect(() => {
         attribution.current = captureAttribution('workshop_page');
         const url = new URL(window.location.href);
+        if (url.searchParams.get('step') === 'payment-failed') {
+            setErrors({ form: 'The payment did not go through. No seat was booked. Please try again.' });
+        }
         if (url.searchParams.has('step')) {
             url.searchParams.delete('step');
             window.history.replaceState(null, '', url.toString());
@@ -249,7 +273,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         }
 
         savePrefill({ full_name: fullName.trim(), whatsapp_number: whatsapp, email: email.trim() });
-        savePendingPayment({ orderId: order.orderId, gaServerPurchase: order.gaServerPurchase });
+        savePendingPayment({ orderId: order.orderId, track, startedAt: Date.now(), gaServerPurchase: order.gaServerPurchase });
         setAwaitingPayment(true);
 
         const checkout = new Razorpay({
@@ -261,6 +285,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
             description: `${trackName} Workshop`,
             prefill: { name: fullName.trim(), email: email.trim(), contact: whatsapp.slice(3) },
             theme: { color: '#ff8c00' },
+            ...(isInAppBrowser() ? { callback_url: `${window.location.origin}/api/workshop/callback?track=${track}`, redirect: true } : {}),
             handler: async (response: RazorpayResponse) => {
                 const res = await fetch('/api/workshop/verify', {
                     method: 'POST',
@@ -273,7 +298,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         'payment-error',
                     );
                 }
-                finishBooking(response.razorpay_order_id, track, response.razorpay_payment_id, order.gaServerPurchase);
+                finishBooking(track, response.razorpay_payment_id);
             },
             modal: {
                 ondismiss: () => {
@@ -446,6 +471,33 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                     {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
                     Pay ₹{WORKSHOP_PRICE_RUPEES} and book my seat
                 </button>
+                {inApp && (
+                    <div className="mt-4 rounded-xl bg-slate-50 px-4 py-3 text-sm text-slate-700 ring-1 ring-slate-200">
+                        <p>
+                            <span className="font-semibold text-slate-900">Trouble paying with a UPI app?</span> Payments work best in your
+                            phone&apos;s own browser.
+                        </p>
+                        <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+                            {openInBrowserHref(browserLink(), inApp) && (
+                                <a
+                                    href={openInBrowserHref(browserLink(), inApp) ?? undefined}
+                                    className="font-semibold text-[#193d6d] underline decoration-brand decoration-2 underline-offset-2 hover:text-brand"
+                                >
+                                    {inApp === 'android' ? 'Open in Chrome' : 'Open in Safari'}
+                                </a>
+                            )}
+                            {inApp !== 'android' && (
+                                <button
+                                    type="button"
+                                    onClick={copyBrowserLink}
+                                    className="font-semibold text-[#193d6d] underline decoration-brand decoration-2 underline-offset-2 hover:text-brand"
+                                >
+                                    {linkCopied ? 'Link copied' : 'Copy link'}
+                                </button>
+                            )}
+                        </div>
+                    </div>
+                )}
                 {awaitingPayment && (
                     <div className="mt-4 rounded-xl bg-[#fff5e8] px-4 py-3 text-sm text-slate-700 ring-1 ring-brand/30">
                         <p>
