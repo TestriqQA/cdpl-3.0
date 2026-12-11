@@ -55,8 +55,7 @@ const PRIMARY_BUTTON =
 
 const STEP_BUTTON =
     'inline-flex items-center justify-center gap-1 rounded-lg border-2 py-1.5 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
-const NEXT_BUTTON = `${STEP_BUTTON} ml-auto px-4 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
-const BACK_BUTTON = `${STEP_BUTTON} px-3 border-slate-200 bg-white text-slate-600 hover:border-[#193d6d] hover:text-[#193d6d]`;
+const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
 
 const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
 
@@ -223,42 +222,6 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                             <p className="text-xs text-slate-600 sm:text-sm">{props.subtitle}</p>
                         </div>
                     </div>
-                    <ol className="mt-2.5 flex items-center" aria-label="Form steps">
-                        {STEP_LABELS.map((label, i) => {
-                            const current = screen === i;
-                            const answered = i < questions.length && !!answers[questions[i].key];
-                            const open = canReach(i);
-                            return (
-                                <li key={label} className="flex flex-1 items-center last:flex-none">
-                                    <button
-                                        type="button"
-                                        disabled={current || !open}
-                                        aria-current={current ? 'step' : undefined}
-                                        aria-label={`Step ${i + 1}: ${label}`}
-                                        title={label}
-                                        onClick={() => {
-                                            setErrors({});
-                                            go(i as Screen, i < (screen as number) ? 'back' : 'forward');
-                                        }}
-                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 disabled:cursor-default ${
-                                            current
-                                                ? 'border-[#193d6d] bg-[#193d6d] text-white'
-                                                : answered
-                                                  ? 'border-brand bg-brand text-white enabled:hover:border-[#193d6d] enabled:hover:bg-[#193d6d]'
-                                                  : open
-                                                    ? 'border-[#193d6d]/40 bg-white text-[#193d6d] enabled:hover:border-brand'
-                                                    : 'border-[#193d6d]/20 bg-white text-[#193d6d]/45'
-                                        }`}
-                                    >
-                                        {answered && !current ? <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden /> : i + 1}
-                                    </button>
-                                    {i < STEP_LABELS.length - 1 && (
-                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-[#193d6d]/15'}`} />
-                                    )}
-                                </li>
-                            );
-                        })}
-                    </ol>
                 </div>
             )}
             <div
@@ -275,9 +238,6 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 options={q.options}
                                 value={answers[q.key]}
                                 onPick={(value) => pick(q.key, value, i)}
-                                onBack={i > 0 ? () => go((i - 1) as Screen, 'back') : undefined}
-                                nextLabel={`Next: ${STEP_LABELS[i + 1]}`}
-                                onNext={() => go((i + 1) as Screen, 'forward')}
                             />
                         </Slot>
                     ))}
@@ -365,23 +325,10 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                         {errors.form}
                                     </p>
                                 )}
-                                <div className="mt-1 flex gap-2 sm:col-span-2">
-                                    <button
-                                        type="button"
-                                        onClick={() => {
-                                            setErrors({});
-                                            go(2, 'back');
-                                        }}
-                                        className={BACK_BUTTON}
-                                        aria-label={FORM_COPY.backLink}
-                                    >
-                                        <ArrowLeft className="h-5 w-5" aria-hidden />
-                                    </button>
-                                    <button type="submit" disabled={submitting} className={`flex-1 ${PRIMARY_BUTTON}`}>
-                                        {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
-                                        {FORM_COPY.submitButton}
-                                    </button>
-                                </div>
+                                <button type="submit" disabled={submitting} className={`mt-1 sm:col-span-2 ${PRIMARY_BUTTON}`}>
+                                    {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
+                                    {FORM_COPY.submitButton}
+                                </button>
                                 <p className="text-center text-xs leading-relaxed text-slate-500 sm:col-span-2">{FORM_COPY.consent}</p>
                             </div>
                         </form>
@@ -418,6 +365,69 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                     </Slot>
                 </div>
             </div>
+            {screen !== 'done' && (
+                <div className="flex items-center gap-2 border-t border-[#193d6d]/15 bg-[#eef3f9] px-3 py-2 sm:px-5 sm:py-2.5">
+                    <button
+                        type="button"
+                        onClick={() => {
+                            setErrors({});
+                            go(((screen as number) - 1) as Screen, 'back');
+                        }}
+                        aria-label={FORM_COPY.backLink}
+                        title={FORM_COPY.backLink}
+                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[#193d6d] transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
+                    >
+                        <ArrowLeft className="h-4 w-4" aria-hidden />
+                    </button>
+                    <ol className="flex flex-1 items-center" aria-label="Form steps">
+                        {STEP_LABELS.map((label, i) => {
+                            const current = screen === i;
+                            const answered = i < questions.length && !!answers[questions[i].key];
+                            const open = canReach(i);
+                            return (
+                                <li key={label} className="flex flex-1 items-center last:flex-none">
+                                    <button
+                                        type="button"
+                                        disabled={current || !open}
+                                        aria-current={current ? 'step' : undefined}
+                                        aria-label={`Step ${i + 1}: ${label}`}
+                                        title={label}
+                                        onClick={() => {
+                                            setErrors({});
+                                            go(i as Screen, i < (screen as number) ? 'back' : 'forward');
+                                        }}
+                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 disabled:cursor-default ${
+                                            current
+                                                ? 'border-[#193d6d] bg-[#193d6d] text-white'
+                                                : answered
+                                                  ? 'border-brand bg-brand text-white enabled:hover:border-[#193d6d] enabled:hover:bg-[#193d6d]'
+                                                  : open
+                                                    ? 'border-[#193d6d]/40 bg-white text-[#193d6d] enabled:hover:border-brand'
+                                                    : 'border-[#193d6d]/20 bg-white text-[#193d6d]/45'
+                                        }`}
+                                    >
+                                        {answered && !current ? <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden /> : i + 1}
+                                    </button>
+                                    {i < STEP_LABELS.length - 1 && (
+                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-[#193d6d]/15'}`} />
+                                    )}
+                                </li>
+                            );
+                        })}
+                    </ol>
+                    {typeof screen === 'number' && screen < questions.length && (
+                        <button
+                            type="button"
+                            onClick={() => go(((screen as number) + 1) as Screen, 'forward')}
+                            disabled={!answers[questions[screen].key]}
+                            className={NEXT_BUTTON}
+                        >
+                            Next<span className="sr-only">: {STEP_LABELS[screen + 1]}</span>
+                            <ArrowRight className="h-4 w-4" aria-hidden />
+                        </button>
+                    )}
+                </div>
+            )}
         </div>
     );
 }
@@ -429,9 +439,6 @@ function QuestionScreen({
     options,
     value,
     onPick,
-    onBack,
-    nextLabel,
-    onNext,
 }: {
     active: boolean;
     name: string;
@@ -439,9 +446,6 @@ function QuestionScreen({
     options: LandingPageOption[];
     value: string;
     onPick: (value: string) => void;
-    onBack?: () => void;
-    nextLabel: string;
-    onNext: () => void;
 }) {
     return (
         <fieldset>
@@ -480,18 +484,6 @@ function QuestionScreen({
                         </label>
                     );
                 })}
-            </div>
-            <div className="mt-3 flex items-center gap-2">
-                {onBack && (
-                    <button type="button" onClick={onBack} className={BACK_BUTTON}>
-                        <ArrowLeft className="h-4 w-4" aria-hidden />
-                        {FORM_COPY.backLink}
-                    </button>
-                )}
-                <button type="button" onClick={onNext} disabled={!value} className={NEXT_BUTTON}>
-                    {nextLabel}
-                    <ArrowRight className="h-4 w-4" aria-hidden />
-                </button>
             </div>
         </fieldset>
     );
