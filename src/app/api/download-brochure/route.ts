@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendEmail, type SendMailOptions } from '@/lib/mailer';
 import { getTemplatedEmail } from '@/lib/email-utils';
 import { appendRowToSheet } from '@/lib/google-sheets';
 
@@ -9,27 +9,7 @@ const CC_EMAIL = process.env.CC_EMAIL;
 const BCC_EMAIL = process.env.BCC_EMAIL;
 const SMTP_FROM_EMAIL = process.env.SMTP_FROM_EMAIL || 'noreply@example.com';
 
-// --- Nodemailer Transporter ---
-const transporter = nodemailer.createTransport({
-    host: process.env.SMTP_HOST,
-    port: parseInt(process.env.SMTP_PORT || '587'),
-    secure: process.env.SMTP_SECURE === 'true', // Use `true` for port 465, `false` for other ports
-    auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASSWORD,
-    },
-});
-
 // --- Helper function to send email ---
-async function sendEmail(mailOptions: nodemailer.SendMailOptions) {
-    try {
-        await transporter.sendMail(mailOptions);
-        return true;
-    } catch (error) {
-        console.error('Error sending email:', error);
-        return false;
-    }
-}
 
 // --- API Handler ---
 export async function POST(request: Request) {
@@ -59,7 +39,7 @@ export async function POST(request: Request) {
         // Use the basic template as it's flexible enough
         const adminHtml = await getTemplatedEmail('admin-notification-basic.html', adminData);
 
-        const adminMailOptions: nodemailer.SendMailOptions = {
+        const adminMailOptions: SendMailOptions = {
             from: SMTP_FROM_EMAIL,
             to: ADMIN_EMAIL,
             cc: CC_EMAIL,
@@ -80,7 +60,7 @@ export async function POST(request: Request) {
             courseName: courseTitle, // Assuming template might use this, or we can add it
         });
 
-        const userMailOptions: nodemailer.SendMailOptions = {
+        const userMailOptions: SendMailOptions = {
             from: SMTP_FROM_EMAIL,
             to: email,
             subject: `Your ${courseTitle} Brochure is Ready!`,
