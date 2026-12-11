@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { cookies } from 'next/headers';
+import { notFound, redirect } from 'next/navigation';
 import { CheckCircle2 } from 'lucide-react';
 import { WORKSHOP_PAGES, getWorkshopPage } from '@/data/landing-pages';
 import LandingHeader from '@/components/landing-pages/LandingHeader';
 import LandingFooter from '@/components/landing-pages/LandingFooter';
 import BookingDetails from '@/components/landing-pages/BookingDetails';
 import styles from '@/components/landing-pages/landing.module.css';
+import { BOOKED_COOKIE, verifyBookedToken } from '@/lib/landing-pages/razorpay';
 
 export const dynamicParams = false;
 
@@ -22,6 +24,7 @@ export default async function WorkshopBookedRoute({ params }: { params: Promise<
     const { slug } = await params;
     const workshop = getWorkshopPage(slug);
     if (!workshop) notFound();
+    if (!verifyBookedToken((await cookies()).get(BOOKED_COOKIE)?.value)) redirect(`/workshop/${workshop.slug}`);
 
     return (
         <div className={`${styles.root} flex min-h-screen flex-col bg-white`}>
