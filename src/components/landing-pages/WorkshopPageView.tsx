@@ -1,6 +1,5 @@
 import {
     Award,
-    BadgePercent,
     CalendarDays,
     Check,
     CircleCheckBig,
@@ -26,8 +25,8 @@ import InView from './InView';
 import styles from './landing.module.css';
 
 const CHECKOUT_ANCHOR = '#workshop-checkout';
-const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award, BadgePercent];
-const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, BadgePercent, Shuffle];
+const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award];
+const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, Shuffle];
 
 const BUTTON =
     'inline-flex items-center justify-center rounded-xl px-7 py-3.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
@@ -97,7 +96,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
 
                     <div className={`${styles.rise} mt-10`} style={cssVar('delay', '220ms')}>
                         <h2 className={`${styles.display} text-center text-xl font-bold text-[#193d6d] sm:text-2xl`}>What you get</h2>
-                        <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-5">
+                        <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
                             {workshop.kit.map((item, i) => {
                                 const Icon = KIT_ICONS[i % KIT_ICONS.length];
                                 return (
@@ -200,7 +199,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
             <section className="bg-[#eef3f9]">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Why start with the workshop</h2>
-                    <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+                    <div className="mt-10 grid gap-4 md:grid-cols-3 lg:gap-5">
                         {workshop.reasons.map((reason, i) => {
                             const Icon = REASON_ICONS[i % REASON_ICONS.length];
                             return (

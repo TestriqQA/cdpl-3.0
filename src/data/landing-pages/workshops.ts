@@ -29,13 +29,6 @@ const certificateFaq: LandingPageFaq = {
     answer: ['Yes. You receive a workshop certificate after you complete the workshop.'],
 };
 
-const discountFaq: LandingPageFaq = {
-    question: 'How do I get the 30% off?',
-    answer: [
-        'Attend the live workshop session, and our team will apply the 30% fee benefit when you enrol in the full course. The details are shared during or after the session.',
-    ],
-};
-
 const FORMAT = { duration: '1 week', schedule: '15 hours', mode: 'Online or offline' };
 
 const COMMON_TAKEAWAYS = ['Practical, performance-based curriculum', 'Daily tasks and assignments'];
@@ -71,13 +64,9 @@ const directionStep = (topic: string, check: string, roadmap: string) => ({
 });
 
 const certificateStep = {
-    title: 'Get a certificate and 30% off',
-    body: 'Finish the workshop with a certificate and a fee benefit if you decide to join the full programme.',
-    points: [
-        'A workshop certificate when you complete the workshop',
-        '30% off the full course fee if you attend the live session',
-        'Our team shares the details of the fee benefit during or after the session',
-    ],
+    title: 'Get a certificate',
+    body: 'Finish the workshop with a certificate.',
+    points: ['A workshop certificate when you complete the workshop'],
 };
 
 export const softwareTestingWorkshop: WorkshopPage = {
@@ -91,7 +80,7 @@ export const softwareTestingWorkshop: WorkshopPage = {
     hero: {
         heading: { lead: 'Hands-on workshop', main: 'Software Testing', tail: 'Try it before you decide' },
         subheading:
-            'Do real testing tasks, get a career check and a 1-on-1 roadmap, and earn a certificate. Attend and get 30% off the full course.',
+            'Do real testing tasks, get a career check and a 1-on-1 roadmap, and earn a certificate.',
     },
     format: FORMAT,
     learn: [
@@ -105,7 +94,6 @@ export const softwareTestingWorkshop: WorkshopPage = {
         { title: 'Live career check', body: 'See whether testing fits your background and how long it takes to get job-ready.' },
         { title: '1-on-1 roadmap session', body: 'A personal, step-by-step plan for what to learn first.' },
         { title: 'Workshop certificate', body: 'A certificate for completing the workshop.' },
-        { title: '30% off the course fee', body: 'When you attend the live session.' },
     ],
     steps: [
         {
@@ -123,10 +111,9 @@ export const softwareTestingWorkshop: WorkshopPage = {
     reasons: [
         { title: 'See before you decide', body: 'Find out what software testing work feels like before a bigger commitment.' },
         { title: 'Clear next steps', body: 'Leave with a personal study plan, starter practice sheets and a certificate.' },
-        { title: '30% off when you attend', body: 'Attending unlocks 30% off the fee if you join the full course.' },
         { title: 'Pick your topic', body: 'Keep software testing, or switch to data science or AI prompt engineering in the form.' },
     ],
-    faqs: [durationFaq(false), modeFaq, certificateFaq, discountFaq, switchFaq],
+    faqs: [durationFaq(false), modeFaq, certificateFaq, switchFaq],
 };
 
 export const dataScienceWorkshop: WorkshopPage = {
@@ -140,7 +127,7 @@ export const dataScienceWorkshop: WorkshopPage = {
     hero: {
         heading: { lead: 'Hands-on workshop', main: 'Data Science', tail: 'Try it before you decide' },
         subheading:
-            'Work on real data tasks, get a career check and a 1-on-1 roadmap, and earn a certificate. Attend and get 30% off the full course.',
+            'Work on real data tasks, get a career check and a 1-on-1 roadmap, and earn a certificate.',
     },
     format: FORMAT,
     learn: [
@@ -170,7 +157,6 @@ export const dataScienceWorkshop: WorkshopPage = {
         { title: 'Live career check', body: 'See how your current skills fit data analytics or data science and AI.' },
         { title: '1-on-1 roadmap session', body: 'A personal, step-by-step plan for which skills to build first.' },
         { title: 'Workshop certificate', body: 'A certificate for completing the workshop.' },
-        { title: '30% off the course fee', body: 'When you attend the live session.' },
     ],
     steps: [
         {
@@ -188,10 +174,9 @@ export const dataScienceWorkshop: WorkshopPage = {
     reasons: [
         { title: 'See before you decide', body: 'Try real data tasks before committing to a full course.' },
         { title: 'Clear next steps', body: 'Leave with a personal learning plan, a starter kit and a certificate.' },
-        { title: '30% off when you attend', body: 'Attending unlocks 30% off the fee if you join the full course.' },
         { title: 'Pick your topic', body: 'Keep data science, or switch to software testing or AI prompt engineering in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, certificateFaq, discountFaq, switchFaq],
+    faqs: [durationFaq(true), modeFaq, certificateFaq, switchFaq],
 };
 
 export const aiPromptEngineeringWorkshop: WorkshopPage = {
@@ -205,7 +190,7 @@ export const aiPromptEngineeringWorkshop: WorkshopPage = {
     hero: {
         heading: { lead: 'Hands-on workshop', main: 'AI Prompt Engineering', tail: 'Try it before you decide' },
         subheading:
-            'Practise clear AI prompting, get a career check and a 1-on-1 roadmap, and earn a certificate. Attend and get 30% off the full course.',
+            'Practise clear AI prompting, get a career check and a 1-on-1 roadmap, and earn a certificate.',
     },
     format: FORMAT,
     learn: [
@@ -248,7 +233,6 @@ export const aiPromptEngineeringWorkshop: WorkshopPage = {
         { title: 'Live career check', body: 'See how AI skills fit your studies, your current job or a career switch.' },
         { title: '1-on-1 roadmap session', body: 'Personal guidance on which AI or tech path suits you next.' },
         { title: 'Workshop certificate', body: 'A certificate for completing the workshop.' },
-        { title: '30% off the course fee', body: 'When you attend the live session.' },
     ],
     steps: [
         {
@@ -266,10 +250,9 @@ export const aiPromptEngineeringWorkshop: WorkshopPage = {
     reasons: [
         { title: 'See before you decide', body: 'Practise AI prompting hands-on before choosing a longer course.' },
         { title: 'Clear next steps', body: 'Leave with a ready-to-use prompt sheet, a personal roadmap and a certificate.' },
-        { title: '30% off when you attend', body: 'Attending unlocks 30% off the fee if you enrol in a full programme.' },
         { title: 'Pick your topic', body: 'Keep AI prompt engineering, or switch to software testing or data science in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, certificateFaq, discountFaq, switchFaq],
+    faqs: [durationFaq(true), modeFaq, certificateFaq, switchFaq],
 };
 
 export const WORKSHOP_PAGES: Record<string, WorkshopPage> = {
