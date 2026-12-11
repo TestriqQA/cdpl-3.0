@@ -153,9 +153,10 @@ export default async function RootLayout({
 
       <body className={`${inter.variable} font-sans antialiased`}>
         <SiteStatsProvider value={siteStats}>
-        <SiteChrome>
+        <SiteChrome keepOnLanding>
           <MetaPixel />
-
+        </SiteChrome>
+        <SiteChrome>
           <div className="sticky top-0 z-[100] w-full">
             <SpecialOfferBanner />
             <Header />
@@ -166,6 +167,8 @@ export default async function RootLayout({
 
         <SiteChrome>
           <Footer />
+        </SiteChrome>
+        <SiteChrome keepOnLanding>
           <GoogleAnalytics />
         </SiteChrome>
 
