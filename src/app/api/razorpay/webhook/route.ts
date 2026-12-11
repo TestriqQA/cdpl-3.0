@@ -1,5 +1,5 @@
 import { NextResponse, after } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mailer';
 import { WORKSHOP_PRICE_RUPEES, getWorkshopPage } from '@/data/landing-pages';
 import { sendGa4Purchase, unpackGaIds } from '@/lib/landing-pages/ga4';
 import { verifyWebhookSignature } from '@/lib/landing-pages/razorpay';
@@ -112,12 +112,6 @@ async function notifyAdmin(input: {
     const to = process.env.ADMIN_EMAIL;
     if (!to || !process.env.SMTP_HOST) return;
 
-    const transporter = nodemailer.createTransport({
-        host: process.env.SMTP_HOST,
-        port: parseInt(process.env.SMTP_PORT || '587', 10),
-        secure: process.env.SMTP_SECURE === 'true',
-        auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD },
-    });
 
     const { notes } = input;
     const message = [
@@ -143,7 +137,7 @@ async function notifyAdmin(input: {
         year: String(new Date().getFullYear()),
     });
 
-    await transporter.sendMail({
+    await sendMail({
         from: process.env.SMTP_FROM_EMAIL,
         to,
         cc: process.env.CC_EMAIL || undefined,

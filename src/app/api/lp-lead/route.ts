@@ -1,5 +1,5 @@
 import { NextResponse, after } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mailer';
 import { z } from 'zod';
 import { getCourseLandingPage, START_TIMELINE_OPTIONS, type LandingPageOption } from '@/data/landing-pages';
 import { normalizeIndianMobile } from '@/lib/landing-pages/phone';
@@ -138,12 +138,6 @@ async function notifyAdmin(lead: {
     const to = process.env.ADMIN_EMAIL;
     if (!to || !process.env.SMTP_HOST) return;
 
-    const transporter = nodemailer.createTransport({
-        host: process.env.SMTP_HOST,
-        port: parseInt(process.env.SMTP_PORT || '587', 10),
-        secure: process.env.SMTP_SECURE === 'true',
-        auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASSWORD },
-    });
 
     const message = [
         lead.campaign ? `Campaign: ${lead.campaign}` : 'Campaign: (no UTM)',
@@ -165,7 +159,7 @@ async function notifyAdmin(lead: {
         year: String(new Date().getFullYear()),
     });
 
-    await transporter.sendMail({
+    await sendMail({
         from: process.env.SMTP_FROM_EMAIL,
         to,
         cc: process.env.CC_EMAIL || undefined,
