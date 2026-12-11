@@ -1,6 +1,7 @@
 import type { LandingPageFaq, LandingPageOption } from './types';
 
 export const WORKSHOP_PRICE_RUPEES = 299;
+export const WORKSHOP_LIST_PRICE_RUPEES = 999;
 
 export interface WorkshopPage {
     slug: string;
