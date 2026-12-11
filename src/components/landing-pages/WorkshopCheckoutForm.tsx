@@ -16,12 +16,15 @@ import { validateEmail, validateFullName } from '@/lib/form-validation';
 import { suggestEmail } from '@/lib/landing-pages/email-suggest';
 import {
     captureAttribution,
+    clearPendingPayment,
     newEventId,
+    readPendingPayment,
     readPrefill,
     readGaIds,
     refreshMetaCookies,
     SUPPORT_EMAIL,
     saveBooking,
+    savePendingPayment,
     savePrefill,
     trackPixel,
     type Attribution,
@@ -58,6 +61,49 @@ function loadCheckoutScript(): Promise<boolean> {
     });
 }
 
+const gtagFn = () => (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
+
+let bookingFinished = false;
+
+function finishBooking(orderId: string, bookedTrack: string, paymentId: string | null | undefined, gaServerPurchase?: boolean) {
+    if (bookingFinished) return;
+    bookingFinished = true;
+    const name = WORKSHOP_TRACK_OPTIONS.find((o) => o.value === bookedTrack)?.label || '';
+    trackPixel('Purchase', { value: WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${name} Workshop` }, `purchase-${orderId}`);
+    if (!gaServerPurchase) {
+        gtagFn()?.('event', 'purchase', {
+            transaction_id: orderId,
+            value: WORKSHOP_PRICE_RUPEES,
+            currency: 'INR',
+            items: [{ item_id: bookedTrack, item_name: `${name} Workshop`, price: WORKSHOP_PRICE_RUPEES, quantity: 1 }],
+        });
+    }
+    const prefill = readPrefill();
+    saveBooking({
+        track: bookedTrack,
+        fullName: prefill?.full_name || '',
+        whatsapp: prefill?.whatsapp_number || '',
+        email: prefill?.email || '',
+        paymentId: paymentId || undefined,
+    });
+    clearPendingPayment();
+    window.location.assign(`/workshop/${bookedTrack}/booked`);
+}
+
+async function checkPendingPayment(): Promise<'paid' | 'unpaid' | 'none'> {
+    const pending = readPendingPayment();
+    if (!pending || bookingFinished) return 'none';
+    const res = await fetch('/api/workshop/status', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ order_id: pending.orderId }),
+    }).catch(() => null);
+    const body: { paid?: boolean; track?: string; paymentId?: string | null } | null = res?.ok ? await res.json().catch(() => null) : null;
+    if (!body?.paid || !body.track) return 'unpaid';
+    finishBooking(pending.orderId, body.track, body.paymentId, pending.gaServerPurchase);
+    return 'paid';
+}
+
 type CheckoutStep = 'details' | 'checkout' | 'checkout-closed' | 'payment-failed' | 'payment-error';
 
 const INPUT =
@@ -75,6 +121,31 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
     const [submitting, setSubmitting] = useState(false);
     const attribution = useRef<Attribution | null>(null);
     const step = useRef<CheckoutStep | null>(null);
+    const [awaitingPayment, setAwaitingPayment] = useState(false);
+    const [checkingPayment, setCheckingPayment] = useState(false);
+
+    useEffect(() => {
+        if (readPendingPayment()) setAwaitingPayment(true);
+        const onReturn = () => {
+            if (document.visibilityState === 'visible') void checkPendingPayment();
+        };
+        void checkPendingPayment();
+        document.addEventListener('visibilitychange', onReturn);
+        window.addEventListener('pageshow', onReturn);
+        return () => {
+            document.removeEventListener('visibilitychange', onReturn);
+            window.removeEventListener('pageshow', onReturn);
+        };
+    }, []);
+
+    const checkPaymentNow = async () => {
+        setCheckingPayment(true);
+        const result = await checkPendingPayment();
+        setCheckingPayment(false);
+        if (result === 'unpaid') {
+            setErrors({ form: "We haven't received this payment yet. If you just paid, wait a few seconds and check again." });
+        }
+    };
 
     const setStep = (next: CheckoutStep) => {
         if (step.current === next) return;
@@ -178,6 +249,8 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         }
 
         savePrefill({ full_name: fullName.trim(), whatsapp_number: whatsapp, email: email.trim() });
+        savePendingPayment({ orderId: order.orderId, gaServerPurchase: order.gaServerPurchase });
+        setAwaitingPayment(true);
 
         const checkout = new Razorpay({
             key: order.keyId,
@@ -189,13 +262,6 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
             prefill: { name: fullName.trim(), email: email.trim(), contact: whatsapp.slice(3) },
             theme: { color: '#ff8c00' },
             handler: async (response: RazorpayResponse) => {
-                const booking = {
-                    track,
-                    fullName: fullName.trim(),
-                    whatsapp,
-                    email: email.trim(),
-                    paymentId: response.razorpay_payment_id,
-                };
                 const res = await fetch('/api/workshop/verify', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
@@ -207,17 +273,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         'payment-error',
                     );
                 }
-                trackPixel('Purchase', content, `purchase-${response.razorpay_order_id}`);
-                if (!order.gaServerPurchase) {
-                    gtag?.('event', 'purchase', {
-                        transaction_id: response.razorpay_order_id,
-                        value: WORKSHOP_PRICE_RUPEES,
-                        currency: 'INR',
-                        items: [gaItem],
-                    });
-                }
-                saveBooking(booking);
-                window.location.assign(`/workshop/${track}/booked`);
+                finishBooking(response.razorpay_order_id, track, response.razorpay_payment_id, order.gaServerPurchase);
             },
             modal: {
                 ondismiss: () => {
@@ -390,6 +446,23 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                     {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
                     Pay ₹{WORKSHOP_PRICE_RUPEES} and book my seat
                 </button>
+                {awaitingPayment && (
+                    <div className="mt-4 rounded-xl bg-[#fff5e8] px-4 py-3 text-sm text-slate-700 ring-1 ring-brand/30">
+                        <p>
+                            <span className="font-semibold text-slate-900">Paid in your UPI app?</span> Come back to this page and we will
+                            confirm your booking.
+                        </p>
+                        <button
+                            type="button"
+                            onClick={checkPaymentNow}
+                            disabled={checkingPayment}
+                            className="mt-2 inline-flex items-center gap-1.5 font-semibold text-[#193d6d] underline decoration-brand decoration-2 underline-offset-2 hover:text-brand focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand disabled:opacity-60"
+                        >
+                            {checkingPayment && <Loader2 className="h-4 w-4 animate-spin" aria-hidden />}
+                            Check my payment
+                        </button>
+                    </div>
+                )}
                 <p className="mt-3 flex items-center justify-center gap-1.5 text-xs text-slate-500">
                     <LockKeyhole className="h-3.5 w-3.5" aria-hidden />
                     Secure payment by Razorpay

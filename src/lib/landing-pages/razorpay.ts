@@ -52,6 +52,20 @@ export async function fetchRazorpayOrder(orderId: string): Promise<RazorpayOrder
     }
 }
 
+/** ID of the captured payment on an order, if any. */
+export async function fetchCapturedPaymentId(orderId: string): Promise<string | null> {
+    if (!orderId || !razorpayConfigured()) return null;
+    const auth = Buffer.from(`${process.env.RAZORPAY_KEY_ID}:${process.env.RAZORPAY_KEY_SECRET}`).toString('base64');
+    try {
+        const res = await fetch(`${API}/orders/${encodeURIComponent(orderId)}/payments`, { headers: { Authorization: `Basic ${auth}` } });
+        if (!res.ok) return null;
+        const body: { items?: Array<{ id: string; status: string }> } = await res.json();
+        return body.items?.find((p) => p.status === 'captured')?.id ?? null;
+    } catch {
+        return null;
+    }
+}
+
 function safeEqualHex(expected: string, received: string): boolean {
     const a = Buffer.from(expected, 'utf8');
     const b = Buffer.from(received, 'utf8');
@@ -68,6 +82,13 @@ export function verifyPaymentSignature(orderId: string, paymentId: string, signa
 
 export const BOOKED_COOKIE = 'cdpl_ws_booked';
 export const BOOKED_COOKIE_MAX_AGE = 60 * 60;
+export const BOOKED_COOKIE_OPTIONS = {
+    httpOnly: true,
+    sameSite: 'lax',
+    secure: process.env.NODE_ENV === 'production',
+    path: '/workshop',
+    maxAge: BOOKED_COOKIE_MAX_AGE,
+} as const;
 
 function bookedSignature(payload: string, secret: string): string {
     return createHmac('sha256', secret).update(`booked|${payload}`).digest('hex');

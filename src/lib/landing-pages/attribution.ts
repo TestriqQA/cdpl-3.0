@@ -117,6 +117,34 @@ export function isPostRegistration(): boolean {
     }
 }
 
+const PENDING_PAYMENT_KEY = 'cdpl_ws_pending_payment';
+
+export interface PendingPayment {
+    orderId: string;
+    gaServerPurchase?: boolean;
+}
+
+export function savePendingPayment(data: PendingPayment) {
+    try {
+        sessionStorage.setItem(PENDING_PAYMENT_KEY, JSON.stringify(data));
+    } catch {}
+}
+
+export function readPendingPayment(): PendingPayment | null {
+    try {
+        const raw = sessionStorage.getItem(PENDING_PAYMENT_KEY);
+        return raw ? JSON.parse(raw) : null;
+    } catch {
+        return null;
+    }
+}
+
+export function clearPendingPayment() {
+    try {
+        sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+    } catch {}
+}
+
 const BOOKING_KEY = 'cdpl_ws_booking';
 
 export interface WorkshopBooking {
