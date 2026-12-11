@@ -9,7 +9,9 @@ export default function LandingHeader({
     ctaLabel,
     ctaHref,
     links,
+    variant = 'course',
 }: {
+    variant?: 'course' | 'workshop';
     ctaLabel?: string;
     ctaHref?: string;
     links?: Array<{ label: string; href: string }>;
@@ -116,7 +118,7 @@ export default function LandingHeader({
                             href={ctaHref}
                             aria-hidden={heroInView}
                             tabIndex={heroInView ? -1 : undefined}
-                            className={`${heroInView ? `pointer-events-none translate-y-1 opacity-0 ${links?.length ? 'max-sm:hidden' : ''}` : 'opacity-100'} rounded-full border-2 border-[#193d6d] bg-[#193d6d] px-4 py-1 text-sm font-semibold text-white transition duration-300 hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-5 sm:py-1.5`}
+                            className={`${heroInView ? `pointer-events-none translate-y-1 opacity-0 ${links?.length ? 'max-sm:hidden' : ''}` : 'opacity-100'} ${variant === 'workshop' ? 'bg-slate-900 py-1.5 text-white hover:bg-slate-700 sm:py-2' : 'border-2 border-[#193d6d] bg-[#193d6d] py-1 text-white hover:border-brand hover:bg-brand hover:text-slate-900 sm:py-1.5'} rounded-full px-4 text-sm font-semibold transition duration-300 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 sm:px-5`}
                         >
                             {ctaLabel}
                         </a>

@@ -30,8 +30,8 @@ const KIT_ICONS: LucideIcon[] = [ClipboardCheck, Gauge, Route, Award];
 const REASON_ICONS: LucideIcon[] = [Eye, ListChecks, Shuffle];
 
 const BUTTON =
-    'inline-flex items-center justify-center rounded-xl px-7 py-3.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
-const H2 = `${styles.display} text-center text-3xl font-extrabold text-[#193d6d] sm:text-4xl`;
+    'inline-flex items-center justify-center rounded-xl bg-brand px-7 py-4 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2';
+const H2 = `${styles.display} text-center text-3xl font-extrabold text-slate-900 sm:text-4xl`;
 
 const cssVar = (name: string, value: string | number) => ({ [`--${name}`]: value }) as React.CSSProperties;
 
@@ -44,6 +44,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 gaItem={{ item_id: workshop.slug, item_name: `${workshop.trackName} Workshop`, price: WORKSHOP_PRICE_RUPEES }}
             />
             <LandingHeader
+                variant="workshop"
                 ctaLabel="Book your seat"
                 ctaHref={CHECKOUT_ANCHOR}
                 links={Object.values(WORKSHOP_PAGES)
@@ -54,7 +55,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
             <section data-hero className="relative overflow-hidden bg-white">
                 <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24">
                     <PostRegistrationNote text={workshop.postRegistrationNote} />
-                    <h1 className={`${styles.display} ${styles.slide} text-center text-[#193d6d]`}>
+                    <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
                         <span className="inline-flex items-center gap-2 rounded-full bg-[#193d6d] px-4 py-2 text-sm font-bold text-white shadow-[0_8px_20px_-8px_rgb(25_61_109/0.6)] sm:text-base">
                             <Presentation className="h-4 w-4 text-brand sm:h-5 sm:w-5" strokeWidth={2.2} aria-hidden />
                             {workshop.hero.heading.lead}
@@ -84,7 +85,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                                 key={text}
                                 className="flex items-center gap-2 rounded-full bg-[#193d6d]/[0.06] px-4 py-2 text-sm font-semibold text-[#193d6d] ring-1 ring-[#193d6d]/15"
                             >
-                                <Icon className="h-4 w-4 text-brand" strokeWidth={2.2} aria-hidden />
+                                <Icon className="h-4 w-4 text-[#193d6d]" strokeWidth={2.2} aria-hidden />
                                 {text}
                             </li>
                         ))}
@@ -97,7 +98,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                     </div>
 
                     <div className={`${styles.rise} mt-10`} style={cssVar('delay', '220ms')}>
-                        <h2 className={`${styles.display} text-center text-xl font-bold text-[#193d6d] sm:text-2xl`}>What you get</h2>
+                        <h2 className={`${styles.display} text-center text-xl font-bold text-slate-900 sm:text-2xl`}>What you get</h2>
                         <ul className="mt-8 grid gap-x-6 gap-y-7 sm:grid-cols-2 lg:grid-cols-4">
                             {workshop.kit.map((item, i) => {
                                 const Icon = KIT_ICONS[i % KIT_ICONS.length];
@@ -123,7 +124,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                     <div className="mt-10 grid gap-4 md:grid-cols-3 md:gap-5">
                         {workshop.learn.map((topic, i) => (
                             <div key={topic.title} className="rounded-3xl bg-[#193d6d]/[0.04] p-6 ring-1 ring-[#193d6d]/15 sm:p-7">
-                                <span className={`${styles.display} text-sm font-bold text-brand`}>Module {i + 1}</span>
+                                <span className={`${styles.display} text-sm font-bold text-[#193d6d]`}>Module {i + 1}</span>
                                 <h3 className={`${styles.display} mt-2 text-xl font-bold text-slate-900`}>{topic.title}</h3>
                                 <p className="mt-2 leading-relaxed text-slate-600">{topic.body}</p>
                             </div>
@@ -156,7 +157,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                                     className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-[#193d6d]/10 sm:gap-5 sm:p-6"
                                 >
                                     <span className="flex w-14 shrink-0 flex-col items-center justify-center rounded-xl bg-[#193d6d] py-2 text-white">
-                                        <span className="text-xs font-semibold text-brand">Day</span>
+                                        <span className="text-xs font-semibold">Day</span>
                                         <span className={`${styles.display} text-2xl font-extrabold leading-none`}>{i + 1}</span>
                                     </span>
                                     <div>
@@ -170,7 +171,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </section>
             )}
 
-            <section className="border-t border-slate-200 bg-white">
+            <section className="bg-[#fff5e8]">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>What happens in the workshop</h2>
                     <InView as="ol" className="mt-10 grid gap-4 md:grid-cols-3 md:gap-5" threshold={0.15}>
@@ -178,7 +179,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                             <li key={step.title} className={`${styles.moduleBlock} rounded-3xl bg-white p-6 sm:p-7`} style={cssVar('i', i)}>
                                 <span
                                     aria-hidden
-                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-[#193d6d] text-lg font-extrabold text-brand`}
+                                    className={`${styles.display} flex h-11 w-11 items-center justify-center rounded-xl bg-brand text-lg font-extrabold text-slate-900`}
                                 >
                                     {i + 1}
                                 </span>
@@ -198,7 +199,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <section className="bg-[#eef3f9]">
+            <section className="bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Why start with the workshop</h2>
                     <div className="mt-10 grid gap-4 md:grid-cols-3 lg:gap-5">
@@ -228,7 +229,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <section className="bg-white">
+            <section className="bg-[#fff5e8]">
                 <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
                     <h2 className={H2}>Questions about the workshop</h2>
                     <div className="mx-auto mt-10 max-w-3xl space-y-3">
@@ -239,7 +240,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                             >
                                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 text-left font-bold text-slate-900 [&::-webkit-details-marker]:hidden">
                                     {faq.question}
-                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand text-white transition-transform group-open:rotate-45 motion-reduce:transition-none">
+                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand text-slate-900 transition-transform group-open:rotate-45 motion-reduce:transition-none">
                                         <Plus className="h-4 w-4" strokeWidth={3} aria-hidden />
                                     </span>
                                 </summary>
@@ -252,7 +253,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 </div>
             </section>
 
-            <LandingFooter />
+            <LandingFooter variant="workshop" />
         </div>
     );
 }

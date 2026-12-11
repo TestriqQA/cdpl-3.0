@@ -269,7 +269,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         <s className="text-xl font-semibold text-blue-100/60 decoration-2">
                             <span className="sr-only">Original price </span>₹{WORKSHOP_LIST_PRICE_RUPEES}
                         </s>
-                        <span className={`${styles.display} text-4xl font-extrabold text-brand`}>
+                        <span className={`${styles.display} text-4xl font-extrabold text-white`}>
                             <span className="sr-only">Now </span>₹{WORKSHOP_PRICE_RUPEES}
                         </span>
                     </p>
@@ -389,7 +389,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 <button
                     type="submit"
                     disabled={submitting}
-                    className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-70"
+                    className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-4 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-70"
                 >
                     {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
                     Pay ₹{WORKSHOP_PRICE_RUPEES} and book my seat

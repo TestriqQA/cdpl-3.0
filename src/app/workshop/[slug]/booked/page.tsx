@@ -25,7 +25,7 @@ export default async function WorkshopBookedRoute({ params }: { params: Promise<
 
     return (
         <div className={`${styles.root} flex min-h-screen flex-col bg-white`}>
-            <LandingHeader />
+            <LandingHeader variant="workshop" />
             <main className="flex flex-1 items-center bg-slate-50 px-4 pb-16 pt-28 sm:px-6">
                 <div className="mx-auto w-full max-w-xl rounded-3xl bg-white p-8 text-center ring-1 ring-slate-200 sm:p-10" role="status">
                     <CheckCircle2 className={`${styles.pop} mx-auto h-14 w-14 text-emerald-500`} aria-hidden />
@@ -36,7 +36,7 @@ export default async function WorkshopBookedRoute({ params }: { params: Promise<
                     <BookingDetails slug={workshop.slug} workshopName={`${workshop.trackName} workshop`} />
                 </div>
             </main>
-            <LandingFooter />
+            <LandingFooter variant="workshop" />
         </div>
     );
 }
