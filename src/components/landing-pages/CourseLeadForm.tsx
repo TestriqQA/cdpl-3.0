@@ -410,7 +410,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                             disabled={!answers[questions[screen].key]}
                             className={NEXT_BUTTON}
                         >
-                            Next<span className="sr-only">: {STEP_LABELS[screen + 1]}</span>
+                            Next<span className="font-semibold opacity-70">{screen + 1}/{STEP_LABELS.length}</span>
                             <ArrowRight className="h-4 w-4" aria-hidden />
                         </button>
                     )}
