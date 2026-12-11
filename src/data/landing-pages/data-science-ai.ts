@@ -180,7 +180,7 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
         ],
     },
     workshopBridge: {
-        heading: 'Want to try data science before you decide?',
+        heading: 'Join our workshop for hands-on practice and real experience',
         body: [
             'A hands-on introduction to data science, followed by a one-on-one career consultation. Participants receive a certificate and 30% off the full course fee.',
         ],

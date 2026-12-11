@@ -179,7 +179,7 @@ export const softwareTestingLandingPage: CourseLandingPage = {
         ],
     },
     workshopBridge: {
-        heading: 'Want to try software testing before you decide?',
+        heading: 'Join our workshop for hands-on practice and real experience',
         body: [
             'A hands-on introduction to software testing, followed by a one-on-one career consultation. Participants receive a certificate and 30% off the full course fee.',
         ],
