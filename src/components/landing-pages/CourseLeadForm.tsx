@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import {
     ArrowLeft,
+    ArrowRight,
     Award,
     BadgePercent,
     Check,
@@ -50,7 +51,14 @@ type Errors = Partial<Record<FieldName | 'form', string>>;
 type Screen = 0 | 1 | 2 | 3 | 'done';
 
 const PRIMARY_BUTTON =
-    'inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+    'inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+
+const STEP_BUTTON =
+    'inline-flex items-center justify-center gap-1.5 rounded-xl border-2 py-2.5 text-base font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
+const NEXT_BUTTON = `${STEP_BUTTON} flex-1 px-5 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
+const BACK_BUTTON = `${STEP_BUTTON} px-4 border-slate-200 bg-white text-slate-600 hover:border-[#193d6d] hover:text-[#193d6d]`;
+
+const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
 
 export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [screen, setScreen] = useState<Screen>(0);
@@ -68,7 +76,6 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [submitting, setSubmitting] = useState(false);
     const attribution = useRef<Attribution | null>(null);
     const topRef = useRef<HTMLDivElement>(null);
-    const advanceTimer = useRef<number | null>(null);
     const stepsSeen = useRef(new Set<string>());
     const bodyRef = useRef<HTMLDivElement>(null);
     const [bodyHeight, setBodyHeight] = useState<number | null>(null);
@@ -83,9 +90,6 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
 
     useEffect(() => {
         attribution.current = captureAttribution('course_landing_page');
-        return () => {
-            if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
-        };
     }, []);
 
     const keepInView = () => {
@@ -122,6 +126,8 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         },
     ];
 
+    const canReach = (step: number) => questions.slice(0, step).every((q) => answers[q.key]);
+
     const pick = (key: keyof typeof answers, value: string, index: number) => {
         const formName = `lp_${props.slug}`;
         if (stepsSeen.current.size === 0) gaEvent('lp_form_start', { form_name: formName });
@@ -130,13 +136,11 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             gaEvent('lp_form_step', { form_name: formName, step_number: index + 1, step_name: key, answer: value });
         }
         setAnswers((prev) => ({ ...prev, [key]: value }));
-        if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
-        advanceTimer.current = window.setTimeout(() => go((index + 1) as Screen, 'forward'), 260);
     };
 
     const id = (field: FieldName) => `${props.slug}-${field}`;
     const inputClass = (field: FieldName) =>
-        `w-full rounded-xl border-2 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-red-400' : 'border-slate-200'}`;
+        `w-full rounded-xl border-2 bg-white px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-red-400' : 'border-slate-200'}`;
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -209,21 +213,59 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(25_61_109/0.1),0_30px_80px_-16px_rgb(25_61_109/0.5),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-[#193d6d]/50"
         >
             {screen !== 'done' && (
-                <div className="flex items-center gap-3 border-b border-[#193d6d]/15 bg-[#eef3f9] px-4 py-3 sm:px-6 sm:py-4">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-brand">
-                        <FileText className="h-5 w-5" strokeWidth={2.2} aria-hidden />
-                    </span>
-                    <div>
-                        <p className="font-bold leading-snug text-slate-900 sm:text-lg">{props.title}</p>
-                        <p className="text-xs text-slate-600 sm:text-sm">{props.subtitle}</p>
+                <div className="border-b border-[#193d6d]/15 bg-[#eef3f9] px-4 py-2.5 sm:px-6 sm:py-3">
+                    <div className="flex items-center gap-3">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-brand">
+                            <FileText className="h-4.5 w-4.5" strokeWidth={2.2} aria-hidden />
+                        </span>
+                        <div>
+                            <p className="font-bold leading-snug text-slate-900 sm:text-lg">{props.title}</p>
+                            <p className="text-xs text-slate-600 sm:text-sm">{props.subtitle}</p>
+                        </div>
                     </div>
+                    <ol className="mt-2.5 flex items-center" aria-label="Form steps">
+                        {STEP_LABELS.map((label, i) => {
+                            const current = screen === i;
+                            const answered = i < questions.length && !!answers[questions[i].key];
+                            const open = canReach(i);
+                            return (
+                                <li key={label} className="flex flex-1 items-center last:flex-none">
+                                    <button
+                                        type="button"
+                                        disabled={current || !open}
+                                        aria-current={current ? 'step' : undefined}
+                                        aria-label={`Step ${i + 1}: ${label}`}
+                                        title={label}
+                                        onClick={() => {
+                                            setErrors({});
+                                            go(i as Screen, i < (screen as number) ? 'back' : 'forward');
+                                        }}
+                                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 disabled:cursor-default ${
+                                            current
+                                                ? 'border-[#193d6d] bg-[#193d6d] text-white'
+                                                : answered
+                                                  ? 'border-brand bg-brand text-white enabled:hover:border-[#193d6d] enabled:hover:bg-[#193d6d]'
+                                                  : open
+                                                    ? 'border-[#193d6d]/40 bg-white text-[#193d6d] enabled:hover:border-brand'
+                                                    : 'border-[#193d6d]/20 bg-white text-[#193d6d]/45'
+                                        }`}
+                                    >
+                                        {answered && !current ? <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden /> : i + 1}
+                                    </button>
+                                    {i < STEP_LABELS.length - 1 && (
+                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-[#193d6d]/15'}`} />
+                                    )}
+                                </li>
+                            );
+                        })}
+                    </ol>
                 </div>
             )}
             <div
                 className="overflow-hidden transition-[height] duration-300 ease-out motion-reduce:transition-none"
                 style={bodyHeight === null ? undefined : { height: bodyHeight }}
             >
-                <div ref={bodyRef} className="p-4 sm:p-6">
+                <div ref={bodyRef} className="px-4 py-3.5 sm:px-6 sm:py-5">
                     {questions.map((q, i) => (
                         <Slot key={q.key} active={screen === i} motion={motion}>
                             <QuestionScreen
@@ -234,21 +276,17 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 value={answers[q.key]}
                                 onPick={(value) => pick(q.key, value, i)}
                                 onBack={i > 0 ? () => go((i - 1) as Screen, 'back') : undefined}
+                                nextLabel={`Next: ${STEP_LABELS[i + 1]}`}
+                                onNext={() => go((i + 1) as Screen, 'forward')}
                             />
                         </Slot>
                     ))}
                     <Slot active={screen === 3} motion={motion}>
                         <form onSubmit={handleSubmit} noValidate>
-                            <BackButton
-                                onClick={() => {
-                                    setErrors({});
-                                    go(2, 'back');
-                                }}
-                            />
                             <h2 className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
                                 Where should we send the syllabus?
                             </h2>
-                            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                            <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                                 <Field id={id('full_name')} label={FORM_COPY.nameLabel} error={errors.full_name} className="sm:col-span-2">
                                     <input
                                         id={id('full_name')}
@@ -291,7 +329,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                             placeholder={FORM_COPY.phonePlaceholder}
                                             aria-invalid={!!errors.whatsapp_number}
                                             aria-describedby={`${id('whatsapp_number')}-error`}
-                                            className="w-full px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
+                                            className="w-full px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
                                         />
                                     </div>
                                 </Field>
@@ -327,10 +365,23 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                         {errors.form}
                                     </p>
                                 )}
-                                <button type="submit" disabled={submitting} className={`mt-1 sm:col-span-2 ${PRIMARY_BUTTON}`}>
-                                    {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
-                                    {FORM_COPY.submitButton}
-                                </button>
+                                <div className="mt-1 flex gap-2 sm:col-span-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setErrors({});
+                                            go(2, 'back');
+                                        }}
+                                        className={BACK_BUTTON}
+                                        aria-label={FORM_COPY.backLink}
+                                    >
+                                        <ArrowLeft className="h-5 w-5" aria-hidden />
+                                    </button>
+                                    <button type="submit" disabled={submitting} className={`flex-1 ${PRIMARY_BUTTON}`}>
+                                        {submitting && <Loader2 className="h-5 w-5 animate-spin" aria-hidden />}
+                                        {FORM_COPY.submitButton}
+                                    </button>
+                                </div>
                                 <p className="text-center text-xs leading-relaxed text-slate-500 sm:col-span-2">{FORM_COPY.consent}</p>
                             </div>
                         </form>
@@ -379,6 +430,8 @@ function QuestionScreen({
     value,
     onPick,
     onBack,
+    nextLabel,
+    onNext,
 }: {
     active: boolean;
     name: string;
@@ -387,21 +440,22 @@ function QuestionScreen({
     value: string;
     onPick: (value: string) => void;
     onBack?: () => void;
+    nextLabel: string;
+    onNext: () => void;
 }) {
     return (
         <fieldset>
-            {onBack && <BackButton onClick={onBack} />}
             <legend className="sr-only">{label}</legend>
             <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
                 {label}
             </h2>
-            <div className="mt-4 grid gap-2 sm:grid-cols-2 sm:gap-2.5">
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
                 {options.map((option, i) => {
                     const selected = value === option.value;
                     return (
                         <label
                             key={option.value}
-                            className={`${active ? styles.option : ''} group relative flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-left transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-white ${
+                            className={`${active ? styles.option : ''} group relative flex min-h-[46px] cursor-pointer items-center gap-3 rounded-xl border-2 px-3.5 py-2 text-left transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-white ${
                                 selected ? 'border-brand bg-brand/10' : 'border-slate-200 bg-white hover:border-brand/60 hover:bg-slate-50'
                             }`}
                             style={{ '--i': i } as React.CSSProperties}
@@ -412,21 +466,32 @@ function QuestionScreen({
                                 value={option.value}
                                 checked={selected}
                                 onChange={() => onPick(option.value)}
-                                onClick={() => selected && onPick(option.value)}
                                 className="sr-only"
                             />
                             <span className="flex-1 font-medium leading-snug text-slate-800">{option.label}</span>
                             <span
                                 aria-hidden
-                                className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${
+                                className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${
                                     selected ? 'border-brand bg-brand text-white' : 'border-slate-300 bg-white group-hover:border-brand/60'
                                 }`}
                             >
-                                {selected && <Check className={`${styles.pop} h-3.5 w-3.5`} strokeWidth={3.5} />}
+                                {selected && <Check className={`${styles.pop} h-3 w-3`} strokeWidth={3.5} />}
                             </span>
                         </label>
                     );
                 })}
+            </div>
+            <div className="mt-3 flex gap-2">
+                {onBack && (
+                    <button type="button" onClick={onBack} className={BACK_BUTTON}>
+                        <ArrowLeft className="h-5 w-5" aria-hidden />
+                        {FORM_COPY.backLink}
+                    </button>
+                )}
+                <button type="button" onClick={onNext} disabled={!value} className={NEXT_BUTTON}>
+                    {nextLabel}
+                    <ArrowRight className="h-5 w-5" aria-hidden />
+                </button>
             </div>
         </fieldset>
     );
@@ -434,19 +499,6 @@ function QuestionScreen({
 
 function Slot({ active, motion, children }: { active: boolean; motion: string; children: React.ReactNode }) {
     return active ? <div className={motion}>{children}</div> : null;
-}
-
-function BackButton({ onClick }: { onClick: () => void }) {
-    return (
-        <button
-            type="button"
-            onClick={onClick}
-            className="mb-1.5 inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900"
-        >
-            <ArrowLeft className="h-4 w-4" aria-hidden />
-            {FORM_COPY.backLink}
-        </button>
-    );
 }
 
 function Field({
@@ -466,12 +518,12 @@ function Field({
 }) {
     return (
         <div className={className}>
-            <label htmlFor={id} className="mb-1 block text-sm font-semibold text-slate-700">
+            <label htmlFor={id} className="mb-0.5 block text-sm font-semibold text-slate-700">
                 {label}
             </label>
             {children}
             {(error || helper) && (
-                <p id={`${id}-error`} className={`mt-1.5 text-xs ${error ? 'text-red-600' : 'text-slate-500'}`}>
+                <p id={`${id}-error`} className={`mt-1 text-xs ${error ? 'text-red-600' : 'text-slate-500'}`}>
                     {error || helper}
                 </p>
             )}
