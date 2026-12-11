@@ -58,6 +58,15 @@ const STEP_BUTTON =
 const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
 
 const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
+const STEP_SLUGS = ['course', 'status', 'start', 'details'];
+const DONE_SLUG = 'thank-you';
+
+function stepUrl(screen: Screen) {
+    const url = new URL(window.location.href);
+    if (screen === 0) url.searchParams.delete('step');
+    else url.searchParams.set('step', screen === 'done' ? DONE_SLUG : STEP_SLUGS[screen]);
+    return url.toString();
+}
 
 export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [screen, setScreen] = useState<Screen>(0);
@@ -78,6 +87,13 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
     const stepsSeen = useRef(new Set<string>());
     const bodyRef = useRef<HTMLDivElement>(null);
     const [bodyHeight, setBodyHeight] = useState<number | null>(null);
+    const screenRef = useRef<Screen>(0);
+    const answersRef = useRef(answers);
+
+    useEffect(() => {
+        screenRef.current = screen;
+        answersRef.current = answers;
+    }, [screen, answers]);
 
     useEffect(() => {
         const el = bodyRef.current;
@@ -89,6 +105,27 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
 
     useEffect(() => {
         attribution.current = captureAttribution('course_landing_page');
+        if (new URL(window.location.href).searchParams.has('step')) window.history.replaceState(null, '', stepUrl(0));
+
+        const onPop = () => {
+            const current = screenRef.current;
+            if (current === 'done') {
+                window.history.replaceState(null, '', stepUrl('done'));
+                return;
+            }
+            const slug = new URL(window.location.href).searchParams.get('step');
+            const target = slug ? STEP_SLUGS.indexOf(slug) : 0;
+            const given = answersRef.current;
+            const reachable = target >= 0 && [given.track, given.status, given.timeline].slice(0, target).every(Boolean);
+            if (!reachable) {
+                window.history.replaceState(null, '', stepUrl(current));
+                return;
+            }
+            if (target !== current) go(target as Screen, target < current ? 'back' : 'forward', false);
+        };
+        window.addEventListener('popstate', onPop);
+        return () => window.removeEventListener('popstate', onPop);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
     const keepInView = () => {
@@ -101,10 +138,11 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         });
     };
 
-    const go = (next: Screen, dir: 'forward' | 'back') => {
+    const go = (next: Screen, dir: 'forward' | 'back', pushUrl = true) => {
         setDirection(dir);
         setScreen(next);
         keepInView();
+        if (pushUrl) window.history.pushState(null, '', stepUrl(next));
     };
 
     const questions: Array<{
