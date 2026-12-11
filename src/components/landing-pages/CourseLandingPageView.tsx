@@ -102,9 +102,9 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
             </section>
 
             <section aria-label="What you get" className="bg-[#193d6d]">
-                <ul className="mx-auto flex max-w-6xl gap-x-8 overflow-x-auto whitespace-nowrap px-4 py-3.5 [scrollbar-width:none] sm:px-6 lg:justify-between lg:overflow-visible lg:px-8">
+                <ul className="mx-auto flex max-w-6xl flex-wrap justify-center gap-x-5 gap-y-2 px-4 py-3 sm:gap-x-8 sm:px-6 sm:py-3.5 lg:justify-between lg:px-8">
                     {page.hero.trustStrip.map((item) => (
-                        <li key={item} className="flex shrink-0 items-center gap-2.5 text-sm font-semibold text-white">
+                        <li key={item} className="flex items-center gap-2 whitespace-nowrap text-[13px] font-semibold text-white sm:gap-2.5 sm:text-sm">
                             <span className="h-2 w-2 rotate-45 bg-brand" aria-hidden />
                             {item}
                         </li>
