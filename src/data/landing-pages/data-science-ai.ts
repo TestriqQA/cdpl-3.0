@@ -200,6 +200,26 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
             question: 'Do I get an internship and placement support?',
             answer: ['Yes. You get a guaranteed internship, hands-on projects, mock interviews and placement assistance.'],
         },
+        {
+            question: 'What will I learn?',
+            answer: ['Data analysis with Excel, SQL and Power BI, Python for data science, machine learning, and generative AI with real projects.'],
+        },
+        {
+            question: 'Are the classes live or recorded?',
+            answer: ['Classes are live with a mentor, and you also get the class recordings.'],
+        },
+        {
+            question: 'Which tools will I use?',
+            answer: ['The tools data teams use at work, such as Excel, Power BI, Python, pandas and scikit-learn. Your advisor will tell you which ones your batch includes.'],
+        },
+        {
+            question: 'Can I pay in instalments?',
+            answer: ['Ask the career advisor about batch timings and EMI options on your call.'],
+        },
+        {
+            question: 'What happens after I fill in the form?',
+            answer: ['We send you the data science and AI syllabus, and a career advisor calls you.'],
+        },
     ],
     finalCta: {
         heading: 'Ready to start learning data and AI?',

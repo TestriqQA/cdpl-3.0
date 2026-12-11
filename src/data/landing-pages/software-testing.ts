@@ -199,6 +199,26 @@ export const softwareTestingLandingPage: CourseLandingPage = {
             question: 'Do I get an internship and placement help?',
             answer: ['Yes. The program includes a guaranteed internship, practice projects, mock interviews and placement assistance.'],
         },
+        {
+            question: 'What will I learn?',
+            answer: ['Manual testing, SQL for testers, API testing, and automation testing with Selenium.'],
+        },
+        {
+            question: 'Are the classes live or recorded?',
+            answer: ['Classes are live with a mentor, and you also get the class recordings.'],
+        },
+        {
+            question: 'Which tools will I use?',
+            answer: ['The tools QA teams use at work, such as Jira, Postman, Selenium and JMeter. Your advisor will tell you which ones your batch includes.'],
+        },
+        {
+            question: 'Can I pay in instalments?',
+            answer: ['Ask the career advisor about batch timings and EMI options on your call.'],
+        },
+        {
+            question: 'What happens after I fill in the form?',
+            answer: ['We send you the software testing syllabus, and a career advisor calls you.'],
+        },
     ],
     finalCta: {
         heading: 'Ready to start in software testing?',

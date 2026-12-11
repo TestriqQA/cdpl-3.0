@@ -49,6 +49,26 @@ const modeFaq: LandingPageFaq = {
     answer: ['Both. You can attend the workshop online or offline.'],
 };
 
+const kitFaq: LandingPageFaq = {
+    question: 'What do I get in the workshop?',
+    answer: ['A workshop and starter kit, a live career check, a 1-on-1 roadmap session and a workshop certificate.'],
+};
+
+const priceFaq: LandingPageFaq = {
+    question: 'How much does the workshop cost?',
+    answer: [`₹${WORKSHOP_PRICE_RUPEES}, a one-time fee. You can pay by UPI, card or net banking through Razorpay.`],
+};
+
+const afterPaymentFaq: LandingPageFaq = {
+    question: 'What happens after I pay?',
+    answer: ['You see your booking confirmation, and our team contacts you on your WhatsApp number or email with the next steps.'],
+};
+
+const failedPaymentFaq: LandingPageFaq = {
+    question: 'What if my payment does not go through?',
+    answer: ['No seat is booked, so you can try again. If money left your account, email contact@cinutedigital.com with your payment ID.'],
+};
+
 const switchFaq: LandingPageFaq = {
     question: 'Can I pick another workshop topic?',
     answer: ['Yes. Choose software testing, data science or AI prompt engineering in the booking form.'],
@@ -114,7 +134,17 @@ export const softwareTestingWorkshop: WorkshopPage = {
         { title: 'Clear next steps', body: 'Leave with a personal study plan, starter practice sheets and a certificate.' },
         { title: 'Pick your topic', body: 'Keep software testing, or switch to data science or AI prompt engineering in the form.' },
     ],
-    faqs: [durationFaq(false), modeFaq, certificateFaq, switchFaq],
+    faqs: [
+        durationFaq(false),
+        modeFaq,
+        kitFaq,
+        { question: 'Do I need any experience?', answer: ['No. You work through simple testing tasks with a starter kit, and no experience is needed.'] },
+        certificateFaq,
+        priceFaq,
+        afterPaymentFaq,
+        failedPaymentFaq,
+        switchFaq,
+    ],
 };
 
 export const dataScienceWorkshop: WorkshopPage = {
@@ -177,7 +207,7 @@ export const dataScienceWorkshop: WorkshopPage = {
         { title: 'Clear next steps', body: 'Leave with a personal learning plan, a starter kit and a certificate.' },
         { title: 'Pick your topic', body: 'Keep data science, or switch to software testing or AI prompt engineering in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, certificateFaq, switchFaq],
+    faqs: [durationFaq(true), modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
 };
 
 export const aiPromptEngineeringWorkshop: WorkshopPage = {
@@ -253,7 +283,7 @@ export const aiPromptEngineeringWorkshop: WorkshopPage = {
         { title: 'Clear next steps', body: 'Leave with a ready-to-use prompt sheet, a personal roadmap and a certificate.' },
         { title: 'Pick your topic', body: 'Keep AI prompt engineering, or switch to software testing or data science in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, certificateFaq, switchFaq],
+    faqs: [durationFaq(true), modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
 };
 
 export const WORKSHOP_PAGES: Record<string, WorkshopPage> = {
