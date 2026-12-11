@@ -54,9 +54,9 @@ const PRIMARY_BUTTON =
     'inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
 
 const STEP_BUTTON =
-    'inline-flex items-center justify-center gap-1.5 rounded-xl border-2 py-2.5 text-base font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
-const NEXT_BUTTON = `${STEP_BUTTON} flex-1 px-5 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
-const BACK_BUTTON = `${STEP_BUTTON} px-4 border-slate-200 bg-white text-slate-600 hover:border-[#193d6d] hover:text-[#193d6d]`;
+    'inline-flex items-center justify-center gap-1 rounded-lg border-2 py-1.5 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
+const NEXT_BUTTON = `${STEP_BUTTON} ml-auto px-4 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
+const BACK_BUTTON = `${STEP_BUTTON} px-3 border-slate-200 bg-white text-slate-600 hover:border-[#193d6d] hover:text-[#193d6d]`;
 
 const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
 
@@ -481,16 +481,16 @@ function QuestionScreen({
                     );
                 })}
             </div>
-            <div className="mt-3 flex gap-2">
+            <div className="mt-3 flex items-center gap-2">
                 {onBack && (
                     <button type="button" onClick={onBack} className={BACK_BUTTON}>
-                        <ArrowLeft className="h-5 w-5" aria-hidden />
+                        <ArrowLeft className="h-4 w-4" aria-hidden />
                         {FORM_COPY.backLink}
                     </button>
                 )}
                 <button type="button" onClick={onNext} disabled={!value} className={NEXT_BUTTON}>
                     {nextLabel}
-                    <ArrowRight className="h-5 w-5" aria-hidden />
+                    <ArrowRight className="h-4 w-4" aria-hidden />
                 </button>
             </div>
         </fieldset>
