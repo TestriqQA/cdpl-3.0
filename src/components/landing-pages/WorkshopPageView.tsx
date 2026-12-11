@@ -10,7 +10,6 @@ import {
     ListChecks,
     MonitorSmartphone,
     Plus,
-    Presentation,
     Route,
     Shuffle,
     type LucideIcon,
@@ -56,12 +55,11 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                 <div className="relative mx-auto max-w-5xl px-4 pb-14 pt-20 sm:px-6 sm:pb-20 sm:pt-24">
                     <PostRegistrationNote text={workshop.postRegistrationNote} />
                     <h1 className={`${styles.display} ${styles.slide} text-center text-slate-900`}>
-                        <span className="block text-[2.4rem] font-extrabold leading-[1.05] sm:text-6xl lg:text-[4rem]">
-                            {workshop.hero.heading.main}
-                        </span>{' '}
-                        <span className="mt-2 flex items-center justify-center gap-2.5 text-[1.6rem] font-extrabold leading-tight text-brand sm:mt-3 sm:gap-3 sm:text-4xl lg:text-[2.6rem]">
-                            <Presentation className="h-7 w-7 shrink-0 sm:h-9 sm:w-9" strokeWidth={2.2} aria-hidden />
+                        <span className="block text-[1.6rem] font-extrabold leading-tight text-brand sm:text-4xl lg:text-[2.6rem]">
                             {workshop.hero.heading.lead}
+                        </span>{' '}
+                        <span className="mt-1 block text-[2.4rem] font-extrabold leading-[1.05] sm:mt-2 sm:text-6xl lg:text-[4rem]">
+                            {workshop.hero.heading.main}
                         </span>{' '}
                         <span className="mt-3 block text-base font-semibold text-slate-600 sm:text-xl">{workshop.hero.heading.tail}</span>
                     </h1>

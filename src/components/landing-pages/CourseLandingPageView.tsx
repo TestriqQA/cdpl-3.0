@@ -90,7 +90,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                                 className={`${styles.rise} flex items-center gap-2 text-sm font-semibold text-slate-900`}
                                 style={cssVar('delay', `${260 + i * 90}ms`)}
                             >
-                                <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#193d6d] text-white">
+                                <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand text-slate-900">
                                     <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden />
                                 </span>
                                 <RichTextLine text={bullet} />
