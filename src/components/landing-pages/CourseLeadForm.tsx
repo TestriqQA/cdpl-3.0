@@ -3,12 +3,14 @@
 import { useEffect, useRef, useState } from 'react';
 import {
     ArrowLeft,
+    ArrowRight,
     Award,
     BadgePercent,
     Check,
     CheckCircle2,
     ClipboardCheck,
     FileText,
+    Gauge,
     Loader2,
     Route,
     type LucideIcon,
@@ -17,7 +19,7 @@ import RichTextLine from './RichTextLine';
 import styles from './landing.module.css';
 import { FORM_COPY, START_TIMELINE_OPTIONS, type LandingPageOption, type RichText } from '@/data/landing-pages';
 
-const WORKSHOP_ICONS: LucideIcon[] = [ClipboardCheck, Route, Award, BadgePercent];
+const WORKSHOP_ICONS: LucideIcon[] = [ClipboardCheck, Route, Award, Gauge];
 import { normalizeIndianMobile, toIndianMobileDigits } from '@/lib/landing-pages/phone';
 import { validateEmail, validateFullName } from '@/lib/form-validation';
 import {
@@ -26,6 +28,7 @@ import {
     refreshMetaCookies,
     savePrefill,
     gaEvent,
+    markPostRegistration,
     trackPixel,
     type Attribution,
 } from '@/lib/landing-pages/attribution';
@@ -50,7 +53,14 @@ type Errors = Partial<Record<FieldName | 'form', string>>;
 type Screen = 0 | 1 | 2 | 3 | 'done';
 
 const PRIMARY_BUTTON =
-    'inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3.5 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+    'inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+
+const STEP_BUTTON =
+    'inline-flex items-center justify-center gap-1 rounded-lg border-2 py-1.5 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
+const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-brand bg-brand text-slate-900 enabled:hover:border-[#ffa133] enabled:hover:bg-[#ffa133] enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
+
+const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
+const COMPLETE_STEP = 'registration-complete';
 
 export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [screen, setScreen] = useState<Screen>(0);
@@ -68,10 +78,14 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
     const [submitting, setSubmitting] = useState(false);
     const attribution = useRef<Attribution | null>(null);
     const topRef = useRef<HTMLDivElement>(null);
-    const advanceTimer = useRef<number | null>(null);
     const stepsSeen = useRef(new Set<string>());
     const bodyRef = useRef<HTMLDivElement>(null);
     const [bodyHeight, setBodyHeight] = useState<number | null>(null);
+    const screenRef = useRef<Screen>(0);
+
+    useEffect(() => {
+        screenRef.current = screen;
+    }, [screen]);
 
     useEffect(() => {
         const el = bodyRef.current;
@@ -83,9 +97,20 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
 
     useEffect(() => {
         attribution.current = captureAttribution('course_landing_page');
-        return () => {
-            if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
+        const url = new URL(window.location.href);
+        if (url.searchParams.has('step')) {
+            url.searchParams.delete('step');
+            window.history.replaceState(null, '', url.toString());
+        }
+
+        const onPop = () => {
+            if (screenRef.current !== 'done') return;
+            const done = new URL(window.location.href);
+            done.searchParams.set('step', COMPLETE_STEP);
+            window.history.replaceState(null, '', done.toString());
         };
+        window.addEventListener('popstate', onPop);
+        return () => window.removeEventListener('popstate', onPop);
     }, []);
 
     const keepInView = () => {
@@ -102,6 +127,11 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         setDirection(dir);
         setScreen(next);
         keepInView();
+        if (next === 'done') {
+            const url = new URL(window.location.href);
+            url.searchParams.set('step', COMPLETE_STEP);
+            window.history.pushState(null, '', url.toString());
+        }
     };
 
     const questions: Array<{
@@ -130,13 +160,11 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             gaEvent('lp_form_step', { form_name: formName, step_number: index + 1, step_name: key, answer: value });
         }
         setAnswers((prev) => ({ ...prev, [key]: value }));
-        if (advanceTimer.current) window.clearTimeout(advanceTimer.current);
-        advanceTimer.current = window.setTimeout(() => go((index + 1) as Screen, 'forward'), 260);
     };
 
     const id = (field: FieldName) => `${props.slug}-${field}`;
     const inputClass = (field: FieldName) =>
-        `w-full rounded-xl border-2 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-red-400' : 'border-slate-200'}`;
+        `w-full rounded-xl border-2 bg-white px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-red-400' : 'border-slate-200'}`;
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -190,6 +218,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                 whatsapp_number: whatsapp,
                 email: email.trim(),
             });
+            markPostRegistration();
             go('done', 'forward');
         } catch {
             setErrors({
@@ -209,13 +238,15 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(255_140_0/0.12),0_30px_80px_-16px_rgb(255_140_0/0.65),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-brand/60"
         >
             {screen !== 'done' && (
-                <div className="flex items-center gap-3 border-b border-brand/20 bg-[#fff5e8] px-4 py-3 sm:px-6 sm:py-4">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand text-slate-900">
-                        <FileText className="h-5 w-5" strokeWidth={2.2} aria-hidden />
-                    </span>
-                    <div>
-                        <p className="font-bold leading-snug text-slate-900 sm:text-lg">{props.title}</p>
-                        <p className="text-xs text-slate-600 sm:text-sm">{props.subtitle}</p>
+                <div className="border-b border-brand/20 bg-[#fff5e8] px-4 py-2.5 sm:px-6 sm:py-3">
+                    <div className="flex items-center gap-3">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand text-slate-900">
+                            <FileText className="h-4.5 w-4.5" strokeWidth={2.2} aria-hidden />
+                        </span>
+                        <div>
+                            <p className="font-bold leading-snug text-slate-900 sm:text-lg">{props.title}</p>
+                            <p className="text-xs text-slate-600 sm:text-sm">{props.subtitle}</p>
+                        </div>
                     </div>
                 </div>
             )}
@@ -223,7 +254,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                 className="overflow-hidden transition-[height] duration-300 ease-out motion-reduce:transition-none"
                 style={bodyHeight === null ? undefined : { height: bodyHeight }}
             >
-                <div ref={bodyRef} className="p-4 sm:p-6">
+                <div ref={bodyRef} className="px-4 py-3.5 sm:px-6 sm:py-5">
                     {questions.map((q, i) => (
                         <Slot key={q.key} active={screen === i} motion={motion}>
                             <QuestionScreen
@@ -233,22 +264,15 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 options={q.options}
                                 value={answers[q.key]}
                                 onPick={(value) => pick(q.key, value, i)}
-                                onBack={i > 0 ? () => go((i - 1) as Screen, 'back') : undefined}
                             />
                         </Slot>
                     ))}
                     <Slot active={screen === 3} motion={motion}>
                         <form onSubmit={handleSubmit} noValidate>
-                            <BackButton
-                                onClick={() => {
-                                    setErrors({});
-                                    go(2, 'back');
-                                }}
-                            />
                             <h2 className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
                                 Where should we send the syllabus?
                             </h2>
-                            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                            <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                                 <Field id={id('full_name')} label={FORM_COPY.nameLabel} error={errors.full_name} className="sm:col-span-2">
                                     <input
                                         id={id('full_name')}
@@ -291,7 +315,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                             placeholder={FORM_COPY.phonePlaceholder}
                                             aria-invalid={!!errors.whatsapp_number}
                                             aria-describedby={`${id('whatsapp_number')}-error`}
-                                            className="w-full px-4 py-3 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
+                                            className="w-full px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:outline-none"
                                         />
                                     </div>
                                 </Field>
@@ -349,7 +373,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                             </p>
                             <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
                                 {props.workshopPerks.map((perk, i) => {
-                                    const Icon = WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
+                                    const Icon = perk.includes('%') ? BadgePercent : WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
                                     return (
                                         <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
                                             <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
@@ -367,6 +391,32 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                     </Slot>
                 </div>
             </div>
+            {screen !== 'done' && (
+                <div className="flex items-center justify-between gap-2 border-t border-brand/20 bg-[#fff5e8] px-3 py-2 sm:px-5 sm:py-2.5">
+                    <button
+                        type="button"
+                        onClick={() => {
+                            setErrors({});
+                            go(((screen as number) - 1) as Screen, 'back');
+                        }}
+                        className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-sm font-semibold text-slate-700 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
+                    >
+                        <ArrowLeft className="h-4 w-4" aria-hidden />
+                        {FORM_COPY.backLink}
+                    </button>
+                    {typeof screen === 'number' && screen < questions.length && (
+                        <button
+                            type="button"
+                            onClick={() => go(((screen as number) + 1) as Screen, 'forward')}
+                            disabled={!answers[questions[screen].key]}
+                            className={NEXT_BUTTON}
+                        >
+                            Next<span className="font-semibold opacity-70">{screen + 1}/{STEP_LABELS.length}</span>
+                            <ArrowRight className="h-4 w-4" aria-hidden />
+                        </button>
+                    )}
+                </div>
+            )}
         </div>
     );
 }
@@ -378,7 +428,6 @@ function QuestionScreen({
     options,
     value,
     onPick,
-    onBack,
 }: {
     active: boolean;
     name: string;
@@ -386,22 +435,20 @@ function QuestionScreen({
     options: LandingPageOption[];
     value: string;
     onPick: (value: string) => void;
-    onBack?: () => void;
 }) {
     return (
         <fieldset>
-            {onBack && <BackButton onClick={onBack} />}
             <legend className="sr-only">{label}</legend>
             <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
                 {label}
             </h2>
-            <div className="mt-4 grid gap-2 sm:grid-cols-2 sm:gap-2.5">
+            <div className="mt-3 grid gap-2 sm:grid-cols-2">
                 {options.map((option, i) => {
                     const selected = value === option.value;
                     return (
                         <label
                             key={option.value}
-                            className={`${active ? styles.option : ''} group relative flex min-h-[52px] cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-2.5 text-left transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-white ${
+                            className={`${active ? styles.option : ''} group relative flex min-h-[46px] cursor-pointer items-center gap-3 rounded-xl border-2 px-3.5 py-2 text-left transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand has-[:focus-visible]:ring-offset-2 has-[:focus-visible]:ring-offset-white ${
                                 selected ? 'border-brand bg-brand/10' : 'border-slate-200 bg-white hover:border-brand/60 hover:bg-slate-50'
                             }`}
                             style={{ '--i': i } as React.CSSProperties}
@@ -412,17 +459,16 @@ function QuestionScreen({
                                 value={option.value}
                                 checked={selected}
                                 onChange={() => onPick(option.value)}
-                                onClick={() => selected && onPick(option.value)}
                                 className="sr-only"
                             />
                             <span className="flex-1 font-medium leading-snug text-slate-800">{option.label}</span>
                             <span
                                 aria-hidden
-                                className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 ${
+                                className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${
                                     selected ? 'border-brand bg-brand text-white' : 'border-slate-300 bg-white group-hover:border-brand/60'
                                 }`}
                             >
-                                {selected && <Check className={`${styles.pop} h-3.5 w-3.5`} strokeWidth={3.5} />}
+                                {selected && <Check className={`${styles.pop} h-3 w-3`} strokeWidth={3.5} />}
                             </span>
                         </label>
                     );
@@ -434,19 +480,6 @@ function QuestionScreen({
 
 function Slot({ active, motion, children }: { active: boolean; motion: string; children: React.ReactNode }) {
     return active ? <div className={motion}>{children}</div> : null;
-}
-
-function BackButton({ onClick }: { onClick: () => void }) {
-    return (
-        <button
-            type="button"
-            onClick={onClick}
-            className="mb-1.5 inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900"
-        >
-            <ArrowLeft className="h-4 w-4" aria-hidden />
-            {FORM_COPY.backLink}
-        </button>
-    );
 }
 
 function Field({
@@ -466,12 +499,12 @@ function Field({
 }) {
     return (
         <div className={className}>
-            <label htmlFor={id} className="mb-1 block text-sm font-semibold text-slate-700">
+            <label htmlFor={id} className="mb-0.5 block text-sm font-semibold text-slate-700">
                 {label}
             </label>
             {children}
             {(error || helper) && (
-                <p id={`${id}-error`} className={`mt-1.5 text-xs ${error ? 'text-red-600' : 'text-slate-500'}`}>
+                <p id={`${id}-error`} className={`mt-1 text-xs ${error ? 'text-red-600' : 'text-slate-500'}`}>
                     {error || helper}
                 </p>
             )}
