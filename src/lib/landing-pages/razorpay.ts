@@ -66,6 +66,29 @@ export function verifyPaymentSignature(orderId: string, paymentId: string, signa
     return safeEqualHex(expected, signature);
 }
 
+export const BOOKED_COOKIE = 'cdpl_ws_booked';
+export const BOOKED_COOKIE_MAX_AGE = 60 * 60;
+
+function bookedSignature(payload: string, secret: string): string {
+    return createHmac('sha256', secret).update(`booked|${payload}`).digest('hex');
+}
+
+/** Short-lived proof that this browser just completed a verified payment; gates the booked page. */
+export function signBookedToken(orderId: string): string | null {
+    const secret = process.env.RAZORPAY_KEY_SECRET;
+    if (!secret) return null;
+    const payload = `${orderId}.${Math.floor(Date.now() / 1000) + BOOKED_COOKIE_MAX_AGE}`;
+    return `${payload}.${bookedSignature(payload, secret)}`;
+}
+
+export function verifyBookedToken(token: string | undefined): boolean {
+    const secret = process.env.RAZORPAY_KEY_SECRET;
+    if (!secret || !token) return false;
+    const [orderId, expires, signature] = token.split('.');
+    if (!orderId || !expires || !signature || Number(expires) < Date.now() / 1000) return false;
+    return safeEqualHex(bookedSignature(`${orderId}.${expires}`, secret), signature);
+}
+
 /** Webhook signature: HMAC-SHA256 of the raw request body with the webhook secret. */
 export function verifyWebhookSignature(rawBody: string, signature: string): boolean {
     const secret = process.env.RAZORPAY_WEBHOOK_SECRET;
