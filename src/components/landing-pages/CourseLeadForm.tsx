@@ -52,11 +52,11 @@ type Errors = Partial<Record<FieldName | 'form', string>>;
 type Screen = 0 | 1 | 2 | 3 | 'done';
 
 const PRIMARY_BUTTON =
-    'inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-base font-bold border-2 border-[#193d6d] bg-white text-[#193d6d] transition hover:border-brand hover:bg-brand hover:text-slate-900 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
+    'inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand px-5 py-3 text-base font-bold text-slate-900 transition hover:bg-[#ffa133] active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 disabled:cursor-not-allowed disabled:opacity-70';
 
 const STEP_BUTTON =
     'inline-flex items-center justify-center gap-1 rounded-lg border-2 py-1.5 text-sm font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2';
-const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-[#193d6d] bg-white text-[#193d6d] enabled:hover:border-brand enabled:hover:bg-brand enabled:hover:text-slate-900 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
+const NEXT_BUTTON = `${STEP_BUTTON} shrink-0 px-3 border-brand bg-brand text-slate-900 enabled:hover:border-[#ffa133] enabled:hover:bg-[#ffa133] enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40`;
 
 const STEP_LABELS = ['Course', 'Status', 'Start', 'Details'];
 const STEP_SLUGS = ['course', 'status', 'start', 'details'];
@@ -249,12 +249,12 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
         <div
             ref={topRef}
             id="hero-form"
-            className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(25_61_109/0.1),0_30px_80px_-16px_rgb(25_61_109/0.5),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-[#193d6d]/50"
+            className="scroll-mt-20 overflow-hidden relative rounded-3xl bg-white shadow-[0_0_0_6px_rgb(255_140_0/0.12),0_30px_80px_-16px_rgb(255_140_0/0.65),0_10px_30px_-12px_rgb(15_23_42/0.25)] ring-2 ring-brand/60"
         >
             {screen !== 'done' && (
-                <div className="border-b border-[#193d6d]/15 bg-[#eef3f9] px-4 py-2.5 sm:px-6 sm:py-3">
+                <div className="border-b border-brand/20 bg-[#fff5e8] px-4 py-2.5 sm:px-6 sm:py-3">
                     <div className="flex items-center gap-3">
-                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#193d6d] text-brand">
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand text-slate-900">
                             <FileText className="h-4.5 w-4.5" strokeWidth={2.2} aria-hidden />
                         </span>
                         <div>
@@ -283,7 +283,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                     ))}
                     <Slot active={screen === 3} motion={motion}>
                         <form onSubmit={handleSubmit} noValidate>
-                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
+                            <h2 className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
                                 Where should we send the syllabus?
                             </h2>
                             <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
@@ -379,7 +379,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 <CheckCircle2 className={`${styles.pop} mt-px h-5 w-5 shrink-0 text-emerald-600`} aria-hidden />
                                 Request received. We'll send the {props.trackName} syllabus, and a career advisor will call you.
                             </p>
-                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
+                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
                                 {props.workshopHeading}
                             </h2>
                             <p className="mt-2 leading-relaxed text-slate-600">
@@ -406,7 +406,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                 </div>
             </div>
             {screen !== 'done' && (
-                <div className="flex items-center gap-2 border-t border-[#193d6d]/15 bg-[#eef3f9] px-3 py-2 sm:px-5 sm:py-2.5">
+                <div className="flex items-center gap-2 border-t border-brand/20 bg-[#fff5e8] px-3 py-2 sm:px-5 sm:py-2.5">
                     <button
                         type="button"
                         onClick={() => {
@@ -415,7 +415,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                         }}
                         aria-label={FORM_COPY.backLink}
                         title={FORM_COPY.backLink}
-                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[#193d6d] transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
+                        className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-slate-700 transition hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand ${screen === 0 ? 'invisible' : ''}`}
                     >
                         <ArrowLeft className="h-4 w-4" aria-hidden />
                     </button>
@@ -438,18 +438,18 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                         }}
                                         className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-1 disabled:cursor-default ${
                                             current
-                                                ? 'border-[#193d6d] bg-[#193d6d] text-white'
+                                                ? 'border-slate-900 bg-slate-900 text-white'
                                                 : answered
-                                                  ? 'border-brand bg-brand text-white enabled:hover:border-[#193d6d] enabled:hover:bg-[#193d6d]'
+                                                  ? 'border-brand bg-brand text-slate-900 enabled:hover:border-slate-900 enabled:hover:bg-slate-900 enabled:hover:text-white'
                                                   : open
-                                                    ? 'border-[#193d6d]/40 bg-white text-[#193d6d] enabled:hover:border-brand'
-                                                    : 'border-[#193d6d]/20 bg-white text-[#193d6d]/45'
+                                                    ? 'border-brand/50 bg-white text-slate-700 enabled:hover:border-brand'
+                                                    : 'border-brand/25 bg-white text-slate-400'
                                         }`}
                                     >
                                         {answered && !current ? <Check className="h-3 w-3" strokeWidth={3.5} aria-hidden /> : i + 1}
                                     </button>
                                     {i < STEP_LABELS.length - 1 && (
-                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-[#193d6d]/15'}`} />
+                                        <span aria-hidden className={`mx-1.5 h-0.5 flex-1 rounded-full ${answered ? 'bg-brand' : 'bg-brand/20'}`} />
                                     )}
                                 </li>
                             );
@@ -490,7 +490,7 @@ function QuestionScreen({
     return (
         <fieldset>
             <legend className="sr-only">{label}</legend>
-            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-[#193d6d] sm:text-2xl`}>
+            <h2 aria-hidden className={`${styles.display} text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
                 {label}
             </h2>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">

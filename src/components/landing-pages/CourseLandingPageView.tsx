@@ -66,7 +66,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                     </p>
 
                     <div className={`${styles.rise} relative mx-auto mt-3.5 max-w-2xl sm:mt-5`} style={cssVar('delay', '160ms')}>
-                        <div aria-hidden className="pointer-events-none absolute -inset-10 rounded-[3rem] bg-[radial-gradient(ellipse_at_center,rgb(25_61_109/0.45),rgb(25_61_109/0.12)_55%,transparent_75%)] blur-2xl" />
+                        <div aria-hidden className="pointer-events-none absolute -inset-10 rounded-[3rem] bg-[radial-gradient(ellipse_at_center,rgb(255_140_0/0.6),rgb(255_140_0/0.15)_55%,transparent_75%)] blur-2xl" />
                         <CourseLeadForm
                             slug={page.slug}
                             trackName={page.trackName}
