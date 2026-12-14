@@ -416,6 +416,8 @@ Sit in on a free demo class, see the lab work and ask the trainer anything. Walk
 
 ### 6b. Fix the brochure before it becomes the download
 
+**Ready-to-paste replacement text for every item, plus a proposed syllabus for Modules 1–4: [27-cyber-brochure-corrections.md](27-cyber-brochure-corrections.md).**
+
 | Page | Problem |
 |---|---|
 | **4** | The Module 5 topic table is pasted inside "About Cinute Digital" |

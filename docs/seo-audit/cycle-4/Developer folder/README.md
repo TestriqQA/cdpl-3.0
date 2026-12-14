@@ -34,6 +34,7 @@
 | **23** | **[23-developer-handover.md](23-developer-handover.md)** | 👷 **The single document to give the developer.** Every ticket, in build order, self-contained — the problem, the change, and `curl`-testable acceptance criteria. Includes the Sanity schema for prices and batches, the full redirect maps, and what is blocked on Management. Paired with `scripts/verify.sh` |
 | **25** | **[25-data-science-local-pages.md](25-data-science-local-pages.md)** | ✍️ **Ready-to-publish copy** for the three Data Science local pages that stay (Mira Road, Mumbai, Thane), the keyword-ownership map, the false claims to remove first, and the redirect plan for 8 city pages (ticket C4-44) |
 | **26** | **[26-cyber-security-soc-page.md](26-cyber-security-soc-page.md)** | ✍️ **New page.** Ready-to-publish copy and spec for the Cyber Security & SOC Analyst course: competitor gaps, keyword map, 13 FAQs, schema, build list (ticket C4-45), brochure errors to fix, and the seven answers needed from Management |
+| **27** | **[27-cyber-brochure-corrections.md](27-cyber-brochure-corrections.md)** | 🎨 **For the brochure designer.** Page-by-page replacement text for the cyber security PDF, picture fixes, proposed Modules 1–4 for approval, and five questions before printing |
 | data | [data/](../data/) | Live crawl CSV (217 URLs), the 151-keyword volume/KD CSV, the course price/trainer CSV, **the 14-dead-URL redirect map**, **72 job profiles**, sitemaps, competitor URL sets, method log |
 
 ## Evidence labelling
