@@ -1,5 +1,5 @@
 "use client";
-import { BookOpen, TrendingUp, BarChart3, Brain, Megaphone } from "lucide-react";
+import { BookOpen, TrendingUp, BarChart3, Brain, Megaphone, ShieldCheck } from "lucide-react";
 import type { Category } from "@/components/courses/course";
 import { SITE_STATS } from "@/lib/site-stats";
 
@@ -545,6 +545,36 @@ export const coursesData: Category[] = [
                 skills: ['Digital Marketing', 'AI', 'Bootcamp'],
                 syllabusLink: 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp-digital-marketing-with-ai-bootcamp.pdf',
                 price: "$299"
+            },
+        ],
+    },
+    {
+        id: 'cyber-security',
+        name: 'Cyber Security',
+        description: 'Learn to monitor, investigate and respond to cyber attacks the way a Security Operations Centre does',
+        icon: <ShieldCheck className="w-6 h-6" />,
+        color: 'text-emerald-600',
+        borderColor: 'border-emerald-200',
+        bgColor: 'bg-emerald-50',
+        iconBgColor: 'bg-emerald-100',
+        href: '/courses/cyber-security-courses',
+        courses: [
+            {
+                id: 'cs-1',
+                title: 'Cyber Security & SOC Analyst Course',
+                href: '/courses/cyber-security-courses/cyber-security-course',
+                category: 'Cyber Security',
+                description: 'From networking and Linux basics to SIEM, incident response, cloud security and a full SOC capstone.',
+                duration: '360 Hours',
+                students: '',
+                rating: SITE_STATS.rating,
+                level: 'Beginner',
+                link: '/courses/cyber-security-courses/cyber-security-course',
+                icon: 'Shield',
+                features: ['Splunk and Microsoft Sentinel', 'Incident Response and Forensics', 'Full SOC Capstone'],
+                skills: ['Cyber Security', 'SOC', 'SIEM', 'Incident Response'],
+                syllabusLink: 'https://www.cinutedigital.com/downloads/cybersecurity-analyst-and-soc-professional-programme.pdf',
+                price: ""
             },
         ],
     },

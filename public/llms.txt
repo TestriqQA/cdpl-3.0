@@ -58,6 +58,9 @@ Quality Assurance training covering the full testing lifecycle, from fundamental
 - **[AI in Digital Marketing](https://www.cinutedigital.com/courses/digital-marketing-courses/ai-in-digital-marketing)**: AI tools for content, ad optimization and customer analytics.
 - **[AI-Powered Digital Marketing Bootcamp](https://www.cinutedigital.com/courses/digital-marketing-courses/ai-bootcamp)**: Intensive AI + digital marketing bootcamp.
 
+### 6. Cyber Security
+- **[Cyber Security & SOC Analyst Course](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-course)**: 360-hour defensive security course covering SIEM (Splunk, Microsoft Sentinel), incident response, cloud security and Python.
+
 ## Certifications & Assessments
 - **[AAA Certification](https://www.cinutedigital.com/aaa-certification)**: Advanced Automation Architecture certification program.
 - **[ACTD Certification](https://www.cinutedigital.com/actd-certification)**: Agile, Cloud and Test-Driven Development certification.

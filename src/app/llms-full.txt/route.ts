@@ -32,6 +32,7 @@ import { PROMPT_ENGINEERING_FAQS } from '@/data/courses/ai/faqs/prompt-engineeri
 import { DIGITAL_MARKETING_FAQS } from '@/data/courses/digital-marketing/faqs/digital-marketing-course'
 import { AI_IN_DIGITAL_MARKETING_FAQS } from '@/data/courses/digital-marketing/faqs/ai-in-digital-marketing'
 import { AI_BOOTCAMP_FAQS } from '@/data/courses/digital-marketing/faqs/ai-bootcamp'
+import { CYBER_SECURITY_FAQS } from '@/data/courses/cyber-security/faqs/cyber-security-course'
 import { getSiteStats } from '@/lib/live-stats'
 import type { SiteStats } from '@/lib/site-stats'
 
@@ -119,6 +120,9 @@ Quality Assurance training covering the full testing lifecycle, from fundamental
 - **[Digital Marketing Course](https://www.cinutedigital.com/courses/digital-marketing-courses/digital-marketing-course)**: SEO, SEM, social media marketing and content strategy.
 - **[AI in Digital Marketing](https://www.cinutedigital.com/courses/digital-marketing-courses/ai-in-digital-marketing)**: AI tools for content, ad optimization and customer analytics.
 - **[AI-Powered Digital Marketing Bootcamp](https://www.cinutedigital.com/courses/digital-marketing-courses/ai-bootcamp)**: Intensive AI + digital marketing bootcamp.
+
+### 6. Cyber Security
+- **[Cyber Security & SOC Analyst Course](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-course)**: 360-hour defensive security course covering SIEM (Splunk, Microsoft Sentinel), incident response, cloud security and Python.
 
 ## Certifications & Assessments
 - **[AAA Certification](https://www.cinutedigital.com/aaa-certification)**: Advanced Automation Architecture certification program.
@@ -240,6 +244,8 @@ const COURSE_FAQS_BY_SLUG: Record<string, ReadonlyArray<CourseFaqEntry>> = {
     'courses/digital-marketing-courses/digital-marketing-course': DIGITAL_MARKETING_FAQS,
     'courses/digital-marketing-courses/ai-in-digital-marketing': AI_IN_DIGITAL_MARKETING_FAQS,
     'courses/digital-marketing-courses/ai-bootcamp': AI_BOOTCAMP_FAQS,
+    // Cyber Security
+    'courses/cyber-security-courses/cyber-security-course': CYBER_SECURITY_FAQS,
 }
 
 const SITE_URL = 'https://www.cinutedigital.com'

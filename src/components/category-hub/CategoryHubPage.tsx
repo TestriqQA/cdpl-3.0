@@ -24,6 +24,7 @@ export function hubMetadata(hub: CategoryHubContent): Metadata {
     keywords: hub.seo.keywords,
     url: COURSE_CATEGORIES[hub.category].href,
     image: hub.seo.image,
+    noindex: hub.seo.noindex,
   });
 }
 

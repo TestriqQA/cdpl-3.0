@@ -4,7 +4,7 @@
 // course in both modes, classroom extras, and the GST and internship lines.
 // Still open: parking (left out) and real photos (placeholders below).
 
-import { BarChart3, BrainCircuit, Megaphone, PieChart, ShieldCheck, type LucideIcon } from "lucide-react";
+import { BarChart3, BrainCircuit, Megaphone, PieChart, ScanEye, ShieldCheck, type LucideIcon } from "lucide-react";
 import { COURSES, COURSE_CATEGORIES, type CourseSlug } from "@/data/courses/registry";
 
 const course = (label: string, slug: CourseSlug, hours: number) => ({ label, href: COURSES[slug].href, hours });
@@ -86,6 +86,14 @@ export const CLASSROOM_FAMILIES: ReadonlyArray<{
       course("Digital Marketing & Analytics Master Program", "digital-marketing-course", 80),
     ],
   },
+  {
+    family: "Cyber Security",
+    summary: "Defensive security for beginners: networking and Linux basics, SIEM, incident response and a SOC capstone.",
+    href: COURSES["cyber-security-course"].href,
+    Icon: ScanEye,
+    tile: "bg-teal-600",
+    courses: [course("Cyber security course at Mira Road", "cyber-security-course", 360)],
+  },
 ];
 
 /** What a campus visit covers ("What happens when you visit"). */
@@ -155,7 +163,7 @@ export const CAMPUS_FAQS: ReadonlyArray<{ question: string; answer: string }> = 
   {
     question: "Which courses can I take in the classroom?",
     answer:
-      "All of them. Every Software Testing, Data Science, Business Intelligence, AI and Digital Marketing course listed on this page runs in classroom batches here as well as live online.",
+      "All of them. Every Software Testing, Data Science, Business Intelligence, AI, Digital Marketing and Cyber Security course listed on this page runs in classroom batches here as well as live online.",
   },
   {
     question: "What does the classroom give me that online doesn't?",

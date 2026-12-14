@@ -117,6 +117,15 @@ const Footer = () => {
                   </FooterLink>
                 </li>
               </ul>
+
+              <h2 className="pt-4 text-lg font-semibold text-brand">Cyber Security</h2>
+              <ul>
+                <li className='flex flex-col space-y-2'>
+                  <FooterLink href="/courses/cyber-security-courses/cyber-security-course">
+                    Cyber Security &amp; SOC Analyst Course
+                  </FooterLink>
+                </li>
+              </ul>
             </div>
           </div>
 

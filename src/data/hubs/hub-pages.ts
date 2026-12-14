@@ -12,6 +12,7 @@
 import {
   generateArtificialIntelligenceCategoryPageSchema,
   generateBusinessIntelligenceCategoryPageSchema,
+  generateCourseListHubSchema,
   generateDataScienceMachineLearningCategoryPageSchema,
   generateDigitalMarketingCategoryPageSchema,
   generateSoftwareTestingCategoryPageSchema,
@@ -23,6 +24,7 @@ import type { CategoryHubContent } from "@/types/category-hub";
 import type { CourseContent } from "@/types/course-page";
 import { aiHub } from "@/data/hubs/ai";
 import { biHub } from "@/data/hubs/bi";
+import { cyberSecurityHub } from "@/data/hubs/cyber-security";
 import { digitalMarketingHub } from "@/data/hubs/digital-marketing";
 import { dsMlHub } from "@/data/hubs/ds-ml";
 import { softwareTestingHub } from "@/data/hubs/software-testing";
@@ -194,6 +196,33 @@ export const HUB_PAGES = {
           { name: "Home", url: "/" },
           { name: "Courses", url: "/courses" },
           { name: "Artificial Intelligence Courses", url: "/courses/artificial-intelligence-courses" },
+        ],
+      ),
+  },
+
+  "cyber-security": {
+    hub: cyberSecurityHub,
+    schemaId: "cyber-security-schema",
+    schemas: () =>
+      generateCourseListHubSchema(
+        {
+          name: "Cyber Security Courses in Mumbai | CDPL",
+          description: cyberSecurityHub.seo.description,
+          url: "/courses/cyber-security-courses",
+          listName: "Cyber Security Courses at CDPL",
+          courses: cyberSecurityHub.courses.items.map((card) => ({
+            name: card.title,
+            description: card.description,
+            url: card.link,
+            level: card.level,
+            hours: parseInt(card.duration, 10),
+          })),
+        },
+        faqsOf(cyberSecurityHub),
+        [
+          { name: "Home", url: "/" },
+          { name: "Courses", url: "/courses" },
+          { name: "Cyber Security", url: "/courses/cyber-security-courses" },
         ],
       ),
   },

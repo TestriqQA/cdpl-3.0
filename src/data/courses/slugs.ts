@@ -30,5 +30,7 @@ export const courseSlugs = [
     "courses/digital-marketing-courses/digital-marketing-course",
     "courses/digital-marketing-courses/ai-in-digital-marketing",
     "courses/digital-marketing-courses/ai-bootcamp",
+    "courses/cyber-security-courses",
+    "courses/cyber-security-courses/cyber-security-course",
     // Derived from courseCategories in catalog.ts
 ];

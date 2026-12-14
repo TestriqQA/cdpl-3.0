@@ -4,6 +4,8 @@ export type Course = {
     name: string;
     description: string;
     slug?: string;
+    /** ISO 8601, for the course-list schema (which otherwise assumes 12 weeks). */
+    duration?: string;
     rightColumnImages?: LogoItem[];
 };
 export type Category = {
@@ -315,6 +317,22 @@ export const courseCategories: Category[] = [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
                 ],
+            },
+        ],
+    },
+    {
+        id: "cyber-security",
+        name: "Cyber Security",
+        slug: "courses/cyber-security-courses",
+        description: "Defensive security training for beginners: SOC monitoring, SIEM, incident response and cloud security.",
+        rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
+        courses: [
+            {
+                name: "Cyber Security & SOC Analyst Course",
+                slug: "courses/cyber-security-courses/cyber-security-course",
+                description: "360-hour SOC analyst course: Splunk, Microsoft Sentinel, incident response, cloud security & Python.",
+                duration: "P24W",
+                rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
             },
         ],
     },
