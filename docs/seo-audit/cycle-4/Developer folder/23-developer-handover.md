@@ -243,6 +243,21 @@ Full table, reasoning, acceptance criteria and **the file for each change: [25 �
 
 ---
 
+## C4-45 · 🆕 New page: Cyber Security & SOC Analyst course — **added 14 Dec 2026**
+**Effort: M · Blocked until the classroom batch at Mira Road is confirmed** (item 3 in [26 §6a](26-cyber-security-soc-page.md))
+
+Copy, schema values, the file for each change and acceptance criteria: **[26 §3 and §5](26-cyber-security-soc-page.md)**. In short:
+
+1. New category `cyber-security` and course `/courses/cyber-security-courses/cyber-security-course`, on the shared course template.
+2. The category hub is `noindex, follow` and stays out of the sitemap until a second cyber course exists.
+3. 301 `/cyber-security-course` to the course page.
+4. **No city pages for this course.**
+5. Add the corrected syllabus PDF and its `SYLLABUS_LINKS` entry.
+
+**Acceptance:** the course URL is 200, indexable and in the sitemap; the hub is not in the sitemap; no `[CONFIRM` text is visible; the syllabus form sends the cyber security PDF.
+
+---
+
 ## C4-42 · 🆕 The SDET page is an orphan Google has never seen
 **Effort: S · Added 1 Dec from GSC URL Inspection**
 
@@ -731,6 +746,7 @@ It checks: the five soft-404 routes return 404, a sample of `/blog/post/*` redir
 | **3** | C4-05, C4-07, C4-12, campus follow-ups (C4-06 ✅ shipped), **C4-44** (9 redirects + shared-claim cleanup, see 25 §10) after the doc-25 copy is live | Heading outline and event proof — the prerequisites for the content work. Campus page: fix the visit button, add FAQ schema and campus images |
 | **4–5** | C4-27 → C4-38 | Prices and batches, once the six confirmations arrive. C4-36 ships **in the same release** as C4-28 so two prices are never live at once |
 | **6** | C4-11, C4-13, C4-14, C4-15, C4-17, C4-18, C4-08(b) | On-page cleanup and the blog archive |
+| When 26 §6a is answered | **C4-45** (cyber security course page) | New demand, starting from zero. Independent of every other ticket |
 | Later | Backlog | — |
 
 **The one sequencing rule that matters:** **C4-36 must ship in the same release as C4-28.** If new prices go live while the old ones remain, the site states two different fees for the same course.

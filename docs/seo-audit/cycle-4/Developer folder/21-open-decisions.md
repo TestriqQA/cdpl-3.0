@@ -312,6 +312,22 @@ V7 says *"Assured Paid Internship for 3 months"*. The legacy sheet says *"Assure
 
 **Answer needed:** ☐ Use them  ☐ Review them first  ☐ Out of date — do not use
 
+## B14. ⚠ NEW — Cyber Security & SOC course: seven facts before the page can launch
+
+*Added 14 Dec 2026.* The copy is ready in [26](26-cyber-security-soc-page.md). The brochure leaves these out or contradicts itself.
+
+| # | Needed | Answer |
+|---|---|---|
+| 1 | **Fee, inclusive of GST** | ____________ |
+| 2 | First batch date, weekday or Saturday | ____________ |
+| 3 | **Classroom batch at Mira Road confirmed?** Lab machines or own laptop? | ____________ |
+| 4 | Trainer name, with consent to publish | ____________ |
+| 5 | 12th-pass students accepted? Which streams? | ____________ |
+| 6 | Names, topics and hours of Modules 1–4 (missing from the PDF) | ____________ |
+| 7 | Recordings provided? (same question as A6) | ____________ |
+
+**Only item 3 blocks launch.** The rest make the page stronger; unanswered lines are removed, not guessed.
+
 ## B10. The jobs page — what is it for?
 
 `/jobs/live-jobs` receives about 2,700 redirected clicks, and the biggest single traffic source the site ever had was a third-party job listing that was removed in August 2026.
