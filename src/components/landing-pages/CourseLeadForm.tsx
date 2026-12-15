@@ -32,6 +32,7 @@ import {
     trackPixel,
     type Attribution,
 } from '@/lib/landing-pages/attribution';
+import { LP_LEAD_EVENTS } from '@/lib/landing-pages/ga-events';
 
 interface CourseLeadFormProps {
     slug: string;
@@ -208,6 +209,8 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
             );
             const gtag = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
             gtag?.('event', 'generate_lead', { form_name: `lp_${props.slug}` });
+            const leadEvent = LP_LEAD_EVENTS[props.slug];
+            if (leadEvent) gtag?.('event', leadEvent);
 
             savePrefill({
                 full_name: fullName.trim(),
