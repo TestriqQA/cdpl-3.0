@@ -80,7 +80,7 @@ function openBookedPage() {
 /** Purchase tracking happens on the booked page, so redirect and in-page flows report it the same way. */
 function finishBooking(bookedTrack: string, paymentId: string | null | undefined) {
     if (bookedPath) return;
-    bookedPath = `/workshop/${bookedTrack}/booked`;
+    bookedPath = `/workshop/${bookedTrack}/booked${paymentId ? `?payment_id=${encodeURIComponent(paymentId)}` : ''}`;
     const prefill = readPrefill();
     saveBooking({
         track: bookedTrack,

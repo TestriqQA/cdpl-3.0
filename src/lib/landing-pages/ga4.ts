@@ -1,3 +1,7 @@
+import { WORKSHOP_BOOKING_EVENTS } from './ga-events';
+
+type Ga4Event = { name: string; params: Record<string, unknown> };
+
 export function ga4ServerConfigured(): boolean {
     return Boolean(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID && process.env.GA4_API_SECRET);
 }
@@ -12,25 +16,29 @@ export function unpackGaIds(value: string | undefined): { clientId: string; sess
     return { clientId, sessionId };
 }
 
-/** One event via the GA4 Measurement Protocol, tied to the visitor's own GA client so it keeps their attribution. */
-async function sendGa4Event(clientId: string, sessionId: string | undefined, name: string, params: Record<string, unknown>): Promise<void> {
+/** Events via the GA4 Measurement Protocol, tied to the visitor's own GA client so it keeps their attribution. */
+async function sendGa4Events(clientId: string, sessionId: string | undefined, events: Ga4Event[]): Promise<void> {
     const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
     const apiSecret = process.env.GA4_API_SECRET;
     if (!measurementId || !apiSecret || !clientId) return;
 
     const body = {
         client_id: clientId,
-        events: [{ name, params: { ...params, ...(sessionId ? { session_id: sessionId } : {}), engagement_time_msec: 1 } }],
+        events: events.map(({ name, params }) => ({
+            name,
+            params: { ...params, ...(sessionId ? { session_id: sessionId } : {}), engagement_time_msec: 1 },
+        })),
     };
+    const names = events.map((event) => event.name).join(', ');
 
     try {
         const res = await fetch(
             `https://www.google-analytics.com/mp/collect?measurement_id=${encodeURIComponent(measurementId)}&api_secret=${encodeURIComponent(apiSecret)}`,
             { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) },
         );
-        if (!res.ok) console.error(`GA4 ${name} failed`, res.status);
+        if (!res.ok) console.error(`GA4 ${names} failed`, res.status);
     } catch (error) {
-        console.error(`GA4 ${name} request failed`, error);
+        console.error(`GA4 ${names} request failed`, error);
     }
 }
 
@@ -42,10 +50,18 @@ export function sendGa4Purchase(input: {
     itemId: string;
     itemName: string;
 }): Promise<void> {
-    return sendGa4Event(input.clientId, input.sessionId, 'purchase', {
-        transaction_id: input.transactionId,
-        value: input.value,
-        currency: 'INR',
-        items: [{ item_id: input.itemId, item_name: input.itemName, price: input.value, quantity: 1 }],
-    });
+    const events: Ga4Event[] = [
+        {
+            name: 'purchase',
+            params: {
+                transaction_id: input.transactionId,
+                value: input.value,
+                currency: 'INR',
+                items: [{ item_id: input.itemId, item_name: input.itemName, price: input.value, quantity: 1 }],
+            },
+        },
+    ];
+    const bookingEvent = WORKSHOP_BOOKING_EVENTS[input.itemId];
+    if (bookingEvent) events.push({ name: bookingEvent, params: { page_location: `https://www.cinutedigital.com/workshop/${input.itemId}` } });
+    return sendGa4Events(input.clientId, input.sessionId, events);
 }

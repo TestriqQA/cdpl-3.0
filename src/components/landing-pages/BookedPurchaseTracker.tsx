@@ -3,6 +3,7 @@
 import { useEffect } from 'react';
 import { WORKSHOP_PRICE_RUPEES } from '@/data/landing-pages';
 import { clearPendingPayment, readPendingPayment, trackPixel } from '@/lib/landing-pages/attribution';
+import { WORKSHOP_BOOKING_EVENTS } from '@/lib/landing-pages/ga-events';
 
 type TrackingWindow = { fbq?: unknown; gtag?: (...args: unknown[]) => void };
 
@@ -21,6 +22,8 @@ export default function BookedPurchaseTracker({ slug, workshopName }: { slug: st
                     currency: 'INR',
                     items: [{ item_id: slug, item_name: workshopName, price: WORKSHOP_PRICE_RUPEES, quantity: 1 }],
                 });
+                const bookingEvent = WORKSHOP_BOOKING_EVENTS[slug];
+                if (bookingEvent) w.gtag?.('event', bookingEvent, { page_location: `${window.location.origin}/workshop/${slug}` });
             }
             clearPendingPayment();
         };

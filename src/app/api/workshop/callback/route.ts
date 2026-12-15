@@ -31,7 +31,7 @@ export async function POST(request: NextRequest) {
         return NextResponse.redirect(new URL(`/workshop/${track}?step=payment-failed#workshop-checkout`, request.url), 303);
     }
 
-    const response = NextResponse.redirect(new URL(`/workshop/${track}/booked`, request.url), 303);
+    const response = NextResponse.redirect(new URL(`/workshop/${track}/booked?payment_id=${encodeURIComponent(paymentId)}`, request.url), 303);
     const token = signBookedToken(orderId);
     if (token) response.cookies.set(BOOKED_COOKIE, token, BOOKED_COOKIE_OPTIONS);
     return response;
