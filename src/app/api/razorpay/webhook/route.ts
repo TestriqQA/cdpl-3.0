@@ -128,7 +128,7 @@ async function handleOrderPaid(event: RazorpayEvent) {
         }),
         sendGa4Purchase({
             ...unpackGaIds(notes.ga),
-            transactionId: order.id,
+            transactionId: payment.id,
             value: amountInr || WORKSHOP_PRICE_RUPEES,
             itemId: workshop.slug,
             itemName: `${workshop.trackName} Workshop`,
