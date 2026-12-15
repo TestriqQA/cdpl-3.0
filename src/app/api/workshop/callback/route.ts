@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { WORKSHOP_PAGES, getWorkshopPage } from '@/data/landing-pages';
+import { WORKSHOP_PAGES, WORKSHOP_PRICE_RUPEES, getWorkshopPage } from '@/data/landing-pages';
 import { BOOKED_COOKIE, BOOKED_COOKIE_OPTIONS, fetchRazorpayOrder, signBookedToken, verifyPaymentSignature } from '@/lib/landing-pages/razorpay';
 
 const FALLBACK_TRACK = Object.keys(WORKSHOP_PAGES)[0];
@@ -31,7 +31,8 @@ export async function POST(request: NextRequest) {
         return NextResponse.redirect(new URL(`/workshop/${track}?step=payment-failed#workshop-checkout`, request.url), 303);
     }
 
-    const response = NextResponse.redirect(new URL(`/workshop/${track}/booked?payment_id=${encodeURIComponent(paymentId)}`, request.url), 303);
+    const query = new URLSearchParams({ payment_id: paymentId, price: String(WORKSHOP_PRICE_RUPEES) });
+    const response = NextResponse.redirect(new URL(`/workshop/${track}/booked?${query}`, request.url), 303);
     const token = signBookedToken(orderId);
     if (token) response.cookies.set(BOOKED_COOKIE, token, BOOKED_COOKIE_OPTIONS);
     return response;
