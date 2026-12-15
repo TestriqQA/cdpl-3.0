@@ -50,18 +50,19 @@ export function sendGa4Purchase(input: {
     itemId: string;
     itemName: string;
 }): Promise<void> {
+    const sale = { transaction_id: input.transactionId, value: input.value, currency: 'INR' };
     const events: Ga4Event[] = [
         {
             name: 'purchase',
             params: {
-                transaction_id: input.transactionId,
-                value: input.value,
-                currency: 'INR',
+                ...sale,
                 items: [{ item_id: input.itemId, item_name: input.itemName, price: input.value, quantity: 1 }],
             },
         },
     ];
     const bookingEvent = WORKSHOP_BOOKING_EVENTS[input.itemId];
-    if (bookingEvent) events.push({ name: bookingEvent, params: { page_location: `https://www.cinutedigital.com/workshop/${input.itemId}` } });
+    if (bookingEvent) {
+        events.push({ name: bookingEvent, params: { ...sale, page_location: `https://www.cinutedigital.com/workshop/${input.itemId}` } });
+    }
     return sendGa4Events(input.clientId, input.sessionId, events);
 }
