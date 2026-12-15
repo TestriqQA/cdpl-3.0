@@ -37,14 +37,10 @@ const FORMAT = { duration: '1 week', schedule: '15 hours', mode: 'Online or offl
 const COMMON_TAKEAWAYS = ['Practical, performance-based curriculum', 'Daily tasks and assignments'];
 const CLOSING_TAKEAWAYS = ['CDPL certificate', 'Placement assistance'];
 
-const durationFaq = (perDay: boolean): LandingPageFaq => ({
+const durationFaq: LandingPageFaq = {
     question: 'How long is the workshop?',
-    answer: [
-        perDay
-            ? 'One week, 15 hours in total: five days of 3 hours each, with daily tasks.'
-            : 'One week, 15 hours in total, with daily tasks and assignments.',
-    ],
-});
+    answer: ['One week, 15 hours in total: five days of 3 hours each, with daily tasks.'],
+};
 
 const modeFaq: LandingPageFaq = {
     question: 'Is it online or offline?',
@@ -112,6 +108,28 @@ export const softwareTestingWorkshop: WorkshopPage = {
         { title: 'Real-world testing practices', body: 'Learn how testing is done in an actual project environment.' },
     ],
     takeaways: [...COMMON_TAKEAWAYS, 'Tests and mock interviews on completion', ...CLOSING_TAKEAWAYS],
+    days: [
+        {
+            title: 'Manual testing foundations and test scenarios',
+            body: 'Software basics, testing concepts, test scenarios and beginner test-case thinking.',
+        },
+        {
+            title: 'Test cases and bug reporting',
+            body: 'Writing structured test cases, spotting defects, logging clear bug reports and daily practice tasks.',
+        },
+        {
+            title: 'API testing basics and Postman requests',
+            body: 'How APIs work, sending requests in Postman, and inspecting request and response structures.',
+        },
+        {
+            title: 'HTTP status codes and API validation',
+            body: 'Reading and validating HTTP status codes and responses, with practical API test scenarios.',
+        },
+        {
+            title: 'Real-world testing practice and evaluation',
+            body: 'Manual and API testing in a real project environment, practical assignments and tests, and a review of your next steps.',
+        },
+    ],
     kit: [
         { title: 'Workshop and starter kit', body: 'Simple test cases, a bug report sheet, beginner SQL and API tasks, and a checklist.' },
         { title: 'Live career check', body: 'See whether testing fits your background and how long it takes to get job-ready.' },
@@ -137,7 +155,7 @@ export const softwareTestingWorkshop: WorkshopPage = {
         { title: 'Pick your topic', body: 'Keep software testing, or switch to data science or AI prompt engineering in the form.' },
     ],
     faqs: [
-        durationFaq(false),
+        durationFaq,
         modeFaq,
         kitFaq,
         { question: 'Do I need any experience?', answer: ['No. You work through simple testing tasks with a starter kit, and no experience is needed.'] },
@@ -209,7 +227,7 @@ export const dataScienceWorkshop: WorkshopPage = {
         { title: 'Clear next steps', body: 'Leave with a personal learning plan, a starter kit and a certificate.' },
         { title: 'Pick your topic', body: 'Keep data science, or switch to software testing or AI prompt engineering in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
+    faqs: [durationFaq, modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
 };
 
 export const aiPromptEngineeringWorkshop: WorkshopPage = {
@@ -285,7 +303,7 @@ export const aiPromptEngineeringWorkshop: WorkshopPage = {
         { title: 'Clear next steps', body: 'Leave with a ready-to-use prompt sheet, a personal roadmap and a certificate.' },
         { title: 'Pick your topic', body: 'Keep AI prompt engineering, or switch to software testing or data science in the form.' },
     ],
-    faqs: [durationFaq(true), modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
+    faqs: [durationFaq, modeFaq, kitFaq, certificateFaq, priceFaq, afterPaymentFaq, failedPaymentFaq, switchFaq],
 };
 
 export const WORKSHOP_PAGES: Record<string, WorkshopPage> = {
