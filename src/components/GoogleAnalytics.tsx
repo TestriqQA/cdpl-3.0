@@ -98,14 +98,9 @@ const GoogleAnalytics = () => {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            var gaConfig = { page_path: window.location.pathname };
-            // ?ga_debug=1 sends this tab's events to GA4 DebugView, through the payment redirect too.
-            // It must be in the first config: gtag.js ignores it in later ones.
-            try {
-              if (new URLSearchParams(window.location.search).get('ga_debug') === '1') sessionStorage.setItem('ga_debug', '1');
-              if (sessionStorage.getItem('ga_debug') === '1') gaConfig.debug_mode = true;
-            } catch (e) {}
-            gtag('config', '${GA_MEASUREMENT_ID}', gaConfig);
+            gtag('config', '${GA_MEASUREMENT_ID}', {
+              page_path: window.location.pathname,
+            });
           `,
         }}
       />

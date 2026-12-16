@@ -7,4 +7,5 @@ export const LP_LEAD_EVENTS: Record<string, string | undefined> = {
 export const WORKSHOP_BOOKING_EVENTS: Record<string, string | undefined> = {
     'data-science': 'ws_ds_purchase',
     'software-testing': 'ws_st_purchase',
+    'ai-prompt-engineering': 'ws_ai_purchase',
 };
