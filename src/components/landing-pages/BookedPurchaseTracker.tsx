@@ -17,17 +17,15 @@ export default function BookedPurchaseTracker({ slug, workshopName }: { slug: st
         const sale = { transaction_id: paymentId || pending.orderId, value: WORKSHOP_PRICE_RUPEES, currency: 'INR' };
         const fire = () => {
             trackPixel('Purchase', { value: WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: workshopName }, `purchase-${pending.orderId}`);
-            if (!pending.gaServerPurchase) {
-                w.gtag?.('event', 'purchase', {
-                    ...sale,
-                    items: [{ item_id: slug, item_name: workshopName, price: WORKSHOP_PRICE_RUPEES, quantity: 1 }],
-                });
-                const bookingEvent = WORKSHOP_BOOKING_EVENTS[slug];
-                if (bookingEvent) w.gtag?.('event', bookingEvent, { ...sale, page_location: `${window.location.origin}/workshop/${slug}` });
-            }
+            w.gtag?.('event', 'purchase', {
+                ...sale,
+                items: [{ item_id: slug, item_name: workshopName, price: WORKSHOP_PRICE_RUPEES, quantity: 1 }],
+            });
+            const bookingEvent = WORKSHOP_BOOKING_EVENTS[slug];
+            if (bookingEvent) w.gtag?.('event', bookingEvent, { ...sale, page_location: `${window.location.origin}/workshop/${slug}` });
             clearPendingPayment();
         };
-        const ready = () => Boolean(w.fbq) && (pending.gaServerPurchase || Boolean(w.gtag));
+        const ready = () => Boolean(w.fbq) && Boolean(w.gtag);
         if (ready()) {
             fire();
             return;

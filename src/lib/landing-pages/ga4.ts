@@ -1,4 +1,8 @@
-import { WORKSHOP_BOOKING_EVENTS } from './ga-events';
+/** Old names on purpose: the browser now sends ws_*_purchase, so these never double-count it. */
+const SERVER_BOOKING_EVENTS: Record<string, string | undefined> = {
+    'data-science': 'ws_ds_lead',
+    'software-testing': 'ws_st_lead',
+};
 
 type Ga4Event = { name: string; params: Record<string, unknown> };
 
@@ -60,7 +64,7 @@ export function sendGa4Purchase(input: {
             },
         },
     ];
-    const bookingEvent = WORKSHOP_BOOKING_EVENTS[input.itemId];
+    const bookingEvent = SERVER_BOOKING_EVENTS[input.itemId];
     if (bookingEvent) {
         events.push({ name: bookingEvent, params: { ...sale, page_location: `https://www.cinutedigital.com/workshop/${input.itemId}` } });
     }
