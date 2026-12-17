@@ -34,6 +34,11 @@ interface RazorpayEvent {
 
 const now = () => new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' });
 
+const SUPPORT_EMAIL = 'contact@cinutedigital.com';
+
+const escapeHtml = (value: string) =>
+    value.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] as string);
+
 function sheetRow(input: {
     status: string;
     orderId: string;
@@ -134,6 +139,7 @@ async function handleOrderPaid(event: RazorpayEvent) {
             phone: notes.whatsapp_number || '',
             source: `Workshop 299_paid - ${workshop.trackName}`,
         }),
+        sendBookingConfirmation({ notes, workshop, paymentId: payment.id, amountInr }),
     ]);
 
     const sheetSaved = sheet.status === 'fulfilled' && sheet.value;
@@ -237,6 +243,36 @@ async function handleDispute(event: RazorpayEvent) {
 
 const campaignLine = (notes: Notes) =>
     `Campaign: ${[notes.utm_source, notes.utm_campaign, notes.utm_content].filter(Boolean).join(' / ') || '(no UTM)'}`;
+
+/** Tells the payer the seat is booked, even if they never got back to the site from their UPI app. */
+async function sendBookingConfirmation(input: { notes: Notes; workshop: WorkshopPage; paymentId: string; amountInr: number }) {
+    const to = input.notes.email;
+    if (!to) return;
+    const name = escapeHtml(input.notes.full_name || 'there');
+    const workshopName = escapeHtml(`${input.workshop.trackName} workshop`);
+    const rows: Array<[string, string]> = [
+        ['Workshop', workshopName],
+        ['Amount paid', `₹${input.amountInr}`],
+        ['Payment ID', escapeHtml(input.paymentId)],
+    ];
+    const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#0f172a;max-width:560px">
+<p>Hi ${name},</p>
+<p><strong>Your seat is booked.</strong> We have received your payment for the ${workshopName}.</p>
+<table style="border-collapse:collapse;margin:16px 0">${rows
+        .map(([label, value]) => `<tr><td style="padding:4px 16px 4px 0;color:#64748b">${label}</td><td style="padding:4px 0;font-weight:bold">${value}</td></tr>`)
+        .join('')}</table>
+<p>Our team will contact you on your WhatsApp number or email with the next steps.</p>
+<p>Something doesn't look right? Email us at <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a> with your payment ID.</p>
+<p>Cinute Digital</p>
+</div>`;
+    await sendMail({
+        from: process.env.SMTP_FROM_EMAIL,
+        to,
+        replyTo: SUPPORT_EMAIL,
+        subject: `Your seat is booked: ${input.workshop.trackName} workshop`,
+        html,
+    });
+}
 
 async function notifyAdmin(input: {
     subject: string;
