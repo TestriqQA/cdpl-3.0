@@ -38,11 +38,20 @@ export interface TeleCRMExtraFields {
     payment_failure_reason?: string;
 }
 
+/** Temporary: send a field under the name of one that already exists in TeleCRM. */
+const CRM_FIELD_NAMES: Partial<Record<keyof TeleCRMExtraFields, string>> = {
+    lead_type: 'lead-type',
+    workshop_topic: 'Webinar Topic',
+};
+
 /** Blanks are left out so a later form can't wipe what an earlier one saved on the same lead. */
 function filledFields(extra: TeleCRMExtraFields = {}): Record<string, string> {
     return Object.fromEntries(
         Object.entries(extra)
-            .map(([key, value]) => [key, value == null ? '' : String(value).trim()])
+            .map(([key, value]) => [
+                CRM_FIELD_NAMES[key as keyof TeleCRMExtraFields] || key,
+                value == null ? '' : String(value).trim(),
+            ])
             .filter(([, value]) => value),
     );
 }
