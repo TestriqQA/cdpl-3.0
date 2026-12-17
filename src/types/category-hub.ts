@@ -61,7 +61,7 @@ export type CategoryHubContent = {
   category: CourseCategoryKey;
   /** Prefix for lead "source" strings, e.g. "Business Intelligence Course Category Page". */
   sourceName: string;
-  seo: { title: string; description: string; keywords?: string[]; image: string };
+  seo: { title: string; description: string; keywords?: string[]; image: string; noindex?: boolean };
   hero: CourseHero;
   why?: CourseWhy;
   courses: HubCourses;

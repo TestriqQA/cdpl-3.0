@@ -2,7 +2,7 @@
 // One CourseContent per course lives in src/data/courses/<slug>.ts.
 //
 // Text conventions (rendered by course-page/parts/Rich):
-//   Text     — inline **bold** and *em*; {rating} {ratingValue} {reviews}
+//   Text     — inline **bold**, *em* and [label](url) links; {rating} {ratingValue} {reviews}
 //              {studentsPlaced} are replaced with the live site stats.
 //   Heading  — plain text with [[key phrase]] shown in the brand colour.
 
@@ -11,6 +11,21 @@ import type { QA } from "@/types/faq";
 
 export type Text = string;
 export type Heading = string;
+
+/** Body-section ids on a course page, in the order CoursePage renders them by default. */
+export type CourseSectionId =
+  | "program-stats"
+  | "why-master-program"
+  | "curriculum"
+  | "tools"
+  | "roadmap"
+  | "projects"
+  | "callback"
+  | "testimonials"
+  | "career"
+  | "who-should-enroll"
+  | "location"
+  | "faqs";
 
 export type CtaKind =
   | "enroll"
@@ -34,6 +49,8 @@ export type CtaAction = {
   ariaLabel?: string;
   /** Rendered as the filled button; others are outlined. Defaults to the first action. */
   primary?: boolean;
+  /** Rendered as a plain text link instead of a button. */
+  quiet?: boolean;
   /** careerSession only: the modal's heading, when the button offers something more specific than a career session. */
   modalTitle?: string;
 };
@@ -78,11 +95,14 @@ export type CourseHero = {
   subtitle: Text;
   description?: Text;
   ctas: CtaAction[];
-  highlights?: Text[];
+  /** Tool names shown as a logo row under the buttons; logos come from toolLogos.ts. */
+  tools?: string[];
+  highlights?: (Text | { icon: IconName; text: Text })[];
   /** Screen-reader heading for the feature cards. */
   featuresTitle?: string;
   features?: IconItem[];
-  leadForm?: "api";
+  /** "centered": no form in the hero, text on a brand gradient. Pair it with `callback`. */
+  layout?: "centered";
 };
 
 export type CourseStats = SectionBase & {
@@ -98,9 +118,21 @@ export type CourseWhy = SectionBase & {
 };
 
 export type CourseCurriculum = SectionBase & {
+  /**
+   * "cards" (default): static grid of module cards.
+   * "tracks": expandable track cards; each module is a track and its
+   * submodules list is revealed on expand.
+   */
+  variant?: "cards" | "tracks";
   modules: {
     title: string;
+    /** Track label shown on a "tracks" card, e.g. "Track 01 • 10 Modules • Certificate 1". */
+    badge?: string;
+    /** One-line preview shown on a collapsed "tracks" card. */
+    summary?: Text;
     topics: string[];
+    /** Long-form module list revealed when a "tracks" card is expanded. */
+    submodules?: { title: string; description: Text }[];
     duration?: string;
     outcome?: Text;
     projects?: string[];
@@ -121,9 +153,20 @@ export type CourseTools = SectionBase & {
 };
 
 export type CourseProjects = SectionBase & {
-  items: { icon: IconName; title: string; description: Text; features?: string[]; tags?: string[]; meta?: string }[];
+  items: {
+    icon: IconName;
+    title: string;
+    description: Text;
+    features?: string[];
+    tags?: string[];
+    meta?: string;
+    /** 16:9 cover at the top of the card (needs the section's `imageSlots`). */
+    image?: { src: string; alt: string };
+  }[];
   /** Link shown on every project card. */
   itemLink?: { label: string; href: string };
+  /** Give every card a top image slot; cards without an `image` show their icon there. */
+  imageSlots?: boolean;
 };
 
 export type CourseTestimonials = SectionBase;
@@ -139,9 +182,17 @@ export type CourseCareer = SectionBase & {
   companiesNote?: string;
 };
 
+/** Callback form section, for courses with a "centered" hero. */
+export type CourseCallback = { heading: Heading; intro?: Text; points: { icon: IconName; text: Text }[] };
+
 export type CourseAudience = SectionBase & { items: IconItem[] };
 
+/** Campus address and map; the address, hours and map come from BUSINESS_INFO. */
+export type CourseLocation = Pick<SectionBase, "eyebrow" | "heading" | "intro"> & { byTrain: Text };
+
 export type CourseRoadmap = SectionBase & {
+  /** "vertical": a centred timeline whose line draws itself as the page scrolls. */
+  layout?: "vertical";
   steps: { title: string; description?: Text; badge?: string; duration?: string; icon?: IconName; points?: Text[] }[];
 };
 
@@ -183,18 +234,27 @@ export type CourseContent = {
   courseName: string;
   /** Prefix for lead "source" strings, e.g. "API Testing Course Page". */
   sourceName: string;
+  /** Section-nav labels that differ from the template's, keyed by section id. */
+  navLabels?: Record<string, string>;
   seo: { title: string; description: string; keywords?: string[]; image: string };
   schema: CourseSchemaContent;
   hero: CourseHero;
+  /**
+   * Optional section order for this course. Sections missing from the list are
+   * appended in the default order; the default order applies when omitted.
+   */
+  sectionOrder?: CourseSectionId[];
   stats?: CourseStats;
   why?: CourseWhy;
   curriculum?: CourseCurriculum;
   tools?: CourseTools;
   roadmap?: CourseRoadmap;
   projects?: CourseProjects;
+  callback?: CourseCallback;
   testimonials?: CourseTestimonials;
   career?: CourseCareer;
   audience?: CourseAudience;
+  location?: CourseLocation;
   faq: CourseFaq;
   cta: CourseCta;
 };

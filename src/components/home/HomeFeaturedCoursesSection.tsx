@@ -63,7 +63,7 @@ const GROUPS: CourseGroup[] = [
       { name: 'Python', logo: 'python-logo.svg' },
     ],
     courses: [
-      { slug: 'data-analytics', name: 'Advanced Data Analytics Hero Program', hours: 110 },
+      { slug: 'data-analytics', name: 'Advanced Data Analytics Hero Program', hours: 90 },
       { slug: 'power-bi-course', name: 'Data Analytics with Power BI', hours: 20 },
       { slug: 'data-analytics-with-tableau', name: 'Data Analytics with Tableau', hours: 20 },
     ],

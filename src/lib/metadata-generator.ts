@@ -264,6 +264,7 @@ export function generateStaticPageMetadata(input: {
   url: string;
   keywords?: string[];
   image?: string;
+  noindex?: boolean;
 }): Metadata {
   const title = typeof input.title === 'string'
     ? `${input.title} | CDPL`
@@ -276,6 +277,7 @@ export function generateStaticPageMetadata(input: {
     url: input.url,
     image: input.image,
     type: 'website',
+    noindex: input.noindex,
   });
 }
 

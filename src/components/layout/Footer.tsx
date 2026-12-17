@@ -22,6 +22,7 @@ const DS = '/courses/ds-ml-courses';
 const BI = '/courses/bi-courses';
 const DM = '/courses/digital-marketing-courses';
 const AI = '/courses/artificial-intelligence-courses';
+const CS = '/courses/cyber-security-courses';
 
 // One inner array per column. Each heading links to the category page.
 const COURSE_COLUMNS: Group[][] = [
@@ -84,6 +85,15 @@ const COURSE_COLUMNS: Group[][] = [
       label: 'Artificial Intelligence',
       href: AI,
       links: [{ label: 'Prompt Engineering', href: `${AI}/prompt-engineering-course` }],
+    },
+    {
+      label: 'Cyber Security',
+      href: CS,
+      links: [
+        { label: 'Foundation Programme', href: `${CS}/cyber-security-foundation-course` },
+        { label: 'Professional Programme', href: `${CS}/cyber-security-professional-course` },
+        { label: 'Master Programme', href: `${CS}/cyber-security-master-program` },
+      ],
     },
   ],
 ];

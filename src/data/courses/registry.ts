@@ -34,6 +34,11 @@ export const COURSE_CATEGORIES = {
     href: "/courses/artificial-intelligence-courses",
     listName: "Artificial Intelligence Courses Directory",
   },
+  "cyber-security": {
+    name: "Cyber Security",
+    href: "/courses/cyber-security-courses",
+    listName: "Cyber Security Courses Directory",
+  },
 } as const;
 
 export type CourseCategoryKey = keyof typeof COURSE_CATEGORIES;
@@ -56,6 +61,7 @@ const DSML = "/courses/ds-ml-courses";
 const BI = "/courses/bi-courses";
 const DM = "/courses/digital-marketing-courses";
 const AI = "/courses/artificial-intelligence-courses";
+const CS = "/courses/cyber-security-courses";
 
 export const COURSES = {
   // Software testing
@@ -89,6 +95,10 @@ export const COURSES = {
   "ai-bootcamp": { category: "digital-marketing", href: `${DM}/ai-bootcamp` },
   // Artificial intelligence
   "prompt-engineering-course": { category: "ai", href: `${AI}/prompt-engineering-course` },
+  // Cyber security
+  "cyber-security-foundation-course": { category: "cyber-security", href: `${CS}/cyber-security-foundation-course` },
+  "cyber-security-professional-course": { category: "cyber-security", href: `${CS}/cyber-security-professional-course` },
+  "cyber-security-master-program": { category: "cyber-security", href: `${CS}/cyber-security-master-program` },
 } as const satisfies Record<string, { category: CourseCategoryKey; href: string }>;
 
 export type CourseSlug = keyof typeof COURSES;

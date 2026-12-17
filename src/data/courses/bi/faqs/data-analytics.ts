@@ -9,7 +9,7 @@ export const DATA_ANALYTICS_FAQS: QA[] = [
     },
     {
         question: "What makes the 'Data Analytics Hero Program' different?",
-        answer: "Unlike basic certifications, our advanced data analytics training includes 110+ hours of training, Power BI mastery, and interviews with top MNCs in Mumbai and Thane.",
+        answer: "Unlike basic certifications, our advanced data analytics training includes 90+ hours of training, Power BI mastery, and interviews with top MNCs in Mumbai and Thane.",
         category: "Program Details",
     },
     {
@@ -21,6 +21,21 @@ export const DATA_ANALYTICS_FAQS: QA[] = [
         question: "Do you provide business intelligence and dashboarding training?",
         answer: "Yes, this is a comprehensive business intelligence course. We cover everything from data modeling in SQL to creating interactive dashboards in Power BI and Tableau.",
         category: "Curriculum",
+    },
+    {
+        question: "Which tools will I learn in this data analytics course?",
+        answer: "You master the exact 5-tool stack: MySQL for database design and analytical SQL, Microsoft Excel with Power Query, Power BI (DAX and data modeling), Tableau, and Python libraries (Pandas, NumPy, Matplotlib, and Seaborn).",
+        category: "Curriculum",
+    },
+    {
+        question: "How many certificates will I receive from the Data Analytics Hero Program?",
+        answer: "You earn five core tool certificates (MySQL, Advanced Excel, Power BI, Tableau, and Python libraries) along with the AAA Global Certification, which is QR-verifiable.",
+        category: "Program Details",
+    },
+    {
+        question: "Does the Data Analytics Hero Program include an internship?",
+        answer: "Yes. The Hero Program includes a 3-month paid internship along with job assistance: resume and LinkedIn revamp, mock interviews, SQL drills, and placement referrals.",
+        category: "Career",
     },
 ];
 

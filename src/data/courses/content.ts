@@ -62,6 +62,13 @@ const LOADERS = {
   // Artificial intelligence
   "prompt-engineering-course": () =>
     import("./ai/prompt-engineering-course").then((m) => m.promptEngineeringCourse),
+  // Cyber security
+  "cyber-security-foundation-course": () =>
+    import("./cyber-security/cyber-security-foundation-course").then((m) => m.cyberSecurityFoundationCourse),
+  "cyber-security-professional-course": () =>
+    import("./cyber-security/cyber-security-professional-course").then((m) => m.cyberSecurityProfessionalCourse),
+  "cyber-security-master-program": () =>
+    import("./cyber-security/cyber-security-master-program").then((m) => m.cyberSecurityMasterProgram),
 } satisfies Record<CourseSlug, () => Promise<CourseContent>>;
 
 const isCourseSlug = (slug: string): slug is CourseSlug => Object.hasOwn(COURSES, slug);

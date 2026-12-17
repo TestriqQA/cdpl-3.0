@@ -1204,7 +1204,7 @@ export function generateHomePageSchema(
               url: `/${course.slug}`,
               slug: course.slug,
               // Apply safe defaults since headerData doesn't contain these detailed metadata fields
-              duration: "P12W",
+              duration: course.duration ?? "P12W",
               level: "Beginner",
               rating: STATISTICS.rating,
               reviewCount: STATISTICS.reviewCount,
@@ -1362,7 +1362,7 @@ export function generateAllCoursesPageSchema(): WithContext<
               url: `/${course.slug}`,
               slug: course.slug,
               // Apply safe defaults
-              duration: "P12W",
+              duration: course.duration ?? "P12W",
               level: "Beginner",
               rating: STATISTICS.rating,
               reviewCount: STATISTICS.reviewCount,
@@ -1624,17 +1624,35 @@ export function generateDataScienceMachineLearningCategoryPageSchema(
   faqs: { question: string; answer: string }[],
   breadcrumbs: { name: string; url: string }[],
 ): WithContext<Record<string, unknown>>[] {
+  return generateCourseListHubSchema(
+    {
+      ...page,
+      name: "Data Science Courses Online with Placement Support | CDPL",
+      url: "/courses/ds-ml-courses",
+      listName: "Data Science Courses at CDPL",
+    },
+    faqs,
+    breadcrumbs,
+  );
+}
+
+/** Hub schema built from the courses the hub lists; see the note above. */
+export function generateCourseListHubSchema(
+  page: { name: string; description: string; url: string; listName: string; courses: HubCourseSchemaItem[] },
+  faqs: { question: string; answer: string }[],
+  breadcrumbs: { name: string; url: string }[],
+): WithContext<Record<string, unknown>>[] {
   // NOTE: Organization and WebSite schemas are handled by Root Layout
 
   const webPageSchema = generateWebPageSchema({
-    name: "Data Science Courses Online with Placement Support | CDPL",
+    name: page.name,
     description: page.description,
-    url: "/courses/ds-ml-courses",
+    url: page.url,
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
   });
 
-  const itemListSchema = generateCourseListSchema(page.courses, "Data Science Courses at CDPL");
+  const itemListSchema = generateCourseListSchema(page.courses, page.listName);
 
   const breadcrumbSchema = generateBreadcrumbSchema(breadcrumbs);
 
