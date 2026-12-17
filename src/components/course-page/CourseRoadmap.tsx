@@ -2,6 +2,7 @@ import { Briefcase, CalendarDays, ClipboardCheck, Flag } from "lucide-react";
 import { Rich } from "@/components/ui/Rich";
 import CtaButtons from "./parts/CtaButtons";
 import ContentBlocks, { Points } from "./parts/ContentBlocks";
+import RoadmapTrail from "./parts/RoadmapTrail";
 import { CARD, CourseSection, Dot, SPACE, SectionHeader, SectionOutro } from "./parts/Section";
 import type { ContentBlock, CourseRoadmap as Roadmap } from "@/types/course-page";
 import type { SectionProps } from "./types";
@@ -67,6 +68,31 @@ const ACROSS_COLS: Record<number, string> = {
   5: "lg:grid-cols-5",
 };
 
+function StepCard({ step: s, className = "" }: { step: Roadmap["steps"][number]; className?: string }) {
+  return (
+    <div className={`${CARD} flex flex-col p-5 transition-colors duration-300 hover:border-orange-200 ${className}`}>
+      {s.badge && (
+        <span className="mb-3 w-fit rounded-full bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-orange-700 ring-1 ring-orange-100">
+          {s.badge}
+        </span>
+      )}
+      <h3 className="text-title text-slate-900">{s.title}</h3>
+      {s.duration && (
+        <p className="mt-2 inline-flex w-fit items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-white">
+          <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
+          {s.duration}
+        </p>
+      )}
+      {s.description && (
+        <p className="mt-3 text-body-sm text-slate-600">
+          <Rich text={s.description} />
+        </p>
+      )}
+      <Points points={s.points} />
+    </div>
+  );
+}
+
 /** Learning / career path drawn as a road: milestones joined by a dashed line. */
 export default function CourseRoadmap({ id, tone, data, courseName, sourceName }: SectionProps<Roadmap>) {
   const steps = data.steps;
@@ -76,7 +102,11 @@ export default function CourseRoadmap({ id, tone, data, courseName, sourceName }
     <CourseSection id={id} tone={tone}>
       <SectionHeader id={id} eyebrow={data.eyebrow} heading={data.heading} intro={data.intro} />
 
-      {steps.length > 0 && (
+      {steps.length > 0 && data.layout === "vertical" && (
+        <RoadmapTrail className={SPACE.body} steps={steps.map((s) => ({ key: s.title, card: <StepCard step={s} /> }))} />
+      )}
+
+      {steps.length > 0 && data.layout !== "vertical" && (
         <ol
           className={`${SPACE.body} grid gap-6 ${
             across ? `lg:gap-5 ${across}` : "mx-auto max-w-3xl"
@@ -113,26 +143,7 @@ export default function CourseRoadmap({ id, tone, data, courseName, sourceName }
                   {last ? <Flag className="h-4 w-4" /> : i + 1}
                 </span>
 
-                <div className={`${CARD} flex flex-1 flex-col p-5 transition-colors duration-300 hover:border-orange-200 ${across ? "lg:mt-5" : ""}`}>
-                  {s.badge && (
-                    <span className="mb-3 w-fit rounded-full bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-orange-700 ring-1 ring-orange-100">
-                      {s.badge}
-                    </span>
-                  )}
-                  <h3 className="text-title text-slate-900">{s.title}</h3>
-                  {s.duration && (
-                    <p className="mt-2 inline-flex w-fit items-center gap-1.5 rounded-lg bg-slate-900 px-2.5 py-1 text-xs font-bold uppercase tracking-wide text-white">
-                      <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
-                      {s.duration}
-                    </p>
-                  )}
-                  {s.description && (
-                    <p className="mt-3 text-body-sm text-slate-600">
-                      <Rich text={s.description} />
-                    </p>
-                  )}
-                  <Points points={s.points} />
-                </div>
+                <StepCard step={s} className={`flex-1 ${across ? "lg:mt-5" : ""}`} />
               </li>
             );
           })}

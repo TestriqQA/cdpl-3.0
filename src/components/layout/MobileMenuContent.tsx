@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { ChevronDown, ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight, GraduationCap } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
-import { courseCategories } from "@/data/courses/catalog";
+import { Fragment, useState } from "react";
+import { courseCategories, isMasterProgram, mainProgramsFirst } from "@/data/courses/catalog";
 
 type MobileMenuContentProps = {
     closeMenu: () => void;
@@ -85,25 +85,41 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
 
                                     {isOpen && (
                                         <div id={`mobile-category-${category.id}`} className="pl-4 space-y-1">
-                                            {category.courses.map((course, idx) => {
+                                            {mainProgramsFirst(category.courses).map((course, idx, list) => {
                                                 const href = course.slug ? `/${course.slug}` : undefined;
-                                                return href ? (
+                                                const isMain = isMasterProgram(course);
+                                                const mainClasses = isMain ? "border border-orange-200 bg-orange-50/70 font-semibold text-slate-900 " : "";
+                                                const mainCount = list.filter(isMasterProgram).length;
+                                                const trackNo = category.tracksLabel && mainCount > 0 && !isMain ? idx - mainCount + 1 : 0;
+                                                return (
+                                                <Fragment key={idx}>
+                                                {trackNo === 1 && (
+                                                    <p className="px-4 pt-3 pb-1 text-xs font-semibold uppercase tracking-wider text-slate-500">{category.tracksLabel}</p>
+                                                )}
+                                                {href ? (
                                                     <Link
-                                                        key={idx}
                                                         href={href}
                                                         title={course.name}
-                                                        className={`block px-4 py-2 text-sm rounded-lg transition-colors active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === href ? "text-brand font-semibold bg-white" : "text-slate-600 hover:text-brand hover:bg-white"}`}
+                                                        className={`flex items-start gap-1.5 px-4 py-2 text-sm rounded-lg transition-colors active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${mainClasses}${pathname === href ? "text-brand font-semibold bg-white" : "text-slate-600 hover:text-brand hover:bg-white"}`}
                                                         onClick={closeMenu}
                                                     >
-                                                        &bull; <span className="nav-link-bold" data-text={course.name}>{course.name}</span>
+                                                        {isMain ? (
+                                                            <GraduationCap className="mt-0.5 h-4 w-4 flex-shrink-0 text-brand" aria-hidden="true" />
+                                                        ) : trackNo ? (
+                                                            <span className="mt-0.5 grid h-4 w-4 flex-shrink-0 place-items-center rounded bg-orange-50 text-[10px] font-bold text-brand" aria-hidden="true">{trackNo}</span>
+                                                        ) : (
+                                                            <span aria-hidden="true">&bull;</span>
+                                                        )}
+                                                        <span className="nav-link-bold" data-text={course.name}>{course.name}</span>
                                                     </Link>
                                                 ) : (
                                                     <div
-                                                        key={idx}
-                                                        className="block px-4 py-2 text-sm text-slate-600 rounded-lg"
+                                                        className={`block px-4 py-2 text-sm text-slate-600 rounded-lg ${mainClasses}`}
                                                     >
                                                         &bull; {course.name}
                                                     </div>
+                                                )}
+                                                </Fragment>
                                                 );
                                             })}
                                         </div>

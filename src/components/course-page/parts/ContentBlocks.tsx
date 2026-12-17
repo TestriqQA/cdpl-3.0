@@ -61,15 +61,18 @@ function Block({ block }: { block: ContentBlock }) {
       return (
         <dl className={`mx-auto grid ${GRID_GAP} ${STATS_COLS[Math.min(block.items.length, 4)]}`}>
           {block.items.map((s) => (
-            <div key={s.label} className={`${CARD} p-5 text-center`}>
-              <dt className="sr-only">{s.label}</dt>
+            <div
+              key={s.label}
+              className={`${CARD} p-5 text-center transition-colors duration-300 hover:border-orange-200`}
+            >
+              <dt className="text-sm text-slate-500">{s.label}</dt>
               <dd>
-                <span className="block text-2xl font-extrabold text-slate-900">
+                <span className="mx-auto my-2 block h-0.5 w-8 rounded-full bg-brand/70" aria-hidden="true" />
+                <span className="block text-xl font-bold text-slate-900">
                   <Rich text={s.value} />
                 </span>
-                <span className="mt-1 block text-sm font-semibold text-slate-600">{s.label}</span>
                 {s.note && (
-                  <span className="mt-1 block text-xs text-slate-500">
+                  <span className="mt-1 block text-sm text-slate-500">
                     <Rich text={s.note} />
                   </span>
                 )}

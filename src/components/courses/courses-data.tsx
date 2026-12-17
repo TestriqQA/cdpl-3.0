@@ -345,7 +345,7 @@ export const coursesData: Category[] = [
                 href: '/courses/bi-courses/data-analytics',
                 category: 'Business Intelligence',
                 description: 'Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data.',
-                duration: '110 Hours',
+                duration: '90 Hours',
                 students: '',
                 rating: SITE_STATS.rating,
                 level: 'Beginner',

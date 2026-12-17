@@ -13,7 +13,7 @@ export const dataAnalyticsCourse: CourseContent = {
   seo: {
     title: "Data Analytics Course in Mumbai | Data Analyst Training",
     description:
-      "110-hour advanced data analytics course in Mumbai — Excel, SQL, Python & Power BI with hands-on projects and placement assistance.",
+      "90-hour advanced data analytics course in Mumbai: MySQL, Advanced Excel, Power BI, Tableau & Python with 6 real-time projects and placement assistance.",
     keywords: [
       "data analyst full course",
       "advanced data analytics",
@@ -22,6 +22,7 @@ export const dataAnalyticsCourse: CourseContent = {
       "data analytics training",
       "business intelligence course",
       "power bi and tableau course",
+      "mysql and excel course",
       "master data analytics",
     ],
     image: "/og-images/courses-bi-courses-data-analytics-og.webp",
@@ -30,13 +31,13 @@ export const dataAnalyticsCourse: CourseContent = {
   schema: {
     name: "Advanced Data Analytics Hero Program: Full Course in Mumbai",
     description:
-      "Master the data analyst full course in Mumbai with 110 hours of intensive training. Advanced data analytics, Python, SQL & Power BI with job placement.",
+      "Master the data analyst full course in Mumbai with 90 hours of intensive training across MySQL, Advanced Excel, Power BI, Tableau and Python, with real-time projects and job placement support.",
     duration: "P4M",
     howTo: {
       name: "How to Enroll in CDPL Advanced Data Analytics Program",
-      description: "A step-by-step guide to enrolling in our 110-hour intensive Data Analytics training program.",
+      description: "A step-by-step guide to enrolling in our 90-hour intensive Data Analytics training program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive Python, SQL, Power BI, and Tableau modules." },
+        { name: "Review Curriculum", text: "Evaluate the comprehensive MySQL, Excel, Power BI, Tableau, and Python tracks." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
@@ -48,35 +49,46 @@ export const dataAnalyticsCourse: CourseContent = {
 
   hero: {
     breadcrumb: "Advanced Data Analytics",
-    badges: [
-      { icon: "star", text: "Mumbai’s Premium Training Institute" },
-      { icon: "globe2", text: "Live Online + Classroom" },
-      { icon: "layers", text: "Project-based" },
-    ],
+    layout: "centered",
     h1: "Advanced [[Data Analytics]] Hero Program: Full Course in Mumbai",
     subtitle:
-      "Master the **data analyst full course** in Mumbai with 110 hours of intensive training. From **advanced data analytics** to business intelligence, we prepare you for high-impact roles with **Interviews** and 5+ real-time projects.",
-    description:
-      "Become a **certified data analyst** with mastery in Python, SQL, Power BI, and Tableau. Our **data analytics training** in Mumbai/Thane focuses on 80% practical labs and industry-ready dashboard deployments.",
+      "Master the data analyst full course in Mumbai with 90 hours of intensive training. From advanced data analytics to business intelligence, we prepare you for high-impact roles with interview preparation and 6 real-time projects.",
     ctas: [
       { label: "Enroll Now", kind: "enroll", ariaLabel: "Enroll now in Advanced Data Analytics course" },
       { label: "Download Syllabus", kind: "syllabus" },
-      { label: "View Curriculum", kind: "scroll", href: "curriculum" },
+      { label: "View Curriculum", kind: "scroll", href: "curriculum", quiet: true },
     ],
+    tools: ["MySQL", "Excel", "Power BI", "Tableau", "Python"],
     highlights: [
-      "80% hands-on labs with mentor feedback",
-      "90+ Case Studies & 5+ Real-time Projects",
-      "SQL mastery: joins, CTEs, window functions",
-      "Interviews & Placement Support",
+      { icon: "clock", text: "90 Hours • ~4 Months" },
+      { icon: "monitor", text: "Live Online + Classroom" },
+      { icon: "laptop", text: "80% hands-on labs with mentor feedback" },
+      { icon: "layoutDashboard", text: "90+ Case Studies & 6 Real-time Projects" },
+      { icon: "database", text: "MySQL mastery: joins, CTEs, window functions" },
+      { icon: "briefcase", text: "3-Month Internship, Interviews & Placement Support" },
     ],
   },
 
+  // Projects sits right after the curriculum on this page; the rest keeps the
+  // template's default order.
+  sectionOrder: [
+    "program-stats",
+    "curriculum",
+    "projects",
+    "callback",
+    "tools",
+    "roadmap",
+    "testimonials",
+    "career",
+    "who-should-enroll",
+    "faqs",
+  ],
+
   stats: {
     heading: "Why Choose Our [[Advanced Data Analytics]] Hero Program?",
-    intro:
-      "Join Mumbai's most intensive **data analytics training**. We don't just teach tools; we build careers. With a {rating} rating and a legacy of **strong placement outcomes**, we are the **comprehensive institute for data analytics** in Mumbai and Thane.",
+    intro: "Hands-on **data analytics training** in Mumbai and Thane, rated {rating} by our learners.",
     items: [
-      { value: "110 Hours", label: "Comprehensive Training", note: "Python • SQL • BI • ML" },
+      { value: "90 Hours", label: "Comprehensive Training", note: "MySQL • Excel • Power BI • Tableau • Python" },
       { value: "80 : 20", label: "Practical : Theory", note: "Projects • Labs • Code Reviews" },
       { value: "14+", label: "Years Expertise", note: "Mentor-led • Industry-Aligned" },
       { value: "100%", label: "Job Assistance", note: "Resume • Mock Interviews • Referrals" },
@@ -84,118 +96,313 @@ export const dataAnalyticsCourse: CourseContent = {
       { value: "AAA", label: "Global Certification", note: "Verifiable • Resume-Ready" },
     ],
     footnote: "*Outcomes vary by prior experience, pace, and project depth.",
-    outro:
-      "Master **dashboards & reporting** (Power BI/Tableau), **SQL for analytics**, **feature engineering**, and **ML for business** with **career support**.",
-  },
-
-  why: {
-    heading: "Advanced Data Analytics - [[A Complete Career Overview]]",
-    intro:
-      "In 2025-2026, the demand for **certified data analysts** is at an all-time high. Our **data analyst full course** covers every aspect of the data lifecycle, from SQL modeling to advanced BI storytelling.",
-    cards: [
-      {
-        icon: "barChart",
-        title: "BI Dashboards that Drive Action",
-        description:
-          "Design KPI-focused dashboards in Power BI and Tableau using best-practice layouts, DAX/LOD, and drill-through analytics.",
-      },
-      {
-        icon: "database",
-        title: "SQL & Data Modeling",
-        description:
-          "Write production-grade SQL, build star/snowflake schemas, and optimize queries with indexing, CTEs, and window functions.",
-      },
-      {
-        icon: "lineChart",
-        title: "Predictive Analytics",
-        description:
-          "Use Python (pandas, scikit-learn) for regression, classification, feature engineering, and model evaluation with real datasets.",
-      },
-      {
-        icon: "brain",
-        title: "Analytics Storytelling",
-        description:
-          "Turn insights into narratives with benchmarks, comparisons, and context that help stakeholders make decisions fast.",
-      },
-      {
-        icon: "server",
-        title: "ETL & Data Prep",
-        description: "Cleanse, transform, and join data reliably. Automate refreshes and publish governed datasets for teams.",
-      },
-      {
-        icon: "shieldCheck",
-        title: "Governance & QA",
-        description: "Validate metrics, manage access, and add documentation so analytics are trusted across the business.",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "What you’ll learn (and build)",
-        text: "From **data cleaning** and **SQL modeling** to **visual analytics** and **machine learning**, this program ensures you can ship real analytics. You’ll create KPI suites, cohort/retention views, forecasting models, and stakeholder-ready dashboards with clear documentation and measurable outcomes.",
-      },
-      {
-        kind: "list",
-        items: [
-          "Portfolio-first approach: publish dashboards and notebooks recruiters can review.",
-          "End-to-end pipeline: from raw data → modeling → visualization → business impact.",
-          "Interview-ready: metrics, case studies, and SQL challenges with solutions.",
-          "Tooling: Power BI, Tableau, SQL, Python, and Excel for production reporting.",
-        ],
-      },
-      {
-        kind: "stats",
-        title: "Quick Facts",
-        items: [
-          { value: "≈ 110 Hours", label: "Duration" },
-          { value: "Project-Based", label: "Learning Mode" },
-          { value: "None", label: "Prerequisites" },
-          { value: "Job-Ready Portfolio", label: "Outcome" },
-        ],
-      },
-    ],
   },
 
   curriculum: {
-    heading: "5-Core Curriculum Modules: Your Data Analytics Roadmap",
+    variant: "tracks",
+    heading: "5-Track Core Curriculum",
     intro:
-      "An industry-aligned data analytics pathway from clean data and statistics to dashboards, predictive modeling, and BI decisioning.",
+      "Master the complete Data & Business Analytics stack (MySQL, Advanced Excel, Power BI, Tableau, and Python Libraries) through 80% hands-on labs and real-world projects.",
     modules: [
       {
-        title: "Data Preparation & Cleaning",
+        badge: "10 Modules • Completion Certificate",
+        title: "Database Management System using MySQL",
+        summary:
+          "Master relational database design, complex SQL queries, joins, subqueries, window functions, CTEs, and query optimization using MySQL.",
         topics: [],
-        outcome:
-          "Master data wrangling, profiling, missing-value strategy, outlier treatment, text/date handling, and reproducible ETL.",
+        submodules: [
+          {
+            title: "Introduction to DBMS & MySQL",
+            description:
+              "Understanding DBMS (Relational, NoSQL, Hierarchical), data models, schemas & data independence; MySQL overview, history, features & modern use cases.",
+          },
+          {
+            title: "Getting Started with MySQL",
+            description:
+              "MySQL Server & Workbench installation, user accounts & security setup, Command Line Interface (CLI) basics, MySQL Workbench GUI.",
+          },
+          {
+            title: "Database Design and Modeling",
+            description:
+              "ER modeling & relational schema conversion, Normalization (1NF–BCNF) & denormalization trade-offs, table creation (data types, keys, constraints), single/composite indexing basics.",
+          },
+          {
+            title: "SQL Basics and Essential Clauses",
+            description:
+              "SELECT, WHERE, logical operators (AND, OR, NOT), IN, BETWEEN, LIKE, IS NULL, ORDER BY, LIMIT, OFFSET, INSERT/UPDATE/DELETE, transactions (COMMIT, ROLLBACK), arithmetic & concatenation.",
+          },
+          {
+            title: "Advanced SQL",
+            description:
+              "Joins (INNER, LEFT, SELF, CROSS, USING, NATURAL JOIN), Scalar & Correlated Subqueries, UNION/UNION ALL, GROUP BY, HAVING, SUM/AVG, Window Functions (ROW_NUMBER, RANK, DENSE_RANK with OVER, running totals & moving averages).",
+          },
+          {
+            title: "Database Administration",
+            description:
+              "User accounts & privileges, analytical security best practices, EXPLAIN & indexing strategies (B-tree, hash, full-text), mysqldump backups & recovery, server parameter tuning & slow query logs.",
+          },
+          {
+            title: "SQL Advanced Features",
+            description:
+              "DDL (CREATE, ALTER, DROP), DML (INSERT, UPDATE, DELETE), TCL (COMMIT, ROLLBACK, SAVEPOINT), DCL (GRANT, REVOKE).",
+          },
+          {
+            title: "SQL Objects",
+            description:
+              "Views, Stored Procedures, User-Defined Functions (UDFs) & Triggers, Common Table Expressions (CTEs) & Temporary Tables.",
+          },
+          {
+            title: "Real-World Applications",
+            description:
+              "Sales & finance database case studies, designing and optimizing a business-scenario capstone database.",
+          },
+          {
+            title: "Assessment and Certification",
+            description: "Practical & theoretical final assessment test and MySQL certification.",
+          },
+        ],
       },
       {
-        title: "Statistical Analysis & Modeling",
+        badge: "13 Modules • Completion Certificate",
+        title: "Advanced Excel for Data Analytics & Visualization",
+        summary:
+          "Go from core spreadsheet operations to XLOOKUP, nested formulas, PivotTables, Power Query ETL, forecasting, and executive Excel dashboards.",
         topics: [],
-        outcome:
-          "Apply descriptive & inferential statistics, hypothesis testing, confidence intervals, and regression for trustworthy insights.",
+        submodules: [
+          {
+            title: "Introduction to Excel",
+            description:
+              "Excel interface, ribbons & shortcuts, workbook/worksheet navigation, creating/saving files, predictive entry features.",
+          },
+          {
+            title: "Data Handling in Excel",
+            description:
+              "Data types (Text, Numbers, Dates), data entry/modification, AutoFit, removing duplicates, handling null/missing values, Auto Fill & Flash Fill, Freeze Panes, Text-to-Columns.",
+          },
+          {
+            title: "Essential Excel Functions",
+            description:
+              "Formulas vs. functions, arithmetic & logical ops, SUM, AVERAGE, MIN, MAX, COUNT, COUNTA, COUNTIF, COUNTIFS, IF/AND/OR/NOT, nested IF, Text functions (CONCAT, TEXTJOIN, LEFT, RIGHT, MID, LEN, TRIM, SUBSTITUTE, FIND, SEARCH), Date/Time (DATE, TODAY, NOW, DAY, MONTH, YEAR, DATEDIF).",
+          },
+          {
+            title: "Data Manipulation Techniques",
+            description:
+              "Basic & custom sorting, filtering, conditional formatting & custom rules, data validation & drop-down lists.",
+          },
+          {
+            title: "Data Visualization in Excel",
+            description:
+              "Column, Bar, Line, Pie, Scatter, Bubble & Combo charts; data labels, legends, titles & Sparklines.",
+          },
+          {
+            title: "Working with PivotTables and PivotCharts",
+            description:
+              "Creating & modifying PivotTables, rows/columns/filters/values, grouping data, calculated fields & items, Slicers, Timelines, integrating PivotCharts.",
+          },
+          {
+            title: "Data Analysis Tools in Excel",
+            description:
+              "Descriptive statistics via Data Analysis ToolPak (Mean, Median, Mode, Std Dev), linear regression & trendlines, Forecast Sheets for predictions.",
+          },
+          {
+            title: "Advanced Formulas and Functions",
+            description:
+              "VLOOKUP, HLOOKUP, XLOOKUP, INDEX & MATCH, combining nested functions, error handling with IFERROR and IFNA.",
+          },
+          {
+            title: "Advanced Data Handling using Power Query",
+            description: "Introduction to Power Query & Power Pivot, importing, transforming & cleaning data.",
+          },
+          {
+            title: "Dashboarding and Reporting",
+            description: "Creating interactive dashboards, formatting chart elements & layout design.",
+          },
+          {
+            title: "Real-World Applications and Projects",
+            description:
+              "End-to-end Excel project (cleaning to dashboarding), data storytelling for effective communication.",
+          },
+          {
+            title: "Excel Tips, Tricks, and Best Practices",
+            description:
+              "Advanced keyboard shortcuts, Quick Access Toolbar, workbook readability, avoiding common formula errors.",
+          },
+          {
+            title: "Hands-On Projects",
+            description:
+              "Sales Performance Analysis, Financial Data Visualization, Customer Insights Dashboard & Domain Applications (Finance, Sales, Inventory).",
+          },
+        ],
       },
       {
-        title: "Data Visualization & Storytelling",
+        badge: "10 Modules • Completion Certificate",
+        title: "Data Analytics & Visualization with Power BI",
+        summary:
+          "Connect multi-source data, clean via Power Query, build Star Schema data models, write DAX measures, and publish interactive Power BI Service dashboards.",
         topics: [],
-        outcome:
-          "Design compelling dashboards (Power BI / Tableau), choose the right chart, add interaction, and craft business narratives.",
+        submodules: [
+          {
+            title: "Introduction to BI Concepts and Power BI",
+            description:
+              "Business Intelligence fundamentals, BI lifecycle, Power BI Desktop vs. Power BI Service vs. Mobile.",
+          },
+          {
+            title: "Setting Up Power BI",
+            description:
+              "Installation & setup, interface overview, connecting to CSV, Excel, Folder, XML & Databases, Load vs. Transform Data.",
+          },
+          {
+            title: "Data Transformation using Power Query Editor",
+            description:
+              "Data cleaning, profiling, merging & appending queries, shaping datasets for modeling.",
+          },
+          {
+            title: "Data Modeling in Power BI",
+            description:
+              "Building relational data models, Fact & Dimension tables, relationships & cardinality.",
+          },
+          {
+            title: "Data Visualization Basics",
+            description: "Core charts, formatting, KPI cards, slicers & interactive filtering.",
+          },
+          {
+            title: "DAX (Data Analysis Expressions)",
+            description:
+              "Calculated columns vs. measures, core DAX functions, CALCULATE, FILTER, time intelligence & business KPIs.",
+          },
+          {
+            title: "Advanced Visualization Techniques",
+            description:
+              "Custom visuals, drill-throughs, bookmarks, tooltips & conditional formatting.",
+          },
+          {
+            title: "Dashboards and Reports",
+            description:
+              "Designing multi-page reports, publishing to Power BI Service, sharing & dashboard configuration.",
+          },
+          {
+            title: "Case Studies and Real-World Applications",
+            description: "Domain-driven BI reporting scenarios & optimization.",
+          },
+          {
+            title: "Hands-On Projects",
+            description: "End-to-end interactive Power BI business dashboard projects.",
+          },
+        ],
       },
       {
-        title: "Predictive Analytics & Forecasting",
+        badge: "12 Modules • Completion Certificate",
+        title: "Data Analytics & Visualization with Tableau",
+        summary:
+          "Build interactive visual analytics, geospatial maps, calculated fields, table calculations, parameters, and executive Stories in Tableau.",
         topics: [],
-        outcome:
-          "Build & validate predictive models (classification, regression, time series), evaluate with the right metrics and guard against leakage.",
+        submodules: [
+          {
+            title: "Introduction to BI Concepts and Tableau",
+            description: "What is Tableau, why Tableau, Tableau Product Suite overview.",
+          },
+          {
+            title: "Setting Up Tableau",
+            description:
+              "Installing Tableau Desktop/Public, interface overview, connecting to data sources, saving & exporting workbooks.",
+          },
+          {
+            title: "Data Integration Techniques",
+            description: "Relationships in Tableau, Joins (types & use cases), Unions for merging data.",
+          },
+          {
+            title: "Data Categorization and Management",
+            description:
+              "Logical vs. physical layers, Dimensions vs. Measures, Discrete vs. Continuous fields, String/Numeric/Date/Boolean data types.",
+          },
+          {
+            title: "Creating Fundamental Charts",
+            description: "Bar charts, Line charts, Scatter plots & foundational visual analysis.",
+          },
+          {
+            title: "Enhancing Visualizations",
+            description:
+              "Marks Card customization (colors, shapes, sizes), labels, tooltips & interactive highlighting.",
+          },
+          {
+            title: "Advanced Visualization Techniques",
+            description:
+              "Specialized charts (Treemaps, Heatmaps, Gantt, Bullet charts), Dual-Axis & combined charts, Geospatial & Density Maps with custom geocoding.",
+          },
+          {
+            title: "Organizing and Filtering Data",
+            description: "Grouping, manual & field-based sorting, Context & Dimension filters.",
+          },
+          {
+            title: "Advanced Data Analysis",
+            description:
+              "Calculated fields (Logical, String, Date), Table Calculations (running totals, percentages), Analytics Tools (Reference lines, Forecasting, Clustering, Trend analysis), Sets & Custom Parameters.",
+          },
+          {
+            title: "Building Dashboards and Stories",
+            description:
+              "Dashboard layout best practices, Filter Actions & interactivity, Storytelling with Tableau Stories & narrative captions.",
+          },
+          {
+            title: "Hands-On Projects",
+            description:
+              "Sales Performance Analysis, Financial Data Visualization, Customer Insights Dashboard.",
+          },
+          {
+            title: "Assessment and Certification",
+            description: "Practical & theoretical final test and Tableau certification.",
+          },
+        ],
       },
       {
-        title: "Business Intelligence & Decision Making",
+        badge: "7 Modules • Completion Certificate",
+        title: "Advanced Data Analytics with Python Libraries",
+        summary:
+          "Automate data cleaning, Exploratory Data Analysis (EDA), and statistical visualization using Python, Pandas, Matplotlib, Seaborn, and NumPy.",
         topics: [],
-        outcome:
-          "Translate insights into action: KPIs, experiment design, executive-ready decks, and data products that drive decisions.",
+        submodules: [
+          {
+            title: "Python Fundamentals",
+            description:
+              "Python programming overview, syntax, variables, data types, conditionals, loops, functions, modules & script execution.",
+          },
+          {
+            title: "Introduction to Python Visualization & Environment Setup",
+            description:
+              "Overview of Python visualization libraries, installing Python & Jupyter Notebook on Windows, macOS & Linux.",
+          },
+          {
+            title: "Machine Learning Basics",
+            description:
+              "What is ML & why it matters, supervised vs. unsupervised learning, simple classification demo (Logistic Regression), accuracy & ROC curve overview.",
+          },
+          {
+            title: "Data Analysis with Pandas",
+            description:
+              "DataFrames & Series, CSV/Excel/JSON I/O, missing & duplicate handling, filtering/sorting/ranking, type conversion & pivot tables, EDA, correlation & covariance, merging/joining, grouping & multi-indexing, Cancer Data Analysis Case Study & Projects.",
+          },
+          {
+            title: "Data Visualization with Matplotlib",
+            description:
+              "Setup, basic plotting, titles/labels/legends/annotations, date/time formatting, subplots, histograms/box plots/heatmaps/3D plots, DataFrame plotting, simple animations & widgets, HR Data & Real-Time Monitoring Projects.",
+          },
+          {
+            title: "Advanced Visualization with Seaborn",
+            description:
+              "Themes & palettes, line/bar/hist/scatter, distribution visuals (hist, KDE, rug), pair & joint plots, categorical plots (strip, box, violin, swarm), heatmaps, clustermaps, FacetGrids, Titanic Survival & Financial Visualization Projects.",
+          },
+          {
+            title: "Scientific Computing with NumPy",
+            description:
+              "Arrays vs. lists, 1D/2D/nD arrays, np.random, indexing/slicing, reshaping/broadcasting, boolean & fancy indexing, np.where(), exponents/logarithms, linear algebra (dot product, matrix multiplication), Patient Survival & Cancer Statistics Projects.",
+          },
+        ],
       },
     ],
-    moduleNote: "Outcomes: hands-on labs, assessment checklists, and take-home exercises for mastery.",
+    moduleNote:
+      "Outcomes: 90+ case studies, hands-on labs, assessment checklists, and real-world domain projects.",
     ctas: [
       { label: "Download Detailed Syllabus (PDF)", kind: "syllabus" },
-      { label: "Book a Career Session", kind: "careerSession" },
       { label: "Apply Now", kind: "enroll" },
     ],
   },
@@ -203,165 +410,188 @@ export const dataAnalyticsCourse: CourseContent = {
   tools: {
     heading: "Tools & Technologies Mastered in This Data Analytics Course",
     intro:
-      "Learn the exact tech stack used by Amazon, Google, and TCS. Build real, job-ready skills across **data analyst full course** essentials: **data wrangling**, **SQL modeling**, **dashboard design**, and **predictive analytics**.",
+      "Master the exact 5-tool industry stack used by top Data Analysts and BI Developers, from database querying and spreadsheets to executive dashboards and Python EDA.",
     items: [
-      { name: "Python", logo: "/techstack_logos/python-logo.svg", description: "Scripting" },
-      { name: "SQL", icon: "database", description: "Queries" },
-      { name: "Power BI", logo: "/techstack_logos/power-bi-logo.svg", description: "Dashboards" },
-      { name: "Tableau", logo: "/techstack_logos/tableau-logo.svg", description: "Visual Analytics" },
-      { name: "Excel (Advanced)", logo: "/techstack_logos/excel-logo.svg", description: "Analysis" },
-      { name: "pandas", logo: "/techstack_logos/pandas-logo.svg", description: "DataFrames" },
-      { name: "NumPy", logo: "/techstack_logos/numpy-logo.svg", description: "Numerics" },
-      { name: "R", logo: "/techstack_logos/r-logo.svg", description: "Stats" },
-    ],
-    itemNote:
-      "Master each tool to build production-grade analytics: clean data, model KPIs, visualize trends, and present insights stakeholders can act on.",
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "8+ Core Tools", label: "Hands-On Stack", note: "From raw data → insights" },
-          { value: "Dashboards & Notebooks", label: "Portfolio Output", note: "Power BI • Tableau • Python" },
-          { value: "Analyst • BI • DS", label: "Hiring Fit", note: "Skills mapped to roles" },
-        ],
-      },
+      { name: "MySQL", logo: "/techstack_logos/mysql-logo.svg", description: "Database Design & Analytical SQL" },
+      { name: "Microsoft Excel", logo: "/techstack_logos/excel-logo.svg", description: "Formulas, PivotTables & Power Query" },
+      { name: "Power BI", logo: "/techstack_logos/power-bi-logo.svg", description: "Data Modeling, DAX & Dashboards" },
+      { name: "Tableau", logo: "/techstack_logos/tableau-logo.svg", description: "Visual Analytics, Maps & Stories" },
+      { name: "Python", logo: "/techstack_logos/python-logo.svg", description: "Data Scripting & Automation" },
+      { name: "Pandas", logo: "/techstack_logos/pandas-logo.svg", description: "DataFrames, Cleaning & EDA" },
+      { name: "NumPy", logo: "/techstack_logos/numpy-logo.svg", description: "Arrays & Numerical Computing" },
+      { name: "Matplotlib & Seaborn", logo: "/techstack_logos/matplotlib-logo.svg", description: "Statistical & Exploratory Plots" },
     ],
   },
 
   roadmap: {
+    layout: "vertical",
     heading: "Your Roadmap to Becoming a Data Analyst in 4 Steps",
     intro:
-      "Follow these 4 proven steps to move from learner to job-ready Analytics professional with a portfolio recruiters trust.",
+      "Follow these 4 proven steps to move from beginner to job-ready Data Analyst with a multi-tool portfolio recruiters trust.",
     steps: [
       {
-        title: "Complete the 110-Hour Analytics Hero Program",
+        title: "Complete the 90-Hour Analytics Hero Program",
         badge: "Job-Ready Foundations",
         description:
-          "Excel-to-ETL, SQL, Python (Pandas/NumPy), Statistics, BI dashboards (Power BI / Tableau), and ML-lite for forecasting & classification.",
+          "Master MySQL, Advanced Excel & Power Query, Power BI (DAX), Tableau, and Python libraries (Pandas, NumPy, Matplotlib, Seaborn) with 80% hands-on labs.",
       },
       {
-        title: "Build 3 Portfolio Projects",
-        badge: "Portfolio & GitHub",
+        title: "Build 6 Real-Time Domain Projects",
+        badge: "Multi-Tool Portfolio",
         description:
-          "Ship a KPI dashboard, an A/B testing analysis, and a predictive model. Host on GitHub & share interactive links.",
+          "Ship real-world projects across BFSI, Media, HR, Healthcare, Transport, and Marketing, with interactive Tableau/Power BI dashboards and Python notebooks.",
       },
       {
-        title: "Career Prep & Mock Interviews",
-        badge: "Interview Readiness",
+        title: "Practical Internship & Mock Drills",
+        badge: "Internship & Interview Readiness",
         description:
-          "Resume/LinkedIn revamp, SQL & case-study drills, analytics storytelling, and BI scenario interviews with feedback.",
+          "Gain real-world exposure with CDPL’s 3-month paid internship and placement track, plus resume/LinkedIn revamp, SQL drills, and BI scenario mock interviews.",
       },
       {
         title: "Apply & Land an Analytics Role",
         badge: "Offer & Onboarding",
         description:
-          "Target roles: Data Analyst, BI Developer, Analytics Engineer, Product Analyst (₹7–14 LPA depending on location & skills).",
+          "Target roles: Data Analyst, Business Analyst, BI Developer, MIS/Reporting Analyst (₹6–14 LPA depending on experience, location & skills).",
       },
-    ],
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "~ 4 Months", label: "Program Duration", note: "110 hours guided learning" },
-          { value: "3+", label: "Portfolio Projects", note: "Deployed & documented" },
-          { value: "₹7–14 LPA", label: "Target CTC", note: "Role & location vary" },
-        ],
-      },
-    ],
-    outro: "Learn from anywhere. **Your journey to an Analytics career starts here.**",
-    ctas: [
-      { label: "Get Personalized Roadmap", kind: "careerSession", ariaLabel: "Get personalized analytics roadmap guidance" },
     ],
   },
 
   projects: {
+    imageSlots: true,
     heading: "Real-Time Industry Projects & Capstones",
     intro:
-      "Apply **Advanced Analytics** to real business challenges. Build a **job-ready portfolio** with clean code, clear storytelling, and measurable impact.",
+      "Apply MySQL, Excel, Power BI, Tableau, and Python to solve real business challenges across BFSI, Media, HR, Healthcare, Marketing, and Transport.",
     items: [
       {
-        icon: "lineChart",
-        title: "Sales Forecasting Dashboard",
-        description: "Predict weekly/monthly sales and visualize KPIs for regions, categories, and channels.",
-        features: ["ARIMA/Prophet vs. ML regressors", "Backtesting & seasonality analysis", "Executive-ready KPI views"],
-        tags: ["Python", "Pandas", "Prophet", "Plotly"],
-      },
-      {
         icon: "users",
-        title: "Customer Segmentation Model",
-        description: "Create actionable cohorts to improve targeting, retention, and LTV.",
-        features: ["RFM scoring", "K-Means/DBSCAN + validation", "Cohort playbooks"],
-        tags: ["scikit-learn", "NumPy", "Seaborn"],
+        title: "Customer Churn Analysis in Retail Banking",
+        image: { src: "/images/projects/placeholder.svg", alt: "Customer Churn Analysis in Retail Banking preview" },
+        meta: "BFSI",
+        description:
+          "Spot the transaction and engagement patterns behind retail banking customers who leave.",
+        tags: ["MySQL", "Excel", "Power BI"],
+        features: [
+          "Join multi-table banking records with SQL CTEs and window functions",
+          "Segment high-risk customer cohorts and track retention KPIs",
+          "Present retention insights to leadership in interactive visuals",
+        ],
       },
       {
-        icon: "barChart",
-        title: "BI Reporting System",
-        description: "Build an interactive BI layer with drill-downs, filters, and scheduled refresh.",
-        features: ["Star/Snowflake modeling", "Row-level security", "Automated refresh jobs"],
-        tags: ["Power BI", "DAX", "Gateway", "SQL"],
+        icon: "megaphone",
+        title: "Audience Engagement Analysis for Digital Media",
+        image: { src: "/images/projects/placeholder.svg", alt: "Audience Engagement Analysis for Digital Media preview" },
+        meta: "Media",
+        description:
+          "Find what drives page views, time spent, bounce rate and shares across content categories.",
+        tags: ["Excel", "MySQL", "Power BI"],
+        features: [
+          "Clean and merge multi-source web engagement logs in Power Query",
+          "Model content performance by time, device and geography",
+          "Build an interactive Power BI dashboard with DAX measures",
+        ],
+      },
+      {
+        icon: "map",
+        title: "Peak Hour Traffic & Ridership Analysis",
+        image: { src: "/images/projects/placeholder.svg", alt: "Peak Hour Traffic & Ridership Analysis preview" },
+        meta: "Transportation",
+        description:
+          "Pinpoint peak hours, busy routes and seasonal trends in city bus and metro ridership.",
+        tags: ["Tableau", "Python", "Pandas", "Matplotlib"],
+        features: [
+          "Run time-based EDA and ridership aggregation in Pandas",
+          "Build route heatmaps and trend stories in Tableau",
+          "Recommend fleet scheduling and capacity changes",
+        ],
+      },
+      {
+        icon: "userCheck",
+        title: "Employee Attrition Trend Analysis",
+        image: { src: "/images/projects/placeholder.svg", alt: "Employee Attrition Trend Analysis preview" },
+        meta: "Human Resources",
+        description:
+          "Break down exits by department, tenure, age and role to guide HR retention plans.",
+        tags: ["Excel", "MySQL", "Seaborn", "Tableau"],
+        features: [
+          "Query turnover metrics with SQL aggregations",
+          "Build PivotTable and Power Query HR dashboards in Excel",
+          "Visualise attrition distributions in Seaborn and Tableau",
+        ],
+      },
+      {
+        icon: "activity",
+        title: "Hospital Resource Utilization & Patient Analysis",
+        image: { src: "/images/projects/placeholder.svg", alt: "Hospital Resource Utilization & Patient Analysis preview" },
+        meta: "Healthcare",
+        description:
+          "Track bed, ventilator and staff-shift usage to spot peak demand and idle capacity.",
+        tags: ["Python", "Pandas", "NumPy", "Seaborn"],
+        features: [
+          "Clean clinical utilisation datasets with Pandas and NumPy",
+          "Analyse patient survival and resource correlations",
+          "Recommend resource allocation with statistical plots",
+        ],
       },
       {
         icon: "percent",
-        title: "Churn Prediction Pipeline",
-        description: "Predict and explain churn risk with interpretable ML and business levers.",
-        features: ["Imbalance handling (SMOTE/weights)", "ROC/PR & calibration", "SHAP insights"],
-        tags: ["scikit-learn", "XGBoost", "SHAP"],
-      },
-      {
-        icon: "database",
-        title: "SQL Data Warehouse & ETL",
-        description: "Ingest, clean, and model raw data into analytics-ready marts.",
-        features: ["Incremental loads", "SCD handling", "Quality checks & lineage"],
-        tags: ["SQL", "dbt", "Airflow", "S3/BigQuery"],
-      },
-      {
-        icon: "settings",
-        title: "A/B Testing & Uplift Analysis",
-        description: "Design experiments, estimate uplift, and recommend rollouts.",
-        features: ["Power & sample sizing", "Bayesian/Classic inference", "Uplift modeling"],
-        tags: ["Python", "SciPy", "Matplotlib"],
+        title: "Marketing Campaign Performance & ROI Analysis",
+        image: { src: "/images/projects/placeholder.svg", alt: "Marketing Campaign Performance & ROI Analysis preview" },
+        meta: "Sales & Marketing",
+        description:
+          "Compare email, social and ad campaigns on CTR, conversion rate and CPA to find the best ROI.",
+        tags: ["Excel", "Power BI", "MySQL"],
+        features: [
+          "Consolidate multi-channel campaign spend and conversion tables",
+          "Calculate CPA, CTR and ROI with DAX and XLOOKUP",
+          "Design a marketing performance scorecard for leadership",
+        ],
       },
     ],
-    outro:
-      "These **industry-aligned projects** showcase real metrics, clean engineering, and clear communication—exactly what **hiring managers** expect for **Data Analyst**, **Analytics Engineer**, and **BI Developer** roles.",
+  },
+
+  callback: {
+    heading: "Have Questions? Get a Callback",
+    intro: "Share your number and our team will walk you through the program.",
+    points: [
+      { icon: "calendar", text: "Fees and the next batch date" },
+      { icon: "compass", text: "Whether the program fits your background" },
+      { icon: "briefcase", text: "How the internship and placement support work" },
+    ],
   },
 
   testimonials: {
     heading: "What Our [[Students Say]]",
     intro:
-      "Real feedback from graduates of our **Advanced Data Analytics** program—covering **Power BI**, **Tableau**, **SQL**, **Python**, and **predictive modeling**. Built for job-ready outcomes and recruiter-friendly portfolios.",
+      "Real feedback from graduates of our **Advanced Data Analytics** program.",
   },
 
   career: {
-    eyebrow: "101,000+ Job Vacancies in India",
     heading: "Placement Partners & Career Opportunities in Mumbai",
     intro:
       "Careers across data analytics, business intelligence, data engineering lite, and strategic decision-making.",
     rolesTitle: "Target Roles",
-    roles: ["Data Analyst", "BI Analyst", "Analytics Engineer", "Product Analyst", "Business Analyst"],
+    roles: ["Data Analyst", "Business Analyst", "BI Developer", "MIS / Reporting Analyst", "Analytics Engineer"],
     companiesTitle: "Companies Hiring Data Analytics Professionals",
     companies: ["TCS", "Infosys", "Wipro", "Cognizant", "Accenture", "Capgemini", "HCLTech", "IBM"],
-    companiesNote: "Pan-India • Product & Services • Startup & Enterprise",
     ctas: [
       {
         label: "Apply for Placement Assistance",
         kind: "careerSession",
         ariaLabel: "Apply for placement assistance in analytics roles",
       },
-      { label: "Download Job-Ready Syllabus (PDF)", kind: "syllabus" },
     ],
   },
 
   audience: {
     heading: "Is This Data Analyst Full Course Right for You?",
     intro:
-      "Whether you’re starting out or leveling up, this **Advanced Data Analytics** program turns **Python**, **SQL**, **BI**, and **ML fundamentals** into measurable career outcomes-portfolio projects, practical tooling, and interview-ready confidence.",
+      "Whether you’re starting out or leveling up, this Advanced Data Analytics program turns Python, SQL, BI, and ML fundamentals into measurable career outcomes-portfolio projects, practical tooling, and interview-ready confidence.",
     items: [
       {
         icon: "graduationCap",
         title: "Students & Fresh Graduates",
         description:
-          "Start your analytics journey from zero—learn Python/SQL, BI dashboards, and decision-making with real datasets.",
+          "Start your analytics journey from zero: learn Python/SQL, BI dashboards, and decision-making with real datasets.",
         points: ["No prior experience required", "Guided projects + mentor feedback"],
       },
       {
@@ -375,7 +605,7 @@ export const dataAnalyticsCourse: CourseContent = {
         icon: "barChart",
         title: "Business Analysts",
         description:
-          "Level up from reports to insights—model KPIs, build interactive dashboards, and run experiments that move metrics.",
+          "Level up from reports to insights: model KPIs, build interactive dashboards, and run experiments that move metrics.",
         points: ["Storytelling with data", "A/B testing & forecasting basics"],
       },
       {
@@ -386,22 +616,20 @@ export const dataAnalyticsCourse: CourseContent = {
         points: ["Interview prep + ATS resume", "Placement assistance"],
       },
     ],
-    outro:
-      "Ideal for **students**, **working professionals**, **business analysts**, and **career switchers** targeting **Data Analyst**, **Analytics Engineer**, and **BI Developer** roles.",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
   faq: {
     heading: "Frequently Asked Questions About the Data Analytics Course",
     intro:
-      "Everything you need to know about our **Advanced Data Analytics** program—curriculum, tools, projects, and **career support**.",
+      "Everything you need to know about our **Advanced Data Analytics** program: curriculum, tools, projects, and **career support**.",
     items: DATA_ANALYTICS_FAQS,
   },
 
   cta: {
     heading: "Ready to Master [[Advanced Data Analytics?]]",
     intro:
-      "Don't get left behind in the data revolution. Join the **Hero Program** today and secure your future with **placement assistance** and hands-on tool mastery covering **Power BI**, **Tableau**, **SQL**, and **Python**.",
+      "Join the **Hero Program** for hands-on **Power BI**, **Tableau**, **SQL**, and **Python** training with **placement assistance**.",
     actions: [
       { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email admissions at contact@cinutedigital.com" },
@@ -411,10 +639,6 @@ export const dataAnalyticsCourse: CourseContent = {
       { icon: "award", title: "International Certification", description: "QR-verifiable" },
       { icon: "briefcase", title: "End-to-End Placement Support", description: "Resume • Mock Interviews" },
       { icon: "trophy", title: "Job-Ready Portfolio", description: "Dashboards & Notebooks" },
-    ],
-    footnotes: [
-      { icon: "check", text: "No prerequisites required. Flexible batches." },
-      { icon: "clock", text: "Seats fill fast-secure yours today." },
     ],
   },
 };

@@ -274,7 +274,7 @@ const COURSES: Course[] = [
     title: 'Advanced Data Analytics - Hero Program',
     category: 'Business Intelligence',
     description: 'Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused.',
-    duration: '110 Hours',
+    duration: '90 Hours',
     students: '',
     level: 'Beginner',
     popular: true,

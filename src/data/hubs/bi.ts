@@ -14,7 +14,7 @@ const RAW_COURSES = [
         title: 'Advanced Data Analytics - Hero Program',
         category: 'Business Intelligence',
         description: 'Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused.',
-        duration: '110 Hours',
+        duration: '90 Hours',
         students: '',
         level: 'Beginner',
         popular: true,
@@ -424,7 +424,7 @@ export const biHub: CategoryHubContent = {
       {
         title: "All in One",
         description:
-          "One 110-hour program that covers the analyst path end to end, from MySQL and Advanced Excel to Power BI, Tableau and Python, with 5+ capstone projects and placement support.",
+          "One 90-hour program that covers the analyst path end to end, from MySQL and Advanced Excel to Power BI, Tableau and Python, with 5+ capstone projects and placement support.",
         topics: ["Database Management with MySQL", "Advanced Excel", "Power BI & Tableau Mastery", "Python for Data Visualization", "Capstone Projects & Interview Prep"],
         courses: [{ title: "Advanced Data Analytics - Hero Program", href: `${BI}/data-analytics` }],
       },

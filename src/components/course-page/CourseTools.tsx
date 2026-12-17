@@ -50,17 +50,16 @@ export default function CourseTools({ id, tone, data, courseName, sourceName }: 
             ))}
           </div>
         ) : (
-          <ul
-            className={`${SPACE.body} grid ${GRID_GAP} ${
-              data.items.some((t) => t.description)
-                ? "sm:grid-cols-2 lg:grid-cols-3"
-                : "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4"
-            }`}
-          >
+          // Wrapping row so a short last row sits centred.
+          <ul className={`${SPACE.body} flex flex-wrap justify-center ${GRID_GAP}`}>
             {data.items.map((tool) => (
               <li
                 key={tool.name}
-                className={`${CARD} p-5 transition-colors duration-300 hover:border-orange-200`}
+                className={`${CARD} p-5 transition-colors duration-300 hover:border-orange-200 ${
+                  data.items.some((t) => t.description)
+                    ? "w-full sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-13.34px)]"
+                    : "w-[calc(50%-8px)] sm:w-[calc(33.333%-13.34px)] lg:w-[calc(25%-15px)]"
+                }`}
               >
                 <ToolRow tool={tool} itemTag={data.itemTag} />
               </li>

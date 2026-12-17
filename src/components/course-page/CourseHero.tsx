@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
 import LeadForm from "@/components/forms/ApiCourseLeadForm";
 import { Heading, Rich } from "@/components/ui/Rich";
+import CourseHeroCentered from "./CourseHeroCentered";
 import CtaButtons from "./parts/CtaButtons";
 import { CARD, Dot, GRID_GAP, IconTile, SPACE } from "./parts/Section";
 import { ICONS, tileColour } from "./parts/icons";
@@ -21,6 +22,35 @@ export default function CourseHero({
   sourceName: string;
 }) {
   const source = `${sourceName} - Hero Section`;
+  const centered = hero.layout === "centered";
+  const breadcrumb = (
+    <nav aria-label="Breadcrumb">
+      <ol className={`flex flex-wrap items-center ${centered ? "justify-center" : ""} gap-1.5 text-sm text-slate-500`}>
+        {crumbs.map((c, i) => (
+          <li key={c.label} className="flex items-center gap-1.5">
+            {i === 0 ? (
+              <Home className="h-4 w-4" aria-hidden="true" />
+            ) : (
+              <ChevronRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
+            )}
+            {c.href ? (
+              <Link href={c.href} className="transition-colors hover:text-brand">
+                {c.label}
+              </Link>
+            ) : (
+              <span aria-current="page" className="font-semibold text-slate-800">
+                {c.label}
+              </span>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+
+  if (centered) {
+    return <CourseHeroCentered hero={hero} breadcrumb={breadcrumb} courseName={courseName} source={source} />;
+  }
 
   return (
     <section id="hero" aria-labelledby="course-hero-heading" className="relative overflow-hidden bg-white">
@@ -30,28 +60,7 @@ export default function CourseHero({
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 pb-8 pt-6 sm:px-6 sm:pb-12 md:pb-16 lg:px-8">
-        <nav aria-label="Breadcrumb">
-          <ol className="flex flex-wrap items-center gap-1.5 text-sm text-slate-500">
-            {crumbs.map((c, i) => (
-              <li key={c.label} className="flex items-center gap-1.5">
-                {i === 0 ? (
-                  <Home className="h-4 w-4" aria-hidden="true" />
-                ) : (
-                  <ChevronRight className="h-4 w-4 text-slate-400" aria-hidden="true" />
-                )}
-                {c.href ? (
-                  <Link href={c.href} className="transition-colors hover:text-brand">
-                    {c.label}
-                  </Link>
-                ) : (
-                  <span aria-current="page" className="font-semibold text-slate-800">
-                    {c.label}
-                  </span>
-                )}
-              </li>
-            ))}
-          </ol>
-        </nav>
+        {breadcrumb}
 
         {/* One lead form: under the h1 on mobile, in the right column from md up. */}
         <div className="mt-8 grid items-start gap-x-10 gap-y-6 md:grid-cols-12">
@@ -117,14 +126,24 @@ export default function CourseHero({
 
             {hero.highlights && hero.highlights.length > 0 && (
               <ul className="mt-8 grid max-w-3xl gap-2.5 text-sm text-slate-700 sm:grid-cols-2">
-                {hero.highlights.map((h) => (
-                  <li key={h} className="flex items-start gap-2.5">
-                    <Dot />
-                    <span>
-                      <Rich text={h} />
-                    </span>
-                  </li>
-                ))}
+                {hero.highlights.map((h, i) => {
+                  const item = typeof h === "string" ? { text: h } : h;
+                  const Icon = "icon" in item ? ICONS[item.icon] : undefined;
+                  return (
+                    <li key={item.text} className={`flex gap-2.5 ${Icon ? "items-center" : "items-start"}`}>
+                      {Icon ? (
+                        <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg ${tileColour(i)}`} aria-hidden="true">
+                          <Icon className="h-4 w-4" />
+                        </span>
+                      ) : (
+                        <Dot />
+                      )}
+                      <span>
+                        <Rich text={item.text} />
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             )}
           </div>

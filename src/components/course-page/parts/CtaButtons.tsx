@@ -36,6 +36,9 @@ const STYLES = {
 const BASE =
   "group inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-semibold transition focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-200 sm:text-base";
 
+const QUIET =
+  "group inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-lg px-2 py-3 text-sm font-semibold text-slate-700 underline-offset-4 transition hover:text-brand hover:underline focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-200 sm:text-base";
+
 /** Class string for a course-page button, for buttons built outside CtaButtons. */
 export const buttonClass = (tone: keyof typeof STYLES, primary = true) =>
   `${BASE} ${STYLES[tone][primary ? "primary" : "secondary"]}`;
@@ -96,7 +99,7 @@ export default function CtaButtons({
       {actions.map((a, i) => {
         const isPrimary = hasPrimary ? !!a.primary : i === 0;
         const style = STYLES[tone][isPrimary ? "primary" : "secondary"];
-        const cls = `${BASE} ${style}`;
+        const cls = a.quiet ? QUIET : `${BASE} ${style}`;
         const content = (
           <>
             {LEADING_ICON.includes(a.kind) && <ActionIcon kind={a.kind} />}
