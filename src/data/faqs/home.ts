@@ -32,7 +32,7 @@ export const HOME_FAQS: FAQItem[] = [
   },
   {
     question: 'Can I join from a non-IT background?',
-    answer: 'Yes. Courses such as Manual Software Testing start from the basics, so you do not need an IT degree or coding knowledge. If you are not sure where to start, book a free demo and we will help you choose.',
+    answer: 'Yes. Courses such as Manual Software Testing start from the basics, so you do not need an IT degree or coding knowledge. If you are not sure where to start, talk to our expert and we will help you choose.',
   },
   {
     question: 'What certifications will I receive?',

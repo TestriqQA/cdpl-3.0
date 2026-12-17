@@ -3,9 +3,10 @@
 import React, { useState, useCallback } from 'react';
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
+import HeroCircuit from './HeroCircuit';
 
 import {
-  CalendarCheck,
+  Headset,
   Download,
   Play
 } from 'lucide-react';
@@ -53,8 +54,8 @@ const HeroDetails: React.FC<HeroDetailsProps> = ({ onOpenDemo, onOpenBrochure, o
   <div className="mt-7">
     <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center">
       <button type="button" onClick={onOpenDemo} className={`${CTA} bg-brand text-white ring-white/15`}>
-        <CalendarCheck className="h-5 w-5" />
-        Book a Free Demo
+        <Headset className="h-5 w-5" />
+        Talk to Expert
       </button>
 
       <button type="button" onClick={onOpenBrochure} className={`${CTA} bg-white text-navy ring-navy/25`}>
@@ -103,6 +104,7 @@ const HomeHeroSection: React.FC = () => {
           <div className="absolute -bottom-72 -right-48 h-[46rem] w-[46rem] rounded-full bg-[radial-gradient(circle,rgba(255,140,0,0.3),rgba(255,140,0,0.1)_42%,transparent_70%)] [animation:cdpl-glow_20s_ease-in-out_infinite_reverse]" />
           <div className="absolute -right-40 -top-80 h-[40rem] w-[40rem] rounded-full bg-[radial-gradient(circle,rgba(64,132,220,0.13),rgba(64,132,220,0.05)_42%,transparent_70%)] [animation:cdpl-glow_24s_ease-in-out_infinite]" />
           <div className="absolute inset-0 bg-[linear-gradient(rgba(25,61,109,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(25,61,109,0.05)_1px,transparent_1px)] bg-[size:44px_44px] [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]" />
+          <HeroCircuit />
         </div>
 
         {/* Main Container */}
@@ -115,7 +117,7 @@ const HomeHeroSection: React.FC = () => {
       </section>
 
       {isDemoOpen && (
-        <EnquireModal isOpen onClose={() => setIsDemoOpen(false)} source="Book Free Demo - Homepage Button" />
+        <EnquireModal isOpen onClose={() => setIsDemoOpen(false)} source="Book Free Demo - Homepage Button" title="Talk to Expert" description="Fill the form below and our team will contact you." />
       )}
 
       {/* Brochure Download Modal */}

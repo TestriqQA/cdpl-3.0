@@ -12,7 +12,7 @@ const PHONES = [
 /** HomeCampusSection - one panel: campus details on the left, map on the right. */
 export default function HomeCampusSection() {
   return (
-    <section className="bg-white py-14 lg:py-20" aria-labelledby="home-campus-heading">
+    <section className="bg-white pb-14 lg:pb-20" aria-labelledby="home-campus-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid overflow-hidden rounded-3xl border border-slate-200 shadow-lg shadow-navy/10 lg:grid-cols-[1fr_1.15fr]">
           <div className="bg-[#eff5fc] p-6 sm:p-10">

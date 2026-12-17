@@ -158,7 +158,7 @@ export default function HomeFinalCtaSection() {
 
   return (
     <section
-      className="bg-white py-14 lg:py-20"
+      className="bg-white pb-14 lg:pb-20"
       aria-labelledby="final-cta-heading"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

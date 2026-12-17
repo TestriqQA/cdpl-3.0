@@ -11,7 +11,7 @@ import ReviewsMarquee from '@/components/sections/ReviewMarque';
  */
 export default function HomeReviewsSection() {
   return (
-    <section className="py-14 lg:pb-10 lg:pt-20" aria-labelledby="home-reviews-heading">
+    <section className="py-14 lg:py-20" aria-labelledby="home-reviews-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <h2 id="home-reviews-heading" className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
