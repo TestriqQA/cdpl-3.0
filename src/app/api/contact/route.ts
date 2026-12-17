@@ -636,6 +636,14 @@ export async function POST(request: Request) {
       email,
       phone,
       source: formSource,
+      extra: {
+        lead_type: requestType || 'General Enquiry',
+        course_interest: interest || courseName || interestedTrack,
+        start_timeline: timeline,
+        current_status: currentStatus,
+        message,
+        landing_page_url: request.headers.get('referer') || '',
+      },
     }).catch(err => console.error('TeleCRM background push error:', err));
 
     // 7. Append to Google Sheet (Awaited per user request/sync fix)

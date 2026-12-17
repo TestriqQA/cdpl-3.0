@@ -13,6 +13,40 @@ interface TeleCRMPayload {
     actions: any[];
 }
 
+/** Keys must match the API names under Lead Fields in TeleCRM, which ignores fields it doesn't have. */
+export interface TeleCRMExtraFields {
+    lead_type?: string;
+    course_interest?: string;
+    current_status?: string;
+    start_timeline?: string;
+    message?: string;
+    page_slug?: string;
+    landing_page_url?: string;
+    referrer_url?: string;
+    utm_source?: string;
+    utm_medium?: string;
+    utm_campaign?: string;
+    utm_content?: string;
+    utm_term?: string;
+    workshop_topic?: string;
+    payment_status?: 'Checkout started' | 'Paid' | 'Failed';
+    payment_amount?: string;
+    payment_method?: string;
+    payment_id?: string;
+    order_id?: string;
+    payment_date?: string;
+    payment_failure_reason?: string;
+}
+
+/** Blanks are left out so a later form can't wipe what an earlier one saved on the same lead. */
+function filledFields(extra: TeleCRMExtraFields = {}): Record<string, string> {
+    return Object.fromEntries(
+        Object.entries(extra)
+            .map(([key, value]) => [key, value == null ? '' : String(value).trim()])
+            .filter(([, value]) => value),
+    );
+}
+
 export async function pushLeadToTeleCRM(leadData: {
     fullName: string;
     /** Optional: the contact-page form is WhatsApp-first and collects no
@@ -20,6 +54,7 @@ export async function pushLeadToTeleCRM(leadData: {
     email?: string;
     phone: string;
     source: string;
+    extra?: TeleCRMExtraFields;
 }) {
     const enterpriseId = process.env.TELECRM_ENTERPRISE_ID;
     const apiToken = process.env.TELECRM_API_TOKEN;
@@ -37,6 +72,7 @@ export async function pushLeadToTeleCRM(leadData: {
 
     const payload: TeleCRMPayload = {
         fields: {
+            ...filledFields(leadData.extra),
             name: leadData.fullName,
             // Omitted rather than sent as '' when absent. TeleCRM types email
             // as optional, and an empty string risks being rejected as an
@@ -54,7 +90,7 @@ export async function pushLeadToTeleCRM(leadData: {
     try {
         console.log('--- TeleCRM Push Started ---');
         console.log('URL:', url);
-        console.log('Payload:', JSON.stringify(payload, null, 2));
+        console.log('Fields sent:', Object.keys(payload.fields).join(', '));
 
         const response = await axios.post(url, payload, {
             headers: {

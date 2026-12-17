@@ -93,7 +93,26 @@ export async function POST(request: Request) {
 
     after(async () => {
         await Promise.allSettled([
-            pushLeadToTeleCRM({ fullName: data.full_name, email: data.email, phone, source }),
+            pushLeadToTeleCRM({
+                fullName: data.full_name,
+                email: data.email,
+                phone,
+                source,
+                extra: {
+                    lead_type: 'Ads Landing Page',
+                    course_interest: track,
+                    current_status: status,
+                    start_timeline: timeline,
+                    page_slug: page.slug,
+                    landing_page_url: data.landing_page_url,
+                    referrer_url: data.referrer_url,
+                    utm_source: data.utm_source,
+                    utm_medium: data.utm_medium,
+                    utm_campaign: data.utm_campaign,
+                    utm_content: data.utm_content,
+                    utm_term: data.utm_term,
+                },
+            }),
             sendCapiEvent({
                 eventName: 'Lead',
                 eventId: data.event_id,
