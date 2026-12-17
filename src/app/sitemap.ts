@@ -76,6 +76,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     COURSES_AI:         '2026-03-20T00:00:00.000Z',
     COURSES_DM:         '2026-03-20T00:00:00.000Z',
     COURSE_DETAIL:      '2026-03-20T00:00:00.000Z',
+    COURSE_CYBER:       '2026-12-17T00:00:00.000Z',
     // 2026-08-27 — Tier 1 city pages rewritten with city-specific job-market
     // content and localised FAQs; the other ~735 moved to noindex (PR #34).
     CITY_COURSE:        '2026-08-27T00:00:00.000Z',
@@ -350,6 +351,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     changeFrequency: 'weekly' as const,
     priority: 0.9,
   }));
+
+  // Cyber Security (added later, so it keeps its own date)
+  for (const slug of ['', '/cyber-security-foundation-course', '/cyber-security-professional-course', '/cyber-security-master-program']) {
+    coursePages.push({
+      url: `${siteUrl}/courses/cyber-security-courses${slug}`,
+      lastModified: DATES.COURSE_CYBER,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    });
+  }
 
   // ========================================
   // DYNAMIC PAGES

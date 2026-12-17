@@ -16,6 +16,7 @@ import CourseProjects from "./CourseProjects";
 import CourseTestimonials from "./CourseTestimonials";
 import CourseCareer from "./CourseCareer";
 import CourseAudience from "./CourseAudience";
+import CourseLocation from "./CourseLocation";
 import CourseFaq from "./CourseFaq";
 import CourseCta from "./CourseCta";
 import type { Tone } from "./parts/Section";
@@ -51,10 +52,11 @@ export default function CoursePage({ course }: { course: CourseContent }) {
     course.testimonials && { id: "testimonials", label: "Reviews", render: (p: Base) => <CourseTestimonials {...p} data={course.testimonials!} /> },
     course.career && { id: "career", label: "Career & Salary", render: (p: Base) => <CourseCareer {...p} data={course.career!} /> },
     course.audience && { id: "who-should-enroll", label: "Enroll", render: (p: Base) => <CourseAudience {...p} data={course.audience!} /> },
+    course.location && { id: "location", label: "Location", render: (p: Base) => <CourseLocation {...p} data={course.location!} /> },
     { id: "faqs", label: "FAQs", render: (p: Base) => <CourseFaq id={p.id} tone={p.tone} data={course.faq} /> },
   ] as (Section | undefined)[]).filter((s): s is Section => Boolean(s));
 
-  const navItems = [...sections.map(({ id, label }) => ({ id, label })), { id: "contact", label: "Contact" }];
+  const navItems = [...sections.map(({ id, label }) => ({ id, label: course.navLabels?.[id] ?? label })), { id: "contact", label: "Contact" }];
 
   const schemas = courseSchemas(course);
 

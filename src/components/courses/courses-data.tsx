@@ -1,5 +1,5 @@
 "use client";
-import { BookOpen, TrendingUp, BarChart3, Brain, Megaphone } from "lucide-react";
+import { BookOpen, TrendingUp, BarChart3, Brain, Megaphone, ShieldCheck } from "lucide-react";
 import type { Category } from "@/components/courses/course";
 import { SITE_STATS } from "@/lib/site-stats";
 
@@ -545,6 +545,70 @@ export const coursesData: Category[] = [
                 skills: ['Digital Marketing', 'AI', 'Bootcamp'],
                 syllabusLink: 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp-digital-marketing-with-ai-bootcamp.pdf',
                 price: "$299"
+            },
+        ],
+    },
+    {
+        id: 'cyber-security',
+        name: 'Cyber Security',
+        description: 'Learn to monitor, investigate and respond to cyber attacks the way a Security Operations Centre does',
+        icon: <ShieldCheck className="w-6 h-6" />,
+        color: 'text-emerald-600',
+        borderColor: 'border-emerald-200',
+        bgColor: 'bg-emerald-50',
+        iconBgColor: 'bg-emerald-100',
+        href: '/courses/cyber-security-courses',
+        courses: [
+            {
+                id: 'cs-2',
+                title: 'Cybersecurity Foundation Programme',
+                href: '/courses/cyber-security-courses/cyber-security-foundation-course',
+                category: 'Cyber Security',
+                description: '72-hour, 3-month start for beginners: networking, Linux, Windows, threats, tools and SOC basics.',
+                duration: '72 Hours',
+                students: '',
+                rating: SITE_STATS.rating,
+                level: 'Beginner',
+                link: '/courses/cyber-security-courses/cyber-security-foundation-course',
+                icon: 'Shield',
+                features: ['Networking and Linux Basics', 'Wireshark and Nmap Labs', 'First Look at SOC Work'],
+                skills: ['Cyber Security', 'Networking', 'Linux'],
+                syllabusLink: 'https://www.cinutedigital.com/downloads/cybersecurity-foundation-programme.pdf',
+                price: ""
+            },
+            {
+                id: 'cs-3',
+                title: 'Cybersecurity Professional Programme',
+                href: '/courses/cyber-security-courses/cyber-security-professional-course',
+                category: 'Cyber Security',
+                description: '144 hours over 6 months: SOC, SIEM, network defence, vulnerability checks and incident response.',
+                duration: '144 Hours',
+                students: '',
+                rating: SITE_STATS.rating,
+                level: 'Beginner',
+                link: '/courses/cyber-security-courses/cyber-security-professional-course',
+                icon: 'Shield',
+                features: ['Foundation Stage Included', 'Splunk and Microsoft Sentinel', 'Alert and Incident Practice'],
+                skills: ['Cyber Security', 'SOC', 'SIEM'],
+                syllabusLink: 'https://www.cinutedigital.com/downloads/cybersecurity-professional-programme.pdf',
+                price: ""
+            },
+            {
+                id: 'cs-4',
+                title: 'Master Cybersecurity Professional Programme',
+                href: '/courses/cyber-security-courses/cyber-security-master-program',
+                category: 'Cyber Security',
+                description: '360 hours over 14 months at 6 hours a week, adding Python, web, cloud, identity and AI security.',
+                duration: '360 Hours',
+                students: '',
+                rating: SITE_STATS.rating,
+                level: 'Beginner',
+                link: '/courses/cyber-security-courses/cyber-security-master-program',
+                icon: 'Shield',
+                features: ['All Three Stages Included', 'Python, AWS and Azure', 'Full SOC Capstone'],
+                skills: ['Cyber Security', 'SOC', 'Cloud Security', 'Python'],
+                syllabusLink: 'https://www.cinutedigital.com/downloads/master-cybersecurity-professional-programme.pdf',
+                price: ""
             },
         ],
     },

@@ -52,6 +52,9 @@ const SYLLABUS_LINKS: Record<string, string> = {
   'Comprehensive Data Science and AI - Master Program': 'https://www.cinutedigital.com/downloads/comprehensive-data-science-and-ai-master-program.pdf',
   'Machine Learning Algorithms using python Programming': 'https://www.cinutedigital.com/downloads/machine-learning-algorithms-using-python-programming.pdf',
   'Machine Learning and Data Visualization using R Programming': 'https://www.cinutedigital.com/downloads/machine-learning-and-data-visualization-using-r-programming.pdf',
+  'Cybersecurity Foundation Programme': 'https://www.cinutedigital.com/downloads/cybersecurity-foundation-programme.pdf',
+  'Cybersecurity Professional Programme': 'https://www.cinutedigital.com/downloads/cybersecurity-professional-programme.pdf',
+  'Master Cybersecurity Professional Programme': 'https://www.cinutedigital.com/downloads/master-cybersecurity-professional-programme.pdf',
   // --- New Entries from User Request ---
   'Data Analytics & Visualization with Tableau': 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-tableau.pdf',
   'Data Analytics & Visualization with Power BI': 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-power-bi.pdf',
