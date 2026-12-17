@@ -405,7 +405,7 @@ const Header = () => {
               onClick={() => setIsEnquireModalOpen(true)}
               className="cursor-pointer hidden lg:block text-white px-4 sm:px-5 py-2 rounded-lg bg-brand hover:bg-orange-600 transition-all duration-200 transform hover:scale-105 text-sm font-semibold shadow-md"
             >
-              Free Demo
+              Talk to Expert
             </button>
           </div>
 
@@ -435,7 +435,7 @@ const Header = () => {
       {/* Lazy load EnquireModal to save initial TBT (libphonenumber-js) */}
       {
         (isEnquireModalOpen || hasEnquireModalLoaded) && (
-          <EnquireModal isOpen={isEnquireModalOpen} onClose={() => setIsEnquireModalOpen(false)} />
+          <EnquireModal isOpen={isEnquireModalOpen} onClose={() => setIsEnquireModalOpen(false)} title="Talk to Expert" description="Fill the form below and our team will contact you." />
         )
       }
     </header >

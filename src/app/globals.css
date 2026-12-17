@@ -358,6 +358,11 @@ main > section:not(:first-child),
   from { transform: translateY(0); }
   to { transform: translateY(-50%); }
 }
+/* Homepage hero: a point of light moving along a circuit line, then a pause */
+@keyframes cdpl-circuit {
+  0% { stroke-dashoffset: 8; }
+  60%, 100% { stroke-dashoffset: -101; }
+}
 /* Homepage hero: slow drift of the background glows */
 @keyframes cdpl-glow {
   0%, 100% { transform: translate(0, 0) scale(1); }

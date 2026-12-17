@@ -132,16 +132,16 @@ export default async function HomePage(): Promise<React.ReactElement> {
           </div>
         </section>
         <HomeFeaturedCoursesSection />
+        <HomeWhyChooseSection />
         <HomeLearningExperienceSection />
         <HomePlacementSupportSection />
-        <HomeGallerySection />
         <HomePlacementResultsBand />
         <HomeReviewsSection />
-        <HomeWhyChooseSection />
         <HomeDemoStrip />
+        <HomeGallerySection />
+        <HomeFinalCtaSection />
         <HomeCampusSection />
         <HomeFaqSection />
-        <HomeFinalCtaSection />
       </div>
       <WhatsAppFloatingButton />
 

@@ -40,7 +40,7 @@ const REASONS = [
 /** HomeWhyChooseSection - a classroom photo beside four coloured tiles. */
 export default function HomeWhyChooseSection() {
   return (
-    <section className="bg-white pb-14 pt-10 lg:pb-20" aria-labelledby="why-choose-cdpl-heading">
+    <section className="bg-white pb-4 pt-14 lg:pt-20" aria-labelledby="why-choose-cdpl-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 id="why-choose-cdpl-heading" className="mb-8 text-center text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:mb-12">
           Why <span className="text-brand">Choose CDPL</span> for Your Future?
@@ -49,11 +49,11 @@ export default function HomeWhyChooseSection() {
         <div className="grid gap-4 lg:grid-cols-12 lg:gap-5">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100 lg:col-span-5 lg:aspect-auto">
             <Image
-              src="/events/industrial-visit-thakur-college-of-science-commerce/thakur-college-program.jpg"
-              alt="A CDPL trainer teaching students at the Mira Road campus"
+              src="/events/corporate-institute-meet-andhra-loyola-institute-of-engineering-and-technology-aliet-nirmala-memorial-foundation-college-of-commerce-science/cdpl-andhra-loyla.jpg"
+              alt="A session with college students at the CDPL Mira Road campus"
               fill
               sizes="(max-width: 1024px) 100vw, 500px"
-              className="object-cover object-[70%_center]"
+              className="object-cover object-[35%_center]"
             />
           </div>
 
