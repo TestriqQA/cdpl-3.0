@@ -5,7 +5,7 @@ import { sendGa4Purchase, unpackGaIds } from '@/lib/landing-pages/ga4';
 import { fetchRazorpayOrder, verifyWebhookSignature } from '@/lib/landing-pages/razorpay';
 import { sendCapiEvent } from '@/lib/landing-pages/meta-capi';
 import { appendWorkshopPaymentToSheet, workshopPaymentRecorded, type WorkshopPaymentRow } from '@/lib/google-sheets';
-import { pushLeadToTeleCRM } from '@/lib/telecrm';
+import { pushLeadToTeleCRM, type TeleCRMExtraFields } from '@/lib/telecrm';
 import { getTemplatedEmail } from '@/lib/email-utils';
 
 type Notes = Record<string, string>;
@@ -71,6 +71,30 @@ function sheetRow(input: {
     };
 }
 
+function crmFields(
+    row: Partial<WorkshopPaymentRow>,
+    payment_status: TeleCRMExtraFields['payment_status'],
+): TeleCRMExtraFields {
+    return {
+        lead_type: 'Workshop',
+        workshop_topic: row.workshop_track,
+        payment_status,
+        payment_amount: row.amount_inr,
+        payment_method: row.method,
+        payment_id: row.payment_id,
+        order_id: row.order_id,
+        payment_date: payment_status === 'Paid' ? row.paid_at : '',
+        payment_failure_reason: row.details,
+        page_slug: row.page_slug,
+        // Razorpay notes cut long URLs at 250 characters; checkout already saved the full one.
+        landing_page_url: (row.landing_page_url || '').length < 250 ? row.landing_page_url : '',
+        utm_source: row.utm_source,
+        utm_medium: row.utm_medium,
+        utm_campaign: row.utm_campaign,
+        utm_content: row.utm_content,
+    };
+}
+
 /**
  * Razorpay calls this for every account event ticked in its dashboard. Handled: order.paid,
  * payment.failed and payment.dispute.created, for workshop orders only (the ISTQB flow may share
@@ -111,8 +135,9 @@ async function handleOrderPaid(event: RazorpayEvent) {
     }
 
     const amountInr = order.amount_paid / 100;
+    const row = sheetRow({ status: '299_paid', orderId: order.id, payment, amountInr, workshop, notes });
     const [sheet] = await Promise.allSettled([
-        appendWorkshopPaymentToSheet(sheetRow({ status: '299_paid', orderId: order.id, payment, amountInr, workshop, notes })),
+        appendWorkshopPaymentToSheet(row),
         sendCapiEvent({
             eventName: 'Purchase',
             eventId: `purchase-${order.id}`,
@@ -138,6 +163,7 @@ async function handleOrderPaid(event: RazorpayEvent) {
             email: notes.email,
             phone: notes.whatsapp_number || '',
             source: `Workshop 299_paid - ${workshop.trackName}`,
+            extra: crmFields(row, 'Paid'),
         }),
         sendBookingConfirmation({ notes, workshop, paymentId: payment.id, amountInr }),
     ]);
@@ -171,23 +197,23 @@ async function handlePaymentFailed(event: RazorpayEvent) {
     if (await workshopPaymentRecorded('payment_failed', order.id)) return;
 
     const reason = [payment.error_description, payment.error_reason && `(${payment.error_reason})`].filter(Boolean).join(' ');
+    const row = sheetRow({
+        status: 'payment_failed',
+        orderId: order.id,
+        payment,
+        amountInr: payment.amount / 100,
+        workshop,
+        notes,
+        details: reason,
+    });
     await Promise.allSettled([
-        appendWorkshopPaymentToSheet(
-            sheetRow({
-                status: 'payment_failed',
-                orderId: order.id,
-                payment,
-                amountInr: payment.amount / 100,
-                workshop,
-                notes,
-                details: reason,
-            }),
-        ),
+        appendWorkshopPaymentToSheet(row),
         pushLeadToTeleCRM({
             fullName: notes.full_name || '',
             email: notes.email,
             phone: notes.whatsapp_number || '',
             source: `Workshop payment failed - ${workshop.trackName}`,
+            extra: crmFields(row, 'Failed'),
         }),
     ]);
 }

@@ -1,5 +1,6 @@
 'use server';
 
+import { headers } from 'next/headers';
 import { sendEmail, type SendMailOptions } from '@/lib/mailer';
 import { getTemplatedEmail } from '@/lib/email-utils';
 import { pushLeadToTeleCRM } from '@/lib/telecrm';
@@ -71,6 +72,12 @@ export async function submitIstqbStep1(formData: FormData) {
         email,
         phone,
         source,
+        extra: {
+            lead_type: 'ISTQB Step 1',
+            course_interest: certificationLevel,
+            message: `City: ${city}, Job: ${jobTitle}`,
+            landing_page_url: (await headers()).get('referer') || '',
+        },
     }).catch(e => console.error(e));
 
     // 3. Google Sheets
