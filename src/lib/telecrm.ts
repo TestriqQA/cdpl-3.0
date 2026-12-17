@@ -40,6 +40,7 @@ export interface TeleCRMExtraFields {
 
 /** Temporary: send a field under the name of one that already exists in TeleCRM. */
 const CRM_FIELD_NAMES: Partial<Record<keyof TeleCRMExtraFields, string>> = {
+    lead_type: 'lead-type',
     workshop_topic: 'Webinar Topic',
 };
 
