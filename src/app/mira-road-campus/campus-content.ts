@@ -61,7 +61,7 @@ export const CLASSROOM_FAMILIES: ReadonlyArray<{
       course("Power BI", "power-bi-course", 20),
       course("Tableau", "data-analytics-with-tableau", 20),
       course("Advanced Excel", "data-analytics-and-visualization", 20),
-      course("Data Analytics Hero Program", "data-analytics", 110),
+      course("Data Analytics Hero Program", "data-analytics", 90),
     ],
   },
   {
@@ -91,7 +91,7 @@ export const CLASSROOM_FAMILIES: ReadonlyArray<{
     summary: "Defensive security for beginners: networking and Linux basics, SIEM, incident response and a SOC capstone.",
     href: COURSE_CATEGORIES["cyber-security"].href,
     Icon: ScanEye,
-    tile: "bg-teal-600",
+    tile: "bg-navy",
     courses: [
       course("Cyber Security Foundation", "cyber-security-foundation-course", 72),
       course("Cyber Security Professional", "cyber-security-professional-course", 144),

@@ -133,7 +133,7 @@ export default function WorkshopPageView({ workshop }: { workshop: WorkshopPage 
                         <h3 className={`${styles.display} text-xl font-bold`}>Key takeaways</h3>
                         <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
                             {workshop.takeaways.map((item) => (
-                                <li key={item} className="flex gap-2.5 text-[15px] leading-snug text-blue-50">
+                                <li key={item} className="flex gap-2.5 text-[15px] leading-snug text-sky-50">
                                     <CircleCheckBig className="mt-0.5 h-4 w-4 shrink-0 text-brand" strokeWidth={2.4} aria-hidden />
                                     {item}
                                 </li>

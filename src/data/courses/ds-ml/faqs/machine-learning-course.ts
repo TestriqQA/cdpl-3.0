@@ -19,12 +19,12 @@ export const MACHINE_LEARNING_FAQS: QA[] = [
     },
     {
         question: "What tools and libraries are covered?",
-        answer: "Python, NumPy, Pandas, Matplotlib/Seaborn, scikit-learn, Jupyter, and SQL. Where relevant, we demo Plotly, FastAPI, or lightweight deploys.",
+        answer: "Python, Jupyter Notebook, NumPy, Pandas, Matplotlib, Seaborn, Statistics & Probability, and scikit-learn.",
         category: "Curriculum",
     },
     {
         question: "Do I get a certificate?",
-        answer: "Yes. You’ll receive a QR-verified certificate from Cinute Digital Pvt. Ltd. upon successful completion of assessments and the capstone.",
+        answer: "Yes. You’ll earn 4 QR-verified certificates from Cinute Digital Pvt. Ltd. (Python, Data Visualization, Statistics, and Machine Learning) upon successful completion of assessments and the capstone.",
         category: "Certification",
     },
 ];

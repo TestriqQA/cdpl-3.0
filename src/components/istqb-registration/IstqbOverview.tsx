@@ -28,7 +28,7 @@ export default function IstqbOverview() {
                 </h1>
             </div>
 
-            <p className="mt-5 text-[15px] leading-relaxed text-slate-600">
+            <p className="mt-5 text-base leading-relaxed text-slate-600">
                 Software testing ensures a product is reliable before release, and the demand for skilled testers
                 keeps growing. At CDPL, we offer comprehensive ISTQB certification training at multiple levels, from
                 your first Foundation exam to Advanced and Agile tracks.
@@ -72,17 +72,17 @@ export default function IstqbOverview() {
                 <div>
                     <dt className="sr-only">Learner rating</dt>
                     <dd className="text-lg font-extrabold text-brand"><SiteStat k="rating" /></dd>
-                    <dd className="text-xs font-medium text-slate-500">Learner rating</dd>
+                    <dd className="text-xs font-semibold text-slate-500">Learner rating</dd>
                 </div>
                 <div>
                     <dt className="sr-only">Reviews</dt>
                     <dd className="text-lg font-extrabold text-brand"><SiteStat k="reviews" /></dd>
-                    <dd className="text-xs font-medium text-slate-500">Reviews</dd>
+                    <dd className="text-xs font-semibold text-slate-500">Reviews</dd>
                 </div>
                 <div>
                     <dt className="sr-only">Students placed</dt>
                     <dd className="text-lg font-extrabold text-brand"><SiteStat k="studentsPlaced" /></dd>
-                    <dd className="text-xs font-medium text-slate-500">Students placed</dd>
+                    <dd className="text-xs font-semibold text-slate-500">Students placed</dd>
                 </div>
             </dl>
         </div>

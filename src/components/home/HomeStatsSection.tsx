@@ -22,7 +22,7 @@ export default function HomeStatsSection() {
           <li key={i} className="text-center first:col-span-2 sm:first:col-span-1">
             <Icon className="mx-auto h-6 w-6 text-brand" aria-hidden="true" />
             <p className="mt-2 text-3xl font-extrabold leading-none tracking-tight text-white tabular-nums lg:text-4xl">{value}</p>
-            <p className="mt-2 text-sm text-blue-100">{label}</p>
+            <p className="mt-2 text-sm text-sky-100">{label}</p>
           </li>
         ))}
       </ul>

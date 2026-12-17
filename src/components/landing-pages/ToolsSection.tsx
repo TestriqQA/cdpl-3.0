@@ -57,7 +57,7 @@ export default function ToolsSection({ tools }: { tools: CourseLandingPage['tool
                     <h3 className={`${styles.display} text-2xl font-bold leading-tight`}>{tools.skillsHeading}</h3>
                     <ul className="mt-5 space-y-3.5">
                         {tools.skills.map((skill) => (
-                            <li key={skill} className="flex gap-3 leading-relaxed text-blue-50">
+                            <li key={skill} className="flex gap-3 leading-relaxed text-sky-50">
                                 <Check className="mt-1 h-4 w-4 shrink-0 text-brand" strokeWidth={3} aria-hidden />
                                 {skill}
                             </li>

@@ -21,7 +21,7 @@ export default function CourseAudience({ id, tone, data, courseName, sourceName 
               </IconTile>
               <h3 className="mt-4 text-base font-bold text-slate-900">{title}</h3>
               {description && (
-                <p className="mt-2 text-sm leading-relaxed text-slate-600">
+                <p className="mt-2 text-body-sm text-slate-600">
                   <Rich text={description} />
                 </p>
               )}

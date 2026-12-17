@@ -85,17 +85,17 @@ export default function CategoryCard({ category }: { category: UICategory }) {
                 {displayName}
             </h3>
 
-            <p className="mb-2 text-sm font-medium text-slate-800" itemProp="alternateName">
+            <p className="mb-2 text-sm font-semibold text-slate-800" itemProp="alternateName">
                 {seoSubline}
             </p>
 
-            <p className="mb-5 text-sm leading-relaxed text-slate-600" itemProp="description">
+            <p className="mb-5 text-body-sm text-slate-600" itemProp="description">
                 {category.description}
             </p>
 
             <div className="mt-auto pt-4 flex flex-wrap gap-2 items-center justify-between border-t border-slate-200/60">
                 {!category.comingSoon && (
-                    <span className="text-[13px] font-semibold text-slate-700">
+                    <span className="text-sm font-semibold text-slate-700">
                         {courseCount} {courseCount === 1 ? "Course" : "Courses"}
                     </span>
                 )}

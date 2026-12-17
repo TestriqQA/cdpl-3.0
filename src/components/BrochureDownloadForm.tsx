@@ -142,11 +142,11 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
 
   const SuccessMessage = () => (
     <div className="flex flex-col items-center justify-center h-full py-8 text-center">
-      <CheckCircle2 className="w-16 h-16 text-green-500 mb-6" />
-      <h3 className="text-2xl font-bold text-gray-900 mb-3">
+      <CheckCircle2 className="w-16 h-16 text-emerald-500 mb-6" />
+      <h3 className="text-2xl font-bold text-slate-900 mb-3">
         Syllabus Sent!
       </h3>
-      <p className="text-lg text-gray-600 mb-6">
+      <p className="text-lg text-slate-600 mb-6">
         The download link has been sent to your email address. This window will close automatically in 5 seconds.
       </p>
       <button
@@ -161,14 +161,14 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
 
   const FormFields = () => (
     <form onSubmit={handleSubmit} className="space-y-4">
-      <p className="text-sm text-gray-600 mb-4">
+      <p className="text-sm text-slate-600 mb-4">
         Fill out the form below to receive the comprehensive CDPL syllabus directly in your inbox.
       </p>
 
       {/* Full Name Input */}
       <div>
         <div className="relative">
-          <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4" />
+          <User className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-4 h-4" />
           <input
             type="text"
             maxLength={35}
@@ -177,21 +177,21 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
             onChange={handleChange}
             onBlur={() => validateFullName(formData.fullName)}
             required
-            className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-orange-500 focus:outline-none transition-all duration-300 ${errors.fullName ? 'border-red-500' : 'border-gray-300'
+            className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-orange-500 focus:outline-none transition-all duration-300 ${errors.fullName ? 'border-rose-500' : 'border-slate-300'
               }`}
             placeholder="Full Name *"
             style={{ color: '#1e293b' }}
           />
         </div>
         {errors.fullName && (
-          <p className="text-red-500 text-xs mt-1">{errors.fullName}</p>
+          <p className="text-rose-500 text-xs mt-1">{errors.fullName}</p>
         )}
       </div>
 
       {/* Email Input */}
       <div>
         <div className="relative">
-          <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4" />
+          <Mail className="absolute left-3 top-1/2 transform -translate-y-1/2 text-slate-400 w-4 h-4" />
           <input
             type="email"
             name="email"
@@ -199,14 +199,14 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
             onChange={handleChange}
             onBlur={() => validateEmail(formData.email)}
             required
-            className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-orange-500 focus:outline-none transition-all duration-300 ${errors.email ? 'border-red-500' : 'border-gray-300'
+            className={`w-full pl-10 pr-4 py-3 border rounded-lg focus:ring-2 focus:ring-orange-500 focus:outline-none transition-all duration-300 ${errors.email ? 'border-rose-500' : 'border-slate-300'
               }`}
             placeholder="Email Address *"
             style={{ color: '#1e293b' }}
           />
         </div>
         {errors.email && (
-          <p className="text-red-500 text-xs mt-1">{errors.email}</p>
+          <p className="text-rose-500 text-xs mt-1">{errors.email}</p>
         )}
       </div>
 
@@ -221,13 +221,13 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
             value={formData.phone}
             onChange={handlePhoneChange}
             onBlur={() => validatePhoneNumber(formData.phone)}
-            className={`phone-input-container ${errors.phone ? 'border-red-500' : ''
+            className={`phone-input-container ${errors.phone ? 'border-rose-500' : ''
               }`}
             placeholder="Mobile Number *"
           />
         </div>
         {errors.phone && (
-          <p className="text-red-500 text-xs mt-1">{errors.phone}</p>
+          <p className="text-rose-500 text-xs mt-1">{errors.phone}</p>
         )}
       </div>
 
@@ -235,7 +235,7 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full py-4 bg-gradient-to-r from-brand to-red-700 hover:from-brand hover:to-red-800 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+        className="w-full py-4 bg-gradient-to-r from-brand to-rose-700 hover:from-brand hover:to-rose-800 text-white font-bold rounded-xl shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
       >
         {isSubmitting ? (
           <>

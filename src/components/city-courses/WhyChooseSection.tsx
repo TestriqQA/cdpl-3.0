@@ -88,7 +88,7 @@ const WhyChooseSection: React.FC<WhyChooseSectionProps> = ({ data }) => {
               <span className="mt-2 w-fit rounded-full bg-orange-50 px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-orange-700">
                 {reason.stats}
               </span>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">{reason.description}</p>
+              <p className="mt-3 text-body-sm text-slate-600">{reason.description}</p>
             </li>
           );
         })}

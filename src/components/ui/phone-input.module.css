@@ -14,8 +14,8 @@
     display: flex;
     align-items: center;
     width: 100%;
-    border: 1px solid #d1d5db;
-    /* border-gray-300 */
+    border: 1px solid #cad5e2;
+    /* border-slate-300 */
     border-radius: 0.5rem;
     /* rounded-lg */
     padding: 0;
@@ -33,24 +33,24 @@
 }
 
 /* We need to use :global because the error class might be added dynamically or via prop string logic */
-.phone-input-container :global(.border-red-500) {
-    border-color: #ef4444;
-    /* border-red-500 */
+.phone-input-container :global(.border-rose-500) {
+    border-color: #ff2056;
+    /* border-rose-500 */
 }
 
 /* Alternative: if we pass the class to the container manually */
 .phone-input-container.error {
-    border-color: #ef4444;
+    border-color: #ff2056;
 }
 
 /* Style for the country select dropdown */
 .phone-input-container :global(.PhoneInputCountry) {
     margin: 0;
     padding: 0;
-    border-right: 1px solid #d1d5db;
+    border-right: 1px solid #cad5e2;
     /* Separator */
-    background-color: #f9fafb;
-    /* bg-gray-50 */
+    background-color: #f8fafc;
+    /* bg-slate-50 */
     border-top-left-radius: 0.5rem;
     border-bottom-left-radius: 0.5rem;
 }
@@ -67,8 +67,8 @@
 
 /* Style for the dropdown arrow */
 .phone-input-container :global(.PhoneInputCountrySelectArrow) {
-    color: #6b7280;
-    /* text-gray-500 */
+    color: #62748e;
+    /* text-slate-500 */
     margin-right: 0.5rem;
 }
 
@@ -111,7 +111,7 @@
 .phone-input-container :global(.PhoneInputInput) {
     width: 100%;
     padding: 0.75rem 1rem;
-    border: 1px solid #d1d5db;
+    border: 1px solid #cad5e2;
     border-radius: 0.5rem;
     font-size: 0.875rem;
     color: #1e293b;
@@ -128,5 +128,5 @@
 }
 
 .phone-input-container.error :global(.PhoneInputInput) {
-    border-color: #ef4444;
+    border-color: #ff2056;
 }

@@ -146,7 +146,7 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
 
     return (
         <div
-            className={`sticky top-[72px] lg:top-[72px] z-40 bg-gradient-to-r from-purple-600 via-blue-600 to-indigo-600 shadow-md transition-transform duration-300 ${isVisible ? "translate-y-0" : "-translate-y-full"
+            className={`sticky top-[72px] lg:top-[72px] z-40 bg-gradient-to-r from-violet-600 via-sky-600 to-indigo-600 shadow-md transition-transform duration-300 ${isVisible ? "translate-y-0" : "-translate-y-full"
                 }`}
         >
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -171,7 +171,7 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                         {/* All Blogs Link */}
                         <Link
                             href="/blog"
-                            className="whitespace-nowrap px-4 py-2 text-sm font-medium text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
+                            className="whitespace-nowrap px-4 py-2 text-sm font-semibold text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
                         >
                             All Blogs
                         </Link>
@@ -181,7 +181,7 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                             <Link
                                 key={category.slug}
                                 href={`/blog/category/${category.slug}`}
-                                className="whitespace-nowrap px-4 py-2 text-sm font-medium text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
+                                className="whitespace-nowrap px-4 py-2 text-sm font-semibold text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
                             >
                                 {category.name}
                             </Link>
@@ -190,7 +190,7 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                         {/* All Categories Link */}
                         <Link
                             href="/blog/categories"
-                            className="whitespace-nowrap px-4 py-2 text-sm font-medium text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
+                            className="whitespace-nowrap px-4 py-2 text-sm font-semibold text-white hover:bg-white/20 rounded-lg transition-all duration-200 flex-shrink-0 snap-center"
                         >
                             All Categories
                         </Link>
@@ -245,10 +245,10 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                                 {searchResults.length > 0 && (
                                     <div
                                         ref={searchResultsRef}
-                                        className="absolute top-full right-0 mt-2 w-96 bg-white rounded-xl shadow-2xl border border-gray-100 py-2 z-50 max-h-96 overflow-y-auto"
+                                        className="absolute top-full right-0 mt-2 w-96 bg-white rounded-xl shadow-2xl border border-slate-100 py-2 z-50 max-h-96 overflow-y-auto"
                                     >
-                                        <div className="px-4 py-2 border-b border-gray-100">
-                                            <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide">
+                                        <div className="px-4 py-2 border-b border-slate-100">
+                                            <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide">
                                                 Search Results ({searchResults.length})
                                             </p>
                                         </div>
@@ -257,16 +257,16 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                                                 key={post._id}
                                                 href={`/blog/${post.slug}`}
                                                 onClick={handleResultClick}
-                                                className="block px-4 py-3 hover:bg-purple-50 transition-colors duration-150"
+                                                className="block px-4 py-3 hover:bg-violet-50 transition-colors duration-150"
                                             >
-                                                <h4 className="text-sm font-semibold text-gray-900 mb-1 line-clamp-1">
+                                                <h4 className="text-sm font-semibold text-slate-900 mb-1 line-clamp-1">
                                                     {post.title}
                                                 </h4>
-                                                <p className="text-xs text-gray-600 line-clamp-2 mb-2">
+                                                <p className="text-xs text-slate-600 line-clamp-2 mb-2">
                                                     {post.excerpt}
                                                 </p>
-                                                <div className="flex items-center gap-2 text-xs text-gray-500">
-                                                    <span className="px-2 py-0.5 bg-purple-100 text-purple-700 rounded-full">
+                                                <div className="flex items-center gap-2 text-xs text-slate-500">
+                                                    <span className="px-2 py-0.5 bg-violet-100 text-violet-700 rounded-full">
                                                         {post.category?.name}
                                                     </span>
                                                     <span>•</span>
@@ -275,10 +275,10 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                                             </Link>
                                         ))}
                                         {searchQuery.trim().length > 0 && (
-                                            <div className="px-4 py-3 border-t border-gray-100">
+                                            <div className="px-4 py-3 border-t border-slate-100">
                                                 <button
                                                     onClick={handleSearchSubmit}
-                                                    className="text-sm text-purple-600 hover:text-purple-700 font-medium"
+                                                    className="text-sm text-violet-600 hover:text-violet-700 font-semibold"
                                                 >
                                                     View all results for &quot;{searchQuery}&quot; →
                                                 </button>
@@ -291,9 +291,9 @@ const BlogCategoryMenuClient = ({ allPosts, allCategories }: BlogCategoryMenuCli
                                 {searchQuery.trim().length > 0 && searchResults.length === 0 && (
                                     <div
                                         ref={searchResultsRef}
-                                        className="absolute top-full right-0 mt-2 w-96 bg-white rounded-xl shadow-2xl border border-gray-100 py-4 px-4 z-50"
+                                        className="absolute top-full right-0 mt-2 w-96 bg-white rounded-xl shadow-2xl border border-slate-100 py-4 px-4 z-50"
                                     >
-                                        <p className="text-sm text-gray-600 text-center">
+                                        <p className="text-sm text-slate-600 text-center">
                                             No results found for &quot;{searchQuery}&quot;
                                         </p>
                                     </div>

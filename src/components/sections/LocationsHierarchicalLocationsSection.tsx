@@ -53,10 +53,10 @@ export default function LocationsHierarchicalLocationsSection({ data }: Props) {
             <MapPin className="h-4 w-4" aria-hidden="true" />
             Our locations
           </span>
-          <h2 id="locations-directory-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="locations-directory-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Browse our <span className="text-brand">locations</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Pick your city to see the courses we run there, on campus at Mira Road or in live-online batches.
           </p>
         </div>
@@ -97,7 +97,7 @@ export default function LocationsHierarchicalLocationsSection({ data }: Props) {
                     <li key={type}>
                       <Link
                         href={toHref(city.links[type])}
-                        className="group flex items-center justify-between py-2.5 text-sm font-medium text-slate-700 transition-colors hover:text-brand"
+                        className="group flex items-center justify-between py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:text-brand"
                       >
                         <span>
                           {label}

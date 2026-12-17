@@ -7,7 +7,7 @@ const REASONS = [
     Icon: Award,
     title: 'Industry Expert Trainers',
     description: 'Learn from professionals with extensive experience at top companies like Google, Microsoft, and Amazon.',
-    card: 'bg-navy text-blue-100',
+    card: 'bg-navy text-sky-100',
     heading: 'text-white',
     tile: 'bg-white/15 text-white',
   },

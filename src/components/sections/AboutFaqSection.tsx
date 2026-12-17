@@ -9,7 +9,7 @@ export default function AboutFaqSection() {
             subtitle="Everything you need to know about our industry-aligned, job-ready programs, designed to help you launch or upskill your tech career."
             items={ABOUT_FAQS}
             categories={ABOUT_FAQ_CATEGORIES}
-            className="bg-gray-50"
+            className="bg-slate-50"
         />
     );
 }

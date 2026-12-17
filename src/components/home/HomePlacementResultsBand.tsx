@@ -35,7 +35,7 @@ export default function HomePlacementResultsBand() {
             <h2 id="home-students-heading" className="text-3xl font-bold leading-tight text-white sm:text-4xl">
               Where Our <span className="text-brand">Students</span> Work
             </h2>
-            <p className="mt-4 leading-relaxed text-blue-100">
+            <p className="mt-4 leading-relaxed text-sky-100">
               Some of our learners and the companies they joined after training with us.
             </p>
             <Link

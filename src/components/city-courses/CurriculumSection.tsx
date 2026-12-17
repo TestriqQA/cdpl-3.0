@@ -68,7 +68,7 @@ const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
 
         {current && (
           <p className="mt-5 text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-sm font-medium text-slate-600">
+            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-sm font-semibold text-slate-600">
               <BookOpen className="h-4 w-4 text-slate-500" aria-hidden="true" />
               {totalWeeks} {totalWeeks === 1 ? "Module" : "Modules"}
             </span>
@@ -96,8 +96,8 @@ const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
                     {w.number || String(idx + 1)}
                   </span>
                   <div className="min-w-0">
-                    <h3 className="text-lg font-bold leading-snug text-slate-900 sm:text-xl">{w.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">{w.description}</p>
+                    <h3 className="text-title text-slate-900 sm:text-xl">{w.title}</h3>
+                    <p className="mt-2 text-body-sm text-slate-600 sm:text-base">{w.description}</p>
                   </div>
                 </div>
 
@@ -109,7 +109,7 @@ const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
                   {Array.isArray(w.deliverables) && w.deliverables.length > 0 ? (
                     <ul className="mt-3 space-y-2.5">
                       {w.deliverables.map((d: string, i: number) => (
-                        <li key={i} className="flex items-start gap-2.5 text-sm font-medium text-slate-700">
+                        <li key={i} className="flex items-start gap-2.5 text-sm font-semibold text-slate-700">
                           <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-brand" aria-hidden="true" />
                           <span className="leading-snug">{d}</span>
                         </li>
@@ -124,7 +124,7 @@ const CurriculumSection: React.FC<CurriculumSectionProps> = ({ data }) => {
           </ol>
         ) : (
           <div className={`${CARD} p-8 text-center text-slate-600`}>
-            <p className="text-lg font-medium">Select a track to view its detailed curriculum.</p>
+            <p className="text-lg font-semibold">Select a track to view its detailed curriculum.</p>
           </div>
         )}
       </div>

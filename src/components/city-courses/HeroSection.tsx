@@ -108,7 +108,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
                         </span>
 
                         {/* BLG-089: no inline fontFamily; the H1 uses the site's Inter font. */}
-                        <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-4xl xl:text-5xl">
+                        <h1 className="text-display text-slate-900">
                             {renderHeroTitle(heroContent.title, data.courseName)}
                         </h1>
 
@@ -155,7 +155,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
                                 {heroContent.certifications.map((cert, i) => (
                                     <li
                                         key={i}
-                                        className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-sm font-medium text-slate-800"
+                                        className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50 px-3 py-1 text-sm font-semibold text-slate-800"
                                     >
                                         <Award className="h-4 w-4 text-brand" aria-hidden="true" />
                                         {cert}
@@ -190,7 +190,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ data }) => {
                             {heroContent.landmarks.map((lm, i) => (
                                 <li
                                     key={i}
-                                    className={`${CARD} flex items-center justify-center gap-2 px-4 py-3 text-center text-sm font-medium text-slate-700`}
+                                    className={`${CARD} flex items-center justify-center gap-2 px-4 py-3 text-center text-sm font-semibold text-slate-700`}
                                 >
                                     <MapPin className="h-4 w-4 shrink-0 text-brand" aria-hidden="true" />
                                     {lm}

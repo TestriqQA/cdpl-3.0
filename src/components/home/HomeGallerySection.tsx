@@ -88,7 +88,7 @@ export default function HomeGallerySection() {
               />
               <div className="absolute inset-x-0 bottom-0 bg-navy/90 px-5 py-3">
                 <p className="truncate font-semibold text-white">{p.title}</p>
-                <p className="text-sm text-blue-100">{p.place}</p>
+                <p className="text-sm text-sky-100">{p.place}</p>
               </div>
             </li>
           ))}

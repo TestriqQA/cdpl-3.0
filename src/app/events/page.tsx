@@ -30,13 +30,13 @@ const CATEGORY_STYLES: Record<
   string,
   { badgeBg: string; btnBg: string; text: string }
 > = {
-  "AI & Machine Learning": { badgeBg: "bg-purple-600", btnBg: "bg-purple-600", text: "text-purple-600" },
-  "Software Testing": { badgeBg: "bg-green-600", btnBg: "bg-green-600", text: "text-green-600" },
-  "Data Science": { badgeBg: "bg-blue-600", btnBg: "bg-blue-600", text: "text-blue-600" },
+  "AI & Machine Learning": { badgeBg: "bg-violet-600", btnBg: "bg-violet-600", text: "text-violet-600" },
+  "Software Testing": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
+  "Data Science": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
   "Academic Training": { badgeBg: "bg-brand", btnBg: "bg-brand", text: "text-brand" },
-  "Web Development": { badgeBg: "bg-cyan-600", btnBg: "bg-cyan-600", text: "text-cyan-600" },
-  "Industrial Training": { badgeBg: "bg-teal-600", btnBg: "bg-teal-600", text: "text-teal-600" },
-  "Corporate Training": { badgeBg: "bg-pink-600", btnBg: "bg-pink-600", text: "text-pink-600" },
+  "Web Development": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
+  "Industrial Training": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
+  "Corporate Training": { badgeBg: "bg-rose-600", btnBg: "bg-rose-600", text: "text-rose-600" },
   Technology: { badgeBg: "bg-indigo-600", btnBg: "bg-indigo-600", text: "text-indigo-600" },
 };
 
@@ -133,7 +133,7 @@ export default async function EventsPage() {
         <JsonLd key={`events-schema-${index}`} id={`events-schema-${index}`} schema={schema} />
       ))}
 
-      <div className="min-h-screen bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-50">
+      <div className="min-h-screen bg-gradient-to-br from-violet-50 via-sky-50 to-indigo-50">
         <EventsPastEventsHeroSection />
         <PastEventsLazySections
           featuredEvents={featuredEvents}

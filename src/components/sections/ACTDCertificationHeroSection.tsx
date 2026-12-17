@@ -61,7 +61,7 @@ export default function ACTDCertificationHeroSection() {
               ACTD Certification <span className="text-brand">by CDPL</span>
             </h1>
 
-            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
+            <p className="mt-4 max-w-2xl text-body text-slate-600 md:text-lg md:leading-8">
               Master <strong className="text-slate-800">Agile</strong>, <strong className="text-slate-800">Cloud</strong> and{" "}
               <strong className="text-slate-800">Test-Driven Development</strong>. Learn through sprints, labs, mentor
               reviews, and a capstone that proves your skills to recruiters.
@@ -85,7 +85,7 @@ export default function ACTDCertificationHeroSection() {
               </a>
             </div>
 
-            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-[15px] text-slate-700 sm:text-base">
+            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-base text-slate-700 sm:text-base">
               {HIGHLIGHTS.map((t) => (
                 <li key={t} className="flex items-start gap-3">
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200">
@@ -112,7 +112,7 @@ export default function ACTDCertificationHeroSection() {
                 quality={60}
                 priority
               />
-              <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-slate-600">
+              <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-semibold text-slate-600">
                 <BadgeCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                 CDPL is an ACTD-accredited training institution
               </figcaption>

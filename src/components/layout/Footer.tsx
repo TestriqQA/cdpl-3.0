@@ -146,7 +146,7 @@ const POLICIES: FooterItem[] = [
   { label: 'Cancellation/Refund Policy', href: '/cancellation-refund-policy' },
 ];
 
-const LINK = 'inline-block py-1 text-sm leading-snug text-blue-100/80 transition-colors hover:text-white';
+const LINK = 'inline-block py-1 text-sm leading-snug text-sky-100/80 transition-colors hover:text-white';
 const TILE = 'grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand text-white';
 
 /** Column heading: white text over a short orange line. */
@@ -178,7 +178,7 @@ export default function Footer() {
             <Image src="/cdpl-logo.png" alt="Cinute Digital logo" width={56} height={56} />
             <div>
               <p className="text-2xl font-bold tracking-tight">Cinute Digital</p>
-              <p className="mt-0.5 text-sm text-blue-100/80">Software Testing, Data Science &amp; AI training</p>
+              <p className="mt-0.5 text-sm text-sky-100/80">Software Testing, Data Science &amp; AI training</p>
             </div>
           </div>
           <ul className="flex gap-2.5">
@@ -196,7 +196,7 @@ export default function Footer() {
         <address className="mt-8 grid gap-6 rounded-2xl bg-white/[0.07] p-5 not-italic sm:p-6 lg:grid-cols-[1.7fr_1fr_1fr] lg:gap-8">
           <a href={BUSINESS_INFO.maps.place} title="View Head Office Location on Google Maps" className="group flex items-center gap-4">
             <span className={TILE}><MapPin className="h-5 w-5" aria-hidden="true" /></span>
-            <span className="text-sm leading-relaxed text-blue-100 transition-colors group-hover:text-white">{CAMPUS_ADDRESS}</span>
+            <span className="text-sm leading-relaxed text-sky-100 transition-colors group-hover:text-white">{CAMPUS_ADDRESS}</span>
           </a>
           <div className="flex items-center gap-4">
             <span className={TILE}><Phone className="h-5 w-5" aria-hidden="true" /></span>
@@ -250,7 +250,7 @@ export default function Footer() {
 
       {/* Copyright and policies */}
       <div className="bg-[#122e54]">
-        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 pr-20 text-xs leading-relaxed text-blue-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 pr-20 text-xs leading-relaxed text-sky-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
           <p>© 2026 Cinute Digital Private Limited. All Rights Reserved. ISO 9001:2015 (QMS) 27001:2013 (ISMS) Certified Company.</p>
           <ul className="flex shrink-0 flex-wrap gap-x-5 gap-y-1">
             {POLICIES.map((l) => (

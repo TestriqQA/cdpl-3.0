@@ -61,8 +61,8 @@ export default defineType({
             title: 'Color Theme',
             type: 'object',
             fields: [
-                defineField({ name: 'bg', title: 'Background Class (e.g. bg-blue-100)', type: 'string' }),
-                defineField({ name: 'text', title: 'Text Class (e.g. text-blue-700)', type: 'string' }),
+                defineField({ name: 'bg', title: 'Background Class (e.g. bg-sky-100)', type: 'string' }),
+                defineField({ name: 'text', title: 'Text Class (e.g. text-sky-700)', type: 'string' }),
             ]
         }),
         // BLG-137: per-category SEO metadata for category archive pages.

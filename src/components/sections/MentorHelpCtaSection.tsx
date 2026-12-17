@@ -42,7 +42,7 @@ export default function MentorHelpCtaSection({
 
   return (
     <section
-      className={`relative isolate bg-white text-neutral-900 ${className}`}
+      className={`relative isolate bg-white text-slate-900 ${className}`}
       aria-label="CDPL Mentorship call to action"
     >
       {/* Ambient brand waves (purely decorative) */}
@@ -83,7 +83,7 @@ export default function MentorHelpCtaSection({
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         {/* Frame with background illustration and glow */}
         <div
-          className="relative overflow-hidden rounded-3xl border border-neutral-200 shadow-[0_24px_80px_-30px_rgba(0,0,0,0.45)]"
+          className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-[0_24px_80px_-30px_rgba(0,0,0,0.45)]"
           style={{
             backgroundImage: `
               radial-gradient(1200px 520px at 18% 30%, rgba(255,140,0,0.18) 0%, rgba(255,184,77,0.10) 35%, rgba(255,255,255,0) 70%),
@@ -110,11 +110,11 @@ export default function MentorHelpCtaSection({
 
           {/* Main content */}
           <div className="relative px-6 pb-10 pt-6 sm:px-10 md:px-12 lg:px-16">
-            <h2 className="max-w-3xl text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl md:text-[34px]">
+            <h2 className="max-w-3xl text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl md:text-4xl">
               <BrandHighlighted text={title} />
             </h2>
 
-            <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-neutral-700">
+            <p className="mt-2 max-w-2xl text-base leading-relaxed text-slate-700">
               {subtitle}
             </p>
 
@@ -124,7 +124,7 @@ export default function MentorHelpCtaSection({
                 onClick={() => setIsModalOpen(true)}
                 className="group inline-flex items-center gap-2 rounded-full text-white transition-transform active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-orange-500
                            whitespace-nowrap overflow-hidden text-ellipsis
-                           text-[13px] leading-none px-4 py-2 min-h-[40px]
+                           text-sm leading-none px-4 py-2 min-h-[40px]
                            sm:text-sm sm:leading-normal sm:px-5 sm:py-2 cursor-pointer"
                 style={{
                   fontSize: ".74rem",
@@ -141,7 +141,7 @@ export default function MentorHelpCtaSection({
               <Link
                 href="#mentors-impact"
                 onClick={handleAnchorClick}
-                className="inline-flex items-center gap-2 text-sm font-semibold text-neutral-900 underline underline-offset-4 decoration-neutral-300 hover:decoration-neutral-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-neutral-300"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-slate-900 underline underline-offset-4 decoration-slate-300 hover:decoration-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-slate-300"
                 aria-label="Browse CDPL mentor directory"
               >
                 Browse mentors
@@ -149,7 +149,7 @@ export default function MentorHelpCtaSection({
             </div>
 
             {/* Chips */}
-            <ul className="mt-6 flex flex-wrap items-center gap-2 text-[12px] font-medium text-neutral-800">
+            <ul className="mt-6 flex flex-wrap items-center gap-2 text-xs font-semibold text-slate-800">
               <Chip>AI/ML</Chip>
               <Chip>Data Science</Chip>
               <Chip>Full-Stack</Chip>
@@ -161,12 +161,12 @@ export default function MentorHelpCtaSection({
 
           {/* Bottom ticker */}
           <div className="relative">
-            <div className="h-px w-full bg-gradient-to-r from-transparent via-neutral-200 to-transparent" />
+            <div className="h-px w-full bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
             <Ticker />
           </div>
 
           {/* Footer slim proof line */}
-          <div className="relative flex flex-wrap items-center gap-x-4 gap-y-2 px-6 pb-6 pt-3 text-xs text-neutral-600 sm:px-10 md:px-12 lg:px-16">
+          <div className="relative flex flex-wrap items-center gap-x-4 gap-y-2 px-6 pb-6 pt-3 text-xs text-slate-600 sm:px-10 md:px-12 lg:px-16">
             <div className="inline-flex items-center gap-2">
               <Shield className="h-3.5 w-3.5" />
               <span>Real projects • Code reviews • Placement support</span>
@@ -218,7 +218,7 @@ function BrandHighlighted({ text }: { text: string }) {
 function Ribbon({ children }: { children: React.ReactNode }) {
   return (
     <div
-      className="inline-flex select-none items-center rounded-full border border-neutral-200 bg-white/90 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand shadow-sm"
+      className="inline-flex select-none items-center rounded-full border border-slate-200 bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand shadow-sm"
       style={{
         background:
           "linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.9))",
@@ -231,14 +231,14 @@ function Ribbon({ children }: { children: React.ReactNode }) {
 
 function Chip({ children }: { children: React.ReactNode }) {
   return (
-    <li className="inline-flex items-center rounded-full border border-neutral-200 bg-white/80 px-3 py-1">
+    <li className="inline-flex items-center rounded-full border border-slate-200 bg-white/80 px-3 py-1">
       {children}
     </li>
   );
 }
 
 function DotDivider() {
-  return <span aria-hidden className="mx-1 text-neutral-300">•</span>;
+  return <span aria-hidden className="mx-1 text-slate-300">•</span>;
 }
 
 const TICKER_ITEMS = [
@@ -265,7 +265,7 @@ function Ticker() {
       }}
     >
       {/* 4 copies: each half (2 copies) must be wider than the box, or a gap shows before the loop. */}
-      <div className="w-max animate-[marquee_60s_linear_infinite] motion-reduce:animate-none whitespace-nowrap py-2 text-[12px] text-neutral-700">
+      <div className="w-max animate-[marquee_60s_linear_infinite] motion-reduce:animate-none whitespace-nowrap py-2 text-xs text-slate-700">
         {[0, 1, 2, 3].map((copy) =>
           TICKER_ITEMS.map((item) => (
             <span key={`${copy}-${item}`} className="mx-3" aria-hidden={copy > 0 || undefined}>

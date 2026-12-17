@@ -65,7 +65,7 @@ function VideoCard({ v }: { v: VideoTestimonial }) {
 
       <div className="p-3">
         <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-2">
-          <h3 className="text-xs font-semibold leading-snug text-slate-900 sm:text-[13px]">{v.title}</h3>
+          <h3 className="text-xs font-semibold leading-snug text-slate-900 sm:text-sm">{v.title}</h3>
           <span className="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-slate-800">
             <Star className="h-3.5 w-3.5 fill-amber-400 stroke-amber-400" aria-hidden="true" />
             {(v.rating ?? 5).toFixed(1)}
@@ -75,7 +75,7 @@ function VideoCard({ v }: { v: VideoTestimonial }) {
         {v.tags?.length ? (
           <ul className="mt-2 hidden flex-wrap gap-1 sm:flex">
             {v.tags.slice(0, 3).map((t) => (
-              <li key={t} className="rounded-full bg-orange-50 px-2 py-0.5 text-[11px] font-medium text-orange-700 ring-1 ring-orange-100">
+              <li key={t} className="rounded-full bg-orange-50 px-2 py-0.5 text-xs font-semibold text-orange-700 ring-1 ring-orange-100">
                 {t}
               </li>
             ))}
@@ -96,10 +96,10 @@ export default function ReviewsVideoSection() {
             <Video className="h-4 w-4" aria-hidden="true" />
             Video Stories
           </span>
-          <h2 id="reviews-videos-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          <h2 id="reviews-videos-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
             Real outcomes, <span className="text-brand">in their own words</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Short stories from learners who used CDPL&apos;s mentor-led tracks and live projects to
             secure interviews and offers.
           </p>

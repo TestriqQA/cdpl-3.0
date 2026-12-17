@@ -31,12 +31,12 @@ export default function HubPath({ id, tone, data, sourceName }: SectionProps<Hub
 
             <div className="min-w-0">
               <h3 className="text-lg font-bold text-slate-900">{stage.title}</h3>
-              <p className="mt-1 text-sm leading-relaxed text-slate-600">
+              <p className="mt-1 text-body-sm text-slate-600">
                 <Rich text={stage.description} />
               </p>
               <ul className="mt-3 flex flex-wrap gap-1.5">
                 {stage.topics.map((t) => (
-                  <li key={t} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
+                  <li key={t} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
                     {t}
                   </li>
                 ))}

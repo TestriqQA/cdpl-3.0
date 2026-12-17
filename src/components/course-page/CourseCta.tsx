@@ -36,7 +36,7 @@ export default function CourseCta({
                   {data.eyebrow}
                 </span>
               )}
-              <h2 id={`${id}-heading`} className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+              <h2 id={`${id}-heading`} className="mt-3 text-headline">
                 <Heading text={data.heading} accentClassName="text-white underline decoration-white/50 decoration-4 underline-offset-4" />
               </h2>
               {data.intro && (

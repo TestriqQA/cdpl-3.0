@@ -24,7 +24,7 @@ export default function AffiliateContentSection() {
                 {/* Article */}
                 <div className="lg:col-span-7">
                     <AffiliateSectionHeader id="why-join-heading" eyebrow="The program" title="Why Join the CDPL Affiliate" accent="Partner Program?" />
-                    <div className="mt-6 space-y-5 text-[17px] leading-8 text-slate-600">
+                    <div className="mt-6 space-y-5 text-lg leading-8 text-slate-600">
                         <p>
                             The <strong className="text-slate-900">CDPL Affiliate Program</strong> is designed for content creators, educators, tech influencers, and digital marketers who want to monetize their audience by promoting high-quality <strong className="text-slate-900">IT training and certification courses</strong>. As a partner, you can earn substantial recurring commissions by referring students to our industry-leading programs in <strong className="text-slate-900">Software Testing (Manual & Automation)</strong>, <strong className="text-slate-900">Data Science</strong>, <strong className="text-slate-900">Full-Stack Development</strong>, and <strong className="text-slate-900">Cloud Computing</strong>.
                         </p>

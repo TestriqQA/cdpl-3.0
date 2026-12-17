@@ -60,10 +60,10 @@ export default function ReviewsByCourseSection() {
             <MessageSquareQuote className="h-4 w-4" aria-hidden="true" />
             Reviews by Course
           </span>
-          <h2 id="course-reviews-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
+          <h2 id="course-reviews-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
             What learners say about <span className="text-brand">each course</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-gray-600">
+          <p className="mt-4 text-lg leading-relaxed text-slate-600">
             Reviews our learners posted on Google, grouped by the course they took.
           </p>
         </div>

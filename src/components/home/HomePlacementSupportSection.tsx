@@ -35,7 +35,7 @@ export default function HomePlacementSupportSection() {
           <h2 id="placement-support-heading" className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
             Support Beyond the <span className="text-brand">Classroom</span>
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
+          <p className="mt-4 text-lg text-slate-600">
             When you are ready to apply, our placement team helps you prepare, from your resume to your interviews.
           </p>
         </div>
@@ -57,7 +57,7 @@ export default function HomePlacementSupportSection() {
                 </span>
                 <h3 className="text-lg font-bold leading-snug text-slate-900">{s.title}</h3>
               </div>
-              <p className="mt-3 leading-relaxed text-gray-600">{s.description}</p>
+              <p className="mt-3 leading-relaxed text-slate-600">{s.description}</p>
             </div>
           ))}
         </div>

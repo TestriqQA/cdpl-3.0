@@ -9,7 +9,7 @@ import { ServiceSectionHeader } from './service-detail-shared';
  */
 export default function ServiceDetailPastEventsSection({ events }: { events: ServiceEvent[] }) {
   return (
-    <section className="bg-gray-50 py-12 lg:py-16" aria-labelledby="past-events-heading">
+    <section className="bg-slate-50 py-12 lg:py-16" aria-labelledby="past-events-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ServiceSectionHeader
           id="past-events-heading"
@@ -30,7 +30,7 @@ export default function ServiceDetailPastEventsSection({ events }: { events: Ser
                   {event.category}
                 </span>
 
-                <h3 className="mt-4 line-clamp-2 text-lg font-bold leading-snug text-gray-900 transition-colors group-hover:text-brand">
+                <h3 className="mt-4 line-clamp-2 text-title text-slate-900 transition-colors group-hover:text-brand">
                   {event.title}
                 </h3>
 
@@ -49,7 +49,7 @@ export default function ServiceDetailPastEventsSection({ events }: { events: Ser
                   </li>
                 </ul>
 
-                <p className="mt-4 line-clamp-3 text-sm leading-relaxed text-slate-700">{event.purpose}</p>
+                <p className="mt-4 line-clamp-3 text-body-sm text-slate-700">{event.purpose}</p>
 
                 <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-brand">
                   View Full Details

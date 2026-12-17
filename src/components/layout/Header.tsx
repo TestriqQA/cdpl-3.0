@@ -60,7 +60,7 @@ function NavDropdownPanel({
       aria-label={label}
       className="absolute left-0 top-full z-50 w-44 overflow-hidden rounded-b-2xl border-t-4 border-brand bg-white p-2 shadow-2xl"
     >
-      <p className="px-3 pb-1.5 pt-1 text-xs font-semibold uppercase tracking-wider text-gray-500">{label}</p>
+      <p className="px-3 pb-1.5 pt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">{label}</p>
       {links.map(({ label: text, href }) => {
         const active = pathname === href || pathname.startsWith(`${href}/`);
         return (
@@ -70,14 +70,14 @@ function NavDropdownPanel({
             title={text}
             role="menuitem"
             aria-current={active ? "page" : undefined}
-            className={`group flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium outline-none transition-colors ${active
+            className={`group flex items-center justify-between rounded-lg px-3 py-2 text-sm font-semibold outline-none transition-colors ${active
               ? "bg-orange-50 text-brand"
-              : "text-gray-700 hover:bg-orange-50 hover:text-brand focus-visible:bg-orange-50 focus-visible:text-brand"
+              : "text-slate-700 hover:bg-orange-50 hover:text-brand focus-visible:bg-orange-50 focus-visible:text-brand"
               }`}
           >
             {text}
             <ChevronRight
-              className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 ${active ? "text-brand" : "text-gray-400 group-hover:text-brand"}`}
+              className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 ${active ? "text-brand" : "text-slate-400 group-hover:text-brand"}`}
               aria-hidden="true"
             />
           </Link>
@@ -265,7 +265,7 @@ const Header = () => {
 
 
   return (
-    <header className="relative bg-gradient-to-r from-white via-white to-slate-50 border-b border-gray-200/50 shadow-[0_2px_8px_-4px_rgba(15,23,42,0.05)]">
+    <header className="relative bg-gradient-to-r from-white via-white to-slate-50 border-b border-slate-200/50 shadow-[0_2px_8px_-4px_rgba(15,23,42,0.05)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-3 sm:py-1">
           {/* Logo */}
@@ -274,12 +274,12 @@ const Header = () => {
               <div className="rounded-lg">
                 <Image src="/cdpl-logo.png" alt="CDPL Logo" title="CDPL Logo" width={40} height={40} className="w-10 h-10 sm:w-12 sm:h-12 xl:w-14 xl:h-14" priority={true} />
               </div>
-              <span className="text-[19px] sm:text-xl xl:text-2xl font-bold text-brand">Cinute Digital</span>
+              <span className="text-xl sm:text-xl xl:text-2xl font-bold text-brand">Cinute Digital</span>
             </Link>
           </div>
 
           <nav className="hidden lg:flex items-center justify-start">
-            <Link href="/" title="Home" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname === "/" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/" title="Home" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname === "/" ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Home">Home</span>
             </Link>
 
@@ -288,7 +288,7 @@ const Header = () => {
               <button
                 ref={coursesButtonRef}
                 type="button"
-                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${isCoursesMenuOpen ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
+                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${isCoursesMenuOpen ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}
                 onMouseEnter={openMega}
                 onMouseLeave={() => scheduleClose()}
                 onClick={toggleMega}
@@ -321,15 +321,15 @@ const Header = () => {
               )}
             </div>
 
-            <Link href="/services" title="Services" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/services") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/services" title="Services" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/services") ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Services">Services</span>
             </Link>
 
-            <Link href="/events" title="Events" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/events") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/events" title="Events" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/events") ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Event">Event</span>
             </Link>
 
-            <Link href="/mentors" title="Mentors" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/mentors") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/mentors" title="Mentors" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/mentors") ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Mentors">Mentors</span>
             </Link>
 
@@ -348,7 +348,7 @@ const Header = () => {
                     });
                   }
                 }}
-                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/jobs") && pathname !== "/jobs/careers" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
+                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/jobs") && pathname !== "/jobs/careers" ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}
                 aria-haspopup="menu"
                 aria-expanded={isJobsOpen}
                 aria-controls="jobs-menu"
@@ -377,7 +377,7 @@ const Header = () => {
                     });
                   }
                 }}
-                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname === "/jobs/careers" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
+                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname === "/jobs/careers" ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}
                 aria-haspopup="menu"
                 aria-expanded={isAboutOpen}
                 aria-controls="about-menu"
@@ -391,10 +391,10 @@ const Header = () => {
               )}
             </div>
 
-            <Link href="/blog" title="Blog" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/blog") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/blog" title="Blog" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/blog") ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Blog">Blog</span>
             </Link>
-            <Link href="/contact-us" title="Contact Us" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/contact-us") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+            <Link href="/contact-us" title="Contact Us" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/contact-us") ? "text-brand font-semibold" : "text-slate-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Contact">Contact</span>
             </Link>
           </nav>
@@ -414,7 +414,7 @@ const Header = () => {
             <button
               ref={mobileToggleRef}
               onClick={toggleMenu}
-              className="text-gray-700 hover:text-brand p-2"
+              className="text-slate-700 hover:text-brand p-2"
               aria-label="Toggle menu"
             >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -426,7 +426,7 @@ const Header = () => {
       {/* Mobile Menu */}
       {
         isMenuOpen && (
-          <div ref={mobileMenuRef} className="lg:hidden bg-white border-t border-gray-100 max-h-[calc(100vh-73px)] overflow-y-auto shadow-xl">
+          <div ref={mobileMenuRef} className="lg:hidden bg-white border-t border-slate-100 max-h-[calc(100vh-73px)] overflow-y-auto shadow-xl">
             <MobileMenuContent closeMenu={toggleMenu} openEnquire={() => { setIsEnquireModalOpen(true); }} />
           </div>
         )

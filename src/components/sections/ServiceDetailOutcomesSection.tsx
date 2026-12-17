@@ -49,7 +49,7 @@ export default function ServiceDetailOutcomesSection({ service }: { service: Ser
   const mix = (t: number) => `color-mix(in srgb, ${TO} ${Math.round(100 * t)}%, ${FROM})`;
 
   return (
-    <section className="bg-gray-50 py-12 lg:py-16" aria-labelledby="outcomes-heading">
+    <section className="bg-slate-50 py-12 lg:py-16" aria-labelledby="outcomes-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <ServiceSectionHeader
           id="outcomes-heading"

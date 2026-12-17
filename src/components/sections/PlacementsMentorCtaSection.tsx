@@ -21,7 +21,7 @@ export default function PlacementsMentorCtaSection() {
                             Join a cohort, build production-grade projects, and get referred to{" "}
                             <span className="font-semibold text-white">hiring partners</span>.
                         </p>
-                        <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
+                        <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
                             {["Mentor-led placements", "Real projects", "Interview prep"].map((item) => (
                                 <li key={item} className="inline-flex items-center gap-1.5">
                                     <CircleCheck className="h-4 w-4" aria-hidden="true" />

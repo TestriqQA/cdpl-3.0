@@ -22,13 +22,13 @@ export type AllEvent = {
 };
 
 const CATEGORY_STYLES: Record<string, { badgeBg: string; btnBg: string; text: string }> = {
-  "AI & Machine Learning": { badgeBg: "bg-purple-600", btnBg: "bg-purple-600", text: "text-purple-600" },
-  "Software Testing": { badgeBg: "bg-green-600", btnBg: "bg-green-600", text: "text-green-600" },
-  "Data Science": { badgeBg: "bg-blue-600", btnBg: "bg-blue-600", text: "text-blue-600" },
+  "AI & Machine Learning": { badgeBg: "bg-violet-600", btnBg: "bg-violet-600", text: "text-violet-600" },
+  "Software Testing": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
+  "Data Science": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
   "Academic Training": { badgeBg: "bg-brand", btnBg: "bg-brand", text: "text-brand" },
-  "Web Development": { badgeBg: "bg-cyan-600", btnBg: "bg-cyan-600", text: "text-cyan-600" },
-  "Industrial Training": { badgeBg: "bg-teal-600", btnBg: "bg-teal-600", text: "text-teal-600" },
-  "Corporate Training": { badgeBg: "bg-pink-600", btnBg: "bg-pink-600", text: "text-pink-600" },
+  "Web Development": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
+  "Industrial Training": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
+  "Corporate Training": { badgeBg: "bg-rose-600", btnBg: "bg-rose-600", text: "text-rose-600" },
   Technology: { badgeBg: "bg-indigo-600", btnBg: "bg-indigo-600", text: "text-indigo-600" },
 };
 const FALLBACK = { badgeBg: "bg-slate-700", btnBg: "bg-slate-700", text: "text-slate-700" };
@@ -126,7 +126,7 @@ export default function EventsPastEventsAllEventsSection({
               key={event.id}
               className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-shadow duration-300 ${cardMinHClass}`}
             >
-              <div className="relative h-48 bg-gradient-to-br from-purple-100 to-blue-100">
+              <div className="relative h-48 bg-gradient-to-br from-violet-100 to-sky-100">
                 <div className="absolute inset-0 flex items-center justify-center">
                   {event.heroImageUrl ? (
                     <Image
@@ -138,7 +138,7 @@ export default function EventsPastEventsAllEventsSection({
                       className="w-full h-full object-cover"
                     />
                   ) : (
-                    <Calendar className="w-16 h-16 text-purple-300" />
+                    <Calendar className="w-16 h-16 text-violet-300" />
                   )}
                 </div>
                 <div className="absolute top-4 left-4">
@@ -149,7 +149,7 @@ export default function EventsPastEventsAllEventsSection({
               </div>
 
               <div className="p-6 flex flex-col h-[calc(100%-12rem)]">
-                <h3 className="text-xl font-bold text-gray-900 mb-1 line-clamp-2">
+                <h3 className="text-xl font-bold text-slate-900 mb-1 line-clamp-2">
                   {event.title}
                 </h3>
 
@@ -159,18 +159,18 @@ export default function EventsPastEventsAllEventsSection({
                   </p>
                 ) : null}
 
-                <div className="space-y-2 mb-4 text-sm text-gray-600">
+                <div className="space-y-2 mb-4 text-sm text-slate-600">
                   <div className="flex items-center gap-2">
-                    <Calendar className="w-4 h-4 text-purple-600" />
+                    <Calendar className="w-4 h-4 text-violet-600" />
                     <span>{event.date}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Users className="w-4 h-4 text-blue-600" />
+                    <Users className="w-4 h-4 text-sky-700" />
                     <span>{event.attendees} participants</span>
                   </div>
                 </div>
 
-                <p className="text-gray-700 text-sm mb-4 line-clamp-3">
+                <p className="text-slate-700 text-sm mb-4 line-clamp-3">
                   {event.purpose}
                 </p>
 
@@ -195,7 +195,7 @@ export default function EventsPastEventsAllEventsSection({
           <button
             onClick={onShowMoreClick}
             disabled={isLoadingMore}
-            className="group inline-flex items-center gap-2 rounded-full bg-white px-8 py-3 text-sm font-semibold text-slate-700 shadow-md ring-1 ring-slate-200 transition hover:bg-slate-50 hover:text-blue-600 hover:ring-blue-200 disabled:opacity-50"
+            className="group inline-flex items-center gap-2 rounded-full bg-white px-8 py-3 text-sm font-semibold text-slate-700 shadow-md ring-1 ring-slate-200 transition hover:bg-slate-50 hover:text-sky-700 hover:ring-sky-200 disabled:opacity-50"
           >
             {isLoadingMore ? "Loading..." : "Load More Events"}
             {!isLoadingMore && <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />}

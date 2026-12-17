@@ -43,7 +43,7 @@ export default function TrainersCardSection({ t }: { t: Trainer }) {
                             <h3 className="truncate text-base font-semibold">{t.name}</h3>
                             <p className="truncate text-xs opacity-90">{t.title}</p>
                             {t.location && (
-                                <p className="truncate text-[11px] opacity-80">{t.location}</p>
+                                <p className="truncate text-xs opacity-80">{t.location}</p>
                             )}
                         </div>
                     </div>
@@ -60,13 +60,13 @@ export default function TrainersCardSection({ t }: { t: Trainer }) {
                     {t.skills.slice(0, 6).map((s) => (
                         <span
                             key={s}
-                            className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 text-[11px] font-medium text-brand ring-1 ring-inset ring-orange-200"
+                            className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 text-xs font-semibold text-brand ring-1 ring-inset ring-orange-200"
                         >
                             {s}
                         </span>
                     ))}
                     {t.skills.length > 6 && (
-                        <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 text-[11px] text-slate-600 ring-1 ring-slate-200">
+                        <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 text-xs text-slate-600 ring-1 ring-slate-200">
                             +{t.skills.length - 6} more
                         </span>
                     )}

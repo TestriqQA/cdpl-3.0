@@ -169,7 +169,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                 <div className="space-y-1.5">
                     <label htmlFor="name" className="text-sm font-semibold text-slate-700 ml-1">Full Name</label>
                     <div className="relative">
-                        <User className="absolute left-3.5 top-3.5 h-5 w-5 text-blue-500 z-10" />
+                        <User className="absolute left-3.5 top-3.5 h-5 w-5 text-sky-700 z-10" />
                         <input
                             type="text"
                             name="name"
@@ -179,17 +179,17 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                             onChange={handleInputChange}
                             onBlur={() => setErrors(prev => ({ ...prev, name: validateFullName(formData.name) }))}
                             placeholder="Rahul Sharma"
-                            className={`w-full pl-11 pr-4 py-3 rounded-xl border transition-all outline-none bg-slate-50 focus:bg-white ${errors.name ? 'border-red-500 focus:border-red-500' : 'border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200'}`}
+                            className={`w-full pl-11 pr-4 py-3 rounded-xl border transition-all outline-none bg-slate-50 focus:bg-white ${errors.name ? 'border-rose-500 focus:border-rose-500' : 'border-slate-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200'}`}
                         />
                     </div>
-                    {errors.name && <p className="text-red-500 text-xs ml-1">{errors.name}</p>}
+                    {errors.name && <p className="text-rose-500 text-xs ml-1">{errors.name}</p>}
                 </div>
 
                 {/* Email */}
                 <div className="space-y-1.5">
                     <label htmlFor="email" className="text-sm font-semibold text-slate-700 ml-1">Email Address</label>
                     <div className="relative">
-                        <Mail className="absolute left-3.5 top-3.5 h-5 w-5 text-purple-500 z-10" />
+                        <Mail className="absolute left-3.5 top-3.5 h-5 w-5 text-violet-500 z-10" />
                         <input
                             type="email"
                             name="email"
@@ -198,10 +198,10 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                             onChange={handleInputChange}
                             onBlur={() => setErrors(prev => ({ ...prev, email: validateEmail(formData.email) }))}
                             placeholder="rahul@gmail.com"
-                            className={`w-full pl-11 pr-4 py-3 rounded-xl border transition-all outline-none bg-slate-50 focus:bg-white ${errors.email ? 'border-red-500 focus:border-red-500' : 'border-slate-200 focus:border-purple-500 focus:ring-2 focus:ring-purple-200'}`}
+                            className={`w-full pl-11 pr-4 py-3 rounded-xl border transition-all outline-none bg-slate-50 focus:bg-white ${errors.email ? 'border-rose-500 focus:border-rose-500' : 'border-slate-200 focus:border-violet-500 focus:ring-2 focus:ring-violet-200'}`}
                         />
                     </div>
-                    {errors.email && <p className="text-red-500 text-xs ml-1">{errors.email}</p>}
+                    {errors.email && <p className="text-rose-500 text-xs ml-1">{errors.email}</p>}
                 </div>
 
                 {/* Phone */}
@@ -215,12 +215,12 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                             value={formData.phone}
                             onChange={handlePhoneChange}
                             onBlur={() => setErrors(prev => ({ ...prev, phone: validatePhoneNumber(formData.phone) }))}
-                            className={`flex w-full rounded-xl border transition-all bg-slate-50 focus-within:bg-white overflow-hidden pl-0 ${errors.phone ? 'border-red-500 focus-within:border-red-500' : 'border-slate-200 focus-within:border-emerald-500 focus-within:ring-2 focus-within:ring-emerald-200'}`}
+                            className={`flex w-full rounded-xl border transition-all bg-slate-50 focus-within:bg-white overflow-hidden pl-0 ${errors.phone ? 'border-rose-500 focus-within:border-rose-500' : 'border-slate-200 focus-within:border-emerald-500 focus-within:ring-2 focus-within:ring-emerald-200'}`}
                             controlStyle={{ border: 'none', background: 'transparent' }}
                             inputComponent={CustomInput}
                         />
                     </div>
-                    {errors.phone && <p className="text-red-500 text-xs ml-1">{errors.phone}</p>}
+                    {errors.phone && <p className="text-rose-500 text-xs ml-1">{errors.phone}</p>}
                     <style jsx global>{`
                         /* ... existing styles ... */
                         /* Add error border style support if needed, mostly handled by classnames */
@@ -287,7 +287,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                 <div className="space-y-1.5">
                     <label htmlFor="city" className="text-sm font-semibold text-slate-700 ml-1">City</label>
                     <div className="relative">
-                        <MapPin className="absolute left-3.5 top-3.5 h-5 w-5 text-pink-500 z-10" />
+                        <MapPin className="absolute left-3.5 top-3.5 h-5 w-5 text-rose-500 z-10" />
                         <input
                             type="text"
                             name="city"
@@ -295,7 +295,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                             value={formData.city}
                             onChange={handleInputChange}
                             placeholder="Mumbai"
-                            className="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:border-pink-500 focus:ring-2 focus:ring-pink-200 transition-all outline-none bg-slate-50 focus:bg-white"
+                            className="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-all outline-none bg-slate-50 focus:bg-white"
                         />
                     </div>
                 </div>
@@ -330,7 +330,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                                 : 'border-slate-200 hover:border-indigo-300'
                                 }`}
                         >
-                            <span className={`block truncate ${!selectedLevel ? 'text-slate-500 font-normal' : 'text-slate-900 font-medium'}`}>
+                            <span className={`block truncate ${!selectedLevel ? 'text-slate-500 font-normal' : 'text-slate-900 font-semibold'}`}>
                                 {selectedLevel || "Select Level"}
                             </span>
                             <span className="absolute inset-y-0 right-0 flex items-center pr-3 pointer-events-none">
@@ -355,7 +355,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
                                             setIsOpen(false);
                                         }}
                                         className={`w-full text-left px-4 py-2.5 text-sm hover:bg-orange-50 hover:text-brand transition-colors
-                                            ${selectedLevel === level ? 'bg-orange-50 text-brand font-medium' : 'text-slate-700'}
+                                            ${selectedLevel === level ? 'bg-orange-50 text-brand font-semibold' : 'text-slate-700'}
                                         `}
                                     >
                                         {level}

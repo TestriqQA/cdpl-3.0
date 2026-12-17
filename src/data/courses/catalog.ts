@@ -14,8 +14,24 @@ export type Category = {
     description: string;
     slug?: string;
     rightColumnImages?: LogoItem[];
+    /** When set, the courses after the main program are listed as numbered tracks under this label. */
+    tracksLabel?: string;
     courses: Course[];
 };
+
+/**
+ * Main programs are the ones the catalog names "… Master Program" or
+ * "… Hero Program"; the Courses menu lists them first in each category
+ * and highlights them.
+ */
+export function isMasterProgram(course: Course): boolean {
+    return /(master|hero)\s*program/i.test(course.name);
+}
+
+/** A category's courses with its main programs first; the rest keep their order. */
+export function mainProgramsFirst(courses: Course[]): Course[] {
+    return [...courses.filter(isMasterProgram), ...courses.filter((c) => !isMasterProgram(c))];
+}
 
 export const courseCategories: Category[] = [
     {
@@ -191,6 +207,7 @@ export const courseCategories: Category[] = [
         id: "business-intelligence",
         name: "Business Intelligence (BI)",
         slug: "courses/bi-courses",
+        tracksLabel: "Or learn one track",
         description: "Master Power BI, Tableau, advanced Excel, SQL & data engineering for business analytics careers.",
         rightColumnImages: [
             { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
@@ -206,27 +223,18 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: "Advanced Data Analytics with Python Libraries",
-                slug: "courses/bi-courses/data-analytics-python",
-                description: "Master Python for data analytics — pandas, NumPy, matplotlib, seaborn & end-to-end analytics pipelines.",
+                name: "Database Management & SQL with MySQL",
+                slug: "courses/software-testing-course/dbms-course",
+                description: "Master SQL queries, joins, indexes, stored procedures & MySQL database design for QA and analytics.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
                 ],
             },
             {
-                name: "Excel for Data Analytics & Visualization",
+                name: "Data Analytics & Visualization with Advanced Excel",
                 slug: "courses/bi-courses/data-analytics-and-visualization",
                 description: "Master advanced Excel — Power Query, pivots, DAX, dashboards & data visualization for business analytics.",
-                rightColumnImages: [
-                    { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
-                    { name: "Advanced Automation Testing", logo: "/aaa.png" },
-                ],
-            },
-            {
-                name: "Data Analytics & Visualization with Tableau",
-                slug: "courses/bi-courses/data-analytics-with-tableau",
-                description: "Master Tableau — data connections, calculated fields, dashboards, stories & visual analytics best practices.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -242,9 +250,18 @@ export const courseCategories: Category[] = [
                 ],
             },
             {
-                name: "Data Analytics With BI And Big Data Engineering Master Program",
-                slug: "courses/bi-courses/masters-in-data-engineering",
-                description: "Master program — BI tools, Power BI, Tableau, SQL, Python, big data & data engineering for senior analytics roles.",
+                name: "Data Analytics & Visualization with Tableau",
+                slug: "courses/bi-courses/data-analytics-with-tableau",
+                description: "Master Tableau — data connections, calculated fields, dashboards, stories & visual analytics best practices.",
+                rightColumnImages: [
+                    { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
+                    { name: "Advanced Automation Testing", logo: "/aaa.png" },
+                ],
+            },
+            {
+                name: "Data Analytics & Visualization with Python",
+                slug: "courses/bi-courses/data-analytics-python",
+                description: "Master Python for data analytics — pandas, NumPy, matplotlib, seaborn & end-to-end analytics pipelines.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },

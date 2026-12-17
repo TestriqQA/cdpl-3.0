@@ -55,7 +55,7 @@ export default async function Page() {
   const consolidatedSchemas = generateReviewsPageAllSchemas();
 
   return (
-    <div className="bg-white text-neutral-900">
+    <div className="bg-white text-slate-900">
       {/* JSON-LD SCHEMA INJECTION */}
       <JsonLd id="reviews-breadcrumb" schema={generateBreadcrumbSchema(breadcrumbItems)} />
       {consolidatedSchemas.map((schema, index) => (

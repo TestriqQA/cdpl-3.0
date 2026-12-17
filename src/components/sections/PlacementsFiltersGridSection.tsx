@@ -15,7 +15,7 @@ type Domain = "All" | "QA";
 ============================================================ */
 
 const DOMAIN_COLORS = {
-  QA: { bg: "bg-orange-50", text: "text-brand", ring: "ring-[#ff8c00]/20" },
+  QA: { bg: "bg-orange-50", text: "text-brand", ring: "ring-brand/20" },
 };
 
 const DOMAIN_LABELS = { QA: "Quality Assurance" };

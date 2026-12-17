@@ -14,6 +14,8 @@ export const TOOL_LOGOS: Record<string, string> = {
   figma: `${L}figma-logo.svg`,
   mysql: `${L}mysql-logo.svg`,
   "mysql workbench": `${L}mysql-logo.svg`,
+  excel: `${L}excel-logo.svg`,
+  "microsoft excel": `${L}excel-logo.svg`,
   postgresql: `${L}postgresql-logo.svg`,
   python: `${L}python-logo.svg`,
   pandas: `${L}pandas-logo.svg`,

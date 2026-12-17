@@ -55,7 +55,7 @@ export default function JobNotFound() {
                     Looking to build the skills these roles ask for?{" "}
                     <Link
                         href="/courses"
-                        className="font-medium underline underline-offset-2"
+                        className="font-semibold underline underline-offset-2"
                         style={{ color: "#ff8c00" }}
                     >
                         Browse CDPL courses

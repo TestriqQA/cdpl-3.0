@@ -27,10 +27,10 @@ export default function JobsLiveJobsJobsHeroSection({ customTitle, customDescrip
   ];
 
   return (
-    <section aria-label="CDPL jobs hero" className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50 text-slate-900">
+    <section aria-label="CDPL jobs hero" className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-sky-50 text-slate-900">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute right-10 top-16 h-96 w-96 rounded-full bg-gradient-to-br from-orange-200 to-orange-100 opacity-30 blur-3xl" />
-        <div className="absolute bottom-0 left-10 h-80 w-80 rounded-full bg-gradient-to-tr from-blue-200 to-blue-100 opacity-20 blur-3xl" />
+        <div className="absolute bottom-0 left-10 h-80 w-80 rounded-full bg-gradient-to-tr from-sky-200 to-sky-100 opacity-20 blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16">
@@ -96,7 +96,7 @@ export default function JobsLiveJobsJobsHeroSection({ customTitle, customDescrip
               <JobsLiveJobsHeroCta />
             </div>
 
-            <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+            <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold text-slate-700">
               {TRUST.map(({ Icon, label }) => (
                 <li key={label} className="inline-flex items-center gap-2">
                   <Icon className="h-4 w-4 text-emerald-600" aria-hidden="true" />

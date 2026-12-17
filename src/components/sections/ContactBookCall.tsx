@@ -38,12 +38,12 @@ export function ContactBookCallSection() {
 
               <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
                 {[
-                  { title: "15–20 mins on Zoom/Phone", bgColor: "bg-purple-50", textColor: "text-purple-700" },
+                  { title: "15–20 mins on Zoom/Phone", bgColor: "bg-violet-50", textColor: "text-violet-700" },
                   { title: "Free advisory call", bgColor: "bg-orange-50", textColor: "text-brand" },
                   { title: "Live mentor-led courses", bgColor: "bg-indigo-50", textColor: "text-indigo-700" },
                   { title: "Placement assistance", bgColor: "bg-emerald-50", textColor: "text-emerald-700" }
                 ].map((t) => (
-                  <span key={t.title} className={`rounded-full border border-slate-200 ${t.bgColor} px-3 py-1 text-xs font-medium ${t.textColor} shadow-sm`}>
+                  <span key={t.title} className={`rounded-full border border-slate-200 ${t.bgColor} px-3 py-1 text-xs font-semibold ${t.textColor} shadow-sm`}>
                     {t.title}
                   </span>
                 ))}
@@ -55,7 +55,7 @@ export function ContactBookCallSection() {
                   target="_blank"
                   rel="noopener noreferrer"
                   title="Schedule a Counseling Call with CDPL Advisor"
-                  className="group relative inline-flex overflow-hidden items-center justify-center rounded-full bg-blue-700 px-6 py-3 font-semibold text-white shadow-md transition hover:brightness-110"
+                  className="group relative inline-flex overflow-hidden items-center justify-center rounded-full bg-sky-700 px-6 py-3 font-semibold text-white shadow-md transition hover:brightness-110"
                   aria-label="Schedule a counseling call"
                 >
                   <span className="relative z-[1]">Schedule a Call</span>
