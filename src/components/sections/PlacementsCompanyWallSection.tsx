@@ -229,12 +229,14 @@ type Props = {
   sanityPartners?: SanityHiringPartner[];
   /** Replaces the default heading, so a page can match its own heading style. */
   heading?: React.ReactNode;
+  rowCount?: number;
 };
 
 export default function PlacementsCompanyWallSection({
   contained = false,
   sanityPartners,
   heading,
+  rowCount = 3,
 }: Props) {
   const partners = useMemo<Partner[]>(() => {
     // Prefer the Sanity-managed list when it has usable entries.
@@ -261,16 +263,10 @@ export default function PlacementsCompanyWallSection({
   }, [sanityPartners]);
 
   const rows = useMemo(() => {
-    const r1: Partner[] = [];
-    const r2: Partner[] = [];
-    const r3: Partner[] = [];
-    partners.forEach((p, i) => {
-      if (i % 3 === 0) r1.push(p);
-      else if (i % 3 === 1) r2.push(p);
-      else r3.push(p);
-    });
-    return [r1, r2, r3];
-  }, [partners]);
+    const split: Partner[][] = Array.from({ length: rowCount }, () => []);
+    partners.forEach((p, i) => split[i % rowCount].push(p));
+    return split;
+  }, [partners, rowCount]);
 
   const Wrapper = ({ children }: { children: React.ReactNode }) =>
     contained ? (
@@ -289,12 +285,10 @@ export default function PlacementsCompanyWallSection({
         )}
 
         <div className="mt-8 space-y-4">
-          {/* Row 1: right → left */}
-          <TickerRow items={rows[0]} direction="ltr" speedSec={40} />
-          {/* Row 2: left → right */}
-          <TickerRow items={rows[1]} direction="rtl" speedSec={40} />
-          {/* Row 3: right → left */}
-          <TickerRow items={rows[2]} direction="ltr" speedSec={40} />
+          {/* Rows alternate direction; fewer rows hold more logos, so they run longer to keep the pace */}
+          {rows.map((items, i) => (
+            <TickerRow key={i} items={items} direction={i % 2 === 0 ? "ltr" : "rtl"} speedSec={120 / rowCount} />
+          ))}
         </div>
       </Wrapper>
 

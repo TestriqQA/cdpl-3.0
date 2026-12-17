@@ -1,469 +1,264 @@
-'use client';
-
-import Link from 'next/link';
-import { Facebook, Linkedin, Instagram, Youtube } from 'lucide-react';
 import React from 'react';
-
-// Both render unconditionally, so dynamic() bought nothing here: with ssr:true
-// the real markup is already in the server HTML. The wrapper only added a client
-// Suspense boundary that swaps the footer out during hydration — the layout-shift
-// pattern fixed in d34d08e / BLG-010. The Footer renders on every page, so that
-// boundary cost was sitewide. Imported directly now.
-// (An earlier revision also had 100vh `loading` fallbacks here that collapsed to
-// the real footer height; those were already removed.)
-import Footer2 from "@/components/layout/Footer2";
-import CityFooter from "@/components/layout/CityFooter";
+import Image from 'next/image';
+import Link from 'next/link';
+import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone, Youtube } from 'lucide-react';
+import { BUSINESS_INFO } from '@/lib/seo-config';
+import { CAMPUS_ADDRESS, PHONE_ALT_DISPLAY, PHONE_DISPLAY } from '@/lib/campus-info';
 
 /** Minimal X (formerly Twitter) logo */
 function XLogo(props: React.SVGProps<SVGSVGElement>) {
   return (
-    <svg
-      viewBox="0 0 24 24"
-      role="img"
-      aria-label="X"
-      width="24"
-      height="24"
-      fill="currentColor"
-      {...props}
-    >
+    <svg viewBox="0 0 24 24" aria-hidden="true" width="24" height="24" fill="currentColor" {...props}>
       <path d="M18.146 2.25H21.5l-7.49 8.55 8.79 10.95H16.52l-5.36-6.68-6.13 6.68H2.67l8.02-8.74L2.25 2.25h6.18l4.86 6.03 4.856-6.03Zm-1.054 18.9h1.786L7.988 3.95H6.093l10.999 17.2Z" />
     </svg>
   );
 }
 
-const FooterLink = ({ href, children, title }: { href: string; children: React.ReactNode; title?: string }) => {
+type FooterItem = { label: string; href: string };
+type Group = FooterItem & { links: FooterItem[] };
+
+const ST = '/courses/software-testing-course';
+const DS = '/courses/ds-ml-courses';
+const BI = '/courses/bi-courses';
+const DM = '/courses/digital-marketing-courses';
+const AI = '/courses/artificial-intelligence-courses';
+const CS = '/courses/cyber-security-courses';
+
+// One inner array per column. Each heading links to the category page.
+const COURSE_COLUMNS: Group[][] = [
+  [
+    {
+      label: 'Software Testing',
+      href: ST,
+      links: [
+        { label: 'Manual Software Testing', href: `${ST}/manual-testing-course` },
+        { label: 'Advanced Automation Testing', href: `${ST}/automation-testing-course` },
+        { label: 'Manual & Automation Testing', href: `${ST}/advance-manual-automation-testing` },
+        { label: 'Advanced Software Testing', href: `${ST}/advance-software-testing` },
+        { label: 'API Testing', href: `${ST}/api-testing` },
+        { label: 'ETL Testing', href: `${ST}/etl-testing` },
+        { label: 'MySQL & DBMS', href: `${ST}/dbms-course` },
+        { label: 'Java Programming', href: `${ST}/java-course` },
+      ],
+    },
+  ],
+  [
+    {
+      label: 'Data Science',
+      href: DS,
+      links: [
+        { label: 'Data Science & AI Master Program', href: `${DS}/ai-course` },
+        { label: 'Data Science & ML Masterclass', href: `${DS}/data-science-course` },
+        { label: 'Machine Learning with Python', href: `${DS}/machine-learning-course` },
+        { label: 'ML Algorithms using Python', href: `${DS}/machine-learning-using-python` },
+        { label: 'Deep Learning, NLP & Gen AI', href: `${DS}/generative-ai-course` },
+        { label: 'ML & Visualization using R', href: `${DS}/data-visualization-in-r-programming` },
+        { label: 'Python Programming', href: `${ST}/python-course` },
+      ],
+    },
+  ],
+  [
+    {
+      label: 'Data Analytics & BI',
+      href: BI,
+      links: [
+        { label: 'Data Analytics Hero Program', href: `${BI}/data-analytics` },
+        { label: 'Data Analytics with Python', href: `${BI}/data-analytics-python` },
+        { label: 'Excel for Data Analytics', href: `${BI}/data-analytics-and-visualization` },
+        { label: 'Data Analytics with Tableau', href: `${BI}/data-analytics-with-tableau` },
+        { label: 'Data Analytics with Power BI', href: `${BI}/power-bi-course` },
+        { label: 'BI & Big Data Engineering', href: `${BI}/masters-in-data-engineering` },
+      ],
+    },
+  ],
+  [
+    {
+      label: 'Digital Marketing',
+      href: DM,
+      links: [
+        { label: 'Digital Marketing & Analytics', href: `${DM}/digital-marketing-course` },
+        { label: 'AI for Business Owners', href: `${DM}/ai-in-digital-marketing` },
+        { label: 'Digital Marketing AI Bootcamp', href: `${DM}/ai-bootcamp` },
+      ],
+    },
+    {
+      label: 'Artificial Intelligence',
+      href: AI,
+      links: [{ label: 'Prompt Engineering', href: `${AI}/prompt-engineering-course` }],
+    },
+    {
+      label: 'Cyber Security',
+      href: CS,
+      links: [
+        { label: 'Foundation Programme', href: `${CS}/cyber-security-foundation-course` },
+        { label: 'Professional Programme', href: `${CS}/cyber-security-professional-course` },
+        { label: 'Master Programme', href: `${CS}/cyber-security-master-program` },
+      ],
+    },
+  ],
+];
+
+const INSTITUTE: FooterItem[] = [
+  { label: 'About CDPL', href: '/about-us' },
+  { label: 'Our Team', href: '/our-team' },
+  { label: 'Mentors', href: '/mentors' },
+  { label: 'Placements', href: '/jobs/placements' },
+  { label: 'Reviews', href: '/reviews' },
+  { label: 'Careers', href: '/jobs/careers' },
+  { label: 'Affiliate Program', href: '/cdpl-affiliate-program' },
+  { label: 'Contact Us', href: '/contact-us' },
+];
+
+const QUICK_LINKS: FooterItem[] = [
+  { label: 'Live Jobs', href: '/jobs/live-jobs' },
+  { label: 'Job Openings', href: '/jobs/job-openings' },
+  { label: 'Services', href: '/services' },
+  { label: 'Events', href: '/events' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'Mock Test', href: '/mock-test' },
+  { label: 'ISTQB Registration', href: '/istqb-registration' },
+  { label: 'AAA Certification', href: '/aaa-certification' },
+  { label: 'ACTD Certification', href: '/actd-certification' },
+  { label: 'Validate Certificate', href: '/cdpl-certificate-validation' },
+  { label: 'Locations We Serve', href: '/locations-we-serve' },
+];
+
+const SOCIALS = [
+  { label: 'Facebook', href: 'https://www.facebook.com/cinutedigital', Icon: Facebook },
+  { label: 'X (Twitter)', href: 'https://x.com/cinutedigital', Icon: XLogo },
+  { label: 'YouTube', href: 'https://www.youtube.com/@cinutedigital', Icon: Youtube },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/cinute-digital/', Icon: Linkedin },
+  { label: 'Instagram', href: 'https://www.instagram.com/cinutedigital/', Icon: Instagram },
+];
+
+const BADGES = [
+  { src: '/images/msme.png', alt: 'MSME', width: 140, height: 160 },
+  { src: '/images/Skill-India-Color.svg', alt: 'Skill India', width: 158, height: 130 },
+  { src: '/images/ISO-9001.png', alt: 'ISO 9001 Certified', width: 153, height: 77 },
+  { src: '/images/ISO-27001.png', alt: 'ISO 27001 Certified', width: 153, height: 77 },
+  { src: '/images/Trustpilot.png', alt: 'Trustpilot', width: 235, height: 57 },
+];
+
+const POLICIES: FooterItem[] = [
+  { label: 'Privacy Policy', href: '/privacy-policy' },
+  { label: 'Cookies Policy', href: '/cookies-policy' },
+  { label: 'Terms and Conditions', href: '/terms-of-service' },
+  { label: 'Cancellation/Refund Policy', href: '/cancellation-refund-policy' },
+];
+
+const LINK = 'inline-block py-1 text-sm leading-snug text-sky-100/80 transition-colors hover:text-white';
+const TILE = 'grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand text-white';
+
+/** Column heading: white text over a short orange line. */
+function Heading({ children }: { children: React.ReactNode }) {
   return (
-    <Link
-      href={href}
-      title={title || (typeof children === 'string' ? children : undefined)}
-      className="hover:text-brand hover:translate-x-2 active:textColor-orange-500 active:text-orange-500 focus-visible:text-orange-500 active:translate-x-2 active:transition-none focus-visible:transition-none transition-all duration-300 ease-in-out text-sm outline-none text-slate-300 inline-block py-2 px-3"
-    >
+    <h2 className="text-base font-bold leading-snug text-white after:mt-2.5 after:block after:h-0.5 after:w-8 after:rounded-full after:bg-brand">
       {children}
-    </Link>
+    </h2>
   );
-};
+}
 
-// Institute links without translate effect
-const InstituteLink = ({ href, children, title }: { href: string; children: React.ReactNode; title?: string }) => {
+function LinkList({ links }: { links: FooterItem[] }) {
   return (
-    <Link
-      href={href}
-      title={title || (typeof children === 'string' ? children : undefined)}
-      className="hover:text-brand active:text-orange-500 focus-visible:text-orange-500 transition-colors duration-300 ease-in-out text-sm outline-none text-slate-300 inline-block py-2 px-3"
-    >
-      {children}
-    </Link>
+    <ul className="mt-4 space-y-1.5">
+      {links.map((l) => (
+        <li key={l.href}><Link href={l.href} className={LINK}>{l.label}</Link></li>
+      ))}
+    </ul>
   );
-};
+}
 
-const Footer = () => {
+export default function Footer() {
   return (
-    <footer className="bg-slate-900 text-white" role="contentinfo">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 lg:grid-rows-[auto_auto_auto] gap-8">
-          {/* Data Science, AI - ML & BI Courses */}
-          <div className="space-y-4 flex flex-col lg:contents">
-            <div className="space-y-4 lg:col-start-1 lg:row-start-1">
-              <h2 className="text-lg font-semibold text-brand">Data Science</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/courses/ds-ml-courses">
-                    Data Science Courses
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/ai-course">
-                    Comprehensive Data Science and AI - Master Program
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/machine-learning-course">
-                    Machine Learning and Data Science with Python
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/generative-ai-course">
-                    Deep Learning, NLP and Generative AI
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/data-science-course">
-                    Advanced Data Science &amp; Machine Learning Masterclass
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/machine-learning-using-python">
-                    Machine Learning Algorithms using python Programming
-                  </FooterLink>
-
-                  <FooterLink href="/courses/ds-ml-courses/data-visualization-in-r-programming">
-                    Machine Learning and Data Visualization using R Programming
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/python-course">
-                    Python Programming
-                  </FooterLink>
-
-                </li>
-              </ul>
-            </div>
-
-            {/* Artificial Intelligence */}
-            <div className="space-y-4 lg:col-start-1 lg:row-start-2">
-              <h2 className="text-lg font-semibold text-brand">Artificial Intelligence(AI)</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/courses/artificial-intelligence-courses">
-                    Artificial Intelligence (AI) - Overview
-                  </FooterLink>
-
-                  <FooterLink href="/courses/artificial-intelligence-courses/prompt-engineering-course">
-                    Prompt Engineering with Gen AI
-                  </FooterLink>
-                </li>
-              </ul>
+    <footer className="bg-navy text-white" role="contentinfo">
+      <div className="mx-auto max-w-7xl px-4 pb-10 pt-12 sm:px-6 lg:px-8 lg:pt-14">
+        {/* Brand and socials */}
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-center gap-4">
+            <Image src="/cdpl-logo.png" alt="Cinute Digital logo" width={56} height={56} />
+            <div>
+              <p className="text-2xl font-bold tracking-tight">Cinute Digital</p>
+              <p className="mt-0.5 text-sm text-sky-100/80">Software Testing, Data Science &amp; AI training</p>
             </div>
           </div>
+          <ul className="flex gap-2.5">
+            {SOCIALS.map(({ label, href, Icon }) => (
+              <li key={label}>
+                <a href={href} title={label} aria-label={label} className="grid h-10 w-10 place-items-center rounded-full border border-white/25 transition-colors hover:border-brand hover:bg-brand">
+                  <Icon className="h-[18px] w-[18px]" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
 
-          {/* Software Testing Courses */}
-          <div className="space-y-4 flex flex-col lg:contents">
-            <div className="space-y-4 lg:col-start-2 lg:row-start-1">
-              <h2 className="text-lg font-semibold text-brand">Software Testing Courses</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/courses/software-testing-course">
-                    Software Testing - Overview
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/manual-testing-course">
-                    Manual Software Testing
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/api-testing">
-                    API Testing using POSTMAN and RestAPIs
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/dbms-course">
-                    Database Management System using MySQL
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/etl-testing">
-                    ETL Testing Course
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/advance-software-testing">
-                    Advanced Software Testing
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/automation-testing-course">
-                    Advanced Automation Testing
-                  </FooterLink>
-
-                  <FooterLink href="/courses/software-testing-course/advance-manual-automation-testing">
-                    Advanced Manual and Automation Testing
-                  </FooterLink>
-
-
-                  <FooterLink href="/courses/software-testing-course/java-course">
-                    Java Programming
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
-
-            {/* Digital Marketing */}
-            <div className="space-y-4 lg:col-start-2 lg:row-start-2">
-              <h2 className="text-lg font-semibold text-brand">Digital Marketing</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/courses/digital-marketing-courses">
-                    Digital Marketing - Overview
-                  </FooterLink>
-
-                  <FooterLink href="/courses/digital-marketing-courses/digital-marketing-course">
-                    Digital Marketing and Analytics - Master Program
-                  </FooterLink>
-
-                  <FooterLink href="/courses/digital-marketing-courses/ai-in-digital-marketing">
-                    Digital Marketing and AI (For Business Owners)
-                  </FooterLink>
-
-                  <FooterLink href="/courses/digital-marketing-courses/ai-bootcamp">
-                    Digital Marketing With AI Bootcamp
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
+        {/* Contact */}
+        <address className="mt-8 grid gap-6 rounded-2xl bg-white/[0.07] p-5 not-italic sm:p-6 lg:grid-cols-[1.7fr_1fr_1fr] lg:gap-8">
+          <a href={BUSINESS_INFO.maps.place} title="View Head Office Location on Google Maps" className="group flex items-center gap-4">
+            <span className={TILE}><MapPin className="h-5 w-5" aria-hidden="true" /></span>
+            <span className="text-sm leading-relaxed text-sky-100 transition-colors group-hover:text-white">{CAMPUS_ADDRESS}</span>
+          </a>
+          <div className="flex items-center gap-4">
+            <span className={TILE}><Phone className="h-5 w-5" aria-hidden="true" /></span>
+            <span className="text-[15px] font-semibold leading-relaxed">
+              <a href={`tel:${BUSINESS_INFO.phoneAlt}`} title="Call CDPL" className="block whitespace-nowrap hover:underline">{PHONE_ALT_DISPLAY}</a>
+              <a href={`tel:${BUSINESS_INFO.phone}`} title="Call CDPL" className="block whitespace-nowrap hover:underline">{PHONE_DISPLAY}</a>
+            </span>
           </div>
+          <a href={`mailto:${BUSINESS_INFO.email}`} className="group flex items-center gap-4">
+            <span className={TILE}><Mail className="h-5 w-5" aria-hidden="true" /></span>
+            <span className="break-all text-[15px] font-semibold group-hover:underline">{BUSINESS_INFO.email}</span>
+          </a>
+        </address>
 
-          {/* Digital Marketing (actually BI) */}
-          <div className="space-y-4 flex flex-col lg:contents">
-            <div className="space-y-4 lg:col-start-3 lg:row-start-1">
-              <h2 className="text-lg font-semibold text-brand">Business Development(BI)</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/courses/bi-courses">
-                    Business Intelligence (BI) - Overview
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/data-analytics">
-                    Advanced Data Analytics - Hero Program
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/data-analytics-python">
-                    Advanced Data Analytics with Python Libraries
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/data-analytics-and-visualization">
-                    Excel for Data Analytics & Visualization
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/data-analytics-with-tableau">
-                    Data Analytics & Visualization with Tableau
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/power-bi-course">
-                    Data Analytics & Visualization with Power BI
-                  </FooterLink>
-
-                  <FooterLink href="/courses/bi-courses/masters-in-data-engineering">
-                    Data Analytics With BI And Big Data Engineering - Master Program
-                  </FooterLink>
-
-                </li>
-              </ul>
+        {/* Courses and institute */}
+        <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-5 lg:gap-x-8">
+          {COURSE_COLUMNS.map((groups) => (
+            <div key={groups[0].label} className="space-y-9">
+              {groups.map((g) => (
+                <div key={g.label}>
+                  <Heading><Link href={g.href} className="transition-colors hover:text-brand">{g.label}</Link></Heading>
+                  <LinkList links={g.links} />
+                </div>
+              ))}
             </div>
-
-            {/* Blogs and Categories */}
-            <div className="space-y-4 lg:col-start-3 lg:row-start-2">
-              <h2 className="text-lg font-semibold text-brand">Blogs</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/blog">
-                    Blogs
-                  </FooterLink>
-
-                  <FooterLink href="/blog/category/software-testing">
-                    Software Testing
-                  </FooterLink>
-
-                  <FooterLink href="/blog/category/data-science">
-                    Data Science
-                  </FooterLink>
-
-                  <FooterLink href="/blog/category/web-development">
-                    Web Development
-                  </FooterLink>
-
-                  <FooterLink href="/blog/category/artificial-intelligence">
-                    AI &amp; Machine Learning
-                  </FooterLink>
-
-                  <FooterLink href="/blog/category/digital-marketing">
-                    Digital Marketing
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Services */}
-          <div className="space-y-4 lg:contents">
-            <div className="space-y-4 lg:col-start-4 lg:row-start-1">
-              <h2 className="text-lg font-semibold text-brand">Services</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/services/campus-to-corporate">
-                    Campus to Corporate
-                  </FooterLink>
-
-                  <FooterLink href="/services/custom-training">
-                    Custom Training
-                  </FooterLink>
-
-                  <FooterLink href="/services/expert-talks">
-                    Expert Talks
-                  </FooterLink>
-
-                  <FooterLink href="/services/faculty-development">
-                    Faculty Development
-                  </FooterLink>
-
-                  <FooterLink href="/services/government-public-sector-training">
-                    Govt & Public Sector Training
-                  </FooterLink>
-
-                  <FooterLink href="/services/industrial-visits">
-                    Industrial Visits
-                  </FooterLink>
-
-                  <FooterLink href="/services/internship-program">
-                    Internship Program
-                  </FooterLink>
-
-                  <FooterLink href="/services/on-job-training">
-                    On Job Training
-                  </FooterLink>
-
-                  <FooterLink href="/services/sttp">
-                    Short Term Training Program (STTP)
-                  </FooterLink>
-
-                  <FooterLink href="/services/train-the-trainer">
-                    Train the Trainer
-                  </FooterLink>
-
-                  <FooterLink href="/services/workshops">
-                    Workshops
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
-
-            {/* Certifications and Accreditation */}
-            <div className="space-y-4 lg:col-start-4 lg:row-start-2">
-              <h2 className="text-lg font-semibold text-brand">Certifications and Accreditation</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/aaa-certification">
-                    AAA Certification
-                  </FooterLink>
-
-                  <FooterLink href="/actd-certification">
-                    ACTD Certification
-                  </FooterLink>
-
-                  <FooterLink href="/cdpl-certificate-validation">
-                    Validate Your Certificate
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          {/* Events - Column 5 */}
-          <div className="space-y-4 flex flex-col lg:contents">
-            <div className="space-y-4 lg:col-start-5 lg:row-start-1">
-              <h2 className="text-lg font-semibold text-brand">Events</h2>
-              <ul>
-                <li className='flex flex-col space-y-2'>
-                  <FooterLink href="/events/business-analytics-course-at-aldel-institute-of-management">
-                    Business Analytics Course (Aldel Institute)
-                  </FooterLink>
-                  <FooterLink href="/events/mou-signing-between-st-francis-institute-of-technology-and-testriq-qa-lab">
-                    MoU Signing (St. Francis)
-                  </FooterLink>
-                  <FooterLink href="/events/job-fair">
-                    Job Fair (Nirmala Memorial)
-                  </FooterLink>
-                  <FooterLink href="/events/industrial-visit-viva-institute-of-technology">
-                    Industrial Visit (VIVA Institute)
-                  </FooterLink>
-                  <FooterLink href="/events/national-conference-on-applications-of-ai-promises-perils-and-sustainability-mkes-trust-nagindas-khandwala-college">
-                    National Conference on AI (MKES)
-                  </FooterLink>
-                  <FooterLink href="/events/faculty-development-program-fdp-on-power-bi-tableau-unlocking-future-ready-careers-bhavans-college-andheri">
-                    FDP on Power BI & Tableau (Bhavans College)
-                  </FooterLink>
-                  <FooterLink href="/events/internship-program-dj-sanghvi-college">
-                    Internship Program (DJ Sanghvi)
-                  </FooterLink>
-                  <FooterLink href="/events/techoutsav">
-                    Techoutsav
-                  </FooterLink>
-                  <FooterLink href="/events/industrial-visit-thakur-college-of-science-commerce">
-                    Industrial Visit (Thakur College)
-                  </FooterLink>
-                  <FooterLink href="/events/placement-drive-at-cinute-digital-pvt-ltd-for-tech-mahindra-and-transunion-cibil">
-                    Placement Drive (Tech Mahindra)
-                  </FooterLink>
-                </li>
-              </ul>
-            </div>
-
-            {/* Follow Us (desktop) - Column 5 Row 2 */}
-            <div className="space-y-4 hidden lg:block lg:col-start-5 lg:row-start-2">
-              <h2 className="text-lg font-semibold text-brand">Follow Us On</h2>
-              <ul className="space-y-2">
-                <li className='flex flex-wrap items-center gap-2.5 xl:gap-5'>
-                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
-                    <Facebook />
-                  </Link>
-
-                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
-                    <XLogo />
-                  </Link>
-
-                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
-                    <Youtube />
-                  </Link>
-
-                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
-                    <Linkedin />
-                  </Link>
-
-                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
-                    <Instagram />
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            {/* Follow Us (mobile) */}
-            <div className="space-y-4 lg:hidden">
-              <h2 className="text-lg font-semibold text-brand">Follow Us On</h2>
-              <ul className="space-y-2">
-                <li className='flex items-center gap-5'>
-                  <Link href="https://www.facebook.com/cinutedigital" title="Facebook" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Facebook">
-                    <Facebook />
-                  </Link>
-
-                  <Link href="https://x.com/cinutedigital" title="X (Twitter)" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="X">
-                    <XLogo />
-                  </Link>
-
-                  <Link href="https://www.youtube.com/@cinutedigital" title="YouTube" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="YouTube">
-                    <Youtube />
-                  </Link>
-
-                  <Link href="https://www.linkedin.com/company/cinute-digital/" title="LinkedIn" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="LinkedIn">
-                    <Linkedin />
-                  </Link>
-
-                  <Link href="https://www.instagram.com/cinutedigital/" title="Instagram" className="text-slate-300 hover:text-brand transition-all duration-300 ease-in-out text-sm" aria-label="Instagram">
-                    <Instagram />
-                  </Link>
-                </li>
-              </ul>
-            </div>
+          ))}
+          <div className="max-lg:col-span-2 max-lg:[&_ul]:grid max-lg:[&_ul]:grid-cols-2 max-lg:[&_ul]:gap-x-6">
+            <Heading>Institute</Heading>
+            <LinkList links={INSTITUTE} />
           </div>
         </div>
 
-        {/* Institute - Separate Horizontal Row Below Grid */}
-        <div className="mt-8 pt-8 border-t border-slate-700/50">
-          <h2 className="text-lg font-semibold text-brand mb-4">Institute</h2>
-          <ul>
-            <li className='flex flex-wrap'>
-              <InstituteLink href="/" title="CDPL Home Page">Home</InstituteLink>
-              <InstituteLink href="/mock-test" title="Free Online Mock Tests">Mock Test</InstituteLink>
-              <InstituteLink href="/istqb-registration" title="ISTQB Certification Registration">ISTQB Registration</InstituteLink>
-              <InstituteLink href="/services" title="Our Professional Services">Services</InstituteLink>
-              <InstituteLink href="/events" title="Upcoming & Past Events">Events</InstituteLink>
-              <InstituteLink href="/mentors" title="Our Expert Mentors">Mentors</InstituteLink>
-              <InstituteLink href="/jobs/placements" title="Recent Student Placements">Placements</InstituteLink>
-              <InstituteLink href="/jobs/live-jobs" title="Live Job Openings & Opportunities">Live Jobs</InstituteLink>
-              <InstituteLink href="/jobs/job-openings" title="Current Job Openings">Job Openings</InstituteLink>
-              <InstituteLink href="/about-us" title="About Cinute Digital">About CDPL</InstituteLink>
-              <InstituteLink href="/our-team" title="Meet the Team">Our Team</InstituteLink>
-              <InstituteLink href="/jobs/careers" title="Careers at CDPL">Careers</InstituteLink>
-              <InstituteLink href="/reviews" title="Student Reviews & Success Stories">Reviews</InstituteLink>
-              <InstituteLink href="/cdpl-affiliate-program" title="CDPL Affiliate Partner Program">Affiliate Program</InstituteLink>
-              <InstituteLink href="/contact-us" title="Contact Us for Support & Enquiries">Contact Us</InstituteLink>
-            </li>
-          </ul>
+        {/* Quick links */}
+        <ul className="mt-10 flex flex-wrap gap-x-7 gap-y-1.5 border-t border-white/15 pt-6 lg:justify-between lg:gap-x-4" aria-label="Quick links">
+          {QUICK_LINKS.map((l) => (
+            <li key={l.href}><Link href={l.href} className={LINK}>{l.label}</Link></li>
+          ))}
+        </ul>
+
+        {/* Badges */}
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-5 rounded-2xl bg-white px-6 py-5 lg:px-8 lg:justify-between">
+          {BADGES.map((b) => (
+            <Image key={b.src} src={b.src} alt={b.alt} width={b.width} height={b.height} className="h-11 w-auto object-contain" />
+          ))}
+          <a href="https://www.testriq.com/" title="Powered by TestRiq QA Lab" className="flex items-center gap-2 text-sm font-semibold text-slate-600">
+            Powered By
+            <Image src="/images/Testriq-Logo-1.webp" alt="Testriq_logo" width={130} height={46} className="h-7 w-auto" />
+          </a>
         </div>
       </div>
 
-      <CityFooter />
-
-      <Footer2 />
+      {/* Copyright and policies */}
+      <div className="bg-[#122e54]">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 pr-20 text-xs leading-relaxed text-sky-100/80 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+          <p>© 2026 Cinute Digital Private Limited. All Rights Reserved. ISO 9001:2015 (QMS) 27001:2013 (ISMS) Certified Company.</p>
+          <ul className="flex shrink-0 flex-wrap gap-x-5 gap-y-1">
+            {POLICIES.map((l) => (
+              <li key={l.href}><Link href={l.href} className="transition-colors hover:text-white">{l.label}</Link></li>
+            ))}
+          </ul>
+        </div>
+      </div>
     </footer>
   );
-};
-
-export default Footer;
+}

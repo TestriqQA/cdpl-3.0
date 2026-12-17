@@ -23,6 +23,8 @@
   /* Dark on-hue orange: 4.8:1 on white, for small orange text. */
   --color-brand-ink: #b35900;
 
+  --color-navy: #193d6d;
+
   /*
    * Palette budget: slate (the only grey), orange/brand, emerald, amber,
    * rose for status, sky / indigo / violet for icon tiles. Every other

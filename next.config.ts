@@ -212,6 +212,11 @@ const nextConfig: NextConfig = {
         statusCode: 301,
       },
       {
+        source: '/cyber-security-course',
+        destination: '/courses/cyber-security-courses',
+        statusCode: 301,
+      },
+      {
         source: '/digital-marketing-courses',
         destination: '/courses/digital-marketing-courses',
         statusCode: 301,

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getCourseBySlug } from "@/lib/mock-db";
-import nodemailer from "nodemailer";
+import { sendMail } from "@/lib/mailer";
 import { appendRowToSheet } from '@/lib/google-sheets';
 
 export async function POST(req: Request) {
@@ -43,17 +43,6 @@ export async function POST(req: Request) {
             featuredColor = "#f59e0b"; // Amber
             featuredEmoji = "📚";
         }
-
-        // Configure Transporter (Same as register route)
-        const transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST,
-            port: Number(process.env.SMTP_PORT),
-            secure: process.env.SMTP_SECURE === 'true',
-            auth: {
-                user: process.env.SMTP_USER,
-                pass: process.env.SMTP_PASSWORD,
-            },
-        });
 
         // App Base URL for Buttons
         const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://cinutedigital.com";
@@ -149,7 +138,7 @@ export async function POST(req: Request) {
         if (process.env.SMTP_USER && process.env.SMTP_PASSWORD) {
             console.log("Attempting to send email to user...");
             try {
-                await transporter.sendMail(mailOptions);
+                await sendMail(mailOptions);
                 console.log("User result email sent successfully!");
             } catch (sendError) {
                 console.error("Failed to send user result email:", sendError);

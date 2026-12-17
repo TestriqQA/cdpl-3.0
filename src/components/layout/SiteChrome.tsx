@@ -26,8 +26,27 @@ export function isStudioRoute(pathname: string | null | undefined): boolean {
  * during SSR, so the chrome is absent from the served HTML too — not just hidden
  * after hydration.
  */
-export default function SiteChrome({ children }: { children: React.ReactNode }) {
+/** Paid-ad landing pages render their own minimal header and footer. */
+const LANDING_ROUTE_PREFIXES = ["/lp/", "/workshop/"];
+
+export function isLandingRoute(pathname: string | null | undefined): boolean {
+    if (!pathname) return false;
+    return LANDING_ROUTE_PREFIXES.some((prefix) => pathname.startsWith(prefix));
+}
+
+/**
+ * `keepOnLanding` is for tracking (Meta Pixel, GA): it must still load on the
+ * ad landing pages even though the banner, header and footer do not.
+ */
+export default function SiteChrome({
+    children,
+    keepOnLanding = false,
+}: {
+    children: React.ReactNode;
+    keepOnLanding?: boolean;
+}) {
     const pathname = usePathname();
     if (isStudioRoute(pathname)) return null;
+    if (!keepOnLanding && isLandingRoute(pathname)) return null;
     return <>{children}</>;
 }

@@ -38,6 +38,9 @@ export const TOOL_LOGOS: Record<string, string> = {
   "github actions": `${L}Github-actions-logo.png`,
   vercel: `${L}vercel-logo.webp`,
   "spring boot": `${L}spring-logo.svg`,
+  splunk: `${L}splunk-logo.svg`,
+  "microsoft sentinel": `${L}microsoft-sentinel-logo.svg`,
+  "nessus or openvas": `${L}tenable-logo.svg`,
 };
 
 /** Lower-case name → logo, from a course's Tools section items. */

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
+import { sendMail } from "@/lib/mailer";
 import { appendRowToSheet } from '@/lib/google-sheets';
 
 export async function POST(req: Request) {
@@ -11,17 +11,6 @@ export async function POST(req: Request) {
         if (!name || !email || !number || !courseName) {
             return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
         }
-
-        // Configure Transporter (Matching api/enquire/route.ts)
-        const transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST,
-            port: Number(process.env.SMTP_PORT),
-            secure: process.env.SMTP_SECURE === 'true',
-            auth: {
-                user: process.env.SMTP_USER,
-                pass: process.env.SMTP_PASSWORD,
-            },
-        });
 
         const mailOptions = {
             from: process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER,
@@ -120,7 +109,7 @@ export async function POST(req: Request) {
             console.log("Attempting to send email...");
 
             try {
-                const info = await transporter.sendMail(mailOptions);
+                const info = await sendMail(mailOptions);
                 console.log("Email sent successfully!", info.messageId);
 
                 // Append to Google Sheet (Async)

@@ -1,6 +1,6 @@
 'use server';
 
-import nodemailer from 'nodemailer';
+import { sendEmail, type SendMailOptions } from '@/lib/mailer';
 import { getTemplatedEmail } from '@/lib/email-utils';
 import { pushLeadToTeleCRM } from '@/lib/telecrm';
 import { appendRowToSheet } from '@/lib/google-sheets';
@@ -10,26 +10,6 @@ const ADMIN_EMAIL = process.env.ADMIN_EMAIL || 'admin@example.com';
 const CC_EMAIL = process.env.CC_EMAIL;
 const BCC_EMAIL = process.env.BCC_EMAIL;
 const SMTP_FROM_EMAIL = process.env.SMTP_FROM_EMAIL || 'noreply@example.com';
-
-const transporter = nodemailer.createTransport({
-    host: process.env.SMTP_HOST,
-    port: parseInt(process.env.SMTP_PORT || '587'),
-    secure: process.env.SMTP_SECURE === 'true',
-    auth: {
-        user: process.env.SMTP_USER,
-        pass: process.env.SMTP_PASSWORD,
-    },
-});
-
-async function sendEmail(mailOptions: nodemailer.SendMailOptions) {
-    try {
-        await transporter.sendMail(mailOptions);
-        return true;
-    } catch (error) {
-        console.error('Error sending email:', error);
-        return false;
-    }
-}
 
 export async function submitIstqbStep1(formData: FormData) {
     const name = formData.get('name') as string;

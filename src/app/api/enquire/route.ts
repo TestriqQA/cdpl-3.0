@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendMail } from '@/lib/mailer';
 import fs from 'fs/promises';
 import path from 'path';
 import { appendRowToSheet } from '@/lib/google-sheets';
@@ -14,17 +14,6 @@ export async function POST(request: Request) {
             return NextResponse.json({ message: 'Missing required fields' }, { status: 400 });
         }
 
-        // Configure Transporter
-        const transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST,
-            port: Number(process.env.SMTP_PORT),
-            secure: process.env.SMTP_SECURE === 'true',
-            auth: {
-                user: process.env.SMTP_USER,
-                pass: process.env.SMTP_PASSWORD,
-            },
-        });
-
         // Read Email Template
         const templatePath = path.join(process.cwd(), 'src/lib/email-templates/training-enquiry.html');
         let htmlContent = await fs.readFile(templatePath, 'utf-8');
@@ -38,7 +27,7 @@ export async function POST(request: Request) {
             .replace('{{message}}', message);
 
         // Send Email
-        await transporter.sendMail({
+        await sendMail({
             from: process.env.SMTP_FROM_EMAIL,
             to: process.env.HR_EMAIL, // Sending to HR/Admin
             subject: `New Training Enquiry from ${company} - ${name}`,

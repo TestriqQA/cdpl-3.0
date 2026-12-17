@@ -2,7 +2,7 @@
 // One CourseContent per course lives in src/data/courses/<slug>.ts.
 //
 // Text conventions (rendered by course-page/parts/Rich):
-//   Text     — inline **bold** and *em*; {rating} {ratingValue} {reviews}
+//   Text     — inline **bold**, *em* and [label](url) links; {rating} {ratingValue} {reviews}
 //              {studentsPlaced} are replaced with the live site stats.
 //   Heading  — plain text with [[key phrase]] shown in the brand colour.
 
@@ -24,6 +24,7 @@ export type CourseSectionId =
   | "testimonials"
   | "career"
   | "who-should-enroll"
+  | "location"
   | "faqs";
 
 export type CtaKind =
@@ -186,6 +187,9 @@ export type CourseCallback = { heading: Heading; intro?: Text; points: { icon: I
 
 export type CourseAudience = SectionBase & { items: IconItem[] };
 
+/** Campus address and map; the address, hours and map come from BUSINESS_INFO. */
+export type CourseLocation = Pick<SectionBase, "eyebrow" | "heading" | "intro"> & { byTrain: Text };
+
 export type CourseRoadmap = SectionBase & {
   /** "vertical": a centred timeline whose line draws itself as the page scrolls. */
   layout?: "vertical";
@@ -230,6 +234,8 @@ export type CourseContent = {
   courseName: string;
   /** Prefix for lead "source" strings, e.g. "API Testing Course Page". */
   sourceName: string;
+  /** Section-nav labels that differ from the template's, keyed by section id. */
+  navLabels?: Record<string, string>;
   seo: { title: string; description: string; keywords?: string[]; image: string };
   schema: CourseSchemaContent;
   hero: CourseHero;
@@ -248,6 +254,7 @@ export type CourseContent = {
   testimonials?: CourseTestimonials;
   career?: CourseCareer;
   audience?: CourseAudience;
+  location?: CourseLocation;
   faq: CourseFaq;
   cta: CourseCta;
 };

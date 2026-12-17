@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { sendEmail, type SendMailOptions } from '@/lib/mailer';
 import { getTemplatedEmail } from '@/lib/email-utils';
 import { pushLeadToTeleCRM } from '@/lib/telecrm';
 import { appendRowToSheet } from '@/lib/google-sheets';
@@ -52,6 +52,9 @@ const SYLLABUS_LINKS: Record<string, string> = {
   'Comprehensive Data Science and AI - Master Program': 'https://www.cinutedigital.com/downloads/comprehensive-data-science-and-ai-master-program.pdf',
   'Machine Learning Algorithms using python Programming': 'https://www.cinutedigital.com/downloads/machine-learning-algorithms-using-python-programming.pdf',
   'Machine Learning and Data Visualization using R Programming': 'https://www.cinutedigital.com/downloads/machine-learning-and-data-visualization-using-r-programming.pdf',
+  'Cybersecurity Foundation Programme': 'https://www.cinutedigital.com/downloads/cybersecurity-foundation-programme.pdf',
+  'Cybersecurity Professional Programme': 'https://www.cinutedigital.com/downloads/cybersecurity-professional-programme.pdf',
+  'Master Cybersecurity Professional Programme': 'https://www.cinutedigital.com/downloads/master-cybersecurity-professional-programme.pdf',
   // --- New Entries from User Request ---
   'Data Analytics & Visualization with Tableau': 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-tableau.pdf',
   'Data Analytics & Visualization with Power BI': 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-power-bi.pdf',
@@ -60,28 +63,6 @@ const SYLLABUS_LINKS: Record<string, string> = {
   'Digital Marketing & Analytics Master Program': 'https://www.cinutedigital.com/downloads/ai-driven-digital-marketing-&-analytics.pdf',
   'AI Bootcamp Course': 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp.pdf',
 };
-
-// --- Nodemailer Transporter ---
-const transporter = nodemailer.createTransport({
-  host: process.env.SMTP_HOST,
-  port: parseInt(process.env.SMTP_PORT || '587'),
-  secure: process.env.SMTP_SECURE === 'true', // Use `true` for port 465, `false` for other ports
-  auth: {
-    user: process.env.SMTP_USER,
-    pass: process.env.SMTP_PASSWORD,
-  },
-});
-
-// --- Helper function to send email ---
-async function sendEmail(mailOptions: nodemailer.SendMailOptions) {
-  try {
-    await transporter.sendMail(mailOptions);
-    return true;
-  } catch (error) {
-    console.error('Error sending email:', error);
-    return false;
-  }
-}
 
 // --- API Handler ---
 export async function POST(request: Request) {
@@ -146,7 +127,7 @@ export async function POST(request: Request) {
 
     const isHomeHeroForm = formSource.includes('Home Hero') || formSource.includes('Enquiry Form - Home Hero Section') || formSource.includes('Enquiry Form - Home Enquire Now Button') || formSource.includes('About Us - Hero Section Modal') || formSource.includes('About Us - CTA Section') || formSource.includes('About Us - FAQ Section');
     const isGetStartedForm = formSource.includes('Get Started Section');
-    const isFreeDemoRequest = formSource === 'Book Free Demo - Header Button';
+    const isFreeDemoRequest = formSource === 'Book Free Demo - Header Button' || formSource === 'Book Free Demo - Homepage Button';
     const isManualTestingHeroForm = formSource === 'Manual Testing Course Page - Hero Section';
     const isApiTestingHeroForm = formSource === 'API Testing Course Page - Hero Section';
     const isDbmsHeroForm = formSource === 'DBMS Course Page - Hero Section';
@@ -463,7 +444,7 @@ export async function POST(request: Request) {
       adminSubject = `${subjectPrefix} Free Demo Request from ${fullName}`;
     }
 
-    const adminMailOptions: nodemailer.SendMailOptions = {
+    const adminMailOptions: SendMailOptions = {
       from: SMTP_FROM_EMAIL,
       to: ADMIN_EMAIL,
       cc: CC_EMAIL,
@@ -473,7 +454,7 @@ export async function POST(request: Request) {
     };
 
     // 4. Prepare User Confirmation Email
-    let userMailOptions: nodemailer.SendMailOptions;
+    let userMailOptions: SendMailOptions;
 
     if (isBrochureRequest) {
       const userHtml = await getTemplatedEmail('brochure-confirmation.html', {
