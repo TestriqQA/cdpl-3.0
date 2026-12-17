@@ -19,6 +19,7 @@ export {
     WORKSHOP_PRICE_RUPEES,
     WORKSHOP_SLOT_OPTIONS,
     WORKSHOP_TRACK_OPTIONS,
+    WORKSHOPS_LIVE,
     getWorkshopPage,
     type WorkshopPage,
 } from './workshops';

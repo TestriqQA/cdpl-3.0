@@ -41,11 +41,7 @@ interface CourseLeadFormProps {
     trackLabel: string;
     trackOptions: LandingPageOption[];
     statusOptions: LandingPageOption[];
-    workshopHref: string;
-    workshopHeading: string;
-    workshopCta: string;
-    workshopBody: RichText;
-    workshopPerks: string[];
+    workshop?: { href: string; heading: string; cta: string; body: RichText; perks: string[] };
 }
 
 type FieldName = 'full_name' | 'whatsapp_number' | 'email';
@@ -365,28 +361,32 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                 <CheckCircle2 className={`${styles.pop} mt-px h-5 w-5 shrink-0 text-emerald-600`} aria-hidden />
                                 Request received. We'll send the {props.trackName} syllabus, and a career advisor will call you.
                             </p>
-                            <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
-                                {props.workshopHeading}
-                            </h2>
-                            <p className="mt-2 leading-relaxed text-slate-600">
-                                <RichTextLine text={props.workshopBody} />
-                            </p>
-                            <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
-                                {props.workshopPerks.map((perk, i) => {
-                                    const Icon = perk.includes('%') ? BadgePercent : WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
-                                    return (
-                                        <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
-                                            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
-                                                <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
-                                            </span>
-                                            {perk}
-                                        </li>
-                                    );
-                                })}
-                            </ul>
-                            <a href={props.workshopHref} className={`mt-5 ${PRIMARY_BUTTON}`}>
-                                {props.workshopCta}
-                            </a>
+                            {props.workshop && (
+                                <>
+                                    <h2 className={`${styles.display} mt-5 text-xl font-bold leading-tight text-slate-900 sm:text-2xl`}>
+                                        {props.workshop.heading}
+                                    </h2>
+                                    <p className="mt-2 leading-relaxed text-slate-600">
+                                        <RichTextLine text={props.workshop.body} />
+                                    </p>
+                                    <ul className="mt-4 grid gap-2.5 sm:grid-cols-2">
+                                        {props.workshop.perks.map((perk, i) => {
+                                            const Icon = perk.includes('%') ? BadgePercent : WORKSHOP_ICONS[i % WORKSHOP_ICONS.length];
+                                            return (
+                                                <li key={perk} className="flex items-center gap-2.5 text-sm font-medium text-slate-800">
+                                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-brand/10 text-brand">
+                                                        <Icon className="h-4 w-4" strokeWidth={2} aria-hidden />
+                                                    </span>
+                                                    {perk}
+                                                </li>
+                                            );
+                                        })}
+                                    </ul>
+                                    <a href={props.workshop.href} className={`mt-5 ${PRIMARY_BUTTON}`}>
+                                        {props.workshop.cta}
+                                    </a>
+                                </>
+                            )}
                         </div>
                     </Slot>
                 </div>

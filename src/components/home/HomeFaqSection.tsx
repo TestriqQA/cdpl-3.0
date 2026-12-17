@@ -10,9 +10,9 @@ export default function HomeFaqSection() {
     <FaqSection
       id="home-faq"
       title={<>Frequently Asked <span className="text-brand">Questions</span></>}
-      subtitle="Find everything you need to know about our courses, placements, and training methodology."
+      subtitle="Find everything you need to know about our courses, support, and training methodology."
       items={HOME_FAQS}
-      className="bg-gray-50"
+      className="bg-[#eff5fc]"
     />
   );
 }

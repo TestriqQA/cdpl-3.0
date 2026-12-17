@@ -1,536 +1,192 @@
-"use client";
-
-import React, { useState } from 'react';
-import { ArrowRight, Flame, Bug, Brain, Database, Megaphone, PieChart } from 'lucide-react';
+import React from 'react';
 import Link from 'next/link';
-import CourseCard, { type CourseCardIcon } from '@/components/courses/CourseCard';
+import Image from 'next/image';
+import { ArrowRight, Bug, Brain, ChevronRight, Database, Megaphone, PieChart, Sparkles } from 'lucide-react';
+import { COURSES, COURSE_CATEGORIES, type CourseCategoryKey, type CourseSlug } from '@/data/courses/registry';
 
-// --- Mock Data Structure (Updated to match new categories) ---
-interface Course {
-  id: number;
-  title: string;
-  category: string;
+// aiTag only where the course syllabus itself covers AI.
+interface CourseGroup {
+  category: CourseCategoryKey;
+  Icon: React.ComponentType<{ className?: string }>;
   description: string;
-  duration: string;
-  students: string;
-  level: string;
-  popular: boolean;
-  link: string;
-  icon: CourseCardIcon;
-  features: string[];
-  /** Optional per-course offer end timestamp (ISO). If omitted, defaults to +48h from mount */
-  offerEndsAt?: string;
-  syllabusLink?: string;
+  linkText: string;
+  tools: { name: string; logo: string }[];
+  courses: { slug: CourseSlug; name: string; hours: number; aiTag?: string }[];
 }
 
-const COURSES: Course[] = [
-  // --- Software Testing Courses ---
+const GROUPS: CourseGroup[] = [
   {
-    id: 1,
-    title: 'Manual Software Testing',
-    category: 'Software Testing',
-    description: 'Learn to facilitate Scrum teams and drive Agile projects effectively.',
-    duration: '50 Hours',
-    students: '1200+',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/software-testing-course/manual-testing-course',
-    icon: 'BookOpen',
-    features: ['ISTQB Foundation Prep', 'Test Case Design', 'Defect Life Cycle'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/manual-software-testing.pdf',
-  },
-  {
-    id: 2,
-    title: 'Advanced Automation Testing',
-    category: 'Software Testing',
-    description: 'Drive product vision and delivery in SAFe settings.',
-    duration: '85 Hours',
-    students: '950+',
-    level: 'Intermediate',
-    popular: true,
-    link: '/courses/software-testing-course/automation-testing-course',
-    icon: 'Code',
-    features: ['Selenium WebDriver', 'CI/CD Integration (Jenkins)', 'Advanced Java Concepts'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-automation-testing.pdf',
-  },
-  {
-    id: 3,
-    title: 'API Testing using POSTMAN and RestAPIs',
-    category: 'Software Testing',
-    description: 'Master API testing using Postman, Rest Assured, and Groovy for robust web services.',
-    duration: '15 Hours',
-    students: '700+',
-    level: 'Intermediate',
-    popular: false,
-    link: '/courses/software-testing-course/api-testing',
-    icon: 'Zap',
-    features: ['Postman & Swagger', 'Rest Assured Framework', 'JSON/XML Validation'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/api-testing-using-postman-and-restapis.pdf',
-  },
-  {
-    id: 4,
-    title: 'ETL Testing Course',
-    category: 'Software Testing',
-    description: 'Master the art of leading enterprise-wide Agile transformations using the Scaled Agile Framework (SAFe).',
-    duration: '100 Hours',
-    students: '500+',
-    level: 'Intermediate',
-    popular: false,
-    link: '/courses/software-testing-course/etl-testing',
-    icon: 'Shield',
-    features: ['Data Warehousing Concepts', 'SQL Testing', 'ETL Tools', 'ETL Testing Lifecycle & Test Planning'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/etl-testing-&-development.pdf',
-  },
-  {
-    id: 5,
-    title: 'Database Management System using MySQL',
-    category: 'Software Testing',
-    description: 'Master SQL queries, database design, and management with MySQL. Learn to build scalable and efficient database solutions.',
-    duration: '30 Hours',
-    students: '500+',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/software-testing-course/dbms-course',
-    icon: 'Database',
-    features: ['SQL Fundamentals', 'Database Design', 'Normalization', 'Complex Queries'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/database-management-system-using-mysql.pdf',
-  },
-  {
-    id: 6,
-    title: 'Advanced Software Testing',
-    category: 'Software Testing',
-    description: 'Go beyond the basics—build strategies, manage risk, and measure quality with actionable metrics.',
-    duration: '95 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/software-testing-course/advance-software-testing',
-    icon: 'ChartBar',
-    features: ['Test Strategy & Risk-Based Testing', 'Traceability & Coverage Techniques', 'Test Management & Metrics', 'Performance/Security Test Readiness'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-software-testing.pdf',
-  },
-  {
-    id: 7,
-    title: 'Master Program in Java Programming',
-    category: 'Software Testing',
-    description: 'Become industry-ready with Core Java, OOP, Collections, JDBC, Spring Boot, REST APIs, unit testing, and deployment. Build portfolio projects and earn a QR-verified certificate.',
-    duration: '30 Hours',
-    students: 'Not specified',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/software-testing-course/java-course',
-    icon: 'Cog',
-    features: [
-      'Core Java Fundamentals (Variables, OOP, Collections, Exception Handling)',
-      'Enterprise Java (Spring Boot, REST APIs, Hibernate/JPA)',
-      'Testing & Build Tools (JUnit/Mockito, Maven/Gradle)',
-      'CI/CD & Deployment (GitHub Actions, Docker, AWS Basics)',
-      '50+ Hands-on Projects (E-Commerce, Banking System, etc.)',
-      'Tools: IntelliJ IDEA, Git, Postman'
+    category: 'software-testing',
+    Icon: Bug,
+    description: 'Manual, automation and API testing, from your first test case to full frameworks.',
+    linkText: 'All Software Testing courses',
+    tools: [
+      { name: 'Selenium', logo: 'selenium-logo.svg' },
+      { name: 'Java', logo: 'java-logo.svg' },
+      { name: 'Postman', logo: 'postman-logo.svg' },
+      { name: 'Playwright', logo: 'playwright-logo.webp' },
+      { name: 'Jira', logo: 'jira-logo.svg' },
     ],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/java-programming.pdf',
-  },
-  {
-    id: 8,
-    title: 'Advanced Manual & Automation Testing — Master Program',
-    category: 'Software Testing',
-    description: 'End-to-end mastery: advanced test strategy and leadership combined with enterprise-grade automation and CI/CD.',
-    duration: '180 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/software-testing-course/advance-manual-automation-testing',
-    icon: 'Trophy',
-    features: [
-      'Risk-Based Strategy & Quality Metrics',
-      'Advanced Test Design & Bug Advocacy',
-      'Automation Frameworks (POM/Hybrid, API + UI)',
-      'CI/CD, Parallel & Cross-Browser at Scale'
+    courses: [
+      { slug: 'manual-testing-course', name: 'Manual Software Testing', hours: 50 },
+      { slug: 'automation-testing-course', name: 'Advanced Automation Testing', hours: 85, aiTag: 'AI-Assisted Testing' },
+      { slug: 'advance-manual-automation-testing', name: 'Manual & Automation Testing Master Program', hours: 180, aiTag: 'AI-Assisted Testing' },
     ],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-manual-and-automation-testing-master-program.pdf',
-  },
-
-  // Python Programming — ADDED TO SOFTWARE TESTING (as prerequisite)
-  {
-    id: 9,
-    title: 'Python Programming',
-    category: 'Software Testing',
-    description: 'Master Python Programming from absolute basics all the way to advanced and professional-level concepts! Dive deep into Python syntax, data structures, object-oriented programming, functional programming, automation scripting, and real-world problem-solving through engaging, hands-on projects that reinforce every concept.',
-    duration: '30 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/software-testing-course/python-course',
-    icon: 'TrendingUp',
-    features: ['Python Basics Guide', 'Advanced Python Coding', 'Learn Python Fast', 'Real-World Python Projects & Automation Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/python-programming.pdf',
-  },
-
-  // --- Data Science Courses ---
-  {
-    id: 10,
-    title: 'Machine Learning and Data Science with Python - Hero Program',
-    category: 'Data Science',
-    description: 'Master Machine Learning & Data Science with Python in our Hero Program! Hands-on projects, expert mentorship & job-ready skills. Enroll now & launch your tech career!',
-    duration: '95 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/ds-ml-courses/machine-learning-course',
-    icon: 'Cpu',
-    features: ['Machine Learning Python', 'Data Science Hero', 'Python ML Program', 'MLOps & Production-Ready ML Systems'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/machine-learning-and-data-science-with-python-hero-program.pdf',
   },
   {
-    id: 11,
-    title: 'Deep Learning, NLP and Generative AI',
-    category: 'Data Science',
-    description: 'Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects. Enroll now & lead the AI revolution!',
-    duration: '55 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/ds-ml-courses/generative-ai-course',
-    icon: 'Brain',
-    features: ['Deep Learning Basics', 'NLP Mastery Course', 'Clustering', 'Generative AI Skills'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/deep-learning-nlp-and-generativeai.pdf',
+    category: 'ds-ml',
+    Icon: Database,
+    description: 'Python, statistics, machine learning and deep learning with real datasets.',
+    linkText: 'All Data Science courses',
+    tools: [
+      { name: 'Python', logo: 'python-logo.svg' },
+      { name: 'Pandas', logo: 'pandas-logo.svg' },
+      { name: 'scikit-learn', logo: 'scikit-learn-logo.svg' },
+      { name: 'TensorFlow', logo: 'tensorflow-logo.svg' },
+      { name: 'Jupyter', logo: 'jupyter-logo.svg' },
+    ],
+    courses: [
+      { slug: 'machine-learning-course', name: 'Machine Learning & Data Science with Python', hours: 95, aiTag: 'AI & ML' },
+      { slug: 'generative-ai-course', name: 'Deep Learning, NLP and Generative AI', hours: 55, aiTag: 'Gen AI' },
+      { slug: 'data-science-course', name: 'Advanced Data Science & ML Masterclass', hours: 200, aiTag: 'AI & ML' },
+    ],
   },
   {
-    id: 12,
-    title: 'Advanced Data Science and Machine Learning Masterclass',
-    category: 'Data Science',
-    description: 'Elevate your career with Advanced Data Science & Machine Learning Masterclass! Deep-dive into algorithms, big data & AI. Expert-led, project-based. Enroll today!',
-    duration: '200 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/ds-ml-courses/data-science-course',
-    icon: 'Trophy',
-    features: ['Advanced Data Science', 'Machine Learning Masterclass', 'AI Algorithms Pro', 'Generative AI & LLM Engineering in Practice'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-data-science-and-machine-learning-masterclass.pdf',
+    category: 'bi',
+    Icon: PieChart,
+    description: 'Excel, SQL, Power BI, Tableau and Python for reporting and analysis.',
+    linkText: 'All Data Analytics courses',
+    tools: [
+      { name: 'Excel', logo: 'excel-logo.svg' },
+      { name: 'Power BI', logo: 'power-bi-logo.svg' },
+      { name: 'Tableau', logo: 'tableau-logo.svg' },
+      { name: 'Python', logo: 'python-logo.svg' },
+    ],
+    courses: [
+      { slug: 'data-analytics', name: 'Advanced Data Analytics Hero Program', hours: 110 },
+      { slug: 'power-bi-course', name: 'Data Analytics with Power BI', hours: 20 },
+      { slug: 'data-analytics-with-tableau', name: 'Data Analytics with Tableau', hours: 20 },
+    ],
   },
   {
-    id: 13,
-    title: 'Comprehensive Data Science and AI - Master Program',
-    category: 'Data Science',
-    description: 'Unlock expertise in Comprehensive Data Science & AI Master Program! From ML to deep learning, big data & ethics. Hands-on, industry-aligned. Enroll now & shape the future!',
-    duration: '255 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/ds-ml-courses/ai-course',
-    icon: 'Database',
-    features: ['Data Science Mastery', 'AI Master Program', 'Comprehensive ML AI'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/comprehensive-data-science-and-ai-master-program.pdf',
+    category: 'ai',
+    Icon: Brain,
+    description: 'Generative AI, large language models and prompt engineering for everyday work.',
+    linkText: 'Explore Artificial Intelligence',
+    tools: [
+      { name: 'ChatGPT', logo: 'OpenAI-logo.png' },
+      { name: 'Gemini', logo: 'gemini-logo.svg' },
+      { name: 'Claude', logo: 'anthropic-logo.svg' },
+      { name: 'Midjourney', logo: 'Midjourney-logo.png' },
+    ],
+    courses: [{ slug: 'prompt-engineering-course', name: 'Prompt Engineering with Gen AI', hours: 20, aiTag: 'Gen AI Tools' }],
   },
   {
-    id: 14,
-    title: 'Machine Learning Algorithms using python Programming',
-    category: 'Data Science',
-    description: 'Master Machine Learning Algorithms using Python Programming! Implement regression, classification, clustering & more with scikit-learn. Hands-on code, real projects. Enroll now!',
-    duration: '45 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/ds-ml-courses/machine-learning-using-python',
-    icon: 'Code',
-    features: ['ML Algorithms Python', 'Python ML Coding', 'Scikit-Learn Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/machine-learning-algorithms-using-python-programming.pdf',
-  },
-  {
-    id: 15,
-    title: 'Machine Learning and Data Visualization using R Programming',
-    category: 'Data Science',
-    description: 'Master Machine Learning & Data Visualization using R Programming! Explore ggplot2, tidyverse, ML models & interactive dashboards. Hands-on projects. Enroll now & excel in data!',
-    duration: '20 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/ds-ml-courses/data-visualization-in-r-programming',
-    icon: 'BarChart3',
-    features: ['R ML Visualization', 'Data Viz R', 'R Programming ML'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/machine-learning-and-data-visualization-using-r-programming.pdf',
-  },
-
-  // Python Programming — MOVED TO LAST IN DATA SCIENCE (as requested)
-  {
-    id: 16,
-    title: 'Python Programming',
-    category: 'Data Science',
-    description: 'Master Python Programming from absolute basics all the way to advanced and professional-level concepts! Dive deep into Python syntax, data structures, object-oriented programming, functional programming, automation scripting, and real-world problem-solving through engaging, hands-on projects that reinforce every concept.',
-    duration: '30 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/software-testing-course/python-course',
-    icon: 'TrendingUp',
-    features: ['Python Basics Guide', 'Advanced Python Coding', 'Learn Python Fast', 'Real-World Python Projects & Automation Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/python-programming.pdf',
-  },
-
-  // --- Business Intelligence Courses ---
-  {
-    id: 17,
-    title: 'Advanced Data Analytics - Hero Program',
-    category: 'Business Intelligence',
-    description: 'Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused.',
-    duration: '110 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/bi-courses/data-analytics',
-    icon: 'TrendingUp',
-    features: ['Advanced Analytics Hero', 'Data Analytics Mastery', 'Predictive Analytics Pro'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-data-analytics-hero-program.pdf',
-  },
-  {
-    id: 18,
-    title: 'Advanced Data Analytics with Python Libraries',
-    category: 'Business Intelligence',
-    description: 'Master Advanced Data Analytics with Python Libraries! Harness Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn for insights & predictions. Hands-on projects.',
-    duration: '20 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/bi-courses/data-analytics-python',
-    icon: 'Code',
-    features: ['Python Data Analytics', 'Advanced Analytics Libraries', 'Pandas NumPy Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-data-analytics-with-python-libraries.pdf',
-  },
-  {
-    id: 19,
-    title: 'Advanced Excel for Data Analytics & Visualization',
-    category: 'Business Intelligence',
-    description: 'Master Excel for Data Analytics & Visualization! Unlock PivotTables, Power Query, charts, dashboards & advanced formulas. Hands-on, real-world projects.',
-    duration: '20 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/bi-courses/data-analytics-and-visualization',
-    icon: 'FileSpreadsheet',
-    features: ['Excel Data Analytics', 'Data Visualization Excel', 'Excel Analytics Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/advanced-excel-for-data-analytics-&-visualization.pdf',
-  },
-  {
-    id: 20,
-    title: 'Data Analytics & Visualization with Tableau',
-    category: 'Business Intelligence',
-    description: 'Master Data Analytics & Visualization with Tableau! Build interactive dashboards, explore data with drag-and-drop, uncover insights & tell stories. Hands-on projects.',
-    duration: '20 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/bi-courses/data-analytics-with-tableau',
-    icon: 'PieChart',
-    features: ['Tableau Data Analytics', 'Visualization Mastery Tableau', 'Interactive Dashboards Tableau'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-tableau.pdf',
-  },
-  {
-    id: 21,
-    title: 'Data Analytics & Visualization with Power BI',
-    category: 'Business Intelligence',
-    description: 'Master Data Analytics & Visualization with Power BI! Create stunning dashboards, DAX formulas, data modeling & insights. Hands-on projects for business intelligence.',
-    duration: '20 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: true,
-    link: '/courses/bi-courses/power-bi-course',
-    icon: 'BarChart3',
-    features: ['Power BI Analytics', 'Data Visualization Power BI', 'Power BI Mastery'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/data-analytics-&-visualization-with-power-bi.pdf',
-  },
-  {
-    id: 22,
-    title: 'Data Analytics With BI And Big Data Engineering Master Program',
-    category: 'Business Intelligence',
-    description: 'Master Data Analytics with BI & Big Data Engineering Master Program! Harness Power BI, Tableau, Spark, Hadoop & ETL pipelines for scalable insights. Hands-on, industry-ready.',
-    duration: '155 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/bi-courses/masters-in-data-engineering',
-    icon: 'Trophy',
-    features: ['Power BI/Tableau', 'Big Data Concepts', 'Data Warehousing'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/data-analytics-with-bi-and-big-data-engineering-master-program.pdf',
-  },
-
-  // --- Artificial Intelligence Courses ---
-  {
-    id: 23,
-    title: 'Prompt Engineering with Gen AI',
-    category: 'Artificial Intelligence',
-    description: 'Become an AI Expert in Mumbai. Master the fundamentals of AI, deep learning, NLP, and intelligent automation systems with hands-on projects and industry certifications.',
-    duration: '20 Hours',
-    students: '',
-    level: 'Master',
-    popular: true,
-    link: '/courses/artificial-intelligence-courses/prompt-engineering-course',
-    icon: 'Brain',
-    features: ['AI Foundations & Generative AI', 'Large Language Models & Multimodal AI', 'Prompt Engineering Techniques', 'Responsible AI, Governance & Capstone'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/prompt-engineering-with-gen-ai.pdf',
-  },
-
-  // --- Digital Marketing Courses ---
-  {
-    id: 24,
-    title: 'AI-Driven Digital Marketing & Analytics',
-    category: 'Digital Marketing',
-    description: 'End-to-end mastery: full-funnel strategies, analytics-driven decisions, and campaign leadership.',
-    duration: '80 Hours',
-    students: '',
-    level: 'Master',
-    popular: true,
-    link: '/courses/digital-marketing-courses/digital-marketing-course',
-    icon: 'Megaphone',
-    features: ['Holistic Strategy & Planning', 'Advanced Analytics & Attribution', 'Multi-Channel Campaigns', 'Portfolio & Freelance Readiness'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/ai-driven-digital-marketing-&-analytics.pdf',
-  },
-  {
-    id: 25,
-    title: 'Digital Marketing and AI (For Business Owners)',
-    category: 'Digital Marketing',
-    description: 'Leverage AI to grow your business faster and cheaper – no agency needed. Perfect for founders, CEOs & solopreneurs.',
-    duration: '50 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/digital-marketing-courses/ai-in-digital-marketing',
-    icon: 'Briefcase',
-    features: ['AI-Powered Market Research & Customer Avatars', 'Automated Content Creation at Scale', 'AI Ads Optimization & Predictive Analytics', 'Build Your Own No-Code AI Marketing Team'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/digital-marketing-and-ai-for-business-owners-digital-marketing-and-ai-for-business-owners.pdf',
-  },
-  {
-    id: 26,
-    title: 'Digital Marketing With AI Bootcamp',
-    category: 'Digital Marketing',
-    description: 'Become a future-ready digital marketer: master AI tools, prompt engineering for ads & content, and run hyper-personalized campaigns.',
-    duration: '30 Hours',
-    students: '',
-    level: 'Beginner',
-    popular: false,
-    link: '/courses/digital-marketing-courses/ai-bootcamp',
-    icon: 'Rocket',
-    features: ['Prompt Engineering for Ads & Copywriting', 'AI Tools Mastery (ChatGPT, Claude, Midjourney, ElevenLabs, etc.)', 'Automated Funnels & Omnichannel AI Workflows', 'AI-Driven Performance Marketing & ROAS Optimization'],
-    syllabusLink: 'https://www.cinutedigital.com/downloads/digital-marketing-with-ai-bootcamp-digital-marketing-with-ai-bootcamp.pdf',
+    category: 'digital-marketing',
+    Icon: Megaphone,
+    description: 'Campaigns, analytics and AI tools for marketers and business owners.',
+    linkText: 'All Digital Marketing courses',
+    tools: [
+      { name: 'Google Ads', logo: 'google-ads-logo.svg' },
+      { name: 'Google Analytics', logo: 'google-analytics-logo.svg' },
+      { name: 'Semrush', logo: 'semrush-logo.svg' },
+      { name: 'Canva', logo: 'canva-logo.svg' },
+    ],
+    courses: [
+      { slug: 'digital-marketing-course', name: 'AI-Driven Digital Marketing & Analytics', hours: 80, aiTag: 'AI-Powered' },
+      { slug: 'ai-in-digital-marketing', name: 'Digital Marketing and AI for Business Owners', hours: 50, aiTag: 'AI-Powered' },
+      { slug: 'ai-bootcamp', name: 'Digital Marketing with AI Bootcamp', hours: 30, aiTag: 'AI-Powered' },
+    ],
   },
 ];
 
-
-// Phones show only the first few cards of a tab (the rest stay in the HTML).
-const MOBILE_CARD_LIMIT = 6;
-
-// Filter options. "Popular" (the default) shows courses flagged popular; the
-// rest match `course.category` exactly.
-const FILTERS: { label: string; Icon: React.ComponentType<{ className?: string }> }[] = [
-  { label: 'Popular', Icon: Flame },
-  { label: 'Software Testing', Icon: Bug },
-  { label: 'Data Science', Icon: Database },
-  { label: 'Business Intelligence', Icon: PieChart },
-  { label: 'Artificial Intelligence', Icon: Brain },
-  { label: 'Digital Marketing', Icon: Megaphone },
-];
-
-
-/**
- * HomeFeaturedCoursesSection - Interactive Course Cards
- *
- * Shows popular courses with filtering
- * CDPL brand design with card styling from CourseOverviewSection.tsx
- */
+/** HomeFeaturedCoursesSection - the five course groups, each with its top courses. */
 export default function HomeFeaturedCoursesSection() {
-  const [activeCategory, setActiveCategory] = useState(FILTERS[0].label);
-
-  const matches = (course: Course) =>
-    activeCategory === 'Popular' ? course.popular : course.category === activeCategory;
-
-  // Every course is rendered on every tab; non-matching ones are only hidden.
-  // That keeps all 26 course links in the server HTML for crawlers, instead of
-  // just the default tab's. Visible cards are numbered on their own so the
-  // header colours still rotate evenly.
-  let visibleIndex = 0;
-  const cards = COURSES.map((course) => {
-    const visible = matches(course);
-    return { course, visible, index: visible ? visibleIndex++ : 0 };
-  });
-
   return (
-    <section className="py-12 lg:py-16 bg-gray-50" aria-labelledby="featured-courses-heading">
+    <section className="bg-navy py-14 lg:py-20" aria-labelledby="featured-courses-heading">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
-        <div className="mx-auto mb-8 max-w-3xl text-center">
-          <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
-            Our Courses
-          </span>
-          <h2 id="featured-courses-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Explore Our <span className="text-brand">Industry-Ready</span> Courses
+        <div className="mx-auto mb-10 max-w-3xl text-center lg:mb-12">
+          <h2 id="featured-courses-heading" className="text-balance text-3xl font-bold leading-tight text-white sm:text-4xl">
+            Explore Our <span className="whitespace-nowrap text-brand">Industry-Ready</span> Courses
           </h2>
-          <p className="mt-4 text-lg text-gray-600">
-            Software testing,{" "}
-            <Link href="/courses/ds-ml-courses" className="font-semibold text-brand underline-offset-2 hover:underline">
-              data science
-            </Link>
-            , AI and digital marketing courses with hands-on projects and expert mentorship.
+          <p className="mt-4 text-lg text-blue-100">
+            Live online or in our classroom, with weekday and weekend batches.
           </p>
         </div>
 
-        {/* Category filter: one segmented bar with an icon per option, so it
-            reads as a filter rather than loose buttons. Every option stays
-            visible: a 2-column grid on phones, a wrapping row from sm up. */}
-        <div className="mb-10 flex justify-center">
-          <div className="w-full sm:w-auto sm:max-w-full">
-            <div
-              role="group"
-              aria-label="Filter courses by category"
-              className="grid grid-cols-2 gap-1 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm sm:flex sm:flex-wrap sm:justify-center"
-            >
-              {FILTERS.map(({ label, Icon }) => {
-                const active = activeCategory === label;
-                return (
-                  <button
-                    key={label}
-                    type="button"
-                    aria-pressed={active}
-                    aria-controls="featured-courses-grid"
-                    onClick={() => setActiveCategory(label)}
-                    className={`flex items-center gap-2 rounded-xl px-3 py-2.5 text-left text-sm font-semibold leading-tight transition-colors duration-200 sm:px-4 sm:whitespace-nowrap ${active
-                      ? 'bg-brand text-white shadow-md'
-                      : 'text-slate-600 hover:bg-orange-50 hover:text-brand'
-                      }`}
+        <div className="flex flex-wrap justify-center gap-6">
+          {GROUPS.map(({ category, Icon, description, linkText, tools, courses }) => {
+            const { name, href } = COURSE_CATEGORIES[category];
+            return (
+              <article
+                key={category}
+                className="group flex w-full flex-col rounded-2xl bg-white p-6 shadow-lg transition-transform duration-300 hover:-translate-y-1 md:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
+              >
+                <div className="flex items-center gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-[#e1ecfa] text-navy transition-colors duration-300 group-hover:bg-brand group-hover:text-white"
                   >
-                    <Icon className="w-4 h-4 shrink-0" />
-                    {label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
+                    <Icon className="h-6 w-6" />
+                  </span>
+                  <h3 className="text-xl font-bold leading-snug text-slate-900">{name}</h3>
+                </div>
+                <p className="mt-3 leading-relaxed text-gray-600">{description}</p>
+
+                <ul className="mt-4 flex flex-wrap items-center gap-2" aria-label={`Tools in ${name}`}>
+                  {tools.map((tool) => (
+                    <li key={tool.name} title={tool.name} className="grid h-10 w-10 place-items-center rounded-lg border border-slate-200 bg-white">
+                      <Image src={`/techstack_logos/${tool.logo}`} alt={tool.name} width={24} height={24} className="h-6 w-6 object-contain" />
+                    </li>
+                  ))}
+                </ul>
+
+                <ul className="mt-5 divide-y divide-slate-100 border-y border-slate-100">
+                  {courses.map((course) => (
+                    <li key={course.slug}>
+                      <Link
+                        href={COURSES[course.slug].href}
+                        className="group/course flex items-center gap-3 py-3 text-slate-800 transition-colors hover:text-navy"
+                      >
+                        <span className="min-w-0 flex-1 text-[15px] font-semibold leading-snug">
+                          {course.name}
+                          {course.aiTag && (
+                            <span className="mt-1.5 flex w-fit items-center gap-1 rounded-md bg-orange-100 px-2 py-0.5 text-xs font-semibold text-orange-700">
+                              <Sparkles className="h-3 w-3" aria-hidden="true" />
+                              {course.aiTag}
+                            </span>
+                          )}
+                        </span>
+                        <span className="shrink-0 text-sm text-slate-500">{course.hours} hrs</span>
+                        <ChevronRight
+                          aria-hidden="true"
+                          className="h-4 w-4 shrink-0 text-brand transition-transform duration-200 group-hover/course:translate-x-0.5"
+                        />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+
+                <Link
+                  href={href}
+                  className="mt-auto inline-flex items-center gap-1.5 self-start pt-5 text-sm font-bold text-navy underline-offset-4 hover:underline"
+                >
+                  {linkText}
+                  <ArrowRight className="h-4 w-4 text-brand" aria-hidden="true" />
+                </Link>
+              </article>
+            );
+          })}
         </div>
 
-        {/* Course Cards Grid */}
-        <div id="featured-courses-grid" className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-          {cards.map(({ course, visible, index }) => (
-            <CourseCard
-              key={course.id}
-              course={course}
-              index={index}
-              hidden={!visible}
-              subgrid
-              className={index >= MOBILE_CARD_LIMIT ? "max-sm:hidden" : ""}
-            />
-          ))}
-        </div>
-
-        {/* View All CTA */}
-        <div
-          className="text-center mt-12"
-        >
+        <div className="mt-10 text-center lg:mt-12">
           <Link
             href="/courses"
             title="View All Courses"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-white hover:bg-gray-50 text-gray-800 font-bold rounded-xl shadow-md border-2 border-gray-200 hover:border-brand transition-all duration-300"
+            className="inline-flex items-center gap-2 rounded-xl bg-brand px-8 py-4 font-bold text-white transition-transform duration-300 hover:-translate-y-0.5"
           >
             <span>View All Courses</span>
-            <ArrowRight className="w-5 h-5" />
+            <ArrowRight className="h-5 w-5" aria-hidden="true" />
           </Link>
         </div>
       </div>

@@ -116,8 +116,16 @@ export function buildLocationsHierarchy(courses: CourseData[]): Country[] {
     >
   >();
 
+  // A few pages carry the country as their state; take the real state from the
+  // same city's other course pages so they are not dropped.
+  const stateByCity = new Map<string, string>();
   for (const c of courses) {
-    const state = c.state?.trim();
+    if (c.state && c.location && COUNTRY_BY_STATE[norm(c.state)]) stateByCity.set(norm(c.location), c.state.trim());
+  }
+
+  for (const c of courses) {
+    let state = c.state?.trim();
+    if (state && c.location && !COUNTRY_BY_STATE[norm(state)]) state = stateByCity.get(norm(c.location)) ?? state;
     let city = c.location?.trim();
     if (!state || !city) continue;
 
