@@ -213,7 +213,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/cyber-security-course',
-        destination: '/courses/cyber-security-courses/cyber-security-course',
+        destination: '/courses/cyber-security-courses',
         statusCode: 301,
       },
       {

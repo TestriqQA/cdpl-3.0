@@ -96,7 +96,9 @@ export const COURSES = {
   // Artificial intelligence
   "prompt-engineering-course": { category: "ai", href: `${AI}/prompt-engineering-course` },
   // Cyber security
-  "cyber-security-course": { category: "cyber-security", href: `${CS}/cyber-security-course` },
+  "cyber-security-foundation-course": { category: "cyber-security", href: `${CS}/cyber-security-foundation-course` },
+  "cyber-security-professional-course": { category: "cyber-security", href: `${CS}/cyber-security-professional-course` },
+  "cyber-security-master-program": { category: "cyber-security", href: `${CS}/cyber-security-master-program` },
 } as const satisfies Record<string, { category: CourseCategoryKey; href: string }>;
 
 export type CourseSlug = keyof typeof COURSES;

@@ -32,7 +32,9 @@ import { PROMPT_ENGINEERING_FAQS } from '@/data/courses/ai/faqs/prompt-engineeri
 import { DIGITAL_MARKETING_FAQS } from '@/data/courses/digital-marketing/faqs/digital-marketing-course'
 import { AI_IN_DIGITAL_MARKETING_FAQS } from '@/data/courses/digital-marketing/faqs/ai-in-digital-marketing'
 import { AI_BOOTCAMP_FAQS } from '@/data/courses/digital-marketing/faqs/ai-bootcamp'
-import { CYBER_SECURITY_FAQS } from '@/data/courses/cyber-security/faqs/cyber-security-course'
+import { CYBER_SECURITY_FOUNDATION_FAQS } from '@/data/courses/cyber-security/faqs/cyber-security-foundation-course'
+import { CYBER_SECURITY_PROFESSIONAL_FAQS } from '@/data/courses/cyber-security/faqs/cyber-security-professional-course'
+import { CYBER_SECURITY_MASTER_FAQS } from '@/data/courses/cyber-security/faqs/cyber-security-master-program'
 import { getSiteStats } from '@/lib/live-stats'
 import type { SiteStats } from '@/lib/site-stats'
 
@@ -122,7 +124,9 @@ Quality Assurance training covering the full testing lifecycle, from fundamental
 - **[AI-Powered Digital Marketing Bootcamp](https://www.cinutedigital.com/courses/digital-marketing-courses/ai-bootcamp)**: Intensive AI + digital marketing bootcamp.
 
 ### 6. Cyber Security
-- **[Cyber Security & SOC Analyst Course](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-course)**: 360-hour defensive security course covering SIEM (Splunk, Microsoft Sentinel), incident response, cloud security and Python.
+- **[Cybersecurity Foundation Programme](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-foundation-course)**: 72-hour, 3-month start for beginners: networking, Linux, Windows, threats, tools and SOC basics.
+- **[Cybersecurity Professional Programme](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-professional-course)**: 144 hours over 6 months: SOC, SIEM, network defence, vulnerability checks and incident response.
+- **[Master Cybersecurity Professional Programme](https://www.cinutedigital.com/courses/cyber-security-courses/cyber-security-master-program)**: 360 hours over 14 months at 6 hours a week, adding Python, web, cloud, identity and AI security.
 
 ## Certifications & Assessments
 - **[AAA Certification](https://www.cinutedigital.com/aaa-certification)**: Advanced Automation Architecture certification program.
@@ -245,7 +249,9 @@ const COURSE_FAQS_BY_SLUG: Record<string, ReadonlyArray<CourseFaqEntry>> = {
     'courses/digital-marketing-courses/ai-in-digital-marketing': AI_IN_DIGITAL_MARKETING_FAQS,
     'courses/digital-marketing-courses/ai-bootcamp': AI_BOOTCAMP_FAQS,
     // Cyber Security
-    'courses/cyber-security-courses/cyber-security-course': CYBER_SECURITY_FAQS,
+    'courses/cyber-security-courses/cyber-security-foundation-course': CYBER_SECURITY_FOUNDATION_FAQS,
+    'courses/cyber-security-courses/cyber-security-professional-course': CYBER_SECURITY_PROFESSIONAL_FAQS,
+    'courses/cyber-security-courses/cyber-security-master-program': CYBER_SECURITY_MASTER_FAQS,
 }
 
 const SITE_URL = 'https://www.cinutedigital.com'

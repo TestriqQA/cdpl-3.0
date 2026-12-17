@@ -406,7 +406,7 @@ export const pythonCourse: CourseContent = {
     ],
     extras: [{ kind: "text", text: "Includes guided pathways, quizzes, and review on your mini-projects." }],
     outro:
-      "From writing your **first Python script** to deploying **production-ready apps**, this program helps you develop real skills that companies hire for-clean code, testing, **Git/GitHub**, and cloud deployment. Your next step could be our [cyber security and SOC course](/courses/cyber-security-courses/cyber-security-course).",
+      "From writing your **first Python script** to deploying **production-ready apps**, this program helps you develop real skills that companies hire for-clean code, testing, **Git/GitHub**, and cloud deployment. Your next step could be our [cyber security courses](/courses/cyber-security-courses).",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 

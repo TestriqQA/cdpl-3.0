@@ -206,7 +206,7 @@ export const HUB_PAGES = {
     schemas: () =>
       generateCourseListHubSchema(
         {
-          name: "Cyber Security Courses in Mumbai | CDPL",
+          name: `${cyberSecurityHub.seo.title} | CDPL`,
           description: cyberSecurityHub.seo.description,
           url: "/courses/cyber-security-courses",
           listName: "Cyber Security Courses at CDPL",

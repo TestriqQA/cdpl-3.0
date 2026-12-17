@@ -31,6 +31,8 @@ export const courseSlugs = [
     "courses/digital-marketing-courses/ai-in-digital-marketing",
     "courses/digital-marketing-courses/ai-bootcamp",
     "courses/cyber-security-courses",
-    "courses/cyber-security-courses/cyber-security-course",
+    "courses/cyber-security-courses/cyber-security-foundation-course",
+    "courses/cyber-security-courses/cyber-security-professional-course",
+    "courses/cyber-security-courses/cyber-security-master-program",
     // Derived from courseCategories in catalog.ts
 ];

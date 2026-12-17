@@ -89,10 +89,14 @@ export const CLASSROOM_FAMILIES: ReadonlyArray<{
   {
     family: "Cyber Security",
     summary: "Defensive security for beginners: networking and Linux basics, SIEM, incident response and a SOC capstone.",
-    href: COURSES["cyber-security-course"].href,
+    href: COURSE_CATEGORIES["cyber-security"].href,
     Icon: ScanEye,
     tile: "bg-teal-600",
-    courses: [course("Cyber security course at Mira Road", "cyber-security-course", 360)],
+    courses: [
+      course("Cyber Security Foundation", "cyber-security-foundation-course", 72),
+      course("Cyber Security Professional", "cyber-security-professional-course", 144),
+      course("Cyber Security Master Program", "cyber-security-master-program", 360),
+    ],
   },
 ];
 

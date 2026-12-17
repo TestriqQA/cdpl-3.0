@@ -328,10 +328,24 @@ export const courseCategories: Category[] = [
         rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
         courses: [
             {
-                name: "Cyber Security & SOC Analyst Course",
-                slug: "courses/cyber-security-courses/cyber-security-course",
-                description: "360-hour SOC analyst course: Splunk, Microsoft Sentinel, incident response, cloud security & Python.",
-                duration: "P24W",
+                name: "Cybersecurity Foundation Programme",
+                slug: "courses/cyber-security-courses/cyber-security-foundation-course",
+                description: "72-hour, 3-month start for beginners: networking, Linux, Windows, threats, tools and SOC basics.",
+                duration: "P3M",
+                rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
+            },
+            {
+                name: "Cybersecurity Professional Programme",
+                slug: "courses/cyber-security-courses/cyber-security-professional-course",
+                description: "144 hours over 6 months: SOC, SIEM, network defence, vulnerability checks and incident response.",
+                duration: "P6M",
+                rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
+            },
+            {
+                name: "Master Cybersecurity Professional Programme",
+                slug: "courses/cyber-security-courses/cyber-security-master-program",
+                description: "360 hours over 14 months at 6 hours a week, adding Python, web, cloud, identity and AI security.",
+                duration: "P14M",
                 rightColumnImages: [{ name: "CDPL", logo: "/cdpl-logo.png" }],
             },
         ],

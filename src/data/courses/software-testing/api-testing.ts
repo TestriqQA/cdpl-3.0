@@ -289,7 +289,7 @@ export const apiTestingCourse: CourseContent = {
       { icon: "target", title: "Manual Testers", description: "Upgrade from manual to API automation testing." },
     ],
     outro:
-      'Perfect for those asking "how to **learn API testing**?" or looking for a **manual testing course with placement** that includes API skills. Your next step could be our [cyber security and SOC course](/courses/cyber-security-courses/cyber-security-course).',
+      'Perfect for those asking "how to **learn API testing**?" or looking for a **manual testing course with placement** that includes API skills. Your next step could be our [cyber security courses](/courses/cyber-security-courses).',
     ctas: [{ label: "Enroll Now - Become a QA Tester", kind: "enroll" }],
   },
 

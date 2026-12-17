@@ -89,7 +89,11 @@ const COURSE_COLUMNS: Group[][] = [
     {
       label: 'Cyber Security',
       href: CS,
-      links: [{ label: 'Cyber Security & SOC Analyst', href: `${CS}/cyber-security-course` }],
+      links: [
+        { label: 'Foundation Programme', href: `${CS}/cyber-security-foundation-course` },
+        { label: 'Professional Programme', href: `${CS}/cyber-security-professional-course` },
+        { label: 'Master Programme', href: `${CS}/cyber-security-master-program` },
+      ],
     },
   ],
 ];
