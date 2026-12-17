@@ -274,7 +274,7 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
                 }}
                 className="w-full block px-4 py-3 bg-brand hover:bg-orange-600 text-white rounded-lg text-center text-sm sm:text-base font-semibold"
             >
-                Free Demo
+                Talk to Expert
             </button>
         </div>
     );

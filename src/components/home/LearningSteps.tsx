@@ -31,8 +31,8 @@ const STEPS = [
   },
   {
     icon: Headphones,
-    title: 'Lifetime Support',
-    description: '24/7 doubt resolution, career guidance, and learning support even after course completion.',
+    title: 'Learn at Your Pace',
+    description: 'Missed a lecture? Watch the video, join another running batch for that topic, or ask for a doubt session.',
   },
 ];
 

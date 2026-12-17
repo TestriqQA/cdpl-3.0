@@ -28,7 +28,7 @@ const STUDENTS = Object.keys(LOGOS).flatMap((name) => PLACEMENTS.filter((p) => p
 /** HomePlacementResultsBand - navy intro panel beside a self-scrolling list of placed students. */
 export default function HomePlacementResultsBand() {
   return (
-    <section aria-labelledby="home-students-heading" className="bg-[#eff5fc] py-14 lg:py-20">
+    <section aria-labelledby="home-students-heading" className="bg-[#eff5fc] pb-14 lg:pb-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid overflow-hidden rounded-2xl bg-white shadow-sm lg:grid-cols-[22rem_1fr]">
           <div className="flex flex-col justify-center bg-navy p-7 sm:p-10">
