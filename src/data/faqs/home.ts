@@ -8,7 +8,7 @@ export const HOME_FAQS: FAQItem[] = [
   },
   {
     question: 'Do you provide placement assistance?',
-    answer: 'Yes! We provide placement support including resume building, mock interviews, interview preparation, and interview opportunities with our hiring partner network. Our dedicated placement cell works with you until you land your dream job.',
+    answer: 'Yes! We provide placement support including resume building, mock interviews, interview preparation, and interview opportunities with our hiring partner network. Our placement team guides you through your job search.',
   },
   {
     question: 'What is the duration of the courses?',
@@ -19,8 +19,20 @@ export const HOME_FAQS: FAQItem[] = [
     answer: 'We offer both online and offline training options. Our live online classes are interactive with real-time doubt resolution, just like classroom training.',
   },
   {
+    question: 'Where are the classroom sessions held?',
+    answer: 'Our campus is at Shanti Shopping Centre, directly opposite Mira Road Station (East). You can visit us before you enrol.',
+  },
+  {
+    question: 'What are the course fees, and can I pay in instalments?',
+    answer: 'Fees depend on the course you choose. The fee is the same for online and classroom batches and includes GST. EMI and instalment options are available; talk to our team for the current fee and plan.',
+  },
+  {
     question: 'Do I need prior experience to join?',
     answer: 'No prior experience is required for most of our beginner-level courses. We start from fundamentals and gradually move to advanced topics. Our trainers ensure everyone understands the concepts before moving forward.',
+  },
+  {
+    question: 'Can I join from a non-IT background?',
+    answer: 'Yes. Courses such as Manual Software Testing start from the basics, so you do not need an IT degree or coding knowledge. If you are not sure where to start, book a free demo and we will help you choose.',
   },
   {
     question: 'What certifications will I receive?',

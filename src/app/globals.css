@@ -290,6 +290,16 @@ main > section:not(:first-child),
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
+/* Homepage student list: one full copy of the doubled list */
+@keyframes cdpl-scroll-up {
+  from { transform: translateY(0); }
+  to { transform: translateY(-50%); }
+}
+/* Homepage hero: slow drift of the background glows */
+@keyframes cdpl-glow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, 30px) scale(1.12); }
+}
 /* TeamCultureSection — BeamBg glows */
 @keyframes cdpl-beam-pulse {
   0%, 100% { opacity: 0.35; }
