@@ -163,36 +163,36 @@ export default async function AllPostsPage() {
         </nav>
 
         {/* Hero Section with Rich Content */}
-        <header className="bg-gradient-to-br from-violet-50 via-sky-50 to-indigo-50 py-16">
+        <header className="bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-50 py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-4xl mx-auto">
-              <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
                 All Blog Posts - Expert Software Development & Testing Resources from CDPL
               </h1>
-              <p className="text-xl text-slate-700 mb-4 leading-relaxed">
+              <p className="text-xl text-gray-700 mb-4 leading-relaxed">
                 Discover CDPL&apos;s comprehensive collection of {allPosts.length}+ expert articles covering software testing, web development, artificial intelligence, data science, and modern development practices. Our in-depth guides and tutorials help developers, testers, and tech professionals stay ahead in the rapidly evolving technology landscape.
               </p>
-              <p className="text-lg text-slate-600 leading-relaxed">
+              <p className="text-lg text-gray-600 leading-relaxed">
                 Whether you&apos;re looking to master test automation, learn the latest web frameworks, dive into machine learning, or optimize your DevOps workflow, our curated content provides actionable insights and best practices from CDPL industry experts. Browse by category below or use the search feature to find exactly what you need.
               </p>
 
               {/* Stats Section for SEO */}
               <div className="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
                 <div className="bg-white rounded-lg p-4 shadow-sm">
-                  <div className="text-3xl font-bold text-violet-600">{allPosts.length}+</div>
-                  <div className="text-sm text-slate-600">Articles</div>
+                  <div className="text-3xl font-bold text-purple-600">{allPosts.length}+</div>
+                  <div className="text-sm text-gray-600">Articles</div>
                 </div>
                 <div className="bg-white rounded-lg p-4 shadow-sm">
-                  <div className="text-3xl font-bold text-sky-700">{categories.length}</div>
-                  <div className="text-sm text-slate-600">Categories</div>
+                  <div className="text-3xl font-bold text-blue-600">{categories.length}</div>
+                  <div className="text-sm text-gray-600">Categories</div>
                 </div>
                 <div className="bg-white rounded-lg p-4 shadow-sm">
                   <div className="text-3xl font-bold text-indigo-600">50k+</div>
-                  <div className="text-sm text-slate-600">Monthly Readers</div>
+                  <div className="text-sm text-gray-600">Monthly Readers</div>
                 </div>
                 <div className="bg-white rounded-lg p-4 shadow-sm">
-                  <div className="text-3xl font-bold text-violet-600">Weekly</div>
-                  <div className="text-sm text-slate-600">Updates</div>
+                  <div className="text-3xl font-bold text-purple-600">Weekly</div>
+                  <div className="text-sm text-gray-600">Updates</div>
                 </div>
               </div>
             </div>
@@ -200,13 +200,13 @@ export default async function AllPostsPage() {
         </header>
 
         {/* Category Filter Section */}
-        <section className="bg-white py-8 border-b border-slate-200">
+        <section className="bg-white py-8 border-b border-gray-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-2xl font-bold text-slate-900 mb-4">Browse by Category</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">Browse by Category</h2>
             <nav aria-label="Category filter" className="flex flex-wrap gap-3">
               <Link
                 href="/blog/all-posts"
-                className="px-4 py-2 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition-colors font-semibold"
+                className="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium"
                 aria-current="page"
               >
                 All Posts ({allPosts.length})
@@ -220,7 +220,7 @@ export default async function AllPostsPage() {
                   <Link
                     key={category.slug}
                     href={`/blog/category/${category.slug}`}
-                    className={`px-4 py-2 ${category.color?.bg || 'bg-slate-100'} ${category.color?.text || 'text-slate-800'} rounded-lg hover:opacity-80 transition-opacity font-semibold`}
+                    className={`px-4 py-2 ${category.color?.bg || 'bg-gray-100'} ${category.color?.text || 'text-gray-800'} rounded-lg hover:opacity-80 transition-opacity font-medium`}
                   >
                     {category.name} ({count})
                   </Link>
@@ -231,21 +231,21 @@ export default async function AllPostsPage() {
         </section>
 
         {/* Main Content - All Posts Grouped by Category */}
-        <div className="bg-slate-50 py-12" role="main">
+        <div className="bg-gray-50 py-12" role="main">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {postsByCategory.map(({ category, posts }) => (
               <section key={category.slug} className="mb-16">
                 {/* Category Header */}
                 <div className="flex items-center justify-between mb-8">
                   <div>
-                    <h2 className="text-3xl font-bold text-slate-900 mb-2">
+                    <h2 className="text-3xl font-bold text-gray-900 mb-2">
                       {category.name}
                     </h2>
-                    <p className="text-slate-600">{category.description}</p>
+                    <p className="text-gray-600">{category.description}</p>
                   </div>
                   <Link
                     href={`/blog/category/${category.slug}`}
-                    className="flex items-center gap-2 text-violet-600 hover:text-violet-700 font-semibold transition-colors"
+                    className="flex items-center gap-2 text-purple-600 hover:text-purple-700 font-medium transition-colors"
                   >
                     View All
                     <ArrowRight className="w-4 h-4" />
@@ -272,7 +272,7 @@ export default async function AllPostsPage() {
                             itemProp="image"
                           />
                         ) : (
-                          <div className="absolute inset-0 bg-slate-200" />
+                          <div className="absolute inset-0 bg-gray-200" />
                         )}
 
                       </Link>
@@ -280,7 +280,7 @@ export default async function AllPostsPage() {
                       {/* Post Content */}
                       <div className="p-6">
                         {/* Meta Information */}
-                        <div className="flex items-center gap-4 text-sm text-slate-500 mb-3">
+                        <div className="flex items-center gap-4 text-sm text-gray-500 mb-3">
                           <span className="flex items-center gap-1">
                             <Calendar className="w-4 h-4" />
                             <time dateTime={post.publishDate} itemProp="datePublished">
@@ -300,19 +300,19 @@ export default async function AllPostsPage() {
                         </div>
 
                         {/* Title */}
-                        <h3 className="text-xl font-bold text-slate-900 mb-2 group-hover:text-violet-600 transition-colors" itemProp="headline">
+                        <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-purple-600 transition-colors" itemProp="headline">
                           <Link href={`/blog/${post.slug}`}>
                             {post.title}
                           </Link>
                         </h3>
 
                         {/* Description */}
-                        <p className="text-slate-600 mb-4 line-clamp-2" itemProp="description">
+                        <p className="text-gray-600 mb-4 line-clamp-2" itemProp="description">
                           {post.excerpt}
                         </p>
 
                         {/* Author */}
-                        <div className="flex items-center gap-2 text-sm text-slate-500">
+                        <div className="flex items-center gap-2 text-sm text-gray-500">
                           <User className="w-4 h-4" />
                           <span itemProp="author" itemScope itemType="https://schema.org/Person">
                             <span itemProp="name">{post.author?.name}</span>

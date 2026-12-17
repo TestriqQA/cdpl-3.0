@@ -53,12 +53,12 @@ export const BlogPostSection: React.FC<BlogPostSectionProps> = ({ post, relatedP
                     {/* Tags Section */}
                     {post.tags && post.tags.length > 0 && (
                         <div className="mt-8 mb-8">
-                            <h3 className="text-xl font-bold mb-3 text-slate-700">Tags</h3>
+                            <h3 className="text-xl font-bold mb-3 text-gray-700">Tags</h3>
                             <div className="flex flex-wrap gap-2">
                                 {post.tags.map((tag) => (
                                     <span
                                         key={tag}
-                                        className="px-3 py-1 bg-sky-100 text-sky-700 rounded-full text-sm font-semibold hover:bg-sky-200 transition-colors duration-200"
+                                        className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-200 transition-colors duration-200"
                                     >
                                         #{tag}
                                     </span>
@@ -73,40 +73,40 @@ export const BlogPostSection: React.FC<BlogPostSectionProps> = ({ post, relatedP
                             author={post.author}
                             publishDate={post.publishDate}
                             readTime={post.readTime}
-                            className="flex sm:hidden mb-8 mt-8 border-t border-slate-200 pt-6"
+                            className="flex sm:hidden mb-8 mt-8 border-t border-gray-200 pt-6"
                         />
                     )}
 
                     {/* Share Section */}
-                    <div className="border-t border-slate-200 pt-6 mt-8">
-                        <h3 className="text-lg sm:text-xl font-bold mb-4 text-slate-700">Share this article</h3>
+                    <div className="border-t border-gray-200 pt-6 mt-8">
+                        <h3 className="text-lg sm:text-xl font-bold mb-4 text-gray-700">Share this article</h3>
                         <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                             <Link
                                 href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(`${SITE_CONFIG.url}/blog/${post.slug}`)}&text=${encodeURIComponent(post.title)}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-slate-900 text-white rounded-lg hover:bg-slate-800 transition-colors duration-200 text-sm sm:text-base"
+                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-gray-900 text-white rounded-lg hover:bg-gray-800 transition-colors duration-200 text-sm sm:text-base"
                             >
                                 <FaXTwitter className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
-                                <span className="font-semibold">Twitter</span>
+                                <span className="font-medium">Twitter</span>
                             </Link>
                             <Link
                                 href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`${SITE_CONFIG.url}/blog/${post.slug}`)}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition-colors duration-200 text-sm sm:text-base"
+                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 text-sm sm:text-base"
                             >
                                 <FaLinkedin className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
-                                <span className="font-semibold">LinkedIn</span>
+                                <span className="font-medium">LinkedIn</span>
                             </Link>
                             <Link
                                 href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${SITE_CONFIG.url}/blog/${post.slug}`)}`}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition-colors duration-200 text-sm sm:text-base"
+                                className="flex items-center justify-center gap-2 px-4 py-2.5 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors duration-200 text-sm sm:text-base"
                             >
                                 <FaFacebook className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
-                                <span className="font-semibold">Facebook</span>
+                                <span className="font-medium">Facebook</span>
                             </Link>
                         </div>
                     </div>

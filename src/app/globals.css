@@ -70,7 +70,7 @@ html {
 body {
   /* color: var(--foreground); */
   background: #f8fafc;
-  /* slate-50 */
+  /* Equivalent to bg-gray-50 from reference page */
   font-family: Arial, Helvetica, sans-serif;
   color: #1e293b;
   /* Enforce dark text (slate-800) for visibility in all modes */

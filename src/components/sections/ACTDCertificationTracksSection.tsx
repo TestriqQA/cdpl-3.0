@@ -13,10 +13,10 @@ export default function ACTDCertificationTracksSection() {
           <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Training tracks
           </span>
-          <h2 id="actd-tracks-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
+          <h2 id="actd-tracks-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Three tracks, <span className="text-brand">one capstone</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-slate-600">
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
             Progress with short sprints, hands-on labs, and structured reviews. Each track culminates in a capstone.
           </p>
         </div>

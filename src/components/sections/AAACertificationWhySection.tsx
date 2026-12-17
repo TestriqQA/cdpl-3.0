@@ -19,10 +19,10 @@ export default function AAACertificationWhySection() {
           <span className="inline-flex items-center gap-2 rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
             Why CDPL
           </span>
-          <h2 id="aaa-why-heading" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
+          <h2 id="aaa-why-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Why AAA with <span className="text-brand">CDPL</span>
           </h2>
-          <p className="mt-4 text-lg leading-relaxed text-slate-600">
+          <p className="mt-4 text-lg leading-relaxed text-gray-600">
             Cinute Digital Pvt. Ltd. blends instructor expertise, labs, and structured assessment for employability.
           </p>
         </div>

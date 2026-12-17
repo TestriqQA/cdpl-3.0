@@ -19,11 +19,11 @@ import SectionHeader from "@/components/ui/SectionHeader";
 
 /** Eight reasons, each with its own solid icon tile (literal classes so Tailwind sees them). */
 const FEATURES = [
-  { title: "Training", desc: "Live projects run parallel to classes. Get hands-on with planning, test design, execution, and reporting.", icon: Layers, seo: ["industry-ready training", "hands-on QA projects"], tile: "bg-sky-600" },
+  { title: "Training", desc: "Live projects run parallel to classes. Get hands-on with planning, test design, execution, and reporting.", icon: Layers, seo: ["industry-ready training", "hands-on QA projects"], tile: "bg-blue-600" },
   { title: "Professional Exposure", desc: "Work with experienced mentors and QA leads. Build confidence to meet corporate standards and ace interviews.", icon: Briefcase, seo: ["mentor-led learning", "interview preparation"], tile: "bg-emerald-600" },
-  { title: "Practical Application", desc: "Practice web, mobile, and API testing on real devices. Apply concepts from manual to automation testing.", icon: BadgeCheck, seo: ["manual testing", "automation testing", "API testing"], tile: "bg-violet-600" },
+  { title: "Practical Application", desc: "Practice web, mobile, and API testing on real devices. Apply concepts from manual to automation testing.", icon: BadgeCheck, seo: ["manual testing", "automation testing", "API testing"], tile: "bg-purple-600" },
   { title: "Our Experience", desc: "A decade of building QA teams. Learn in-demand tools, frameworks, and best practices used by top companies.", icon: Rocket, seo: ["QA best practices", "modern test frameworks"], tile: "bg-brand" },
-  { title: "Career Services", desc: "Placement assistance, portfolio reviews, mock interviews, and referrals to hiring partners and startups.", icon: Target, seo: ["placement assistance", "portfolio-first approach"], tile: "bg-emerald-600" },
+  { title: "Career Services", desc: "Placement assistance, portfolio reviews, mock interviews, and referrals to hiring partners and startups.", icon: Target, seo: ["placement assistance", "portfolio-first approach"], tile: "bg-teal-600" },
   { title: "Certifications & Tools", desc: "Get guidance on certifications and hands-on with Jira, Postman, Selenium, Playwright, and CI/CD basics.", icon: ShieldCheck, seo: ["software testing certifications", "Selenium", "Playwright"], tile: "bg-amber-500" },
   { title: "Collaborative Community", desc: "Join a 10k+ learner network, peer reviews, and alumni support for continuous growth and opportunities.", icon: Users, seo: ["peer learning", "alumni network"], tile: "bg-rose-600" },
   { title: "Flexible Learning", desc: "Weekend/weekday cohorts, recorded sessions, and structured roadmaps tailored for job-ready outcomes.", icon: GraduationCap, seo: ["flexible cohorts", "job-ready outcomes"], tile: "bg-indigo-600" },
@@ -33,7 +33,7 @@ export default function AboutWhyJoinUs() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
-    <section className="bg-slate-50 py-12 lg:py-16" aria-labelledby="why-join-heading">
+    <section className="bg-gray-50 py-12 lg:py-16" aria-labelledby="why-join-heading">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           id="why-join-heading"
@@ -60,9 +60,9 @@ export default function AboutWhyJoinUs() {
                 <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tile} text-white shadow-md`} aria-hidden="true">
                   <Icon className="h-5 w-5" />
                 </span>
-                <h3 className="text-title text-slate-900">{title}</h3>
+                <h3 className="text-lg font-bold leading-snug text-gray-900">{title}</h3>
               </div>
-              <p className="mt-3 leading-relaxed text-slate-600">{desc}</p>
+              <p className="mt-3 leading-relaxed text-gray-600">{desc}</p>
               <p className="mt-auto flex flex-wrap gap-1.5 pt-4 text-xs">
                 {seo.map((s) => (
                   <span key={s} className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-600">

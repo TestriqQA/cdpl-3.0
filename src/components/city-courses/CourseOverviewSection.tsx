@@ -48,7 +48,7 @@ const CourseOverviewSection: React.FC<CourseOverviewSectionProps> = ({ data }) =
                 Localized Insight
               </span>
             </h3>
-            <p className="mt-1 text-body-sm text-slate-600 sm:text-base">{data.localJobMarketInsight}</p>
+            <p className="mt-1 text-sm leading-relaxed text-slate-600 sm:text-base">{data.localJobMarketInsight}</p>
           </div>
         </div>
       )}

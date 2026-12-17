@@ -10,7 +10,7 @@ type Props = {
   description: string;
   features: string[];
   href: string;
-  /** Tailwind gradient stops, e.g. "from-sky-500 to-sky-500". Optional in the CMS. */
+  /** Tailwind gradient stops, e.g. "from-blue-500 to-cyan-500". Optional in the CMS. */
   color?: string;
   /** Rendered icon (resolved on the server so lucide's full set never ships to the client). */
   icon: ReactNode;
@@ -43,7 +43,7 @@ export default function ServiceCard({ title, tagline, description, features, hre
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/20 backdrop-blur-sm" aria-hidden="true">
             {icon}
           </span>
-          <span className="flex-1 text-title">{title}</span>
+          <span className="flex-1 text-lg font-bold leading-snug">{title}</span>
           <ChevronDown
             className={`h-5 w-5 shrink-0 transition-transform duration-300 ${open ? "rotate-180" : ""}`}
             aria-hidden="true"
@@ -60,20 +60,20 @@ export default function ServiceCard({ title, tagline, description, features, hre
           <div className="p-5">
             <p className="text-sm font-semibold text-slate-500">{tagline}</p>
             <p
-              className={`mt-2 text-slate-700 transition-all duration-300 ${open ? "translate-y-0 opacity-100" : "-translate-y-1 opacity-0"}`}
+              className={`mt-2 text-gray-700 transition-all duration-300 ${open ? "translate-y-0 opacity-100" : "-translate-y-1 opacity-0"}`}
             >
               {description}
             </p>
 
-            <h4 className="mt-5 mb-3 text-sm font-semibold text-slate-900">Key Features:</h4>
+            <h4 className="mt-5 mb-3 text-sm font-semibold text-gray-900">Key Features:</h4>
             <ul className="space-y-2">
               {features.map((feature, idx) => (
                 <li
                   key={idx}
-                  className={`flex items-start gap-2 text-sm text-slate-700 transition-all duration-300 ${open ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-0"}`}
+                  className={`flex items-start gap-2 text-sm text-gray-700 transition-all duration-300 ${open ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-0"}`}
                   style={{ transitionDelay: open ? `${120 + idx * 70}ms` : "0ms" }}
                 >
-                  <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-500" aria-hidden="true" />
+                  <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-green-500" aria-hidden="true" />
                   <span>{feature}</span>
                 </li>
               ))}

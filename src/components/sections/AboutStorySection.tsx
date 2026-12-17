@@ -32,8 +32,8 @@ export default function AboutStorySection() {
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           {/* Story */}
           <article>
-            <h3 className="text-2xl font-bold text-slate-900">A Vision Born from Purpose</h3>
-            <p className="mt-4 border-l-4 border-brand pl-5 text-lg leading-8 text-slate-700">
+            <h3 className="text-2xl font-bold text-gray-900">A Vision Born from Purpose</h3>
+            <p className="mt-4 border-l-4 border-brand pl-5 text-lg leading-8 text-gray-700">
               Founded in 2018, Cinute Digital was sparked by a group of tech enthusiasts who believed education
               should evolve with the industry. Our mission was clear: create a dynamic learning ecosystem where
               aspiring professionals gain practical skills in Software Testing, Automation, Data Science, and
@@ -44,7 +44,7 @@ export default function AboutStorySection() {
 
           {/* Milestones */}
           <aside className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-            <h3 className="text-2xl font-bold text-slate-900">Our Journey Milestones</h3>
+            <h3 className="text-2xl font-bold text-gray-900">Our Journey Milestones</h3>
             <ol className="relative mt-6 space-y-6">
               <span aria-hidden="true" className="absolute bottom-6 left-7 top-6 w-0.5 bg-slate-200" />
               {MILESTONES.map((m) => (
@@ -53,8 +53,8 @@ export default function AboutStorySection() {
                     {m.year}
                   </span>
                   <div className="pt-2">
-                    <h4 className="font-semibold text-slate-900">{m.title}</h4>
-                    <p className="mt-0.5 text-slate-600">{m.text}</p>
+                    <h4 className="font-semibold text-gray-900">{m.title}</h4>
+                    <p className="mt-0.5 text-gray-600">{m.text}</p>
                   </div>
                 </li>
               ))}

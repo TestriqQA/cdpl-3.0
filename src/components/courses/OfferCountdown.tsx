@@ -51,7 +51,7 @@ export default function OfferCountdown({ offerEndsAt }: { offerEndsAt?: string |
                     <div className="text-xl font-bold text-slate-900 tabular-nums" suppressHydrationWarning>
                         {hours}
                     </div>
-                    <div className="text-xs text-slate-500 tracking-wide uppercase">
+                    <div className="text-[10px] text-slate-500 tracking-wide uppercase">
                         Hours
                     </div>
                 </div>
@@ -59,7 +59,7 @@ export default function OfferCountdown({ offerEndsAt }: { offerEndsAt?: string |
                     <div className="text-xl font-bold text-slate-900 tabular-nums" suppressHydrationWarning>
                         {minutes}
                     </div>
-                    <div className="text-xs text-slate-500 tracking-wide uppercase">
+                    <div className="text-[10px] text-slate-500 tracking-wide uppercase">
                         Minutes
                     </div>
                 </div>
@@ -67,14 +67,14 @@ export default function OfferCountdown({ offerEndsAt }: { offerEndsAt?: string |
                     <div className="text-xl font-bold text-slate-900 tabular-nums" suppressHydrationWarning>
                         {seconds}
                     </div>
-                    <div className="text-xs text-slate-500 tracking-wide uppercase">
+                    <div className="text-[10px] text-slate-500 tracking-wide uppercase">
                         Seconds
                     </div>
                 </div>
             </div>
 
             {isOver && (
-                <p className="mt-2 text-xs text-rose-600 font-semibold">
+                <p className="mt-2 text-xs text-red-600 font-semibold">
                     Offer has ended.
                 </p>
             )}

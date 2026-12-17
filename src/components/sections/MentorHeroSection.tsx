@@ -58,7 +58,7 @@ export default function MentorHeroSection() {
               <span className="text-brand">Mentors</span>
             </h1>
 
-            <p className="mt-6 mx-auto lg:mx-0 max-w-3xl text-body text-slate-700 sm:text-lg">
+            <p className="mt-6 mx-auto lg:mx-0 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg">
               Learn directly from CDPL mentors across <strong>Software Testing (QA)</strong>,{" "}
               <strong>Data Science &amp; AI/ML</strong>, <strong>Product</strong>, and{" "}
               <strong>Engineering</strong>. Build a job-ready portfolio with real projects, get tailored
@@ -80,7 +80,7 @@ export default function MentorHeroSection() {
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-1 text-sm text-slate-600 lg:justify-start">
-              <Star className="h-4 w-4 fill-amber-400 stroke-amber-400" aria-hidden="true" />
+              <Star className="h-4 w-4 fill-yellow-400 stroke-yellow-400" aria-hidden="true" />
               <span className="font-semibold text-slate-800">4.8/5</span>
               <span>mentor rating</span>
               <span aria-hidden="true">·</span>

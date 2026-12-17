@@ -114,7 +114,7 @@ export function JobsLiveJobsJobsGridSection({
         <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-brand text-white shadow-md" aria-hidden="true">
           <BriefcaseBusiness className="h-7 w-7" />
         </span>
-        <h3 className="mt-5 text-2xl font-bold text-slate-900">No open roles right now</h3>
+        <h3 className="mt-5 text-2xl font-bold text-gray-900">No open roles right now</h3>
         <p className="mx-auto mt-2 max-w-xl leading-relaxed text-slate-600">
           Postings are removed automatically once their apply-by date passes. New drives are added every week, so
           get them as they go live.
@@ -166,7 +166,7 @@ export function JobsLiveJobsJobsGridSection({
         {filtered.length === 0 && (
           <div className="rounded-3xl border border-dashed border-slate-300 bg-slate-50 px-6 py-12 text-center">
             <SearchX className="mx-auto h-8 w-8 text-slate-400" aria-hidden="true" />
-            <p className="mt-3 text-lg font-semibold text-slate-900">No matching roles</p>
+            <p className="mt-3 text-lg font-semibold text-gray-900">No matching roles</p>
             <p className="mt-1 text-slate-600">Try another skill or location, or clear the filters.</p>
           </div>
         )}

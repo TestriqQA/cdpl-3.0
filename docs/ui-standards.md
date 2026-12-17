@@ -1,9 +1,9 @@
 # CDPL Design System
 
-**Version 1.2 · 10 Dec 2026 · Scope:** course pages, category hubs and any new marketing page.
+**Version 1.3 · 10 Dec 2026 · Scope:** course pages, category hubs and any new marketing page.
 **Visual reference:** [`ui-standards.html`](ui-standards.html) (open in a browser).
 **Source of truth for values:**
-- `src/styles/tokens.css`: brand colour, palette budget, type roles, site font. Change a value there and it changes everywhere.
+- `src/styles/tokens.css`: brand colours, type roles, site font. Change a value there and it changes everywhere.
 - `src/components/course-page/parts/`: layout recipes (section spacing, card, buttons, icon tiles).
 
 The structure follows how established systems document themselves:
@@ -103,7 +103,7 @@ Each tile is the `-50` fill with the `-600` icon and a `ring-1` in `-100`.
 
 #### Palette budget
 
-Nine families, enforced in `tokens.css`: every other Tailwind family is switched off, so `bg-gray-100` or `text-blue-600` no longer generate any CSS.
+Nine families for **new** components. Nothing enforces this: the other Tailwind families still work, because most existing pages use them. Don't convert an existing page in bulk; it changes how the page looks.
 
 | Allowed | Use |
 |---|---|
@@ -112,7 +112,7 @@ Nine families, enforced in `tokens.css`: every other Tailwind family is switched
 | `emerald` · `amber` · `rose` | Status, ticks, WhatsApp |
 | `sky` · `indigo` · `violet` | Icon tiles only |
 
-| Removed | Replace with |
+| In new work, instead of | Use |
 |---|---|
 | `gray` `neutral` `zinc` `stone` | `slate` (same step) |
 | `red` `pink` | `rose` |
@@ -453,6 +453,7 @@ The recommendation is option 2. It keeps the orange family recognisable and pass
 | Version | Date | Changes |
 |---|---|---|
 | 1.2 | 10 Dec 2026 | Central `src/styles/tokens.css` (brand, palette budget, type roles, font); 15 type roles merged into 10, 5 weights into 4; whole site moved onto the budget (one grey, nine families, no pixel sizes, no hex classes, no bare `rounded`); WhatsApp and band-button contrast fixed |
+| 1.3 | 17 Dec 2026 | Site-wide conversion undone: existing pages are back to their earlier colours, sizes and weights, and every Tailwind family works again. The rules apply to new work and the animated course pages |
 | 1.1 | 10 Dec 2026 | Principles; semantic colour roles with contrast ratios; named type, spacing, radius, elevation and motion tokens; patterns, content and governance sections; status labels; contrast audit with proposed fixes |
 | 1.0 | 8 Dec 2026 | First standards from the course-page system; BI hub and course page cleanup |
 

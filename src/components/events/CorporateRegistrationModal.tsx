@@ -160,15 +160,15 @@ const CorporateRegistrationModal = () => {
           <button
             onClick={handleClose}
             aria-label="Close"
-            className="absolute top-4 right-4 z-10 w-10 h-10 bg-slate-100 hover:bg-slate-200 rounded-full flex items-center justify-center transition-colors duration-200"
+            className="absolute top-4 right-4 z-10 w-10 h-10 bg-gray-100 hover:bg-gray-200 rounded-full flex items-center justify-center transition-colors duration-200"
           >
-            <X className="w-5 h-5 text-slate-600" />
+            <X className="w-5 h-5 text-gray-600" />
           </button>
 
           {!isSubmitted ? (
             <>
               {/* Header */}
-              <div className="bg-gradient-to-r from-violet-600 to-sky-600 p-8 text-white rounded-t-2xl">
+              <div className="bg-gradient-to-r from-purple-600 to-blue-600 p-8 text-white rounded-t-2xl">
                 <div className="flex items-center gap-3 mb-3">
                   <div className="w-12 h-12 bg-white/20 backdrop-blur-sm rounded-xl flex items-center justify-center">
                     <Building2 className="w-6 h-6" />
@@ -184,13 +184,13 @@ const CorporateRegistrationModal = () => {
               <form onSubmit={handleSubmit} className="p-8 space-y-6">
                 {/* Organization Details */}
                 <div className="space-y-4">
-                  <h3 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
-                    <Building2 className="w-5 h-5 text-violet-600" />
+                  <h3 className="text-lg font-semibold text-gray-900 flex items-center gap-2">
+                    <Building2 className="w-5 h-5 text-purple-600" />
                     Organization Details
                   </h3>
 
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
                       Organization Name *
                     </label>
                     <input
@@ -199,14 +199,14 @@ const CorporateRegistrationModal = () => {
                       value={formData.organizationName}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                       placeholder="Enter your organization name"
                     />
-                    {errors.organizationName && <p className="mt-1 text-xs text-rose-500">{errors.organizationName}</p>}
+                    {errors.organizationName && <p className="mt-1 text-xs text-red-500">{errors.organizationName}</p>}
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
                       Organization Type *
                     </label>
                     <select
@@ -214,7 +214,7 @@ const CorporateRegistrationModal = () => {
                       value={formData.organizationType}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                     >
                       <option value="">Select type</option>
                       <option value="corporate">Corporate / Private Company</option>
@@ -229,13 +229,13 @@ const CorporateRegistrationModal = () => {
 
                 {/* Contact Person Details */}
                 <div className="space-y-4">
-                  <h3 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
-                    <User className="w-5 h-5 text-violet-600" />
+                  <h3 className="text-lg font-semibold text-gray-900 flex items-center gap-2">
+                    <User className="w-5 h-5 text-purple-600" />
                     Contact Person
                   </h3>
 
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
                       Full Name *
                     </label>
                     <input
@@ -245,15 +245,15 @@ const CorporateRegistrationModal = () => {
                       value={formData.contactPerson}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                       placeholder="Enter your full name"
                     />
-                    {errors.contactPerson && <p className="mt-1 text-xs text-rose-500">{errors.contactPerson}</p>}
+                    {errors.contactPerson && <p className="mt-1 text-xs text-red-500">{errors.contactPerson}</p>}
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
                         Email Address *
                       </label>
                       <input
@@ -262,14 +262,14 @@ const CorporateRegistrationModal = () => {
                         value={formData.email}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                         placeholder="your@email.com"
                       />
-                      {errors.email && <p className="mt-1 text-xs text-rose-500">{errors.email}</p>}
+                      {errors.email && <p className="mt-1 text-xs text-red-500">{errors.email}</p>}
                     </div>
 
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
                         Phone Number *
                       </label>
                       <input
@@ -279,23 +279,23 @@ const CorporateRegistrationModal = () => {
                         value={formData.phone}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                         placeholder="+91 XXXXX XXXXX"
                       />
-                      {errors.phone && <p className="mt-1 text-xs text-rose-500">{errors.phone}</p>}
+                      {errors.phone && <p className="mt-1 text-xs text-red-500">{errors.phone}</p>}
                     </div>
                   </div>
                 </div>
 
                 {/* Training Requirements */}
                 <div className="space-y-4">
-                  <h3 className="text-lg font-semibold text-slate-900 flex items-center gap-2">
-                    <MessageSquare className="w-5 h-5 text-violet-600" />
+                  <h3 className="text-lg font-semibold text-gray-900 flex items-center gap-2">
+                    <MessageSquare className="w-5 h-5 text-purple-600" />
                     Training Requirements
                   </h3>
 
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
                       Service Interest *
                     </label>
                     <select
@@ -303,7 +303,7 @@ const CorporateRegistrationModal = () => {
                       value={formData.serviceInterest}
                       onChange={handleChange}
                       required
-                      className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                     >
                       <option value="">Select a service</option>
                       <option value="Expert Talks / Sessions">Expert Talks / Sessions</option>
@@ -319,14 +319,14 @@ const CorporateRegistrationModal = () => {
 
                   <div className="grid md:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
                         Expected Participants
                       </label>
                       <select
                         name="participantCount"
                         value={formData.participantCount}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                       >
                         <option value="">Select range</option>
                         <option value="1-20">1-20 participants</option>
@@ -338,7 +338,7 @@ const CorporateRegistrationModal = () => {
                     </div>
 
                     <div>
-                      <label className="block text-sm font-semibold text-slate-700 mb-2">
+                      <label className="block text-sm font-medium text-gray-700 mb-2">
                         Preferred Date
                       </label>
                       <input
@@ -346,13 +346,13 @@ const CorporateRegistrationModal = () => {
                         name="preferredDate"
                         value={formData.preferredDate}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200"
+                        className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">
                       Additional Details / Requirements
                     </label>
                     <textarea
@@ -360,23 +360,23 @@ const CorporateRegistrationModal = () => {
                       value={formData.message}
                       onChange={handleChange}
                       rows={4}
-                      className="w-full px-4 py-3 border border-slate-300 rounded-xl focus:ring-2 focus:ring-violet-600 focus:border-transparent transition-all duration-200 resize-none"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all duration-200 resize-none"
                       placeholder="Tell us more about your training needs, specific topics, or any special requirements..."
                     ></textarea>
-                    {errors.message && <p className="mt-1 text-xs text-rose-500">{errors.message}</p>}
+                    {errors.message && <p className="mt-1 text-xs text-red-500">{errors.message}</p>}
                   </div>
                 </div>
 
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="w-full bg-gradient-to-r from-violet-600 to-sky-600 text-white px-6 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
+                  className="w-full bg-gradient-to-r from-purple-600 to-blue-600 text-white px-6 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2"
                 >
                   <Send className="w-5 h-5" />
                   Submit Request
                 </button>
 
-                <p className="text-xs text-slate-500 text-center">
+                <p className="text-xs text-gray-500 text-center">
                   We&apos;ll get back to you within 24 hours to discuss your training requirements
                 </p>
               </form>
@@ -384,16 +384,16 @@ const CorporateRegistrationModal = () => {
           ) : (
             // Success Message
             <div className="p-12 text-center">
-              <div className="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <CheckCircle className="w-12 h-12 text-emerald-600" />
+              <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <CheckCircle className="w-12 h-12 text-green-600" />
               </div>
-              <h3 className="text-2xl font-bold text-slate-900 mb-3">Request Submitted Successfully!</h3>
-              <p className="text-slate-600 mb-6">
+              <h3 className="text-2xl font-bold text-gray-900 mb-3">Request Submitted Successfully!</h3>
+              <p className="text-gray-600 mb-6">
                 Thank you for your interest. Our team will contact you within 24 hours to discuss your training requirements.
               </p>
               <button
                 onClick={handleClose}
-                className="bg-gradient-to-r from-violet-600 to-sky-600 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transition-all duration-300"
+                className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transition-all duration-300"
               >
                 Close
               </button>

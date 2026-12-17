@@ -38,13 +38,13 @@ const CATEGORY_STYLES: Record<
   string,
   { badgeBg: string; btnBg: string; text: string }
 > = {
-  "AI & Machine Learning": { badgeBg: "bg-violet-600", btnBg: "bg-violet-600", text: "text-violet-600" },
-  "Software Testing": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
-  "Data Science": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
+  "AI & Machine Learning": { badgeBg: "bg-purple-600", btnBg: "bg-purple-600", text: "text-purple-600" },
+  "Software Testing": { badgeBg: "bg-green-600", btnBg: "bg-green-600", text: "text-green-600" },
+  "Data Science": { badgeBg: "bg-blue-600", btnBg: "bg-blue-600", text: "text-blue-600" },
   "Academic Training": { badgeBg: "bg-brand", btnBg: "bg-brand", text: "text-brand" },
-  "Web Development": { badgeBg: "bg-sky-600", btnBg: "bg-sky-600", text: "text-sky-700" },
-  "Industrial Training": { badgeBg: "bg-emerald-600", btnBg: "bg-emerald-600", text: "text-emerald-600" },
-  "Corporate Training": { badgeBg: "bg-rose-600", btnBg: "bg-rose-600", text: "text-rose-600" },
+  "Web Development": { badgeBg: "bg-cyan-600", btnBg: "bg-cyan-600", text: "text-cyan-600" },
+  "Industrial Training": { badgeBg: "bg-teal-600", btnBg: "bg-teal-600", text: "text-teal-600" },
+  "Corporate Training": { badgeBg: "bg-pink-600", btnBg: "bg-pink-600", text: "text-pink-600" },
   Technology: { badgeBg: "bg-indigo-600", btnBg: "bg-indigo-600", text: "text-indigo-600" },
 };
 const FALLBACK = { badgeBg: "bg-slate-700", btnBg: "bg-slate-700", text: "text-slate-700" };
@@ -256,7 +256,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
                       <span className="sr-only">Featured</span>
                       <div className="absolute inset-x-0 top-0 h-[3px] bg-brand shadow-[0_0_6px_rgba(194,65,12,0.5)] z-10" />
                       <div className="absolute right-3 top-3 z-10">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-brand px-3 py-1 text-xs font-black uppercase tracking-wide text-white shadow-md ring-1 ring-white/60">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-brand px-3 py-1 text-[11px] font-black uppercase tracking-wide text-white shadow-md ring-1 ring-white/60">
                           <Crown className="h-3.5 w-3.5" />
                           Featured
                         </span>
@@ -265,7 +265,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
                   )}
 
                   {/* Header */}
-                  <div className="relative h-48 bg-gradient-to-br from-violet-100 to-sky-100 pt-10 md:pt-0">
+                  <div className="relative h-48 bg-gradient-to-br from-purple-100 to-blue-100 pt-10 md:pt-0">
                     <div className="absolute inset-0 flex items-center justify-center">
                       {event.heroImageUrl ? (
                         <Image
@@ -279,7 +279,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
                           loading="lazy"
                         />
                       ) : (
-                        <Calendar className="h-16 w-16 text-violet-300" />
+                        <Calendar className="h-16 w-16 text-purple-300" />
                       )}
                     </div>
                     <div className="absolute left-3 top-3 z-10">
@@ -291,7 +291,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
 
                   {/* Body */}
                   <div className="p-6 flex flex-col h-[calc(100%-12rem)] min-h-0">
-                    <h3 className="text-xl font-bold text-slate-900 mb-1 line-clamp-2">
+                    <h3 className="text-xl font-bold text-gray-900 mb-1 line-clamp-2">
                       {event.title}
                     </h3>
 
@@ -301,9 +301,9 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
                       </p>
                     )}
 
-                    <div className="space-y-2 mb-4 text-sm text-slate-600">
+                    <div className="space-y-2 mb-4 text-sm text-gray-600">
                       <div className="flex items-center gap-2">
-                        <Calendar className="w-4 h-4 text-violet-600" />
+                        <Calendar className="w-4 h-4 text-purple-600" />
                         <span className="line-clamp-1">{event.date}</span>
                       </div>
                       <div className="flex items-center gap-2">
@@ -311,7 +311,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
                         <span className="line-clamp-1">{event.location}</span>
                       </div>
                       <div className="flex items-center gap-2">
-                        <Users className="w-4 h-4 text-sky-700" />
+                        <Users className="w-4 h-4 text-blue-600" />
                         <span className="line-clamp-1">
                           {event.attendees} participants • {event.organization}
                         </span>
@@ -344,14 +344,14 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
             aria-label="Previous slide"
             className="pointer-events-auto absolute left-0 top-1/2 z-10 -translate-y-1/2 -translate-x-1/2 rounded-2xl border border-white/70 bg-white/70 p-3 shadow-lg backdrop-blur-sm transition hover:bg-white"
           >
-            <ChevronLeft className="h-6 w-6 text-slate-800 transition-transform group-active:scale-90" />
+            <ChevronLeft className="h-6 w-6 text-gray-800 transition-transform group-active:scale-90" />
           </button>
           <button
             onClick={next}
             aria-label="Next slide"
             className="pointer-events-auto absolute right-0 top-1/2 z-10 -translate-y-1/2 translate-x-1/2 rounded-2xl border border-white/70 bg-white/70 p-3 shadow-lg backdrop-blur-sm transition hover:bg-white"
           >
-            <ChevronRight className="h-6 w-6 text-slate-800 transition-transform group-active:scale-90" />
+            <ChevronRight className="h-6 w-6 text-gray-800 transition-transform group-active:scale-90" />
           </button>
         </div>
       )}
@@ -386,7 +386,7 @@ export default function EventsPastEventsFeaturedEventsSliderSection({
               aria-label={`Go to slide ${i + 1}`}
               className={[
                 "relative h-2.5 rounded-full transition-all after:absolute after:-inset-4 after:content-['']",
-                i === activeDot ? "w-6 bg-slate-900" : "w-2.5 bg-slate-300",
+                i === activeDot ? "w-6 bg-gray-900" : "w-2.5 bg-gray-300",
               ].join(" ")}
             />
           ))}

@@ -139,7 +139,7 @@ function StyledSelect({
                 onClick={() => commit(opt)}
                 className={`flex cursor-pointer items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-sm
                   ${active ? "bg-amber-50" : ""}
-                  ${selected ? "font-semibold text-slate-900" : "text-slate-700"}
+                  ${selected ? "font-medium text-slate-900" : "text-slate-700"}
                   hover:bg-amber-50`}
               >
                 <span className="truncate">{opt}</span>

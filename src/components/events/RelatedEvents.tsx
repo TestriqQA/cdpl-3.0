@@ -53,7 +53,7 @@ export default function RelatedEvents({ currentSlug, events }: RelatedEventsProp
                                         </div>
                                     </React.Fragment>
                                 ) : (
-                                    <div className={`w-full h-full ${event.categoryColor || "bg-sky-600"} opacity-10 group-hover:opacity-20 transition-opacity`} />
+                                    <div className={`w-full h-full ${event.categoryColor || "bg-blue-600"} opacity-10 group-hover:opacity-20 transition-opacity`} />
                                 )}
                                 <div className="absolute top-4 left-4">
                                     <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-white/90 backdrop-blur-sm text-slate-900 shadow-sm`}>
@@ -64,11 +64,11 @@ export default function RelatedEvents({ currentSlug, events }: RelatedEventsProp
 
                             <div className="p-6">
                                 <div className="flex items-center text-xs text-slate-500 font-bold uppercase tracking-wider mb-3">
-                                    <Calendar className="w-4 h-4 mr-2 text-sky-700" />
+                                    <Calendar className="w-4 h-4 mr-2 text-blue-500" />
                                     {event.date}
                                 </div>
 
-                                <h3 className="text-xl font-bold text-slate-900 mb-3 line-clamp-2 group-hover:text-sky-700 transition-colors">
+                                <h3 className="text-xl font-bold text-slate-900 mb-3 line-clamp-2 group-hover:text-blue-600 transition-colors">
                                     {event.title}
                                 </h3>
 

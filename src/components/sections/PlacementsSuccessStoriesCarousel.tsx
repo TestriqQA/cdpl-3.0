@@ -61,7 +61,7 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
     <section aria-label="CDPL Success Stories" className="w-full py-10 sm:py-12">
       <Wrapper>
         <div className="mb-8 text-center">
-          <h2 className="text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl">
+          <h2 className="text-3xl font-extrabold leading-tight text-gray-900 sm:text-4xl">
             Success <span className="text-brand">Stories</span>
           </h2>
           <p className="mt-3 text-base text-slate-600">
@@ -79,7 +79,7 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
             <div className={trackClasses} style={trackStyle}>
               {SLIDES.map((s, i) => (
                   <article key={`${s.name}-${i}`} className={cardClasses}>
-                    <span aria-hidden className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-brand via-orange-300 to-orange-200" />
+                    <span aria-hidden className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#ff8c00] via-[#ffb558] to-[#ffd19e]" />
                     <Quote aria-hidden className="pointer-events-none absolute -bottom-4 -right-2 h-24 w-24 rotate-180 text-orange-50" />
 
                     {/* Content */}
@@ -97,7 +97,7 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
                         </div>
                         <div className="min-w-0">
                           <div className="truncate text-sm font-semibold text-slate-900 sm:text-base">{s.name}</div>
-                          <div className="truncate text-xs font-semibold text-brand sm:text-sm">{s.role}</div>
+                          <div className="truncate text-xs font-medium text-brand sm:text-sm">{s.role}</div>
                         </div>
                         <span aria-hidden className="ml-auto grid h-8 w-8 shrink-0 place-items-center rounded-full bg-orange-50">
                           <Quote className="h-4 w-4 text-brand" />

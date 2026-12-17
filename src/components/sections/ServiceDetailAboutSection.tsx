@@ -15,7 +15,7 @@ export default function ServiceDetailAboutSection({ service }: { service: Servic
           </span>
           <h2
             id="about-service-heading"
-            className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl"
+            className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl"
           >
             About This <span className="text-brand">Service</span>
           </h2>

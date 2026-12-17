@@ -140,7 +140,7 @@ export default async function MiraRoadCampusPage() {
               Classroom batches in Software Testing, Data Science, AI, Business Intelligence and Digital Marketing,
               directly opposite Mira Road Station (East).
             </p>
-            <dl className="mt-5 max-w-xl space-y-3 text-base text-slate-700">
+            <dl className="mt-5 max-w-xl space-y-3 text-[15px] text-slate-700">
               <div className="flex items-start gap-3">
                 <dt className="mt-0.5 shrink-0">
                   <MapPin className="h-5 w-5 text-brand" aria-hidden="true" />
@@ -234,7 +234,7 @@ export default async function MiraRoadCampusPage() {
               </span>
               <h3 className="text-lg font-bold text-slate-900">Address</h3>
             </div>
-            <address className="mt-4 text-base not-italic leading-relaxed text-slate-600">{fullAddress}</address>
+            <address className="mt-4 text-[15px] not-italic leading-relaxed text-slate-600">{fullAddress}</address>
             <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
               <a href={BUSINESS_INFO.maps.directions} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-brand hover:underline">
                 <Navigation className="h-4 w-4" aria-hidden="true" /> Get Directions
@@ -252,10 +252,10 @@ export default async function MiraRoadCampusPage() {
               </span>
               <h3 className="text-lg font-bold text-slate-900">Opening hours</h3>
             </div>
-            <dl className="mt-4 space-y-2 text-base">
+            <dl className="mt-4 space-y-2 text-[15px]">
               {hours.map(({ days, time }) => (
                 <div key={days} className="flex justify-between gap-4 border-b border-slate-100 pb-2 last:border-0 last:pb-0">
-                  <dt className="font-semibold text-slate-700">{days}</dt>
+                  <dt className="font-medium text-slate-700">{days}</dt>
                   <dd className={time === "Closed" ? "text-slate-400" : "text-slate-600"}>{time}</dd>
                 </div>
               ))}
@@ -269,7 +269,7 @@ export default async function MiraRoadCampusPage() {
               </span>
               <h3 className="text-lg font-bold text-slate-900">Talk to the campus</h3>
             </div>
-            <ul className="mt-4 space-y-3 text-base">
+            <ul className="mt-4 space-y-3 text-[15px]">
               <li>
                 <a href={`tel:${BUSINESS_INFO.phone}`} className="inline-flex items-center gap-2 font-semibold text-slate-800 hover:text-brand">
                   <Phone className="h-4 w-4 text-brand" aria-hidden="true" />
@@ -404,7 +404,7 @@ export default async function MiraRoadCampusPage() {
                 <h3 className="text-lg font-bold text-slate-900 group-hover:text-brand">{family}</h3>
               </Link>
               <p className="mt-3 text-sm leading-6 text-slate-600">{summary}</p>
-              <ul className="mt-4 space-y-2 text-base">
+              <ul className="mt-4 space-y-2 text-[15px]">
                 {courses.map((c) => (
                   <li key={c.href}>
                     <Link href={c.href} className="inline-flex items-start gap-1.5 text-slate-700 hover:text-brand">

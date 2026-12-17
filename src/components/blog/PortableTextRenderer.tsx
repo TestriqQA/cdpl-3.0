@@ -58,17 +58,17 @@ const components: PortableTextComponents = {
             if (!rows || !rows.length) return null;
 
             return (
-                <div className="my-8 overflow-x-auto pb-2 [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-slate-300 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:hover:bg-slate-400">
-                    <table className="min-w-full divide-y divide-slate-200 border border-slate-200 rounded-lg overflow-hidden">
-                        <tbody className="bg-white divide-y divide-slate-200">
+                <div className="my-8 overflow-x-auto pb-2 [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-gray-300 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:hover:bg-gray-400">
+                    <table className="min-w-full divide-y divide-gray-200 border border-gray-200 rounded-lg overflow-hidden">
+                        <tbody className="bg-white divide-y divide-gray-200">
                             {rows.map((row: any, rowIndex: number) => (
-                                <tr key={row?._key || rowIndex} className={rowIndex === 0 ? "bg-slate-50" : "hover:bg-slate-50 transition-colors"}>
+                                <tr key={row?._key || rowIndex} className={rowIndex === 0 ? "bg-gray-50" : "hover:bg-gray-50 transition-colors"}>
                                     {(Array.isArray(row?.cells) ? row.cells : []).map((cell: unknown, cellIndex: number) => {
                                         const CellTag = rowIndex === 0 ? 'th' : 'td';
                                         return (
                                             <CellTag
                                                 key={cellIndex}
-                                                className={`px-6 py-4 whitespace-nowrap text-sm text-slate-700 border-r last:border-r-0 border-slate-200 ${rowIndex === 0 ? 'font-bold text-slate-900' : ''}`}
+                                                className={`px-6 py-4 whitespace-nowrap text-sm text-gray-700 border-r last:border-r-0 border-gray-200 ${rowIndex === 0 ? 'font-bold text-gray-900' : ''}`}
                                             >
                                                 <TableCellContent cell={cell} />
                                             </CellTag>
@@ -82,12 +82,12 @@ const components: PortableTextComponents = {
             );
         },
         code: ({ value }: { value: any }) => (
-            <div className="my-8 bg-slate-900 rounded-lg p-4 overflow-x-auto [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-slate-800 [&::-webkit-scrollbar-thumb]:bg-slate-600 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:hover:bg-slate-500 [scrollbar-width:thin] [scrollbar-color:rgb(75,85,99)_rgb(31,41,55)]">
-                <pre className="text-slate-100 font-mono text-sm">
+            <div className="my-8 bg-gray-900 rounded-lg p-4 overflow-x-auto [&::-webkit-scrollbar]:h-2 [&::-webkit-scrollbar-track]:bg-gray-800 [&::-webkit-scrollbar-thumb]:bg-gray-600 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:hover:bg-gray-500 [scrollbar-width:thin] [scrollbar-color:rgb(75,85,99)_rgb(31,41,55)]">
+                <pre className="text-gray-100 font-mono text-sm">
                     <code>{value.code}</code>
                 </pre>
                 {value.filename && (
-                    <div className="mt-2 text-xs text-slate-400 border-t border-slate-700 pt-2">
+                    <div className="mt-2 text-xs text-gray-400 border-t border-gray-700 pt-2">
                         {value.filename}
                     </div>
                 )}
@@ -98,19 +98,19 @@ const components: PortableTextComponents = {
         h2: ({ children, value }) => {
             // Try to use the key as a stable ID or fallback to slugifying content
             const id = value._key || slugify(getTextContent(children));
-            return <h2 id={id} className="text-2xl sm:text-3xl font-bold text-slate-900 mt-12 mb-6 scroll-mt-24">{children}</h2>;
+            return <h2 id={id} className="text-2xl sm:text-3xl font-bold text-gray-900 mt-12 mb-6 scroll-mt-24">{children}</h2>;
         },
         h3: ({ children, value }) => {
             const id = value._key || slugify(getTextContent(children));
-            return <h3 id={id} className="text-xl sm:text-2xl font-bold text-slate-900 mt-8 mb-4 scroll-mt-24">{children}</h3>;
+            return <h3 id={id} className="text-xl sm:text-2xl font-bold text-gray-900 mt-8 mb-4 scroll-mt-24">{children}</h3>;
         },
         h4: ({ children, value }) => {
             const id = value._key || slugify(getTextContent(children));
-            return <h4 id={id} className="text-lg sm:text-xl font-bold text-slate-800 mt-6 mb-3 scroll-mt-24">{children}</h4>;
+            return <h4 id={id} className="text-lg sm:text-xl font-bold text-gray-800 mt-6 mb-3 scroll-mt-24">{children}</h4>;
         },
-        normal: ({ children }) => <p className="text-base sm:text-lg leading-relaxed text-slate-700 mb-6">{children}</p>,
+        normal: ({ children }) => <p className="text-base sm:text-lg leading-relaxed text-gray-700 mb-6">{children}</p>,
         blockquote: ({ children }) => (
-            <blockquote className="border-l-4 border-indigo-500 pl-4 py-2 my-8 bg-indigo-50 rounded-r-lg italic text-slate-700 text-lg">
+            <blockquote className="border-l-4 border-indigo-500 pl-4 py-2 my-8 bg-indigo-50 rounded-r-lg italic text-gray-700 text-lg">
                 {children}
             </blockquote>
         ),
@@ -119,8 +119,8 @@ const components: PortableTextComponents = {
         link: ({ children, value }) => <BlogLink href={value?.href || '#'}>{children}</BlogLink>,
     },
     list: {
-        bullet: ({ children }) => <ul className="list-disc ml-6 my-6 space-y-2 text-slate-700">{children}</ul>,
-        number: ({ children }) => <ol className="list-decimal ml-6 my-6 space-y-2 text-slate-700">{children}</ol>,
+        bullet: ({ children }) => <ul className="list-disc ml-6 my-6 space-y-2 text-gray-700">{children}</ul>,
+        number: ({ children }) => <ol className="list-decimal ml-6 my-6 space-y-2 text-gray-700">{children}</ol>,
     },
     listItem: {
         bullet: ({ children }) => <li className="pl-1">{children}</li>,

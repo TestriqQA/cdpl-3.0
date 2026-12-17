@@ -42,20 +42,20 @@ export default function EventsPastEventsHeroSection() {
         <div className="relative z-10 grid grid-cols-1 items-center gap-6 sm:gap-8 lg:grid-cols-2">
           {/* LEFT — content */}
           <div className="order-1 lg:order-1">
-            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-3 py-2 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur dark:border-slate-200/60 dark:bg-white/85 sm:text-xs">
+            <span className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-3 py-2 text-[11px] font-medium text-slate-700 shadow-sm backdrop-blur dark:border-slate-200/60 dark:bg-white/85 sm:text-xs">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
               Our Training Portfolio
             </span>
 
             <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
-              <span className="text-sky-700">Corporate Training</span>{" "}
+              <span className="text-[#0069A8]">Corporate Training</span>{" "}
               <span className="text-slate-900">&amp;</span>{" "}
               <span className="text-brand">Workshops</span>
             </h1>
 
             {/* LCP TEXT - Inline style added to prevent color blocking from external CSS */}
             <p
-              className="mt-4 max-w-2xl text-body text-slate-700 sm:text-base md:text-lg"
+              className="mt-4 max-w-2xl text-[15px] leading-7 text-slate-700 sm:text-base md:text-lg"
               style={{ color: '#334155' }}
             >
               Explore our portfolio of successfully conducted <strong>Corporate Training Programs</strong>, <strong>Technical Workshops</strong>, and <strong>Industry Seminars</strong>. From <strong>Software Testing</strong> and <strong>Data Science</strong> to <strong>AI/ML</strong>, we empower organizations and professionals with job-ready skills and hands-on expertise.

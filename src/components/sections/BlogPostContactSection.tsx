@@ -20,7 +20,7 @@ export const BlogPostContactSection: React.FC<BlogPostContactSectionProps> = ({ 
   return (
     <section className="mt-8 sm:mt-12  max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
 
-      <div className="bg-gradient-to-r from-sky-600 via-violet-600 to-rose-600 rounded-3xl p-8 lg:p-12 shadow-2xl relative overflow-hidden">
+      <div className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 rounded-3xl p-8 lg:p-12 shadow-2xl relative overflow-hidden">
         {/* Decorative elements */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
         <div className="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full translate-y-1/2 -translate-x-1/2"></div>
@@ -35,7 +35,7 @@ export const BlogPostContactSection: React.FC<BlogPostContactSectionProps> = ({ 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={() => setIsModalOpen(true)}
-              className="bg-white text-sky-700 px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2"
+              className="bg-white text-blue-600 px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2"
             >
               <Award className="w-5 h-5" />
               Book a Free Counselling Session

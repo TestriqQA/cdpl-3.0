@@ -104,33 +104,33 @@ export default function MockTestPage({ params }: PageProps) {
 
     if (loading || !course) {
         return (
-            <div className="min-h-screen flex items-center justify-center bg-slate-50">
+            <div className="min-h-screen flex items-center justify-center bg-gray-50">
                 <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-brand"></div>
             </div>
         );
     }
 
     return (
-        <div className="min-h-screen bg-slate-50 py-4 px-4 sm:px-6 lg:px-8 relative">
+        <div className="min-h-screen bg-gray-50 py-4 px-4 sm:px-6 lg:px-8 relative">
 
             {/* Exit Confirmation Modal */}
             {showExitConfirm && (
                 <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm animate-in fade-in duration-200">
-                    <div className="bg-white rounded-2xl shadow-2xl p-6 max-w-sm w-full mx-4 border border-slate-100 transform transition-all scale-100">
-                        <h3 className="text-lg font-bold text-slate-900 mb-2">Leave Mock Test?</h3>
-                        <p className="text-slate-600 mb-6 font-semibold">
+                    <div className="bg-white rounded-2xl shadow-2xl p-6 max-w-sm w-full mx-4 border border-gray-100 transform transition-all scale-100">
+                        <h3 className="text-lg font-bold text-gray-900 mb-2">Leave Mock Test?</h3>
+                        <p className="text-gray-600 mb-6 font-medium">
                             Are you sure you want to go back? Your progress will be lost.
                         </p>
                         <div className="flex gap-3 justify-end">
                             <button
                                 onClick={() => setShowExitConfirm(false)}
-                                className="px-4 py-2 rounded-lg font-semibold text-slate-600 hover:bg-slate-100 transition-colors"
+                                className="px-4 py-2 rounded-lg font-semibold text-gray-600 hover:bg-gray-100 transition-colors"
                             >
                                 No, Stay
                             </button>
                             <button
                                 onClick={handleExitConfirm}
-                                className="px-4 py-2 rounded-lg font-semibold bg-rose-500 text-white hover:bg-rose-600 transition-colors shadow-lg shadow-rose-500/20"
+                                className="px-4 py-2 rounded-lg font-semibold bg-red-500 text-white hover:bg-red-600 transition-colors shadow-lg shadow-red-500/20"
                             >
                                 Yes, Leave
                             </button>
@@ -143,13 +143,13 @@ export default function MockTestPage({ params }: PageProps) {
                 {!testCompleted ? (
                     <div className="md:flex">
                         {/* Heading removed here, now handled inside TestInterface */}
-                        <aside className="w-fit h-fit mb-2 md:mb-0 top-0 text-slate-700 mt-2 hover:text-brand transition-all duration-200 cursor-pointer">
+                        <aside className="w-fit h-fit mb-2 md:mb-0 top-0 text-gray-700 mt-2 hover:text-brand transition-all duration-200 cursor-pointer">
                             <button
                                 onClick={() => setShowExitConfirm(true)}
                                 className="flex items-center gap-1 group"
                             >
                                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-                                <span className="text-md font-semibold">Back</span>
+                                <span className="text-md font-medium">Back</span>
                             </button>
                         </aside>
                         <TestInterface

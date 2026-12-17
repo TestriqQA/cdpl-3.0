@@ -84,7 +84,7 @@ export default function AboutHeroSection() {
                             <span className="text-slate-900">About</span> <span className="text-brand">Cinute Digital</span>
                         </h1>
 
-                        <p className="mt-4 max-w-2xl text-body text-slate-600 md:text-lg md:leading-8">
+                        <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
                             Cinute Digital is a premier EdTech institute delivering{" "}
                             <strong className="text-slate-800">industry-ready training</strong> in Software Testing,
                             Automation, Data Science, and AI/ML. Learn with live projects, expert mentorship, and{" "}
@@ -121,7 +121,7 @@ export default function AboutHeroSection() {
                             </span>
                         </div>
 
-                        <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-base text-slate-700 sm:text-base">
+                        <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-[15px] text-slate-700 sm:text-base">
                             {HIGHLIGHTS.map((t) => (
                                 <li key={t} className="flex items-start gap-3">
                                     <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200">

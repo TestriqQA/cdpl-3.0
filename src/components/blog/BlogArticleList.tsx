@@ -32,20 +32,20 @@ const BlogArticleList: React.FC<BlogArticleListProps> = ({ posts = [] }) => {
   if (!posts || posts.length === 0) {
     return (
       <div className="text-center py-20">
-        <p className="text-slate-500 text-lg">No articles found.</p>
+        <p className="text-gray-500 text-lg">No articles found.</p>
       </div>
     )
   }
 
   return (
-    <section className="bg-gradient-to-b from-white to-slate-50 py-12">
+    <section className="bg-gradient-to-b from-white to-gray-50 py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-0">
         <div className="grid lg:grid-cols-2 gap-8">
           {/* Main Content - Article List */}
           <div className="lg:col-span-2">
             {/* Section Header */}
             <div className="flex items-center justify-between mb-8">
-              <h2 className="text-3xl font-bold text-slate-900">
+              <h2 className="text-3xl font-bold text-gray-900">
                 Latest Articles
               </h2>
               <Link
@@ -77,11 +77,11 @@ const BlogArticleList: React.FC<BlogArticleListProps> = ({ posts = [] }) => {
                 return (
                   <article
                     key={post._id || post.slug}
-                    className="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-slate-100"
+                    className="group bg-white rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden border border-gray-100"
                   >
                     <div className="md:flex">
                       {/* Article Image */}
-                      <div className="md:w-80 md:flex-shrink-0 relative overflow-hidden bg-gradient-to-br from-indigo-50 to-sky-50">
+                      <div className="md:w-80 md:flex-shrink-0 relative overflow-hidden bg-gradient-to-br from-indigo-50 to-blue-50">
                         <div className="relative w-full h-48 md:h-full md:min-h-[240px]">
                           {post.featuredImage ? (
                             <Image
@@ -108,35 +108,35 @@ const BlogArticleList: React.FC<BlogArticleListProps> = ({ posts = [] }) => {
                       <div className="p-6 flex-1 flex flex-col">
                         {/* Category Badge */}
                         <span
-                          className={`inline-block w-fit px-3 py-1 ${category.color?.bg || 'bg-slate-100'} ${category.color?.text || 'text-slate-800'} text-xs font-semibold rounded-full mb-3`}
+                          className={`inline-block w-fit px-3 py-1 ${category.color?.bg || 'bg-gray-100'} ${category.color?.text || 'text-gray-800'} text-xs font-semibold rounded-full mb-3`}
                         >
                           {category.name}
                         </span>
 
                         {/* Title */}
                         <Link href={`/blog/${post.slug}`}>
-                          <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-indigo-600 transition-colors duration-300 line-clamp-2">
+                          <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-indigo-600 transition-colors duration-300 line-clamp-2">
                             {post.title}
                           </h3>
                         </Link>
 
                         {/* Description/Excerpt */}
-                        <p className="text-slate-700 mb-4 text-base leading-relaxed line-clamp-2 flex-grow">
+                        <p className="text-gray-700 mb-4 text-base leading-relaxed line-clamp-2 flex-grow">
                           {post.excerpt}
                         </p>
 
                         {/* Meta Information */}
-                        <div className="flex flex-wrap items-center gap-4 text-xs text-slate-600 pt-4 border-t border-slate-100">
+                        <div className="flex flex-wrap items-center gap-4 text-xs text-gray-600 pt-4 border-t border-gray-100">
                           {author && author.name && (
                             <div className="flex items-center gap-1.5">
                               {author.avatar ? (
                                 <Image src={author.avatar} alt={author.name} width={24} height={24} className="rounded-full" />
                               ) : (
-                                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-indigo-400 to-violet-600 flex items-center justify-center text-white font-semibold text-xs">
+                                <div className="w-6 h-6 rounded-full bg-gradient-to-br from-indigo-400 to-purple-600 flex items-center justify-center text-white font-semibold text-[10px]">
                                   {author.name.charAt(0)}
                                 </div>
                               )}
-                              <span className="font-semibold text-slate-700">{author.name}</span>
+                              <span className="font-medium text-gray-700">{author.name}</span>
                             </div>
                           )}
                           {post.publishDate && (
@@ -164,7 +164,7 @@ const BlogArticleList: React.FC<BlogArticleListProps> = ({ posts = [] }) => {
               <div className="flex justify-center mt-10">
                 <button
                   onClick={loadMoreArticles}
-                  className="group bg-gradient-to-r from-indigo-600 to-sky-600 text-white cursor-pointer px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2"
+                  className="group bg-gradient-to-r from-indigo-600 to-blue-600 text-white cursor-pointer px-8 py-4 rounded-xl font-semibold shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 flex items-center gap-2"
                 >
                   Load More Articles
                   <ChevronDown className="w-5 h-5 group-hover:translate-y-1 transition-transform" />

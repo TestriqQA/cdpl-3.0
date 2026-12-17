@@ -32,7 +32,7 @@ export default function JobsCareersHeroSection() {
   return (
     <section
       className="
-        relative isolate overflow-hidden bg-white text-slate-900
+        relative isolate overflow-hidden bg-white text-neutral-900
         pt-[96px] md:pt-[104px] lg:pt-[112px]
         -mt-[96px] md:-mt-[104px] lg:-mt-[112px]
       "
@@ -86,7 +86,7 @@ export default function JobsCareersHeroSection() {
             </h1>
 
             <div
-              className="mt-4 mx-auto max-w-3xl text-base text-slate-700 sm:text-lg lg:mx-0"
+              className="mt-4 mx-auto max-w-3xl text-base text-gray-700 sm:text-lg lg:mx-0"
             >
               Ship learner-centric experiences, accelerate career outcomes, and raise the bar for
               quality in Indian ed-tech with Cinute Digital Pvt Ltd (CDPL).
@@ -96,9 +96,9 @@ export default function JobsCareersHeroSection() {
             <div
               className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4"
             >
-              <div className="flex items-center gap-2 rounded-xl bg-emerald-50 px-4 py-2 ring-1 ring-emerald-200">
-                <BadgeCheck className="h-4 w-4 text-emerald-700" />
-                <span className="text-sm text-emerald-700">Product-first team</span>
+              <div className="flex items-center gap-2 rounded-xl bg-green-50 px-4 py-2 ring-1 ring-green-200">
+                <BadgeCheck className="h-4 w-4 text-green-700" />
+                <span className="text-sm text-green-700">Product-first team</span>
               </div>
               <div className="flex items-center gap-2 rounded-xl bg-sky-50 px-4 py-2 ring-1 ring-sky-200">
                 <Sparkles className="h-4 w-4 text-sky-700" />
@@ -116,14 +116,14 @@ export default function JobsCareersHeroSection() {
             >
               <Link
                 href="#open-roles"
-                className="group inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold text-white shadow-sm ring-1 ring-white/10 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-brand active:translate-y-[1px]"
+                className="group inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold text-white shadow-sm ring-1 ring-white/10 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#ff8c00] active:translate-y-[1px]"
                 style={{ backgroundColor: "#ff8c00" }}
               >
                 View open roles
               </Link>
               <Link
                 href="/about-us"
-                className="mt-3 sm:mt-0 sm:ml-3 inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold text-slate-900 border border-slate-200 hover:bg-slate-50 transition"
+                className="mt-3 sm:mt-0 sm:ml-3 inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-semibold text-gray-900 border border-gray-200 hover:bg-gray-50 transition"
               >
                 About CDPL
               </Link>

@@ -23,7 +23,7 @@ type Props = {
 };
 
 const CONTACT_LINKS = [
-  { label: "WhatsApp Us", href: WHATSAPP_URL, Icon: FaWhatsapp, tile: "bg-emerald-700 text-white", external: true },
+  { label: "WhatsApp Us", href: WHATSAPP_URL, Icon: FaWhatsapp, tile: "bg-[#25D366] text-white", external: true },
   { label: "Call Us", href: `tel:${BUSINESS_INFO.phoneAlt}`, Icon: Phone, tile: "bg-sky-600 text-white", external: false },
   { label: "Email Us", href: "mailto:contact@cinutedigital.com", Icon: Mail, tile: "bg-indigo-600 text-white", external: false },
 ];
@@ -76,7 +76,7 @@ export function FaqSection({ id, title, subtitle, eyebrow = "FAQs", items, categ
                     type="button"
                     onClick={() => choose(f)}
                     aria-pressed={active}
-                    className={`inline-flex cursor-pointer items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-semibold transition ${
+                    className={`inline-flex cursor-pointer items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium transition ${
                       active
                         ? "border-brand bg-brand text-white shadow-sm"
                         : "border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-100"
@@ -114,7 +114,7 @@ export function FaqSection({ id, title, subtitle, eyebrow = "FAQs", items, categ
                       <Plus className="h-4 w-4" />
                     </span>
                   </summary>
-                  <p className="faq-answer px-4 pb-4 text-body text-slate-600 sm:px-6 sm:pb-5 sm:text-base">
+                  <p className="faq-answer px-4 pb-4 text-[15px] leading-7 text-slate-600 sm:px-6 sm:pb-5 sm:text-base">
                     <Rich text={item.answer} />
                   </p>
                 </details>

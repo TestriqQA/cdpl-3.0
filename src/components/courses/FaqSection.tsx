@@ -12,7 +12,7 @@ export default function FaqSection() {
         { ring: "ring-emerald-200", dot: "bg-emerald-500", chip: "bg-emerald-700", text: "text-emerald-700" },
         { ring: "ring-sky-200", dot: "bg-sky-500", chip: "bg-sky-700", text: "text-sky-700" },
         { ring: "ring-violet-200", dot: "bg-violet-500", chip: "bg-violet-700", text: "text-violet-700" },
-        { ring: "ring-violet-200", dot: "bg-violet-500", chip: "bg-violet-700", text: "text-violet-700" },
+        { ring: "ring-fuchsia-200", dot: "bg-fuchsia-500", chip: "bg-fuchsia-700", text: "text-fuchsia-700" },
     ];
 
     const faqs = [

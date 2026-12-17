@@ -190,7 +190,7 @@ export default function TeamDirectory({
             {/* Empty state */}
             {filtered.length === 0 && (
                 <div className="mt-8 rounded-3xl border border-dashed border-slate-200 bg-white p-8 text-center">
-                    <p className="text-slate-700 font-semibold">No results found</p>
+                    <p className="text-slate-700 font-medium">No results found</p>
                     <p className="mt-1 text-sm text-slate-600">
                         Try broader keywords (e.g., “QA”, “Automation”, “Manual Testing”) or remove a filter.
                     </p>
@@ -221,7 +221,7 @@ function MentorCard({ m, staff }: { m: TeamMember & { avatar?: string }; staff: 
             aria-label={`${m.name}, ${m.title}`}
         >
             {/* Gradient ring on hover */}
-            <div className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 ring-2 ring-[var(--brand)]/40 transition group-hover:opacity-100" />
+            <div className="pointer-events-none absolute inset-0 rounded-[22px] opacity-0 ring-2 ring-[var(--brand)]/40 transition group-hover:opacity-100" />
 
             <div className="flex flex-col md:flex-row items-start gap-4">
                 <div className="self-center md:self-start">
@@ -236,13 +236,13 @@ function MentorCard({ m, staff }: { m: TeamMember & { avatar?: string }; staff: 
                         {m.expertise.slice(0, 4).map((e) => (
                             <span
                                 key={e}
-                                className="inline-flex items-center rounded-full bg-orange-50 px-2 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-orange-200"
+                                className="inline-flex items-center rounded-full bg-orange-50 px-2 py-1 text-[12px] font-medium text-green-700 ring-1 ring-inset ring-orange-200"
                             >
                                 {e}
                             </span>
                         ))}
                         {m.expertise.length > 4 && (
-                            <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 text-xs text-slate-600 ring-1 ring-slate-200">
+                            <span className="inline-flex items-center rounded-full bg-slate-50 px-2 py-0.5 text-[11px] text-slate-600 ring-1 ring-slate-200">
                                 +{m.expertise.length - 4}
                             </span>
                         )}
@@ -261,7 +261,7 @@ function MentorCard({ m, staff }: { m: TeamMember & { avatar?: string }; staff: 
             {/* Metadata strip */}
             {!staff && (
             <div className="mt-6 flex items-center justify-between gap-2 rounded-2xl border border-slate-200 bg-slate-50/60 px-3 py-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700">
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-700">
                     <Shield className="h-3.5 w-3.5 text-slate-500 hidden md:block" />
                     {m.role}
                 </span>
@@ -276,12 +276,12 @@ function MentorCard({ m, staff }: { m: TeamMember & { avatar?: string }; staff: 
             <div className="mt-6 flex items-center gap-8">
                 <Link
                     href={`${m.linkedin}`}
-                    className="inline-flex items-center justify-center rounded-xl px-3 py-1.5 text-sm font-semibold text-white bg-sky-800 shadow-sm transition hover:bg-brand focus:outline-none focus:ring-2 focus:ring-[var(--brand)]"
+                    className="inline-flex items-center justify-center rounded-xl px-3 py-1.5 text-sm font-semibold text-white bg-blue-800 shadow-sm transition hover:bg-brand focus:outline-none focus:ring-2 focus:ring-[var(--brand)]"
                 >
                     LinkedIn
                 </Link>
                 {!staff && (
-                    <span className="ml-auto inline-flex items-center gap-1 text-xs text-slate-500">
+                    <span className="ml-auto inline-flex items-center gap-1 text-[12px] text-slate-500">
                         <Quote className="h-3.5 w-3.5" />
                         Industry-aligned teaching
                     </span>

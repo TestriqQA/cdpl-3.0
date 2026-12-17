@@ -109,7 +109,7 @@ export default function HomeFeaturedCoursesSection() {
           <h2 id="featured-courses-heading" className="text-balance text-3xl font-bold leading-tight text-white sm:text-4xl">
             Explore Our <span className="whitespace-nowrap text-brand">Industry-Ready</span> Courses
           </h2>
-          <p className="mt-4 text-lg text-sky-100">
+          <p className="mt-4 text-lg text-blue-100">
             Live online or in our classroom, with weekday and weekend batches.
           </p>
         </div>
@@ -131,7 +131,7 @@ export default function HomeFeaturedCoursesSection() {
                   </span>
                   <h3 className="text-xl font-bold leading-snug text-slate-900">{name}</h3>
                 </div>
-                <p className="mt-3 leading-relaxed text-slate-600">{description}</p>
+                <p className="mt-3 leading-relaxed text-gray-600">{description}</p>
 
                 <ul className="mt-4 flex flex-wrap items-center gap-2" aria-label={`Tools in ${name}`}>
                   {tools.map((tool) => (

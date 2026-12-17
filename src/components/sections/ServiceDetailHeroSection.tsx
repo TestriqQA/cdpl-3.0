@@ -29,12 +29,12 @@ export default function ServiceDetailHeroSection({ service }: { service: Service
 
   return (
     <section
-      className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-sky-50"
+      className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50"
       aria-labelledby="service-heading"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute right-10 top-20 h-96 w-96 rounded-full bg-gradient-to-br from-orange-200 to-orange-100 opacity-30 blur-3xl" />
-        <div className="absolute bottom-10 left-10 h-96 w-96 rounded-full bg-gradient-to-tr from-sky-200 to-sky-100 opacity-20 blur-3xl" />
+        <div className="absolute bottom-10 left-10 h-96 w-96 rounded-full bg-gradient-to-tr from-blue-200 to-blue-100 opacity-20 blur-3xl" />
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
@@ -73,8 +73,8 @@ export default function ServiceDetailHeroSection({ service }: { service: Service
               {service.title}
             </h1>
 
-            <p className="mt-4 text-lg font-semibold text-slate-800 sm:text-xl">{service.tagline}</p>
-            <p className="mt-3 max-w-2xl text-body text-slate-600">{service.shortDescription}</p>
+            <p className="mt-4 text-lg font-medium text-slate-800 sm:text-xl">{service.tagline}</p>
+            <p className="mt-3 max-w-2xl text-base leading-7 text-slate-600">{service.shortDescription}</p>
 
             <ul className="mt-6 flex flex-wrap gap-2.5">
               {keywords.map((k) => (

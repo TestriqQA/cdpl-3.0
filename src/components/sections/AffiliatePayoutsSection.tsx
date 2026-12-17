@@ -43,7 +43,7 @@ export default function AffiliatePayoutsSection() {
               </span>
               <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
             </div>
-            <p className="mt-4 text-base leading-6 text-slate-600">{sub}</p>
+            <p className="mt-4 text-[15px] leading-6 text-slate-600">{sub}</p>
           </li>
         ))}
       </ul>

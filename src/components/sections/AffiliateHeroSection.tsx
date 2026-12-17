@@ -53,7 +53,7 @@ export default function AffiliateHeroSection() {
               <span className="text-sky-600">CDPL Affiliate</span> <span className="text-brand">Program</span>
             </h1>
 
-            <p className="mt-4 max-w-xl text-body text-slate-600 md:text-lg md:leading-8">
+            <p className="mt-4 max-w-xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
               Earn commissions by promoting CDPL’s training, developer events, and engineering services. Transparent
               tracking, fast payouts, and content built for conversions.
             </p>
@@ -83,7 +83,7 @@ export default function AffiliateHeroSection() {
                     <Icon className="h-4 w-4" />
                   </span>
                   <p className={`mt-2 text-lg font-extrabold leading-none sm:text-2xl ${text}`}>{value}</p>
-                  <p className="mt-1 text-xs font-semibold text-slate-600 sm:text-sm">{label}</p>
+                  <p className="mt-1 text-xs font-medium text-slate-600 sm:text-sm">{label}</p>
                 </li>
               ))}
             </ul>

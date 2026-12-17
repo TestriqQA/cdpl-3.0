@@ -109,7 +109,7 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                     {/* Left Scroll Button */}
                     <button
                         onClick={() => handleScroll('left')}
-                        className="p-2 rounded-lg bg-white cursor-pointer border border-slate-200 shadow-sm text-slate-400 hover:text-brand hover:border-brand transition-all flex-shrink-0"
+                        className="p-2 rounded-lg bg-white cursor-pointer border border-gray-200 shadow-sm text-gray-400 hover:text-brand hover:border-brand transition-all flex-shrink-0"
                     >
                         <ChevronLeft className="w-5 h-5" />
                     </button>
@@ -132,10 +132,10 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                                     key={q.id}
                                     onClick={() => handleJumpToQuestion(idx)}
                                     className={`flex-shrink-0 w-8 h-8 cursor-pointer rounded-xl flex items-center justify-center text-sm font-bold transition-all duration-300 ${isCurrent
-                                        ? 'bg-brand text-white shadow-lg scale-105 ring-2 ring-slate-100'
+                                        ? 'bg-brand text-white shadow-lg scale-105 ring-2 ring-gray-100'
                                         : isAnswered
                                             ? 'bg-emerald-500 text-white shadow-md shadow-emerald-500/20'
-                                            : 'bg-slate-200 text-slate-700 hover:bg-slate-100 hover:text-slate-900'
+                                            : 'bg-gray-200 text-gray-700 hover:bg-gray-100 hover:text-gray-900'
                                         }`}
                                 >
                                     {isAnswered && !isCurrent ? <CheckCircle2 className="w-5 h-5" /> : idx + 1}
@@ -147,7 +147,7 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                     {/* Right Scroll Button */}
                     <button
                         onClick={() => handleScroll('right')}
-                        className="p-2 rounded-lg bg-white cursor-pointer border border-slate-200 shadow-sm text-slate-400 hover:text-brand hover:border-brand transition-all flex-shrink-0"
+                        className="p-2 rounded-lg bg-white cursor-pointer border border-gray-200 shadow-sm text-gray-400 hover:text-brand hover:border-brand transition-all flex-shrink-0"
                     >
                         <ChevronRight className="w-5 h-5" />
                     </button>
@@ -157,21 +157,21 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
             {/* ----------------------------------------------------
                 MAIN SPLIT CARD
                 ---------------------------------------------------- */}
-            <div className="min-h-[60vh] md:mt-5 lg:mt-0 flex flex-col lg:flex-row bg-white rounded-3xl overflow-hidden shadow-2xl border border-slate-100">
+            <div className="min-h-[60vh] md:mt-5 lg:mt-0 flex flex-col lg:flex-row bg-white rounded-[2.5rem] overflow-hidden shadow-2xl border border-gray-100">
 
                 {/* LEFT PANEL: Immersive Context (Dark/Brand Theme) */}
-                <div className="lg:w-5/12 bg-slate-900 text-white p-6 lg:p-12 flex flex-col relative overflow-hidden">
+                <div className="lg:w-5/12 bg-[#1a1a1a] text-white p-6 lg:p-12 flex flex-col relative overflow-hidden">
                     {/* Abstract decorative shapes */}
                     <div className="absolute top-0 right-0 w-96 h-96 bg-brand/20 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2" />
-                    <div className="absolute bottom-0 left-0 w-64 h-64 bg-sky-600/20 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2" />
+                    <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-600/20 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2" />
 
                     {/* Header Info */}
                     <div className="relative z-10 flex items-center justify-between mb-8 lg:mb-0">
                         <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-2 py-2 rounded-full border border-white/10">
-                            <Clock className={`w-4 h-4 ${isUrgent ? 'text-rose-400 animate-pulse' : 'text-orange-400'}`} />
+                            <Clock className={`w-4 h-4 ${isUrgent ? 'text-red-400 animate-pulse' : 'text-orange-400'}`} />
                             <span className="font-mono font-bold tracking-wider">{formatTime(timeLeft)}</span>
                         </div>
-                        <div className="text-xs font-bold uppercase tracking-widest text-slate-400">
+                        <div className="text-xs font-bold uppercase tracking-widest text-gray-400">
                             Question {currentQuestionIndex + 1} / {questions.length}
                         </div>
                     </div>
@@ -189,7 +189,7 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
 
                         {/* Progress Indicator */}
                         <div className="mt-8">
-                            <div className="flex justify-between text-xs text-slate-400 mb-2 font-semibold">
+                            <div className="flex justify-between text-xs text-gray-400 mb-2 font-medium">
                                 <span>Assessment Progress</span>
                                 <span>{Math.round(progress)}%</span>
                             </div>
@@ -204,18 +204,18 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                 </div>
 
                 {/* RIGHT PANEL: Interaction Area (Light Theme) */}
-                <div className="lg:w-7/12 bg-slate-50/50 p-4 sm:p-6 lg:p-6 flex flex-col overflow-y-auto">
+                <div className="lg:w-7/12 bg-gray-50/50 p-4 sm:p-6 lg:p-6 flex flex-col overflow-y-auto">
                     <div className="flex-1 flex flex-col justify-center max-w-2xl mx-auto w-full">
 
                         {/* Header with 'Attempted' Status */}
                         <div className="flex justify-between items-center mb-6 pl-1">
-                            <h3 className="text-slate-400 font-bold uppercase tracking-wider text-xs">
+                            <h3 className="text-gray-400 font-bold uppercase tracking-wider text-xs">
                                 Select your answer
                             </h3>
                             {isCurrentAnswered && (
                                 <div className="flex items-center gap-2 px-3 py-1.5 bg-emerald-100 text-emerald-700 rounded-full animate-in fade-in slide-in-from-top-2 duration-300 shadow-sm border border-emerald-200">
                                     <CheckCircle2 className="w-3.5 h-3.5" />
-                                    <span className="text-xs font-bold uppercase tracking-wider">Attempted</span>
+                                    <span className="text-[10px] font-bold uppercase tracking-wider">Attempted</span>
                                 </div>
                             )}
                         </div>
@@ -229,17 +229,17 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                                         onClick={() => handleOptionSelect(currentQuestion.id, idx)}
                                         className={`group relative text-left p-3 cursor-pointer rounded-2xl transition-all duration-300 border-2 ${isSelected
                                             ? 'bg-white border-brand shadow-xl shadow-brand/10 translate-x-2'
-                                            : 'bg-white border-transparent shadow-sm hover:border-slate-200 hover:shadow-md hover:translate-x-1'
+                                            : 'bg-white border-transparent shadow-sm hover:border-gray-200 hover:shadow-md hover:translate-x-1'
                                             }`}
                                     >
                                         <div className="flex items-center gap-5">
                                             <div className={`flex-shrink-0 w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold transition-all ${isSelected
                                                 ? 'bg-brand text-white'
-                                                : 'bg-slate-100 text-brand group-hover:bg-slate-200'
+                                                : 'bg-gray-100 text-brand group-hover:bg-gray-200'
                                                 }`}>
                                                 {String.fromCharCode(65 + idx)}
                                             </div>
-                                            <span className={`text-md font-semibold transition-colors ${isSelected ? 'text-slate-900' : 'text-slate-600 group-hover:text-slate-900'
+                                            <span className={`text-md font-medium transition-colors ${isSelected ? 'text-gray-900' : 'text-gray-600 group-hover:text-gray-900'
                                                 }`}>
                                                 {option}
                                             </span>
@@ -257,11 +257,11 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                     </div>
 
                     {/* Navigation Controls */}
-                    <div className="mt-8 pt-8 border-t border-slate-200 flex items-center justify-between gap-4 max-w-2xl mx-auto w-full">
+                    <div className="mt-8 pt-8 border-t border-gray-200 flex items-center justify-between gap-4 max-w-2xl mx-auto w-full">
                         <button
                             onClick={handlePrevious}
                             disabled={isFirstQuestion}
-                            className={`px-4 sm:px-6 py-3 cursor-pointer rounded-xl font-bold text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-all flex items-center gap-2 ${isFirstQuestion ? 'opacity-0 pointer-events-none' : ''
+                            className={`px-4 sm:px-6 py-3 cursor-pointer rounded-xl font-bold text-gray-500 hover:text-gray-900 hover:bg-gray-100 transition-all flex items-center gap-2 ${isFirstQuestion ? 'opacity-0 pointer-events-none' : ''
                                 }`}
                         >
                             <ChevronLeft className="w-5 h-5" /> <span className="hidden sm:inline">Previous</span><span className="sm:hidden">Prev</span>
@@ -270,7 +270,7 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                         {!isLastQuestion ? (
                             <button
                                 onClick={handleNext}
-                                className="bg-slate-900 text-white px-5 sm:px-8 py-3 cursor-pointer rounded-xl font-bold shadow-lg shadow-slate-900/20 hover:bg-black hover:transform hover:-translate-y-0.5 transition-all flex items-center gap-2"
+                                className="bg-gray-900 text-white px-5 sm:px-8 py-3 cursor-pointer rounded-xl font-bold shadow-lg shadow-gray-900/20 hover:bg-black hover:transform hover:-translate-y-0.5 transition-all flex items-center gap-2"
                             >
                                 <span className="hidden sm:inline">Next</span><span className="sm:hidden">Next</span> <ChevronRight className="w-5 h-5" />
                             </button>
@@ -282,10 +282,10 @@ const TestInterface = ({ questions, courseName, onSubmit, isSubmitting }: TestIn
                             >
                                 {isSubmitting ? 'Finishing...' : 'Complete Test'}
                                 {showWarning && (
-                                    <div className="absolute bottom-full mb-3 right-0 w-max bg-rose-50 text-rose-600 text-xs font-bold px-3 py-2 rounded-lg border border-rose-200 shadow-xl flex items-center gap-2 animate-in slide-in-from-bottom-2 fade-in">
+                                    <div className="absolute bottom-full mb-3 right-0 w-max bg-red-50 text-red-600 text-xs font-bold px-3 py-2 rounded-lg border border-red-200 shadow-xl flex items-center gap-2 animate-in slide-in-from-bottom-2 fade-in">
                                         <TriangleAlert className="w-4 h-4" />
                                         Please attempt all questions first
-                                        <div className="absolute bottom-[-5px] right-8 w-2 h-2 bg-rose-50 border-r border-b border-rose-200 rotate-45 transform" />
+                                        <div className="absolute bottom-[-5px] right-8 w-2 h-2 bg-red-50 border-r border-b border-red-200 rotate-45 transform" />
                                     </div>
                                 )}
                             </button>

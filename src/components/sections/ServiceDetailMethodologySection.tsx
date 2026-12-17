@@ -22,11 +22,11 @@ export default function ServiceDetailMethodologySection({ service }: { service: 
             </span>
             <h2
               id="methodology-heading"
-              className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl"
+              className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl"
             >
               Our <span className="text-brand">Methodology</span>
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-slate-600">
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">
               A clear, step-by-step process, from the first conversation to the follow-up after delivery.
             </p>
             <div className="mt-8 hidden lg:block">
@@ -49,7 +49,7 @@ export default function ServiceDetailMethodologySection({ service }: { service: 
                 <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
                   Step {String(i + 1).padStart(2, '0')}
                 </p>
-                <h3 className="mt-1 text-title text-slate-900">{step}</h3>
+                <h3 className="mt-1 text-lg font-bold leading-snug text-gray-900">{step}</h3>
               </div>
             </li>
           ))}

@@ -6,7 +6,7 @@ import { CheckCircle2 } from "lucide-react";
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const STATS = [
-    { value: "5K+", label: "Learners Trained", desc: "Upskilled in software testing, data science & AI/ML", strip: "bg-rose-600", text: "text-rose-600" },
+    { value: "5K+", label: "Learners Trained", desc: "Upskilled in software testing, data science & AI/ML", strip: "bg-pink-600", text: "text-pink-600" },
     { value: "50+", label: "Hiring Partners", desc: "Product companies, startups & global tech leaders", strip: "bg-emerald-600", text: "text-emerald-600" },
     { value: "60+", label: "Mentors & SMEs", desc: "Industry experts, QA leads & data scientists", strip: "bg-violet-600", text: "text-violet-600" },
     { value: "100%", label: "Placement Support", desc: "Career guidance, mock interviews & referrals", strip: "bg-brand", text: "text-brand" },
@@ -34,7 +34,7 @@ export default function AboutStatsSection() {
 
                 <ul className="mb-8 flex flex-wrap items-center justify-center gap-3">
                     {BADGES.map((b) => (
-                        <li key={b} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 shadow-sm">
+                        <li key={b} className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 shadow-sm">
                             <CheckCircle2 className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                             {b}
                         </li>

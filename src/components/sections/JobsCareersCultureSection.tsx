@@ -8,11 +8,11 @@ type Principle = { title: string; desc: string; icon: LucideIcon; tag: string };
 // One tone per card: top bar, icon chip, tag pill, corner watermark.
 const TONES = [
     { bar: "from-orange-400 to-amber-400", icon: "bg-orange-100 text-orange-600", tag: "bg-orange-50 text-orange-700", mark: "text-orange-500" },
-    { bar: "from-sky-400 to-sky-500", icon: "bg-sky-100 text-sky-600", tag: "bg-sky-50 text-sky-700", mark: "text-sky-500" },
-    { bar: "from-emerald-400 to-emerald-500", icon: "bg-emerald-100 text-emerald-600", tag: "bg-emerald-50 text-emerald-700", mark: "text-emerald-500" },
-    { bar: "from-violet-400 to-violet-500", icon: "bg-violet-100 text-violet-600", tag: "bg-violet-50 text-violet-700", mark: "text-violet-500" },
-    { bar: "from-rose-400 to-rose-500", icon: "bg-rose-100 text-rose-600", tag: "bg-rose-50 text-rose-700", mark: "text-rose-500" },
-    { bar: "from-amber-400 to-amber-400", icon: "bg-amber-100 text-amber-600", tag: "bg-amber-50 text-amber-700", mark: "text-amber-500" },
+    { bar: "from-sky-400 to-blue-500", icon: "bg-sky-100 text-sky-600", tag: "bg-sky-50 text-sky-700", mark: "text-sky-500" },
+    { bar: "from-emerald-400 to-teal-500", icon: "bg-emerald-100 text-emerald-600", tag: "bg-emerald-50 text-emerald-700", mark: "text-emerald-500" },
+    { bar: "from-violet-400 to-fuchsia-500", icon: "bg-violet-100 text-violet-600", tag: "bg-violet-50 text-violet-700", mark: "text-violet-500" },
+    { bar: "from-rose-400 to-pink-500", icon: "bg-rose-100 text-rose-600", tag: "bg-rose-50 text-rose-700", mark: "text-rose-500" },
+    { bar: "from-amber-400 to-yellow-400", icon: "bg-amber-100 text-amber-600", tag: "bg-amber-50 text-amber-700", mark: "text-amber-500" },
 ];
 
 const PRINCIPLES: Principle[] = [

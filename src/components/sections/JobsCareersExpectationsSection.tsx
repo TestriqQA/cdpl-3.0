@@ -20,7 +20,7 @@ const CARDS: { title: string; icon: LucideIcon; tone: Tone; items: string[] }[] 
     {
         title: "Nice-to-haves",
         icon: Sparkles,
-        tone: { icon: "bg-violet-100 text-violet-600", bar: "from-violet-400 to-violet-500" },
+        tone: { icon: "bg-violet-100 text-violet-600", bar: "from-violet-400 to-fuchsia-500" },
         items: [
             "A portfolio or work samples showing thoughtful craft.",
             "Experience in small, product-led teams.",
@@ -30,7 +30,7 @@ const CARDS: { title: string; icon: LucideIcon; tone: Tone; items: string[] }[] 
     {
         title: "How we work",
         icon: Workflow,
-        tone: { icon: "bg-sky-100 text-sky-600", bar: "from-sky-400 to-sky-500" },
+        tone: { icon: "bg-sky-100 text-sky-600", bar: "from-sky-400 to-blue-500" },
         items: [
             "Outcomes over vanity; small, fast teams.",
             "Written culture: clear docs beat meetings.",

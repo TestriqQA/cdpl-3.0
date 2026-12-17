@@ -48,15 +48,15 @@ export default function LeadershipSpotlight({ }: Props) {
             {/* Header Section */}
             <div className="mb-12 text-center">
                 <div className="mb-6 flex flex-wrap items-center justify-center gap-3 md:gap-2">
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur-sm">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm backdrop-blur-sm">
                         <Sparkles className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
                         Future-Ready Leadership
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur-sm">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm backdrop-blur-sm">
                         <ShieldCheck className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
                         ISO-Aligned Training
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur-sm">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-xs font-medium text-slate-700 shadow-sm backdrop-blur-sm">
                         <GraduationCap className="h-3.5 w-3.5 text-brand" aria-hidden="true" />
                         Mentor-Led Learning
                     </span>
@@ -145,7 +145,7 @@ function LeaderCard({ leader }: { leader: TeamLeaderType }) {
                     <p className="mt-1 font-semibold text-brand">{leader.title}</p>
 
                     <div className="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm text-slate-600 md:justify-start">
-                        <span className="rounded-full border border-orange-300 bg-white px-2.5 py-0.5 text-xs font-semibold text-slate-700">
+                        <span className="rounded-full border border-orange-300 bg-white px-2.5 py-0.5 text-xs font-medium text-slate-700">
                             {leader.experience}
                         </span>
                         <span>{leader.specialization}</span>
@@ -174,7 +174,7 @@ function LeaderCard({ leader }: { leader: TeamLeaderType }) {
                         {leader.expertise?.map((skill, i) => (
                             <span
                                 key={i}
-                                className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-700"
+                                className="rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-medium text-slate-700"
                             >
                                 {skill}
                             </span>

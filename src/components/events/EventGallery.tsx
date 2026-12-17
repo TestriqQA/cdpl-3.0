@@ -15,7 +15,7 @@ export default function EventGallery({ event }: EventGalleryProps) {
     return (
         <section className="py-12 border-t border-slate-200">
             <div className="flex items-center gap-3 mb-8">
-                <div className="p-2 bg-violet-100 rounded-lg text-violet-600">
+                <div className="p-2 bg-purple-100 rounded-lg text-purple-600">
                     <ImageIcon className="w-6 h-6" />
                 </div>
                 <h2 className="text-2xl font-bold text-slate-900">Event Gallery</h2>

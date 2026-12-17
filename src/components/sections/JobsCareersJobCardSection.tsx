@@ -63,7 +63,7 @@ export function JobsCareersJobCardSection({ job }: { job: SanityJob }) {
       </header>
 
       <div className="px-5 pb-6 pt-5 sm:px-6">
-        {job.summary && <p className="text-body text-slate-700">{job.summary}</p>}
+        {job.summary && <p className="text-base leading-7 text-slate-700">{job.summary}</p>}
 
         <div className="mt-6 grid gap-8 xl:grid-cols-2">
           <List title="Responsibilities" items={job.responsibilities} />

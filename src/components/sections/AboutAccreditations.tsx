@@ -24,7 +24,7 @@ const HIGHLIGHTS = [
 
 export default function AboutAccreditations() {
   return (
-    <section aria-labelledby="accreditations-heading" className="bg-slate-50 py-12 lg:py-16">
+    <section aria-labelledby="accreditations-heading" className="bg-gray-50 py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeader
           id="accreditations-heading"
@@ -46,7 +46,7 @@ export default function AboutAccreditations() {
                   <span className="grid h-16 w-full place-items-center rounded-2xl bg-slate-50 px-3 lg:w-32 lg:shrink-0">
                     <Image src={l.src} alt={l.alt} title={l.title} width={120} height={48} className="h-10 w-auto object-contain" loading="lazy" />
                   </span>
-                  <span className="hidden font-semibold text-slate-900 lg:block">{l.title}</span>
+                  <span className="hidden font-semibold text-gray-900 lg:block">{l.title}</span>
                 </li>
               ))}
             </ul>
@@ -56,7 +56,7 @@ export default function AboutAccreditations() {
           <ul className="divide-y divide-slate-200 lg:col-span-7">
             {HIGHLIGHTS.map(({ title, text }) => (
               <li key={title} className="group py-6 first:pt-0 last:pb-0 sm:py-7">
-                <h3 className="flex items-center gap-3 text-xl font-bold leading-snug text-slate-900">
+                <h3 className="flex items-center gap-3 text-xl font-bold leading-snug text-gray-900">
                   <span
                     aria-hidden="true"
                     className="h-1 w-6 shrink-0 rounded-full bg-brand transition-all duration-300 group-hover:w-10 motion-reduce:transition-none"

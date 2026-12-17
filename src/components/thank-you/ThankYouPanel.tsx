@@ -35,8 +35,8 @@ export default function ThankYouPanel({
     <div className="bg-white text-slate-800 [color-scheme:light] dark:bg-white dark:text-slate-800">
       <section className="mx-auto flex min-h-[70vh] w-full max-w-3xl flex-col justify-center px-4 py-16 sm:px-6 sm:py-20">
         {/* Confirmation badge */}
-        <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100">
-          <CheckCircle2 className="h-9 w-9 text-emerald-600" aria-hidden="true" />
+        <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-green-100">
+          <CheckCircle2 className="h-9 w-9 text-green-600" aria-hidden="true" />
         </div>
 
         {label && (
@@ -45,17 +45,17 @@ export default function ThankYouPanel({
           </p>
         )}
 
-        <h1 className="mt-2 text-center text-3xl font-bold text-slate-900 sm:text-4xl">
+        <h1 className="mt-2 text-center text-3xl font-bold text-gray-900 sm:text-4xl">
           {heading}
         </h1>
 
-        <p className="mx-auto mt-4 max-w-xl text-center text-base text-slate-600 sm:text-lg">
+        <p className="mx-auto mt-4 max-w-xl text-center text-base text-gray-600 sm:text-lg">
           {message}
         </p>
 
         {/* What happens next */}
-        <div className="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
-          <h2 className="text-lg font-semibold text-slate-900">What happens next</h2>
+        <div className="mt-10 rounded-2xl border border-gray-200 bg-gray-50 p-6 sm:p-8">
+          <h2 className="text-lg font-semibold text-gray-900">What happens next</h2>
           <ol className="mt-4 space-y-4">
             {steps.map((step, index) => (
               <li key={step} className="flex gap-3">
@@ -65,7 +65,7 @@ export default function ThankYouPanel({
                 >
                   {index + 1}
                 </span>
-                <span className="pt-0.5 text-sm text-slate-700 sm:text-base">{step}</span>
+                <span className="pt-0.5 text-sm text-gray-700 sm:text-base">{step}</span>
               </li>
             ))}
           </ol>
@@ -86,26 +86,26 @@ export default function ThankYouPanel({
 
           <Link
             href="/"
-            className="inline-flex items-center justify-center rounded-xl border-2 border-slate-200 bg-white px-6 py-3.5 font-semibold text-slate-800 transition-colors hover:border-brand hover:text-brand"
+            className="inline-flex items-center justify-center rounded-xl border-2 border-gray-200 bg-white px-6 py-3.5 font-semibold text-gray-800 transition-colors hover:border-brand hover:text-brand"
           >
             Back to home
           </Link>
         </div>
 
         {/* Immediate contact, for anyone who would rather not wait for the call */}
-        <div className="mt-10 border-t border-slate-200 pt-6">
-          <p className="text-center text-sm text-slate-500">Prefer to reach us directly?</p>
+        <div className="mt-10 border-t border-gray-200 pt-6">
+          <p className="text-center text-sm text-gray-500">Prefer to reach us directly?</p>
           <div className="mt-3 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-8">
             <a
               href={`tel:${BUSINESS_INFO.phone}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 transition-colors hover:text-brand"
+              className="inline-flex items-center gap-2 text-sm font-medium text-gray-700 transition-colors hover:text-brand"
             >
               <Phone className="h-4 w-4" aria-hidden="true" />
               {BUSINESS_INFO.phone}
             </a>
             <a
               href={`mailto:${BUSINESS_INFO.email}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 transition-colors hover:text-brand"
+              className="inline-flex items-center gap-2 text-sm font-medium text-gray-700 transition-colors hover:text-brand"
             >
               <Mail className="h-4 w-4" aria-hidden="true" />
               {BUSINESS_INFO.email}

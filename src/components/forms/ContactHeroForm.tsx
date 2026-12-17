@@ -350,11 +350,11 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
           box-shadow: 0 0 0 2px rgba(255, 140, 0, 0.1);
         }
 
-        .phone-input-container.border-rose-500 {
+        .phone-input-container.border-red-500 {
           border-color: #fca5a5;
         }
 
-        .phone-input-container.border-rose-500:focus-within {
+        .phone-input-container.border-red-500:focus-within {
           border-color: #ef4444;
           box-shadow: 0 0 0 2px rgba(254, 202, 202, 1);
         }
@@ -382,14 +382,14 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
 
             {/* Success Message */}
             {isSubmitted && (
-                <div className="mt-4 p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
+                <div className="mt-4 p-4 bg-green-50 border border-green-200 rounded-lg">
                     <div className="flex items-center gap-2">
-                        <CheckCircle2 className="h-5 w-5 text-emerald-600" />
+                        <CheckCircle2 className="h-5 w-5 text-green-600" />
                         <div>
-                            <div className="text-sm font-semibold text-emerald-900">
+                            <div className="text-sm font-semibold text-green-900">
                                 Thank You!
                             </div>
-                            <div className="text-xs text-emerald-700">
+                            <div className="text-xs text-green-700">
                                 We&apos;ll get back to you soon.
                             </div>
                         </div>
@@ -412,11 +412,11 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
             <form key="step-1" onSubmit={handleContinue} className="mt-6 space-y-4">
                 {/* Full Name Input */}
                 <div>
-                    <label htmlFor={`${idPrefix}fullName`} className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label htmlFor={`${idPrefix}fullName`} className="block text-sm font-semibold text-gray-700 mb-2">
                         Full Name *
                     </label>
                     <div className="relative">
-                        <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400 pointer-events-none" />
+                        <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400 pointer-events-none" />
                         <input
                             type="text"
                             maxLength={35}
@@ -425,24 +425,24 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                             onChange={handleInputChange}
                             placeholder="Enter your full name"
                             id={`${idPrefix}fullName`}
-                            className={`bg-white w-full pl-11 pr-4 py-3 border-2 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 transition-colors duration-300 ${fullNameError
-                                ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                                : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                            className={`bg-white w-full pl-11 pr-4 py-3 border-2 rounded-lg text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 transition-colors duration-300 ${fullNameError
+                                ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                                : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                                 }`}
                         />
                     </div>
                     {fullNameError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{fullNameError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{fullNameError}</p>
                     )}
                 </div>
 
                 {/* WhatsApp Number (posted as `phone`) */}
                 <div>
-                    <label htmlFor={`${idPrefix}phone`} className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label htmlFor={`${idPrefix}phone`} className="block text-sm font-semibold text-gray-700 mb-2">
                         WhatsApp Number *
                     </label>
                     <div className="bg-white relative">
-                        <div className={`phone-input-container ${phoneError ? 'border-rose-500' : ''
+                        <div className={`phone-input-container ${phoneError ? 'border-red-500' : ''
                             }`}>
                             <Phone className="phone-icon h-5 w-5" />
                             {/* `international` is deliberately omitted here, unlike the
@@ -470,13 +470,13 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         </div>
                     </div>
                     {phoneError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{phoneError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{phoneError}</p>
                     )}
                 </div>
 
                 {/* What are you looking to learn? - posted as `interest` */}
                 <div>
-                    <label htmlFor={`${idPrefix}interest`} className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label htmlFor={`${idPrefix}interest`} className="block text-sm font-semibold text-gray-700 mb-2">
                         What are you looking to learn? *
                     </label>
                     <select
@@ -484,9 +484,9 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         name="interest"
                         value={formData.interest}
                         onChange={handleInputChange}
-                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-slate-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${interestError
-                            ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                            : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-gray-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${interestError
+                            ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                            : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                             }`}
                     >
                         <option value="">Select…</option>
@@ -503,14 +503,14 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                             <option value="Not Sure Yet">Not Sure Yet</option>
                     </select>
                     {interestError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{interestError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{interestError}</p>
                     )}
                 </div>
 
                 {/* Advances to step 2 - sends nothing. */}
                 <button
                     type="submit"
-                    className="w-full bg-gradient-to-r from-brand to-orange-500 text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2"
+                    className="w-full bg-gradient-to-r from-[#ff8c00] to-[#ff6b00] text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex items-center justify-center gap-2"
                 >
                     Continue
                     <ArrowRight className="h-5 w-5" aria-hidden="true" />
@@ -520,7 +520,7 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
             <form key="step-2" onSubmit={handleFinalSubmit} className="mt-6 space-y-4">
                 {/* When are you planning to start your course? */}
                 <div>
-                    <label htmlFor={`${idPrefix}timeline`} className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label htmlFor={`${idPrefix}timeline`} className="block text-sm font-semibold text-gray-700 mb-2">
                         When are you planning to start your course? *
                     </label>
                     <select
@@ -528,9 +528,9 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         name="timeline"
                         value={formData.timeline}
                         onChange={handleInputChange}
-                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-slate-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${timelineError
-                            ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                            : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-gray-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${timelineError
+                            ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                            : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                             }`}
                     >
                         <option value="">Select…</option>
@@ -539,13 +539,13 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         ))}
                     </select>
                     {timelineError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{timelineError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{timelineError}</p>
                     )}
                 </div>
 
                 {/* What best describes you right now? */}
                 <div>
-                    <label htmlFor={`${idPrefix}currentStatus`} className="block text-sm font-semibold text-slate-700 mb-2">
+                    <label htmlFor={`${idPrefix}currentStatus`} className="block text-sm font-semibold text-gray-700 mb-2">
                         What best describes you right now? *
                     </label>
                     <select
@@ -553,9 +553,9 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         name="currentStatus"
                         value={formData.currentStatus}
                         onChange={handleInputChange}
-                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-slate-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${currentStatusError
-                            ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                            : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                        className={`bg-white w-full px-4 py-3 border-2 rounded-lg text-gray-900 focus:outline-none focus:ring-2 transition-colors duration-300 ${currentStatusError
+                            ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                            : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                             }`}
                     >
                         <option value="">Select…</option>
@@ -564,7 +564,7 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                         ))}
                     </select>
                     {currentStatusError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{currentStatusError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{currentStatusError}</p>
                     )}
                 </div>
 
@@ -572,7 +572,7 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                 <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-gradient-to-r from-brand to-orange-500 text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 flex items-center justify-center gap-2"
+                    className="w-full bg-gradient-to-r from-[#ff8c00] to-[#ff6b00] text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 flex items-center justify-center gap-2"
                 >
                     {isSubmitting ? (
                         <>
@@ -594,7 +594,7 @@ export function ContactHeroForm({ idPrefix = "", onSuccess }: ContactHeroFormPro
                     // submission on its way back out of React.
                     onClick={(e) => { e.preventDefault(); setStep(1); }}
                     disabled={isSubmitting}
-                    className="w-full text-sm font-semibold text-slate-500 hover:text-brand transition-colors disabled:opacity-50 flex items-center justify-center gap-1.5"
+                    className="w-full text-sm font-medium text-gray-500 hover:text-[#ff8c00] transition-colors disabled:opacity-50 flex items-center justify-center gap-1.5"
                 >
                     <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                     Back to my details

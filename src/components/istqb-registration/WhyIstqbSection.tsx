@@ -81,7 +81,7 @@ export default function WhyIstqbSection() {
                             <dt className="sr-only">{label}</dt>
                             <dd>
                                 <span className="block text-2xl font-extrabold text-orange-500 sm:text-3xl">{value}</span>
-                                <span className="mt-1 block text-sm font-semibold text-slate-600">{label}</span>
+                                <span className="mt-1 block text-sm font-medium text-slate-600">{label}</span>
                             </dd>
                         </div>
                     ))}
@@ -98,7 +98,7 @@ export default function WhyIstqbSection() {
                                 <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-orange-50 text-orange-500 ring-1 ring-orange-100" aria-hidden="true">
                                     <Icon className="h-5 w-5" />
                                 </span>
-                                <h3 className="text-title-sm text-slate-800">{title}</h3>
+                                <h3 className="text-base font-bold leading-snug text-slate-800">{title}</h3>
                             </div>
                             <ul className="mt-4 space-y-2.5">
                                 {points.map((text) => (

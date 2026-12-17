@@ -32,7 +32,7 @@ export const BlogPostHeroSection: React.FC<BlogPostHeroSectionProps> = ({ post }
     return (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
             {/* Title */}
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 text-center md:text-left text-slate-600">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 text-center md:text-left text-gray-600">
                 {post.title}
             </h1>
 
@@ -46,7 +46,7 @@ export const BlogPostHeroSection: React.FC<BlogPostHeroSectionProps> = ({ post }
                 />
             )}
 
-            <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[420px] mb-6 sm:mb-8 rounded-lg overflow-hidden shadow-lg bg-slate-100 dark:bg-slate-800">
+            <div className="relative w-full h-64 sm:h-80 md:h-96 lg:h-[420px] mb-6 sm:mb-8 rounded-lg overflow-hidden shadow-lg bg-gray-100 dark:bg-gray-800">
                 {/* Blurred Background Layer */}
                 {/* BLG-166: no `priority` here — this decorative blur layer
                     must not compete with the real LCP image for the preload
@@ -75,11 +75,11 @@ export const BlogPostHeroSection: React.FC<BlogPostHeroSectionProps> = ({ post }
 
             {/* Introduction - Using excerpt as intro */}
             <div className="space-y-4">
-                <p className="text-base sm:text-lg leading-relaxed text-slate-700">
+                <p className="text-base sm:text-lg leading-relaxed text-gray-700">
                     {post.excerpt}
                 </p>
                 {post.description && (
-                    <p className="text-base sm:text-lg leading-relaxed text-slate-700 mt-4">
+                    <p className="text-base sm:text-lg leading-relaxed text-gray-700 mt-4">
                         {post.description}
                     </p>
                 )}

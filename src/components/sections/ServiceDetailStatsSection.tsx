@@ -23,7 +23,7 @@ export default function ServiceDetailStatsSection({ service }: { service: Servic
   return (
     <section aria-label={`${service.title} in numbers`} className="bg-white pb-12 lg:pb-16">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-ink via-brand to-brand p-6 text-white shadow-2xl sm:p-8 lg:p-10">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#c96400] via-[#e67a00] to-brand p-6 text-white shadow-2xl sm:p-8 lg:p-10">
           <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-amber-300 opacity-30 blur-3xl" />
           <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 left-1/3 h-64 w-64 rounded-full bg-white opacity-10 blur-3xl" />
 
@@ -31,7 +31,7 @@ export default function ServiceDetailStatsSection({ service }: { service: Servic
             {stats.map((s) => (
               <div key={s.label} className="md:border-l md:border-white/25 md:pl-6 md:first:border-l-0 md:first:pl-0">
                 <p className="text-3xl font-extrabold tracking-tight md:text-4xl">{s.value}</p>
-                <p className="mt-1 text-sm font-semibold text-orange-50 md:text-base">{s.label}</p>
+                <p className="mt-1 text-sm font-medium text-orange-50 md:text-base">{s.label}</p>
               </div>
             ))}
           </div>

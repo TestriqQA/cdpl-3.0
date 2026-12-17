@@ -55,7 +55,7 @@ export default function LocationsHeroSection() {
               Explore our <span className="text-brand">locations</span> across India
             </h1>
 
-            <p className="mt-4 max-w-2xl text-body text-slate-600 md:text-lg md:leading-8">
+            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
               From our Mira Road campus to live-online batches across India, discover CDPL&apos;s industry-leading{" "}
               <strong className="text-slate-800">Software Testing (QA)</strong>,{" "}
               <strong className="text-slate-800">Data Science &amp; AI/ML</strong>,{" "}
@@ -78,7 +78,7 @@ export default function LocationsHeroSection() {
               </a>
             </div>
 
-            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-base text-slate-700 sm:grid-cols-2 sm:text-base">
+            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-[15px] text-slate-700 sm:grid-cols-2 sm:text-base">
               {CHIPS.map((t) => (
                 <li key={t} className="flex items-center gap-3">
                   <span className="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200">
