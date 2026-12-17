@@ -93,16 +93,16 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ content, isMobile = f
 
     if (isMobile) {
         return (
-            <div className="mb-8 border border-slate-200 rounded-xl overflow-hidden bg-slate-50/50">
+            <div className="mb-8 border border-gray-200 rounded-xl overflow-hidden bg-gray-50/50">
                 <button
                     onClick={() => setIsOpen(!isOpen)}
-                    className="w-full flex items-center justify-between p-4 bg-white hover:bg-slate-50 transition-colors"
+                    className="w-full flex items-center justify-between p-4 bg-white hover:bg-gray-50 transition-colors"
                 >
-                    <h3 className="text-slate-900 font-bold text-sm uppercase tracking-wider font-sans">
+                    <h3 className="text-gray-900 font-bold text-sm uppercase tracking-wider font-sans">
                         Table of Contents
                     </h3>
                     <svg
-                        className={cn("w-5 h-5 text-slate-500 transition-transform duration-200", isOpen && "transform rotate-180")}
+                        className={cn("w-5 h-5 text-gray-500 transition-transform duration-200", isOpen && "transform rotate-180")}
                         fill="none"
                         viewBox="0 0 24 24"
                         stroke="currentColor"
@@ -112,7 +112,7 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ content, isMobile = f
                 </button>
 
                 {isOpen && (
-                    <nav className="p-4 border-t border-slate-200 bg-white">
+                    <nav className="p-4 border-t border-gray-200 bg-white">
                         <ul className="space-y-3">
                             {headings.map((heading) => (
                                 <li key={heading.id}>
@@ -134,7 +134,7 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ content, isMobile = f
                                             }
                                         }}
                                         className={cn(
-                                            "block text-slate-600 hover:text-brand transition-colors text-sm",
+                                            "block text-gray-600 hover:text-brand transition-colors text-sm",
                                             heading.level === 3 && "pl-4 text-xs"
                                         )}
                                     >
@@ -150,19 +150,19 @@ const TableOfContents: React.FC<TableOfContentsProps> = ({ content, isMobile = f
     }
 
     return (
-        <nav className="sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto hidden lg:block p-4 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-slate-200 [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-slate-300">
-            <h3 className="text-slate-900 font-bold mb-4 uppercase text-xs tracking-wider font-sans">
+        <nav className="sticky top-24 max-h-[calc(100vh-120px)] overflow-y-auto hidden lg:block p-4 [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-track]:bg-transparent [&::-webkit-scrollbar-thumb]:bg-gray-200 [&::-webkit-scrollbar-thumb]:rounded-full hover:[&::-webkit-scrollbar-thumb]:bg-gray-300">
+            <h3 className="text-gray-900 font-bold mb-4 uppercase text-xs tracking-wider font-sans">
                 Table of Contents
             </h3>
-            <ul className="space-y-2 text-sm border-l-2 border-slate-100">
+            <ul className="space-y-2 text-sm border-l-2 border-gray-100">
                 {headings.map((heading) => (
                     <li
                         key={heading.id}
                         className={cn(
                             "pl-4 py-1 transition-all duration-200 border-l-2 -ml-[2px]",
                             activeId === heading.id
-                                ? "border-brand text-brand font-semibold"
-                                : "border-transparent text-slate-500 hover:text-slate-800 hover:border-slate-300"
+                                ? "border-brand text-brand font-medium"
+                                : "border-transparent text-gray-500 hover:text-gray-800 hover:border-gray-300"
                         )}
                     >
                         <Link

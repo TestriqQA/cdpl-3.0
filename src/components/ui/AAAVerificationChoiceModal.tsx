@@ -74,7 +74,7 @@ export function AAAVerificationChoiceModal({
                         {certificate ? (
                             <>
                                 This is an AAA Accredited certificate (ID:{" "}
-                                <span className="font-mono font-semibold text-slate-900">
+                                <span className="font-mono font-medium text-slate-900">
                                     {certificate.id}
                                 </span>
                                 ).

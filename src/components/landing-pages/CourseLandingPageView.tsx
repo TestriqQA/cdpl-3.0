@@ -153,7 +153,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                             </span>
                             <div>
                                 <h3 className={`${styles.display} text-xl font-bold text-white sm:text-2xl`}>Internship and job support</h3>
-                                <p className="mt-1.5 leading-relaxed text-sky-100/80">Real work experience, resume help and mock interviews.</p>
+                                <p className="mt-1.5 leading-relaxed text-blue-100/80">Real work experience, resume help and mock interviews.</p>
                             </div>
                         </li>
                     </InView>

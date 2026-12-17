@@ -48,7 +48,7 @@ function Chip({ children, tone = "neutral" }: { children: React.ReactNode; tone?
       className={
         tone === "brand"
           ? "rounded-full bg-orange-50 px-2.5 py-1 text-xs font-semibold text-brand ring-1 ring-orange-200"
-          : "rounded-full bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-700 ring-1 ring-slate-200"
+          : "rounded-full bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-700 ring-1 ring-slate-200"
       }
     >
       {children}
@@ -185,7 +185,7 @@ export function JobsLiveJobsJobCardSection({
             <Briefcase className="h-5 w-5" />
           </span>
           <div className="min-w-0">
-            <h3 className="text-title text-slate-900">
+            <h3 className="text-lg font-bold leading-snug text-gray-900">
               <Link href={href} onClick={markFromListing} className="transition-colors hover:text-brand">
                 {job.title}
               </Link>
@@ -197,13 +197,13 @@ export function JobsLiveJobsJobCardSection({
         {chips}
 
         {!!job.highlights?.length && (
-          <p className="mt-4 line-clamp-2 text-body-sm text-slate-600">{job.highlights.slice(0, 3).join(" • ")}</p>
+          <p className="mt-4 line-clamp-2 text-sm leading-relaxed text-slate-600">{job.highlights.slice(0, 3).join(" • ")}</p>
         )}
 
         {!!tech.length && (
           <div className="mt-3 flex flex-wrap gap-1.5">
             {tech.slice(0, 5).map((t) => (
-              <span key={t} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-600">{t}</span>
+              <span key={t} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">{t}</span>
             ))}
             {tech.length > 5 && <span className="px-1 py-0.5 text-xs text-slate-500">+{tech.length - 5} more</span>}
           </div>
@@ -234,8 +234,8 @@ export function JobsLiveJobsJobCardSection({
 function Block({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mt-6 border-t border-slate-100 pt-5">
-      <h4 className="font-semibold text-slate-900">{title}</h4>
-      <div className="mt-2 text-body-sm text-slate-600">{children}</div>
+      <h4 className="font-semibold text-gray-900">{title}</h4>
+      <div className="mt-2 text-sm leading-relaxed text-slate-600">{children}</div>
     </div>
   );
 }
@@ -306,14 +306,14 @@ function FullCard({
               <Briefcase className="h-6 w-6" />
             </span>
             <div className="min-w-0">
-              <h3 className="text-2xl font-bold leading-tight text-slate-900">{job.title}</h3>
+              <h3 className="text-2xl font-bold leading-tight text-gray-900">{job.title}</h3>
               {meta}
               {job.companySite && (
                 <a
                   href={job.companySite}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:underline"
+                  className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:underline"
                 >
                   <Globe className="h-4 w-4" aria-hidden="true" />
                   Company website

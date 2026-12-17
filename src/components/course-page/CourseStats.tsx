@@ -9,7 +9,7 @@ import type { SectionProps } from "./types";
 type Stat = Stats["items"][number];
 
 // A plain figure ("50 hrs", "1,01,000+", "25%") splits into the number, which
-// counts up on scroll, and its unit. Values with
+// counts up on scroll, and its unit, shown in brand orange. Values with
 // formatting, {placeholders} or a second number (ratios like "80 : 20")
 // render as they are.
 const FIGURE = /^(\d[\d,]*(?:\.\d+)?)([^\d*{}[\]]*)$/;
@@ -24,7 +24,7 @@ function StatValue({ value }: { value: Stat["value"] }) {
   return (
     <>
       <CountUp value={m[1]} />
-      {m[2]}
+      {m[2] && <span className="text-brand">{m[2]}</span>}
     </>
   );
 }
@@ -94,13 +94,19 @@ export default function CourseStats({ id, tone, data, courseName, sourceName }: 
                 className={`${CARD} col-span-2 order-first border-orange-100 bg-gradient-to-br from-orange-50 via-white to-white p-6 sm:p-8 lg:order-none lg:col-span-3 lg:col-start-1 lg:row-start-1 ${ROW_SPAN[rows.length] ?? "lg:row-span-2"}`}
               >
                 <dt className="sr-only">{s.label}</dt>
-                {/* Same markup order as the other tiles (value, label);
+                {/* Same markup order as the other tiles (value, label, note);
                     the label is lifted to the top with flex order. */}
                 <dd className="flex h-full flex-col">
-                  <span className="block text-figure-lg text-slate-900">
+                  <span className="block text-5xl font-extrabold tracking-tight text-slate-900 tabular-nums sm:text-6xl">
                     <StatValue value={s.value} />
                   </span>
                   <span className="order-first mb-8 text-sm font-semibold text-slate-600 lg:mb-auto">{s.label}</span>
+                  <span className="mt-4 block h-1 w-12 rounded-full bg-brand" aria-hidden="true" />
+                  {s.note && (
+                    <span className="mt-3 block text-sm text-slate-500">
+                      <Rich text={s.note} />
+                    </span>
+                  )}
                 </dd>
               </div>
             );
@@ -116,10 +122,15 @@ export default function CourseStats({ id, tone, data, courseName, sourceName }: 
             >
               <dt className="sr-only">{s.label}</dt>
               <dd>
-                <span className="block text-figure text-slate-900">
+                <span className="block text-3xl font-extrabold tracking-tight text-slate-900 tabular-nums">
                   <StatValue value={s.value} />
                 </span>
-                <span className="mt-1.5 block text-sm font-semibold text-slate-600">{s.label}</span>
+                <span className="mt-1.5 block text-sm font-medium text-slate-600">{s.label}</span>
+                {s.note && (
+                  <span className="mt-1 block text-xs text-slate-500">
+                    <Rich text={s.note} />
+                  </span>
+                )}
               </dd>
             </div>
           );

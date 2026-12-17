@@ -210,7 +210,7 @@ export default function LocationsLeafletMapInnerSection({
                 <Marker key={`${loc.name}-${loc.lat}-${loc.lng}-${i}`} position={[loc.lat, loc.lng]}>
                     <Popup>
                         <div className="text-sm">
-                            <div className="font-semibold text-slate-900">{loc.name}</div>
+                            <div className="font-medium text-slate-900">{loc.name}</div>
                             {loc.type && <div className="text-slate-600">{loc.type}</div>}
                             {loc.link && (
                                 <a className="text-indigo-600 underline" href={loc.link}>

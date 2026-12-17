@@ -14,7 +14,7 @@ export default function PageSkeleton() {
       {/* Heading */}
       <div className="mx-auto max-w-3xl text-center">
         <div className="mx-auto h-10 w-3/4 rounded-lg bg-slate-200" />
-        <div className="mx-auto mt-4 h-4 w-1/2 rounded-md bg-slate-200" />
+        <div className="mx-auto mt-4 h-4 w-1/2 rounded bg-slate-200" />
       </div>
 
       {/* Card grid */}
@@ -25,9 +25,9 @@ export default function PageSkeleton() {
             className="rounded-2xl border border-slate-200 p-4 shadow-sm"
           >
             <div className="h-40 w-full rounded-lg bg-slate-200" />
-            <div className="mt-4 h-5 w-3/4 rounded-md bg-slate-200" />
-            <div className="mt-2 h-4 w-full rounded-md bg-slate-200" />
-            <div className="mt-2 h-4 w-5/6 rounded-md bg-slate-200" />
+            <div className="mt-4 h-5 w-3/4 rounded bg-slate-200" />
+            <div className="mt-2 h-4 w-full rounded bg-slate-200" />
+            <div className="mt-2 h-4 w-5/6 rounded bg-slate-200" />
           </div>
         ))}
       </div>

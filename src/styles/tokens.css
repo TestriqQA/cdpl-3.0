@@ -1,6 +1,6 @@
 /*
- * CDPL design tokens: the one place to change brand colour, the palette,
- * type roles and the site font. Rules: docs/ui-standards.md
+ * CDPL design tokens: the one place to change the brand colours, type
+ * roles and the site font. Rules: docs/ui-standards.md
  * (visual reference: docs/ui-standards.html). Layout recipes (section
  * spacing, card, icon tiles) live in src/components/course-page/parts/.
  */
@@ -25,25 +25,11 @@
 
   --color-navy: #193d6d;
 
-  /*
-   * Palette budget: slate (the only grey), orange/brand, emerald, amber,
-   * rose for status, sky / indigo / violet for icon tiles. Every other
-   * Tailwind family is switched off, so it can't creep back in.
-   */
-  --color-gray-*: initial;
-  --color-neutral-*: initial;
-  --color-zinc-*: initial;
-  --color-stone-*: initial;
-  --color-red-*: initial;
-  --color-pink-*: initial;
-  --color-green-*: initial;
-  --color-teal-*: initial;
-  --color-lime-*: initial;
-  --color-yellow-*: initial;
-  --color-blue-*: initial;
-  --color-cyan-*: initial;
-  --color-purple-*: initial;
-  --color-fuchsia-*: initial;
+  --color-ST: #1D4ED8;
+  --color-DS: #7E22CE;
+  --color-FS: #15803D;
+
+  --shadow-brand: 0 10px 25px -10px rgba(37,99,235,0.35);
 }
 
 /*

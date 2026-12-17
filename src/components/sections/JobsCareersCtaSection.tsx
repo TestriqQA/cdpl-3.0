@@ -27,7 +27,7 @@ export default function JobsCareersCtaSection() {
                             Tell us how you can raise the bar. Great people shape new roles, so we always want to hear
                             from <span className="font-semibold text-white">people who care about learners</span>.
                         </p>
-                        <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
+                        <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
                             {["Remote & hybrid roles", "Freshers welcome", "1–2 week hiring process"].map((item) => (
                                 <li key={item} className="inline-flex items-center gap-1.5">
                                     <CircleCheck className="h-4 w-4" aria-hidden="true" />

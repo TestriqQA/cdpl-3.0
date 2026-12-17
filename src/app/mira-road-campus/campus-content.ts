@@ -91,7 +91,7 @@ export const CLASSROOM_FAMILIES: ReadonlyArray<{
     summary: "Defensive security for beginners: networking and Linux basics, SIEM, incident response and a SOC capstone.",
     href: COURSE_CATEGORIES["cyber-security"].href,
     Icon: ScanEye,
-    tile: "bg-navy",
+    tile: "bg-teal-600",
     courses: [
       course("Cyber Security Foundation", "cyber-security-foundation-course", 72),
       course("Cyber Security Professional", "cyber-security-professional-course", 144),

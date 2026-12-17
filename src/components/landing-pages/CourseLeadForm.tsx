@@ -160,7 +160,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
 
     const id = (field: FieldName) => `${props.slug}-${field}`;
     const inputClass = (field: FieldName) =>
-        `w-full rounded-xl border-2 bg-white px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-rose-400' : 'border-slate-200'}`;
+        `w-full rounded-xl border-2 bg-white px-4 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:border-brand focus:outline-none ${errors[field] ? 'border-red-400' : 'border-slate-200'}`;
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -291,7 +291,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     helper={FORM_COPY.phoneHelper}
                                 >
                                     <div
-                                        className={`flex overflow-hidden rounded-xl border-2 bg-white focus-within:border-brand ${errors.whatsapp_number ? 'border-rose-400' : 'border-slate-200'}`}
+                                        className={`flex overflow-hidden rounded-xl border-2 bg-white focus-within:border-brand ${errors.whatsapp_number ? 'border-red-400' : 'border-slate-200'}`}
                                     >
                                         <span className="flex items-center border-r-2 border-slate-200 bg-slate-50 px-3.5 text-base font-semibold text-slate-700">
                                             +91
@@ -343,7 +343,7 @@ export default function CourseLeadForm(props: CourseLeadFormProps) {
                                     </label>
                                 </div>
                                 {errors.form && (
-                                    <p className="rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700 sm:col-span-2" role="alert">
+                                    <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700 sm:col-span-2" role="alert">
                                         {errors.form}
                                     </p>
                                 )}
@@ -504,7 +504,7 @@ function Field({
             </label>
             {children}
             {(error || helper) && (
-                <p id={`${id}-error`} className={`mt-1 text-xs ${error ? 'text-rose-600' : 'text-slate-500'}`}>
+                <p id={`${id}-error`} className={`mt-1 text-xs ${error ? 'text-red-600' : 'text-slate-500'}`}>
                     {error || helper}
                 </p>
             )}

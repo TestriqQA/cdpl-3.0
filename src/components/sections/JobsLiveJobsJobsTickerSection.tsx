@@ -45,7 +45,7 @@ export function JobsLiveJobsJobsTickerSection({ jobs }: { jobs: Job[] }) {
                 aria-hidden={idx >= base.length ? true : undefined}
                 className="mx-4 inline-flex items-center gap-2 transition-colors hover:text-brand"
               >
-                <span className="rounded-md bg-white px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-brand ring-1 ring-orange-200">
+                <span className="rounded-md bg-white px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand ring-1 ring-orange-200">
                   {j.type}
                 </span>
                 <span className="font-semibold text-slate-900">{j.title}</span>

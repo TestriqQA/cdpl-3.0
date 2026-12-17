@@ -70,7 +70,7 @@ export default function IstqbRegistrationPage() {
       {/* Background Ambience - Static Server Render */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] bg-orange-200/20 rounded-full blur-[120px]" />
-        <div className="absolute top-[10%] right-[10%] w-[30%] h-[30%] bg-sky-200/20 rounded-full blur-[100px]" />
+        <div className="absolute top-[10%] right-[10%] w-[30%] h-[30%] bg-blue-200/20 rounded-full blur-[100px]" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-10">

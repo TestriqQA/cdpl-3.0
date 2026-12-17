@@ -72,14 +72,14 @@ export function ContactOfficeMapSection() {
           <div className="relative">
             <div
               aria-hidden
-              className="absolute inset-0 -m-0.5 rounded-3xl bg-gradient-to-br from-sky-400/40 via-indigo-400/30 to-violet-400/20 blur-[2px]"
+              className="absolute inset-0 -m-0.5 rounded-3xl bg-gradient-to-br from-sky-400/40 via-indigo-400/30 to-fuchsia-400/20 blur-[2px]"
             />
             <div className="relative rounded-3xl border border-slate-100 bg-white p-6 sm:p-8 shadow-xl">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <h3 className="font-bold text-2xl text-slate-900">{active.label}</h3>
                 </div>
-                <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
+                <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-2 text-[13px] text-slate-700">
                   Walk-in Friendly
                 </span>
               </div>
@@ -98,7 +98,7 @@ export function ContactOfficeMapSection() {
                 </div>
 
                 <div className="rounded-xl border border-slate-200 bg-slate-50 p-3">
-                  <div className="font-semibold text-lg text-slate-900">Office Hours</div>
+                  <div className="font-medium text-lg text-slate-900">Office Hours</div>
                   <div className="mt-1 text-base">{active.hours}</div>
                 </div>
 
@@ -106,13 +106,13 @@ export function ContactOfficeMapSection() {
                   <Link
                     href={active.phone}
                     title={`Call ${active.label} Office`}
-                    className="flex items-center gap-3 rounded-xl border border-violet-200 bg-violet-50 p-3 text-sm shadow-sm hover:shadow-md transition"
+                    className="flex items-center gap-3 rounded-xl border border-purple-200 bg-purple-50 p-3 text-sm shadow-sm hover:shadow-md transition"
                     aria-label={`Call ${active.label} office`}
                   >
-                    <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-violet-600 text-white"><Phone className="h-5 w-5" /></span>
+                    <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-purple-600 text-white"><Phone className="h-5 w-5" /></span>
                     <div className="min-w-0">
-                      <div className="font-semibold text-base text-slate-900">Admissions Helpline</div>
-                      <div className="mt-1 text-sm text-slate-700">{active.phoneDisplay}</div>
+                      <div className="font-medium text-base text-slate-900">Admissions Helpline</div>
+                      <div className="mt-1 text-[14px] text-slate-700">{active.phoneDisplay}</div>
                     </div>
                   </Link>
 
@@ -124,8 +124,8 @@ export function ContactOfficeMapSection() {
                   >
                     <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-indigo-600 text-white"><Mail className="h-5 w-5" /></span>
                     <div className="min-w-0">
-                      <div className="font-semibold text-base text-slate-900">Email</div>
-                      <div className="mt-1 break-words text-sm text-slate-700">
+                      <div className="font-medium text-base text-slate-900">Email</div>
+                      <div className="mt-1 break-words text-[14px] text-slate-700">
                         {active.email.replace("mailto:", "")}
                       </div>
                     </div>
@@ -140,9 +140,9 @@ export function ContactOfficeMapSection() {
                       className="flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm shadow-sm hover:shadow-md transition"
                       aria-label={`WhatsApp ${active.label} office`}
                     >
-                      <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-emerald-700 text-white"><FaWhatsapp className="h-6 w-6" /></span>
+                      <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#25D366] text-white"><FaWhatsapp className="h-6 w-6" /></span>
                       <div className="min-w-0">
-                        <div className="font-semibold text-base text-emerald-800">WhatsApp</div>
+                        <div className="font-medium text-base text-emerald-800">WhatsApp</div>
                         <div className="mt-1 text-emerald-700">Instant Responses</div>
                       </div>
                     </Link>
@@ -158,7 +158,7 @@ export function ContactOfficeMapSection() {
                   >
                     <span aria-hidden="true" className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-sky-600 text-white"><Navigation className="h-5 w-5" /></span>
                     <div className="min-w-0">
-                      <div className="font-semibold text-base text-sky-800">Get Directions</div>
+                      <div className="font-medium text-base text-sky-800">Get Directions</div>
                       <div className="mt-1 text-sky-700">Open in Google Maps</div>
                     </div>
                   </Link>
@@ -171,7 +171,7 @@ export function ContactOfficeMapSection() {
           <div className="relative flex flex-col">
             <div className="relative overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-xl lg:min-h-[400px] lg:flex-1">
               <div className="absolute inset-x-0 top-0 z-10 p-3">
-                <div className="mx-auto w-fit rounded-full border border-slate-200 bg-white/90 px-3 py-1 text-xs text-slate-600 shadow-sm backdrop-blur">
+                <div className="mx-auto w-fit rounded-full border border-slate-200 bg-white/90 px-3 py-1 text-[11px] text-slate-600 shadow-sm backdrop-blur">
                   {active.label} • Live Location
                 </div>
               </div>

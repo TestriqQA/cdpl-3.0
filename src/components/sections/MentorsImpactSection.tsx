@@ -34,7 +34,7 @@ export default function MentorsImpactSection({ mentors }: { mentors: Mentor[] })
       </ul>
 
       <div className="mx-auto max-w-3xl text-center">
-        <h2 id="mentors-impact-title" className="text-headline text-slate-900">
+        <h2 id="mentors-impact-title" className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           Learn Faster with <span className="text-brand">CDPL World-Class Mentors</span>
         </h2>
         <p className="mt-4 text-lg text-slate-600">
@@ -71,15 +71,15 @@ export default function MentorsImpactSection({ mentors }: { mentors: Mentor[] })
                   />
                 </div>
                 <div className="min-w-0 flex-1 text-center md:text-start">
-                  <h3 className="text-title text-slate-900">{m.name}</h3>
+                  <h3 className="text-lg font-bold leading-snug text-slate-900">{m.name}</h3>
                   <p className="text-sm text-slate-600">{m.title}</p>
-                  {m.company && <p className="text-sm font-semibold text-slate-800">{m.company}</p>}
+                  {m.company && <p className="text-sm font-medium text-slate-800">{m.company}</p>}
                   <div className="mt-2 flex flex-wrap items-center justify-center gap-1.5 text-xs md:justify-start">
-                    <span className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 font-semibold text-brand ring-1 ring-inset ring-orange-200">
+                    <span className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 font-medium text-brand ring-1 ring-inset ring-orange-200">
                       {m.domain}
                     </span>
                     {m.experience && (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-slate-50 px-2 py-0.5 font-semibold text-slate-700 ring-1 ring-inset ring-slate-200">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-slate-50 px-2 py-0.5 font-medium text-slate-700 ring-1 ring-inset ring-slate-200">
                         <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
                         {m.experience}
                       </span>
@@ -93,7 +93,7 @@ export default function MentorsImpactSection({ mentors }: { mentors: Mentor[] })
                   {m.highlights.slice(0, 4).map((t) => (
                     <li
                       key={t}
-                      className="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-xs font-semibold text-slate-700 ring-1 ring-inset ring-slate-200"
+                      className="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-xs font-medium text-slate-700 ring-1 ring-inset ring-slate-200"
                     >
                       <Check className="h-3 w-3 text-brand" aria-hidden="true" />
                       {t}
@@ -109,7 +109,7 @@ export default function MentorsImpactSection({ mentors }: { mentors: Mentor[] })
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${m.name} on LinkedIn`}
-                    className="inline-flex items-center rounded-xl bg-sky-900 px-3 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand"
+                    className="inline-flex items-center rounded-xl bg-blue-900 px-3 py-1.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand"
                   >
                     LinkedIn
                   </a>

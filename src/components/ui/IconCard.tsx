@@ -15,8 +15,8 @@ export default function IconCard({
   icon,
   title,
   description,
-  bgColor = 'bg-sky-50',
-  iconColor = 'text-sky-700',
+  bgColor = 'bg-blue-50',
+  iconColor = 'text-blue-600',
   borderColor = 'border-orange-200',
   className
 }: IconCardProps) {
@@ -29,8 +29,8 @@ export default function IconCard({
       <div className={`${bgColor} ${iconColor} w-14 h-14 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform`}>
         {icon}
       </div>
-      <h3 className="text-xl font-bold text-slate-900 mb-2">{title}</h3>
-      <p className="text-slate-600 leading-relaxed">{description}</p>
+      <h3 className="text-xl font-bold text-gray-900 mb-2">{title}</h3>
+      <p className="text-gray-600 leading-relaxed">{description}</p>
     </div>
   );
 }

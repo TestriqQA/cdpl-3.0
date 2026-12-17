@@ -77,7 +77,7 @@ export default function IstqbRegistrationContainer() {
                                 <button
                                     type="button"
                                     onClick={() => setStep(1)}
-                                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-500 transition-colors hover:text-brand"
+                                    className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 transition-colors hover:text-brand"
                                 >
                                     <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                                     Back to details
@@ -112,7 +112,7 @@ export default function IstqbRegistrationContainer() {
                                             "Learn about exam booking, preparation, and benefits",
                                             "Have all your questions answered before you register"
                                         ].map((item) => (
-                                            <li key={item} className="flex items-start gap-3 text-base leading-snug text-slate-700">
+                                            <li key={item} className="flex items-start gap-3 text-[15px] leading-snug text-slate-700">
                                                 <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500" aria-hidden="true" />
                                                 {item}
                                             </li>
@@ -131,7 +131,7 @@ export default function IstqbRegistrationContainer() {
                                             <ChevronRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                         </button>
                                     ) : (
-                                        <div className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-6 py-3.5 font-semibold text-emerald-700 sm:flex-1">
+                                        <div className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-green-200 bg-green-50 px-6 py-3.5 font-semibold text-green-700 sm:flex-1">
                                             <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
                                             Meeting Booked
                                         </div>

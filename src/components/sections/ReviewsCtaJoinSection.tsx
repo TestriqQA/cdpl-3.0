@@ -34,7 +34,7 @@ export default function ReviewsCtaJoinSection() {
                 <span className="font-semibold text-white">Marketing</span>. Build portfolio projects, get real
                 feedback, and ship with confidence.
               </p>
-              <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
+              <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
                 {POINTS.map(({ key, body }) => (
                   <li key={key} className="inline-flex items-center gap-1.5">
                     <CircleCheck className="h-4 w-4" aria-hidden="true" />

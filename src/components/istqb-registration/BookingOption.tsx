@@ -97,8 +97,8 @@ export default function BookingOption({ userData, onSuccess, onBack }: BookingOp
                         <Calendar className="w-5 h-5 text-indigo-500" />
                         <div>
                             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide">Date</p>
-                            <p className="font-semibold text-slate-900">
-                                {meetingDateInfo ? `${meetingDateInfo.label}, ${meetingDateInfo.full}` : <span className="animate-pulse bg-slate-200 h-5 w-32 block rounded-md"></span>}
+                            <p className="font-medium text-slate-900">
+                                {meetingDateInfo ? `${meetingDateInfo.label}, ${meetingDateInfo.full}` : <span className="animate-pulse bg-slate-200 h-5 w-32 block rounded"></span>}
                             </p>
                         </div>
                     </div>
@@ -106,7 +106,7 @@ export default function BookingOption({ userData, onSuccess, onBack }: BookingOp
                         <Clock className="w-5 h-5 text-indigo-500" />
                         <div>
                             <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide">Time</p>
-                            <p className="font-semibold text-slate-900">3:30 PM</p>
+                            <p className="font-medium text-slate-900">3:30 PM</p>
                         </div>
                     </div>
                 </div>

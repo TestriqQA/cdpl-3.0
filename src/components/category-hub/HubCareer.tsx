@@ -24,7 +24,7 @@ export default function HubCareer({ id, tone, data, sourceName }: SectionProps<C
                 <Briefcase className="h-5 w-5" />
               </IconTile>
               <div className="min-w-0">
-                <h3 className="text-title-sm text-slate-900">{p.role}</h3>
+                <h3 className="font-bold leading-snug text-slate-900">{p.role}</h3>
                 {p.salaryRange && <p className="text-sm font-semibold text-slate-700">{p.salaryRange}</p>}
               </div>
             </div>
@@ -38,26 +38,26 @@ export default function HubCareer({ id, tone, data, sourceName }: SectionProps<C
                   </span>
                 )}
                 {p.demandLevel && (
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
                     {p.demandLevel} Demand
                   </span>
                 )}
                 {p.experience && (
-                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
+                  <span className="rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
                     {p.experience}
                   </span>
                 )}
               </div>
             )}
 
-            <p className="mt-3 text-body-sm text-slate-600">
+            <p className="mt-3 text-sm leading-relaxed text-slate-600">
               <Rich text={p.description} />
             </p>
 
             {p.skills.length > 0 && (
               <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Key skills">
                 {p.skills.map((s) => (
-                  <li key={s} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold text-slate-700">
+                  <li key={s} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-700">
                     {s}
                   </li>
                 ))}

@@ -65,7 +65,7 @@ export default async function TrainingServicesPage() {
       ))}
 
       {/* Main Content - Semantic HTML Structure */}
-      <div className="min-h-screen bg-gradient-to-br from-violet-50 via-sky-50 to-indigo-50">
+      <div className="min-h-screen bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-50">
         <ServicesHeroSection />
         <ServicesGridSection services={services} />
         <ServicesWhyChooseUsSection />

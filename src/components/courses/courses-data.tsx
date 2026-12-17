@@ -9,10 +9,10 @@ export const coursesData: Category[] = [
         name: 'Software Testing',
         description: 'Master quality assurance and testing methodologies for robust software delivery',
         icon: <BookOpen className="w-6 h-6" />,
-        color: 'text-sky-700',
-        borderColor: 'border-sky-200',
-        bgColor: 'bg-sky-50',
-        iconBgColor: 'bg-sky-100',
+        color: 'text-blue-600',
+        borderColor: 'border-blue-200',
+        bgColor: 'bg-blue-50',
+        iconBgColor: 'bg-blue-100',
         href: '/courses/software-testing-course',
         courses: [
             {
@@ -194,10 +194,10 @@ export const coursesData: Category[] = [
         name: 'Data Science',
         description: 'Unlock insights from data with advanced analytics, machine learning, and statistical modeling',
         icon: <TrendingUp className="w-6 h-6" />,
-        color: 'text-violet-600',
-        borderColor: 'border-violet-200',
-        bgColor: 'bg-violet-50',
-        iconBgColor: 'bg-violet-100',
+        color: 'text-purple-600',
+        borderColor: 'border-purple-200',
+        bgColor: 'bg-purple-50',
+        iconBgColor: 'bg-purple-100',
         href: '/courses/ds-ml-courses',
         courses: [
             {
@@ -333,10 +333,10 @@ export const coursesData: Category[] = [
         name: 'Business Intelligence',
         description: 'Transform data into actionable insights with powerful BI tools and analytics platforms',
         icon: <BarChart3 className="w-6 h-6" />,
-        color: 'text-sky-700',
-        borderColor: 'border-sky-200',
-        bgColor: 'bg-sky-50',
-        iconBgColor: 'bg-sky-100',
+        color: 'text-cyan-600',
+        borderColor: 'border-cyan-200',
+        bgColor: 'bg-cyan-50',
+        iconBgColor: 'bg-cyan-100',
         href: '/courses/bi-courses',
         courses: [
             {
@@ -454,10 +454,10 @@ export const coursesData: Category[] = [
         name: 'Artificial Intelligence',
         description: 'Explore the future of technology with AI, deep learning, and intelligent automation systems',
         icon: <Brain className="w-6 h-6" />,
-        color: 'text-rose-600',
-        borderColor: 'border-rose-200',
-        bgColor: 'bg-rose-50',
-        iconBgColor: 'bg-rose-100',
+        color: 'text-pink-600',
+        borderColor: 'border-pink-200',
+        bgColor: 'bg-pink-50',
+        iconBgColor: 'bg-pink-100',
         href: '/courses/artificial-intelligence-courses',
         courses: [
             {
@@ -486,10 +486,10 @@ export const coursesData: Category[] = [
         description:
             "Master SEO, SEM, social media, content, and analytics to drive measurable growth across channels.",
         icon: <Megaphone className="w-6 h-6" />,
-        color: "text-sky-700",
-        borderColor: "border-sky-200",
-        bgColor: "bg-sky-50",
-        iconBgColor: "bg-sky-100",
+        color: "text-blue-600",
+        borderColor: "border-blue-200",
+        bgColor: "bg-blue-50",
+        iconBgColor: "bg-blue-100",
         href: '/courses/digital-marketing-courses',
         courses: [
             {

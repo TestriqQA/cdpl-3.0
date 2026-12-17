@@ -33,7 +33,7 @@ const CATEGORY_LOOK: Record<string, { Icon: Icon; tile: string }> = {
     "software-testing-courses": { Icon: Bug, tile: "bg-brand" },
     "data-science": { Icon: Database, tile: "bg-indigo-600" },
     "business-intelligence": { Icon: PieChart, tile: "bg-emerald-600" },
-    "artificial-intelligence": { Icon: Brain, tile: "bg-violet-600" },
+    "artificial-intelligence": { Icon: Brain, tile: "bg-purple-600" },
     "digital-marketing": { Icon: Megaphone, tile: "bg-rose-600" },
     "aaa-accredited": { Icon: Award, tile: "bg-amber-500" },
 };
@@ -161,7 +161,7 @@ export default function MockTestListing({ categories }: { categories: MockCatego
                                         <span className={`grid h-11 w-11 shrink-0 place-items-center rounded-xl ${tile} text-white shadow-md`} aria-hidden="true">
                                             <Icon className="h-5 w-5" />
                                         </span>
-                                        <h2 id={`cat-${c.id}`} className="text-2xl font-bold text-slate-900">{c.name}</h2>
+                                        <h2 id={`cat-${c.id}`} className="text-2xl font-bold text-gray-900">{c.name}</h2>
                                     </div>
 
                                     <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -172,7 +172,7 @@ export default function MockTestListing({ categories }: { categories: MockCatego
                                                     onClick={() => openTest(t)}
                                                     className="group flex h-full w-full cursor-pointer flex-col rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-200 hover:shadow-lg focus:outline-none focus-visible:ring-4 focus-visible:ring-orange-100"
                                                 >
-                                                    <h3 className="font-bold leading-snug text-slate-900">{t.name}</h3>
+                                                    <h3 className="font-bold leading-snug text-gray-900">{t.name}</h3>
                                                     <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-500">
                                                         <span className="inline-flex items-center gap-1.5">
                                                             <ListChecks className="h-4 w-4 text-slate-400" aria-hidden="true" />
@@ -197,7 +197,7 @@ export default function MockTestListing({ categories }: { categories: MockCatego
 
                         {shown === 0 && (
                             <div className="rounded-3xl border border-dashed border-slate-300 bg-slate-50 px-6 py-12 text-center">
-                                <p className="text-lg font-semibold text-slate-900">No tests match “{query.trim()}”</p>
+                                <p className="text-lg font-semibold text-gray-900">No tests match “{query.trim()}”</p>
                                 <p className="mt-1 text-slate-600">Try a tool or topic like Python, SQL or Tableau, or browse all tests.</p>
                                 <button
                                     type="button"
@@ -224,7 +224,7 @@ export default function MockTestListing({ categories }: { categories: MockCatego
                                 <p className="mt-3 text-white/90">
                                     Join thousands of engineers who use our platform to validate their technical expertise.
                                 </p>
-                                <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
+                                <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
                                     {["Free Access", "Instant Results"].map((p) => (
                                         <li key={p} className="inline-flex items-center gap-1.5">
                                             <CircleCheck className="h-4 w-4" aria-hidden="true" />

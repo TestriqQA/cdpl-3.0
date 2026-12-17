@@ -327,12 +327,12 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         <div className="grid overflow-hidden rounded-3xl bg-white shadow-[0_30px_80px_-20px_rgb(15_23_42/0.35)] ring-1 ring-slate-200 lg:grid-cols-[0.85fr_1.15fr]">
             <aside className="relative overflow-hidden bg-[#193d6d] p-6 text-white sm:p-8">
                 <div aria-hidden className="pointer-events-none absolute -right-20 -top-20 h-56 w-56 rounded-full bg-brand/20 blur-3xl" />
-                <p className="relative text-sm font-medium text-sky-100/70">Your booking</p>
+                <p className="relative text-sm font-medium text-blue-100/70">Your booking</p>
                 <p className={`${styles.display} relative mt-1 text-2xl font-bold leading-tight`}>{trackName} workshop</p>
 
                 <ul className="relative mt-6 space-y-3">
                     {includes.map((item) => (
-                        <li key={item} className="flex items-center gap-3 text-[15px] text-sky-50">
+                        <li key={item} className="flex items-center gap-3 text-[15px] text-blue-50">
                             <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand text-slate-900">
                                 <Check className="h-3.5 w-3.5" strokeWidth={3.5} aria-hidden />
                             </span>
@@ -343,11 +343,11 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
 
                 <div className="relative mt-8 flex items-end justify-between border-t border-white/10 pt-6">
                     <div>
-                        <p className="text-sm text-sky-100/70">Total</p>
-                        <p className="text-xs text-sky-100/60">One-time fee</p>
+                        <p className="text-sm text-blue-100/70">Total</p>
+                        <p className="text-xs text-blue-100/60">One-time fee</p>
                     </div>
                     <p className="flex items-baseline gap-2.5">
-                        <s className="text-xl font-semibold text-sky-100/60 decoration-2">
+                        <s className="text-xl font-semibold text-blue-100/60 decoration-2">
                             <span className="sr-only">Original price </span>₹{WORKSHOP_LIST_PRICE_RUPEES}
                         </s>
                         <span className={`${styles.display} text-4xl font-extrabold text-white`}>
@@ -358,7 +358,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
 
                 <div className="relative mt-6 flex flex-wrap gap-2">
                     {['UPI', 'Cards', 'Net banking'].map((method) => (
-                        <span key={method} className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-sky-50">
+                        <span key={method} className="rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-blue-50">
                             {method}
                         </span>
                     ))}
@@ -382,12 +382,12 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                             onChange={(e) => setFullName(e.target.value)}
                             placeholder={FORM_COPY.namePlaceholder}
                             aria-invalid={!!errors.full_name}
-                            className={`${INPUT} ${errors.full_name ? 'border-rose-400' : 'border-slate-200'}`}
+                            className={`${INPUT} ${errors.full_name ? 'border-red-400' : 'border-slate-200'}`}
                         />
                     </Field>
                     <Field id="ws-phone" label={FORM_COPY.phoneLabel} error={errors.whatsapp_number}>
                         <div
-                            className={`flex overflow-hidden rounded-xl border-2 bg-white focus-within:border-brand ${errors.whatsapp_number ? 'border-rose-400' : 'border-slate-200'}`}
+                            className={`flex overflow-hidden rounded-xl border-2 bg-white focus-within:border-brand ${errors.whatsapp_number ? 'border-red-400' : 'border-slate-200'}`}
                         >
                             <span className="flex items-center border-r-2 border-slate-200 bg-slate-50 px-3.5 font-semibold text-slate-700">
                                 +91
@@ -425,7 +425,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                             onBlur={() => setEmailBlurred(true)}
                             placeholder={FORM_COPY.emailPlaceholder}
                             aria-invalid={!!errors.email}
-                            className={`${INPUT} ${errors.email ? 'border-rose-400' : 'border-slate-200'}`}
+                            className={`${INPUT} ${errors.email ? 'border-red-400' : 'border-slate-200'}`}
                         />
                         {emailSuggestion && (
                             <p className="mt-2 text-sm text-slate-600" role="status">
@@ -458,7 +458,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 </div>
 
                 {errors.form && (
-                    <p className="mt-5 rounded-lg bg-rose-50 px-3 py-2 text-sm text-rose-700" role="alert">
+                    <p className="mt-5 rounded-lg bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
                         {errors.form}
                     </p>
                 )}
@@ -575,7 +575,7 @@ function Choice({
                     );
                 })}
             </div>
-            {error && <p className="mt-1.5 text-xs text-rose-600">{error}</p>}
+            {error && <p className="mt-1.5 text-xs text-red-600">{error}</p>}
         </fieldset>
     );
 }
@@ -599,7 +599,7 @@ function Field({
                 {label}
             </label>
             {children}
-            {error && <p className="mt-1.5 text-xs text-rose-600">{error}</p>}
+            {error && <p className="mt-1.5 text-xs text-red-600">{error}</p>}
         </div>
     );
 }

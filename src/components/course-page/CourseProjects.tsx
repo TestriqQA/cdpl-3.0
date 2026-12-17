@@ -114,7 +114,7 @@ export default function CourseProjects({
                   {p.tags.map((t) => (
                     <li
                       key={t}
-                      className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2 py-1 text-xs font-semibold text-slate-700"
+                      className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-2 py-1 text-xs font-medium text-slate-700"
                     >
                       {logoFor(t) && (
                         <Image src={logoFor(t)!} alt="" width={14} height={14} className="h-3.5 w-3.5 object-contain" />

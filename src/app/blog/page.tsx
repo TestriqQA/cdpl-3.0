@@ -147,7 +147,7 @@ export default async function BlogPage() {
                 </header>
 
                 {/* Main Content Area */}
-                <div className="bg-gradient-to-b from-white to-slate-50">
+                <div className="bg-gradient-to-b from-white to-gray-50">
                     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
                         {/* SEO-friendly heading - Hidden visually but available for screen readers and SEO */}
                         <h1 className="sr-only">

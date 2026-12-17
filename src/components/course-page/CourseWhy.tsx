@@ -18,7 +18,7 @@ export default function CourseWhy({ id, tone, data, courseName, sourceName }: Se
             return (
               <li
                 key={text}
-                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-semibold text-slate-700"
+                className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1 text-sm font-medium text-slate-700"
               >
                 <Icon className="h-4 w-4 text-slate-500" aria-hidden="true" />
                 <Rich text={text} />
@@ -38,10 +38,10 @@ export default function CourseWhy({ id, tone, data, courseName, sourceName }: Se
                   <IconTile className={tileColour(i)}>
                     <Icon className="h-5 w-5" />
                   </IconTile>
-                  <h3 className="text-title-sm text-slate-900">{title}</h3>
+                  <h3 className="text-base font-bold leading-snug text-slate-900">{title}</h3>
                 </div>
                 {description && (
-                  <p className="mt-3 text-body-sm text-slate-600">
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
                     <Rich text={description} />
                   </p>
                 )}

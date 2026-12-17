@@ -43,7 +43,7 @@ export default function CertificationBreadcrumb() {
                 <h1 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
                     Certificate <span className="text-brand">Validation</span>
                 </h1>
-                <p className="mt-4 text-body text-slate-600 md:text-lg md:leading-8">
+                <p className="mt-4 text-base leading-7 text-slate-600 md:text-lg md:leading-8">
                     Verify the authenticity of CDPL, AAA, and ACTD certifications instantly.
                 </p>
             </div>

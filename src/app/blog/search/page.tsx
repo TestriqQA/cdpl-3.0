@@ -169,24 +169,24 @@ export default async function SearchPage({
         </nav>
 
         {/* Search Results Hero */}
-        <header className="bg-gradient-to-br from-violet-50 via-sky-50 to-indigo-50 py-16">
+        <header className="bg-gradient-to-br from-purple-50 via-blue-50 to-indigo-50 py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-4xl mx-auto">
               {query ? (
                 <>
                   <div className="flex items-center justify-center gap-3 mb-4">
-                    <SearchIcon className="w-8 h-8 text-violet-600" aria-hidden="true" />
-                    <h1 className="text-4xl md:text-5xl font-bold text-slate-900">
+                    <SearchIcon className="w-8 h-8 text-purple-600" aria-hidden="true" />
+                    <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
                       Search Results
                     </h1>
                   </div>
-                  <p className="text-xl text-slate-700 mb-6">
-                    Found <span className="font-bold text-violet-600">{searchResults.length}</span>{" "}
+                  <p className="text-xl text-gray-700 mb-6">
+                    Found <span className="font-bold text-purple-600">{searchResults.length}</span>{" "}
                     {searchResults.length === 1 ? 'result' : 'results'} for{" "}
-                    <span className="font-bold text-violet-600">&quot;{query}&quot;</span>
+                    <span className="font-bold text-purple-600">&quot;{query}&quot;</span>
                   </p>
                   {searchResults.length > 0 && (
-                    <p className="text-lg text-slate-600 leading-relaxed">
+                    <p className="text-lg text-gray-600 leading-relaxed">
                       Browse through our curated articles matching your search. Each article includes expert insights, practical examples, and actionable advice.
                     </p>
                   )}
@@ -196,7 +196,7 @@ export default async function SearchPage({
                     <SearchAgainButton />
                     <Link
                       href="/blog/search"
-                      className="inline-flex items-center gap-2 px-6 py-3 bg-white text-slate-700 rounded-lg hover:bg-slate-50 transition-colors shadow-sm border border-slate-200 font-semibold"
+                      className="inline-flex items-center gap-2 px-6 py-3 bg-white text-gray-700 rounded-lg hover:bg-gray-50 transition-colors shadow-sm border border-gray-200 font-medium"
                     >
                       <X className="w-4 h-4" />
                       Clear Search
@@ -206,15 +206,15 @@ export default async function SearchPage({
               ) : (
                 <>
                   <div className="flex items-center justify-center gap-3 mb-4">
-                    <SearchIcon className="w-12 h-12 text-violet-600" aria-hidden="true" />
-                    <h1 className="text-4xl md:text-5xl font-bold text-slate-900">
+                    <SearchIcon className="w-12 h-12 text-purple-600" aria-hidden="true" />
+                    <h1 className="text-4xl md:text-5xl font-bold text-gray-900">
                       Search Our Blog
                     </h1>
                   </div>
-                  <p className="text-xl text-slate-700 mb-4 leading-relaxed">
+                  <p className="text-xl text-gray-700 mb-4 leading-relaxed">
                     Search through {allPosts.length}+ expert articles on software testing, web development, AI, machine learning, data science, and DevOps. Find tutorials, guides, and best practices to advance your skills.
                   </p>
-                  <p className="text-lg text-slate-600 leading-relaxed">
+                  <p className="text-lg text-gray-600 leading-relaxed">
                     Use the search bar above to find specific topics, technologies, or concepts. Our comprehensive search covers titles, descriptions, tags, and content to help you discover exactly what you need.
                   </p>
                 </>
@@ -224,7 +224,7 @@ export default async function SearchPage({
         </header>
 
         {/* Search Results or Popular Searches */}
-        <div className="py-12 bg-slate-50" role="main">
+        <div className="py-12 bg-gray-50" role="main">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {query && searchResults.length > 0 ? (
               <>
@@ -232,8 +232,8 @@ export default async function SearchPage({
                 {resultsByCategory.map(({ category, posts }) => (
                   <section key={category.slug} className="mb-12">
                     <div className="flex items-center gap-3 mb-6">
-                      <h2 className="text-2xl font-bold text-slate-900">{category.name}</h2>
-                      <span className="px-3 py-1 bg-violet-100 text-violet-700 rounded-full text-sm font-semibold">
+                      <h2 className="text-2xl font-bold text-gray-900">{category.name}</h2>
+                      <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-sm font-semibold">
                         {posts.length} {posts.length === 1 ? 'result' : 'results'}
                       </span>
                     </div>
@@ -247,7 +247,7 @@ export default async function SearchPage({
                           itemType="https://schema.org/BlogPosting"
                         >
                           <Link href={`/blog/${post.slug}`} className="block">
-                            <div className="relative h-48 bg-slate-200">
+                            <div className="relative h-48 bg-gray-200">
                               {post.featuredImage ? (
                                 <Image
                                   src={post.featuredImage}
@@ -257,24 +257,24 @@ export default async function SearchPage({
                                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                 />
                               ) : (
-                                <div className="absolute inset-0 flex items-center justify-center bg-slate-100">
-                                  <SearchIcon className="w-12 h-12 text-slate-300" />
+                                <div className="absolute inset-0 flex items-center justify-center bg-gray-100">
+                                  <SearchIcon className="w-12 h-12 text-gray-300" />
                                 </div>
                               )}
-                              <div className={`absolute top-4 left-4 px-3 py-1 ${category.color?.bg || 'bg-slate-100'} ${category.color?.text || 'text-slate-800'} rounded-full text-xs font-semibold`}>
+                              <div className={`absolute top-4 left-4 px-3 py-1 ${category.color?.bg || 'bg-gray-100'} ${category.color?.text || 'text-gray-800'} rounded-full text-xs font-semibold`}>
                                 {post.category?.name}
                               </div>
                             </div>
 
                             <div className="p-6">
-                              <h3 className="text-xl font-bold text-slate-900 mb-3 group-hover:text-violet-600 transition-colors line-clamp-2" itemProp="headline">
+                              <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-purple-600 transition-colors line-clamp-2" itemProp="headline">
                                 {post.title}
                               </h3>
-                              <p className="text-slate-600 mb-4 line-clamp-3 leading-relaxed" itemProp="description">
+                              <p className="text-gray-600 mb-4 line-clamp-3 leading-relaxed" itemProp="description">
                                 {post.excerpt}
                               </p>
 
-                              <div className="flex items-center justify-between text-sm text-slate-500 pt-4 border-t border-slate-100">
+                              <div className="flex items-center justify-between text-sm text-gray-500 pt-4 border-t border-gray-100">
                                 <div className="flex items-center gap-4">
                                   <time className="flex items-center gap-1" dateTime={post.publishDate} itemProp="datePublished">
                                     <Calendar className="w-4 h-4" />
@@ -294,8 +294,8 @@ export default async function SearchPage({
                               </div>
 
                               <div className="flex items-center gap-2 mt-4">
-                                <User className="w-4 h-4 text-slate-400" />
-                                <span className="text-sm text-slate-600" itemProp="author">{post.author?.name}</span>
+                                <User className="w-4 h-4 text-gray-400" />
+                                <span className="text-sm text-gray-600" itemProp="author">{post.author?.name}</span>
                               </div>
                             </div>
                           </Link>
@@ -308,23 +308,23 @@ export default async function SearchPage({
             ) : query && searchResults.length === 0 ? (
               /* No Results Found */
               <div className="text-center py-16">
-                <SearchIcon className="w-16 h-16 text-slate-300 mx-auto mb-4" />
-                <h2 className="text-2xl font-bold text-slate-900 mb-4">
+                <SearchIcon className="w-16 h-16 text-gray-300 mx-auto mb-4" />
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">
                   No results found for &quot;{query}&quot;
                 </h2>
-                <p className="text-slate-600 mb-8 max-w-2xl mx-auto">
+                <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
                   We couldn&apos;t find any articles matching your search. Try different keywords, check your spelling, or browse our categories below.
                 </p>
 
                 {/* Suggestions */}
                 <div className="max-w-2xl mx-auto">
-                  <h3 className="text-lg font-semibold text-slate-900 mb-4">Try searching for:</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-4">Try searching for:</h3>
                   <div className="flex flex-wrap justify-center gap-3">
                     {popularSearches.map(term => (
                       <Link
                         key={term}
                         href={`/blog/search?q=${encodeURIComponent(term)}`}
-                        className="px-4 py-2 bg-white text-slate-700 rounded-lg hover:bg-violet-50 hover:text-violet-700 transition-colors border border-slate-200"
+                        className="px-4 py-2 bg-white text-gray-700 rounded-lg hover:bg-purple-50 hover:text-purple-700 transition-colors border border-gray-200"
                       >
                         {term}
                       </Link>
@@ -336,7 +336,7 @@ export default async function SearchPage({
                 <div className="mt-12">
                   <Link
                     href="/blog/categories"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition-colors font-semibold"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium"
                   >
                     Browse All Categories
                   </Link>
@@ -345,13 +345,13 @@ export default async function SearchPage({
             ) : (
               /* No Search Query - Show Popular Searches */
               <div className="text-center py-16">
-                <h2 className="text-2xl font-bold text-slate-900 mb-8">Popular Searches</h2>
+                <h2 className="text-2xl font-bold text-gray-900 mb-8">Popular Searches</h2>
                 <div className="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
                   {popularSearches.map(term => (
                     <Link
                       key={term}
                       href={`/blog/search?q=${encodeURIComponent(term)}`}
-                      className="px-6 py-3 bg-white text-slate-700 rounded-lg hover:bg-violet-50 hover:text-violet-700 transition-colors border border-slate-200 font-semibold"
+                      className="px-6 py-3 bg-white text-gray-700 rounded-lg hover:bg-purple-50 hover:text-purple-700 transition-colors border border-gray-200 font-medium"
                     >
                       {term}
                     </Link>
@@ -362,13 +362,13 @@ export default async function SearchPage({
                 <div className="mt-12 flex flex-wrap justify-center gap-4">
                   <Link
                     href="/blog"
-                    className="px-6 py-3 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition-colors font-semibold"
+                    className="px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors font-medium"
                   >
                     View All Posts
                   </Link>
                   <Link
                     href="/blog/categories"
-                    className="px-6 py-3 bg-white text-slate-700 rounded-lg hover:bg-slate-50 transition-colors border border-slate-200 font-semibold"
+                    className="px-6 py-3 bg-white text-gray-700 rounded-lg hover:bg-gray-50 transition-colors border border-gray-200 font-medium"
                   >
                     Browse Categories
                   </Link>

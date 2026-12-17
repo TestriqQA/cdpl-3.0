@@ -43,7 +43,7 @@ export default function ServicesCtaSection() {
               Tailored programs in Software Testing, Automation, Data Science, and AI/ML. We handle content, labs,
               assessments, and outcomes, so you get <span className="font-semibold text-white">measurable impact</span>.
             </p>
-            <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
+            <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
               {proof.map(({ key, content }) => (
                 <li key={key} className="inline-flex items-center gap-1.5">
                   <CircleCheck className="h-4 w-4" aria-hidden="true" />

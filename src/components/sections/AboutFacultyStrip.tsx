@@ -72,7 +72,7 @@ export default function AboutFacultyStrip({
                   </figure>
 
                   <div className="min-w-0 text-center sm:text-left">
-                    <h3 id={`${id}-name`} className="text-lg font-bold text-slate-900">{m.name}</h3>
+                    <h3 id={`${id}-name`} className="text-lg font-bold text-gray-900">{m.name}</h3>
                     <p id={`${id}-role`} className="mt-0.5 text-sm text-slate-600">
                       {m.role}
                       {m.experience && <> · <span className="font-semibold text-brand">{m.experience}</span></>}
@@ -83,7 +83,7 @@ export default function AboutFacultyStrip({
                         {m.tag}
                       </span>
                     )}
-                    <p className="mt-3 text-body-sm text-slate-700">{m.desc}</p>
+                    <p className="mt-3 text-sm leading-relaxed text-slate-700">{m.desc}</p>
                   </div>
                 </article>
               </li>

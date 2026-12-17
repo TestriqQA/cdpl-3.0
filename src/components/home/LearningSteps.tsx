@@ -117,7 +117,7 @@ export default function LearningSteps() {
             <div className={`flex-1 transition-all duration-500 ease-out ${on ? 'translate-x-0 opacity-100' : 'translate-x-8 opacity-0'}`}>
               <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-orange-200 hover:shadow-lg">
                 <h3 className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">{step.title}</h3>
-                <p className="mt-1.5 leading-relaxed text-slate-600">{step.description}</p>
+                <p className="mt-1.5 leading-relaxed text-gray-600">{step.description}</p>
               </div>
             </div>
           </li>

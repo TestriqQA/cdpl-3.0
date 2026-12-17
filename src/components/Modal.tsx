@@ -66,12 +66,12 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children, title }) => {
         <div className="p-6 sm:p-8">
           {/* Modal Header */}
           <div className="flex justify-between items-start mb-4 border-b pb-3">
-            <h3 id="modal-title" className="text-xl font-bold text-slate-900">
+            <h3 id="modal-title" className="text-xl font-bold text-gray-900">
               {title}
             </h3>
             <button
               onClick={onClose}
-              className="text-slate-400 hover:text-slate-600 transition-colors"
+              className="text-gray-400 hover:text-gray-600 transition-colors"
               aria-label="Close modal"
             >
               <X className="w-6 h-6" />

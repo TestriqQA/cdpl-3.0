@@ -63,7 +63,7 @@ export default function AAACertificationHeroSection() {
               AAA Certification <span className="text-brand">by CDPL</span>
             </h1>
 
-            <p className="mt-4 max-w-2xl text-body text-slate-600 md:text-lg md:leading-8">
+            <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 md:text-lg md:leading-8">
               Master <strong className="text-slate-800">automation frameworks</strong>,{" "}
               <strong className="text-slate-800">CI/CD</strong>, <strong className="text-slate-800">cloud testing</strong> and{" "}
               <strong className="text-slate-800">API automation</strong>. Hands-on labs, mentor guidance, and a verifiable
@@ -80,7 +80,7 @@ export default function AAACertificationHeroSection() {
               <AAAValidateCertificateButton className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-800 shadow-sm transition-colors duration-300 hover:border-brand hover:text-brand focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-300 focus-visible:ring-offset-2 sm:w-auto" />
             </div>
 
-            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-base text-slate-700 sm:text-base">
+            <ul className="mt-7 grid gap-3 border-t border-slate-200/70 pt-6 text-[15px] text-slate-700 sm:text-base">
               {HIGHLIGHTS.map((t) => (
                 <li key={t} className="flex items-start gap-3">
                   <span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600 ring-1 ring-emerald-200">
@@ -107,7 +107,7 @@ export default function AAACertificationHeroSection() {
                 quality={60}
                 priority
               />
-              <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-semibold text-slate-600">
+              <figcaption className="mt-3 flex items-center justify-center gap-1.5 text-sm font-medium text-slate-600">
                 <BadgeCheck className="h-4 w-4 text-emerald-600" aria-hidden="true" />
                 CDPL is an AAA-accredited training provider
               </figcaption>

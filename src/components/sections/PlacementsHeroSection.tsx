@@ -83,7 +83,7 @@ export default function PlacementsHeroSection() {
               <span className="text-brand">Placements</span>
             </h1>
 
-            <p className="mt-6 max-w-3xl text-body text-slate-700 sm:text-lg">
+            <p className="mt-6 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg">
               Explore roles, companies, locations, and success stories from learners across{" "}
               <strong className="text-slate-900">QA Automation</strong>,{" "}
               <strong className="text-slate-900">Data</strong>,{" "}
@@ -92,16 +92,16 @@ export default function PlacementsHeroSection() {
               Cinute Digital Pvt Ltd (CDPL).
             </p>
 
-            <p className="mt-4 max-w-3xl text-body text-slate-700 sm:text-lg">
+            <p className="mt-4 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg">
               We work closely with mentors and hiring partners to guide profiles, refine resumes,
               and prep for interviews, so students move faster from training to{" "}
               <span className="font-semibold text-slate-900">real offers</span>.
             </p>
 
             <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
-              <div className="flex items-center gap-2 rounded-xl bg-emerald-50 px-4 py-2 ring-1 ring-emerald-200">
-                <BadgeCheck className="h-4 w-4 text-emerald-700" />
-                <span className="text-sm text-emerald-700">Verified outcomes</span>
+              <div className="flex items-center gap-2 rounded-xl bg-green-50 px-4 py-2 ring-1 ring-green-200">
+                <BadgeCheck className="h-4 w-4 text-green-700" />
+                <span className="text-sm text-green-700">Verified outcomes</span>
               </div>
               <div className="flex items-center gap-2 rounded-xl bg-sky-50 px-4 py-2 ring-1 ring-sky-200">
                 <GraduationCap className="h-4 w-4 text-sky-700" />

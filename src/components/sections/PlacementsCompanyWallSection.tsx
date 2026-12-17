@@ -279,7 +279,7 @@ export default function PlacementsCompanyWallSection({
     <section className="w-full py-10 sm:py-12" aria-label="CDPL hiring partners">
       <Wrapper>
         {heading ?? (
-          <h2 className="text-center text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl">
+          <h2 className="text-center text-3xl font-extrabold leading-tight text-gray-900 sm:text-4xl">
             Hiring <span className="text-brand">Partners</span>
           </h2>
         )}

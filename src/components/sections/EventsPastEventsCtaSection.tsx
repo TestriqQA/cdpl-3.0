@@ -10,17 +10,17 @@ const WorkshopRequestModal = dynamic(() => import("@/components/WorkshopRequestM
 type Bullet = { label: string; sub?: string };
 
 const CARD_GRADS = [
-  "from-sky-50 via-sky-50 to-emerald-50",
-  "from-violet-50 via-rose-50 to-amber-50",
-  "from-indigo-50 via-violet-50 to-rose-50",
+  "from-sky-50 via-cyan-50 to-emerald-50",
+  "from-fuchsia-50 via-rose-50 to-amber-50",
+  "from-indigo-50 via-violet-50 to-pink-50",
 ] as const;
 
 const EDGE_RINGS = ["ring-sky-200", "ring-rose-200", "ring-violet-200"] as const;
 
 const STAT_NUMBER_GRADS = [
-  "from-sky-600 via-sky-600 to-emerald-600",
+  "from-sky-600 via-cyan-600 to-emerald-600",
   "from-amber-600 via-brand to-rose-600",
-  "from-indigo-600 via-violet-600 to-violet-600",
+  "from-indigo-600 via-violet-600 to-fuchsia-600",
 ] as const;
 
 export default function EventsPastEventsCtaSection({
@@ -72,7 +72,7 @@ export default function EventsPastEventsCtaSection({
       <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-3xl">
           {/* Gradient border */}
-          <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-sky-300 via-emerald-300 to-violet-300 opacity-70" />
+          <div className="absolute inset-0 rounded-3xl bg-gradient-to-r from-sky-300 via-emerald-300 to-fuchsia-300 opacity-70" />
           <div className="relative m-[1px] rounded-[calc(theme(borderRadius.3xl)-1px)] bg-white shadow-[0_10px_40px_-10px_rgba(2,6,23,0.12)]">
             <BackgroundDecor />
 
@@ -87,7 +87,7 @@ export default function EventsPastEventsCtaSection({
                 <h2 className="mt-3 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
                   {title}
                 </h2>
-                <p className="mt-2 max-w-2xl text-body text-slate-600 sm:text-base">
+                <p className="mt-2 max-w-2xl text-[15px] leading-7 text-slate-600 sm:text-base">
                   {subtitle}
                 </p>
 
@@ -97,7 +97,7 @@ export default function EventsPastEventsCtaSection({
                     {badges.map((b, i) => (
                       <span
                         key={b}
-                        className={`rounded-full border border-slate-200 bg-gradient-to-r ${CARD_GRADS[i % CARD_GRADS.length]} px-3 py-1 text-xs font-semibold text-slate-800`}
+                        className={`rounded-full border border-slate-200 bg-gradient-to-r ${CARD_GRADS[i % CARD_GRADS.length]} px-3 py-1 text-xs font-medium text-slate-800`}
                       >
                         {b}
                       </span>
@@ -117,7 +117,7 @@ export default function EventsPastEventsCtaSection({
                           <Check className="h-4 w-4 text-slate-800" />
                         </div>
                         <div className="min-w-0">
-                          <p className="text-sm font-semibold text-slate-900 sm:text-sm">{b.label}</p>
+                          <p className="text-[15px] font-semibold text-slate-900 sm:text-sm">{b.label}</p>
                           {b.sub ? <p className="mt-1 text-sm text-slate-700/90">{b.sub}</p> : null}
                         </div>
                       </div>
@@ -141,7 +141,7 @@ export default function EventsPastEventsCtaSection({
 
                   <Link
                     href="/mentors"
-                    className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-slate-50 sm:w-auto sm:py-2.5"
+                    className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 sm:w-auto sm:py-2.5"
                   >
                     Meet our Mentors
                     <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
@@ -161,7 +161,7 @@ export default function EventsPastEventsCtaSection({
                       <Building2 className="h-5 w-5" />
                     </div>
                     <div>
-                      <p className="text-sm font-semibold text-slate-900">Team Programs</p>
+                      <p className="text-sm font-medium text-slate-900">Team Programs</p>
                       <p className="text-xs text-slate-600">For 8–300 learners</p>
                     </div>
                   </div>
@@ -177,7 +177,7 @@ export default function EventsPastEventsCtaSection({
                         key={row.h}
                         className={`w-full max-w-full rounded-xl border border-white/60 bg-gradient-to-br ${CARD_GRADS[i % CARD_GRADS.length]} p-3.5 sm:p-4 ring-1 ${EDGE_RINGS[i % EDGE_RINGS.length]} shadow-sm`}
                       >
-                        <p className="text-sm font-semibold text-slate-900">{row.h}</p>
+                        <p className="text-sm font-medium text-slate-900">{row.h}</p>
                         <p className="text-xs text-slate-700/90">{row.p}</p>
                       </div>
                     ))}
@@ -206,14 +206,14 @@ export default function EventsPastEventsCtaSection({
 
                   {/* Contact rail */}
                   <div className="mt-4 rounded-xl border border-slate-200 bg-white p-4">
-                    <p className="text-sm font-semibold text-slate-900">Have an RFP or quick scope?</p>
+                    <p className="text-sm font-medium text-slate-900">Have an RFP or quick scope?</p>
                     <p className="mt-1 text-xs text-slate-600">
                       Share timelines & goals, we’ll reply with a crisp plan.
                     </p>
                     <div className="mt-3 flex flex-col gap-2 sm:flex-row">
                       <button
                         onClick={() => openModal('consultation', 'Schedule a Consultation', 'Discuss your training needs.', 'CTA - Book a Call')}
-                        className="cursor-pointer inline-flex w-full items-center justify-center gap-2 rounded-full bg-slate-900 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 sm:w-auto sm:py-2.5"
+                        className="cursor-pointer inline-flex w-full items-center justify-center gap-2 rounded-full bg-slate-900 px-4 py-3 text-sm font-medium text-white shadow-sm transition hover:opacity-95 sm:w-auto sm:py-2.5"
                       >
                         Book a call
                       </button>

@@ -187,16 +187,16 @@ export default async function CategoriesPage() {
               <span className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-100 text-brand">
                 <FolderOpen className="h-7 w-7" aria-hidden="true" />
               </span>
-              <h1 className="text-4xl font-bold leading-tight text-slate-900 md:text-5xl">
+              <h1 className="text-4xl font-bold leading-tight text-gray-900 md:text-5xl">
                 Blog Categories - Explore Tech <span className="text-brand">Topics</span>
               </h1>
-              <p className="mt-6 mb-4 text-lg leading-relaxed text-slate-700 md:text-xl">
+              <p className="mt-6 mb-4 text-lg leading-relaxed text-gray-700 md:text-xl">
                 Explore our comprehensive collection of {totalPosts}+ expert articles organized into{" "}
                 {totalCategories} specialized categories. Whether you&apos;re interested in software
                 testing, web development, artificial intelligence, data science, or DevOps, we&apos;ve
                 curated content to help you master modern technology and advance your career.
               </p>
-              <p className="text-base leading-relaxed text-slate-600 md:text-lg">
+              <p className="text-base leading-relaxed text-gray-600 md:text-lg">
                 Each category contains in-depth tutorials, best practices, industry insights, and
                 practical guides written by experienced professionals with years of hands-on
                 experience. Browse by topic below to find exactly what you&apos;re looking for, or
@@ -207,15 +207,15 @@ export default async function CategoriesPage() {
               <div className="mt-8 grid grid-cols-2 gap-4 md:grid-cols-3">
                 <div className={STAT_CARD}>
                   <div className="text-3xl font-bold text-brand">{totalCategories}</div>
-                  <div className="text-sm text-slate-600">Categories</div>
+                  <div className="text-sm text-gray-600">Categories</div>
                 </div>
                 <div className={STAT_CARD}>
-                  <div className="text-3xl font-bold text-slate-900">{totalPosts}+</div>
-                  <div className="text-sm text-slate-600">Articles</div>
+                  <div className="text-3xl font-bold text-gray-900">{totalPosts}+</div>
+                  <div className="text-sm text-gray-600">Articles</div>
                 </div>
                 <div className={`${STAT_CARD} col-span-2 md:col-span-1`}>
-                  <div className="text-3xl font-bold text-slate-900">Weekly</div>
-                  <div className="text-sm text-slate-600">Updates</div>
+                  <div className="text-3xl font-bold text-gray-900">Weekly</div>
+                  <div className="text-sm text-gray-600">Updates</div>
                 </div>
               </div>
             </div>
@@ -226,10 +226,10 @@ export default async function CategoriesPage() {
         <section className="py-10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">
+              <h2 className="text-2xl font-bold text-gray-900 mb-4">
                 Your Complete Technology Learning Resource
               </h2>
-              <div className="grid gap-4 text-slate-600 leading-relaxed lg:grid-cols-3 lg:gap-8">
+              <div className="grid gap-4 text-gray-600 leading-relaxed lg:grid-cols-3 lg:gap-8">
                 <p>
                   Our blog is your comprehensive resource for the latest in software engineering,
                   quality assurance, and technology innovation, organized into curated categories so
@@ -253,7 +253,7 @@ export default async function CategoriesPage() {
         {/* Categories Grid */}
         <section className="pb-12 pt-2">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8">Explore by Category</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-8">Explore by Category</h2>
 
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {categoriesWithCounts.map((category, i) => {
@@ -277,7 +277,7 @@ export default async function CategoriesPage() {
                         </span>
                       </div>
                       <h3
-                        className="mb-2 text-xl font-bold text-slate-900 transition-colors group-hover:text-brand"
+                        className="mb-2 text-xl font-bold text-gray-900 transition-colors group-hover:text-brand"
                         itemProp="name"
                       >
                         {/* The ::after overlay stretches this link over the whole
@@ -299,11 +299,11 @@ export default async function CategoriesPage() {
                           href={`/blog/${category.latestPost.slug}`}
                           className="group/latest relative z-10 mb-5 block rounded-xl bg-slate-50 p-3 ring-1 ring-transparent transition hover:bg-orange-50 hover:ring-orange-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
                         >
-                          <div className="mb-2 flex items-center gap-1 text-xs font-semibold uppercase tracking-wider text-slate-400">
+                          <div className="mb-2 flex items-center gap-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
                             <TrendingUp className="h-3 w-3" />
                             Latest Article
                           </div>
-                          <h4 className="mb-1 line-clamp-2 text-sm font-semibold text-slate-800 transition-colors group-hover/latest:text-brand">
+                          <h4 className="mb-1 line-clamp-2 text-sm font-semibold text-gray-800 transition-colors group-hover/latest:text-brand">
                             {category.latestPost.title}
                           </h4>
                           <p className="line-clamp-2 text-xs text-slate-500">
@@ -328,14 +328,14 @@ export default async function CategoriesPage() {
         {/* Additional SEO Content */}
         <aside className="border-t border-slate-200 py-12 lg:py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8">Why Choose Our Blog?</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-8">Why Choose Our Blog?</h2>
             <div className="grid gap-6 md:grid-cols-2">
               <div className={WHY_CARD}>
                 <WhyIcon icon={Layers} />
-                <h3 className="text-xl font-bold text-slate-900 mb-3">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">
                   Comprehensive Coverage
                 </h3>
-                <p className="text-slate-600 leading-relaxed">
+                <p className="text-gray-600 leading-relaxed">
                   We cover the entire technology stack, from frontend frameworks to backend
                   architectures, from manual testing to AI-powered automation, ensuring you have
                   access to knowledge across all domains of modern software development.
@@ -343,8 +343,8 @@ export default async function CategoriesPage() {
               </div>
               <div className={WHY_CARD}>
                 <WhyIcon icon={UserCheck} />
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Expert Authors</h3>
-                <p className="text-slate-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Expert Authors</h3>
+                <p className="text-gray-600 leading-relaxed">
                   Our content is created by industry professionals with proven track records at
                   leading technology companies. They share real-world insights, battle-tested
                   solutions, and practical advice you can trust.
@@ -352,8 +352,8 @@ export default async function CategoriesPage() {
               </div>
               <div className={WHY_CARD}>
                 <WhyIcon icon={RefreshCw} />
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Regularly Updated</h3>
-                <p className="text-slate-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Regularly Updated</h3>
+                <p className="text-gray-600 leading-relaxed">
                   Technology evolves rapidly, and so does our content. We publish new articles
                   weekly and update existing content to reflect the latest best practices, tools,
                   and industry standards.
@@ -361,8 +361,8 @@ export default async function CategoriesPage() {
               </div>
               <div className={WHY_CARD}>
                 <WhyIcon icon={Target} />
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Actionable Insights</h3>
-                <p className="text-slate-600 leading-relaxed">
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Actionable Insights</h3>
+                <p className="text-gray-600 leading-relaxed">
                   Every article includes practical examples, code snippets, and step-by-step
                   guides that you can implement immediately. We focus on solutions that work in
                   real-world production environments.

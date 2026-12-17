@@ -77,7 +77,7 @@ function ReviewCard({ review }: { review: Review }) {
             </div>
             <div>
               <div className="text-sm font-bold text-slate-900">{review.name}</div>
-              <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{dateStr}</div>
+              <div className="text-[10px] font-semibold text-slate-400 uppercase tracking-wide">{dateStr}</div>
             </div>
           </div>
           <Image src={GOOGLE_LOGO} alt="Google Review Logo" title="Google Reviews" width={40} height={40} className="w-10 h-10 opacity-30" />
@@ -90,7 +90,7 @@ function ReviewCard({ review }: { review: Review }) {
           ))}
         </div>
 
-        <p className="text-slate-600 text-body-sm line-clamp-3">
+        <p className="text-slate-600 text-sm leading-relaxed line-clamp-3">
           "{review.comment}"
         </p>
       </div>
@@ -133,8 +133,8 @@ export default function ReviewsMarquee({ initialReviews }: ReviewsMarqueeProps) 
   if (loading) {
     return (
       <div className="h-96 flex flex-col items-center justify-center space-y-4 bg-slate-50/50">
-        <div className="w-8 h-8 border-2 border-sky-500 border-t-transparent rounded-full animate-spin"></div>
-        <p className="text-sm text-slate-400 font-semibold animate-pulse">Loading verified reviews...</p>
+        <div className="w-8 h-8 border-2 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
+        <p className="text-sm text-slate-400 font-medium animate-pulse">Loading verified reviews...</p>
       </div>
     );
   }
@@ -154,8 +154,8 @@ export default function ReviewsMarquee({ initialReviews }: ReviewsMarqueeProps) 
 
       {/* Background Decor */}
       <div className="absolute inset-0 z-0 opacity-40 pointer-events-none">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-b from-sky-100/40 to-transparent rounded-full blur-[100px]" />
-        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gradient-to-t from-violet-100/40 to-transparent rounded-full blur-[100px]" />
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-b from-blue-100/40 to-transparent rounded-full blur-[100px]" />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-gradient-to-t from-purple-100/40 to-transparent rounded-full blur-[100px]" />
       </div>
 
       <div className="relative z-10 space-y-12">
@@ -167,8 +167,8 @@ export default function ReviewsMarquee({ initialReviews }: ReviewsMarqueeProps) 
             className="inline-flex items-center gap-2 px-4 py-2 bg-white/80 backdrop-blur border border-slate-200/50 rounded-full shadow-sm animate-fade-in-up"
           >
             <span className="relative flex h-2.5 w-2.5">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
             </span>
             <span className="text-xs font-bold text-slate-600 uppercase tracking-widest">
               <SiteStat k="reviews" /> Verified Reviews

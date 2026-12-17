@@ -58,7 +58,7 @@ export default function ServiceDetailAudienceSection({ service }: { service: Ser
                 >
                   <Avatar className="h-7 w-7 sm:h-9 sm:w-9" />
                 </span>
-                <p className="text-sm font-bold leading-snug text-slate-900 sm:text-lg">{aud}</p>
+                <p className="text-sm font-bold leading-snug text-gray-900 sm:text-lg">{aud}</p>
               </li>
             );
           })}

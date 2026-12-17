@@ -147,7 +147,7 @@ export default function TeamHero() {
               <span style={{ color: "#ff8c00" }}>Cinute Digital</span>
             </h1>
 
-            <p className="mt-6 max-w-3xl text-body text-slate-700 sm:text-lg" style={{ fontSizeAdjust: '0.5' }}>
+            <p className="mt-6 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg" style={{ fontSizeAdjust: '0.5' }}>
               Learn from senior <strong className="font-bold">Software Testing, Automation, and Data Science</strong> practitioners who ship <strong className="font-bold">production-grade solutions</strong>. Our mentor-led programs blend <strong className="font-bold">agile workflows, CI/CD pipelines, API & UI automation, and analytics</strong> so you graduate with a <strong className="font-bold">job-ready portfolio</strong> and interview-ready skills.
             </p>
 
@@ -171,7 +171,7 @@ export default function TeamHero() {
               </div>
 
               <div className="flex mt-5 md:mt-0 items-center gap-1 text-sm text-slate-600">
-                <Star className="h-4 w-4 fill-amber-400 stroke-amber-400" aria-hidden="true" />
+                <Star className="h-4 w-4 fill-yellow-400 stroke-yellow-400" aria-hidden="true" />
                 <span className="font-semibold text-slate-800"><SiteStat k="rating" /></span>
                 <span aria-hidden="true">·</span>
                 <span>Based on verified learner reviews</span>
@@ -198,9 +198,9 @@ export default function TeamHero() {
         <dl className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-6">
           {stats.map((s, idx) => {
             const gradients = [
-              'from-rose-600 via-rose-600 to-violet-600',
-              'from-sky-600 via-sky-600 to-sky-600',
-              'from-amber-600 via-brand to-rose-600'
+              'from-rose-600 via-pink-600 to-fuchsia-600',
+              'from-cyan-600 via-sky-600 to-blue-600',
+              'from-amber-600 via-brand to-red-600'
             ];
             return (
               <div
@@ -221,7 +221,7 @@ export default function TeamHero() {
         </dl>
 
         <div className="mt-10">
-          <p className="text-center text-sm font-semibold text-slate-500">
+          <p className="text-center text-sm font-medium text-slate-500">
             Trusted by industry & aligned with global standards
           </p>
           <div className="mt-6 grid grid-cols-2 md:grid-cols-4 items-center justify-items-center gap-20 md:gap-18">

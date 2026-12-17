@@ -59,7 +59,7 @@ export type APIMessage = { Message: string };
 function SectionLoader({ label = "Loading..." }: { label?: string }) {
     return (
         <div className="flex items-center justify-center py-16">
-            <p className="text-slate-500 dark:text-slate-500">{label}</p>
+            <p className="text-gray-500 dark:text-gray-500">{label}</p>
         </div>
     );
 }
@@ -194,7 +194,7 @@ export default function JobOpeningsJobBrowser({
     const paginatedJobs = filtered.slice((page - 1) * pageSize, page * pageSize);
 
     const Chip = ({ children }: { children: React.ReactNode }) => (
-        <span className="rounded-md bg-slate-50 px-2 py-1 text-xs text-slate-700 ring-1 ring-slate-200">
+        <span className="rounded-md bg-slate-50 px-2 py-1 text-[11px] text-slate-700 ring-1 ring-slate-200">
             {children}
         </span>
     );
@@ -242,8 +242,8 @@ export default function JobOpeningsJobBrowser({
                 {/* toolbar */}
                 <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
                     <p className="text-sm text-slate-600">
-                        Showing <span className="font-semibold text-slate-900">{(page - 1) * pageSize + 1}-{Math.min(page * pageSize, filtered.length)}</span> of{" "}
-                        <span className="font-semibold text-slate-900">{filtered.length}</span> jobs
+                        Showing <span className="font-medium text-slate-900">{(page - 1) * pageSize + 1}-{Math.min(page * pageSize, filtered.length)}</span> of{" "}
+                        <span className="font-medium text-slate-900">{filtered.length}</span> jobs
                     </p>
                     <div className="flex flex-wrap items-center gap-2 text-xs">
                         <button
@@ -283,7 +283,7 @@ export default function JobOpeningsJobBrowser({
 
                             <div className="space-y-4 p-4 text-sm">
                                 <div>
-                                    <label className="mb-1 block text-xs font-semibold text-slate-600">Search</label>
+                                    <label className="mb-1 block text-xs font-medium text-slate-600">Search</label>
                                     <input
                                         className="w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:border-slate-400 focus:outline-none"
                                         placeholder="Enter skills or title, e.g. Java, C++"
@@ -293,7 +293,7 @@ export default function JobOpeningsJobBrowser({
                                 </div>
 
                                 <div>
-                                    <label className="mb-1 block text-xs font-semibold text-slate-600">Location type</label>
+                                    <label className="mb-1 block text-xs font-medium text-slate-600">Location type</label>
                                     <div className="flex flex-wrap gap-2">
                                         {(["all", "remote", "onsite", "hybrid"] as const).map((key) => {
                                             const active = locType === key;
@@ -314,7 +314,7 @@ export default function JobOpeningsJobBrowser({
                                 </div>
 
                                 <div className="pb-2">
-                                    <label className="mb-1 block text-xs font-semibold text-slate-600">Experience (years)</label>
+                                    <label className="mb-1 block text-xs font-medium text-slate-600">Experience (years)</label>
                                     <div className="flex items-center gap-2">
                                         <input
                                             type="number"
@@ -354,7 +354,7 @@ export default function JobOpeningsJobBrowser({
                                                 </div>
 
                                                 <div className="min-w-0">
-                                                    <h2 className="truncate text-sm font-semibold text-slate-900">{job.job_title}</h2>
+                                                    <h2 className="truncate text-[15px] font-semibold text-slate-900">{job.job_title}</h2>
                                                     <div className="mt-1 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-slate-600">
                                                         <span className="flex items-center gap-1">
                                                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
@@ -397,7 +397,7 @@ export default function JobOpeningsJobBrowser({
 
                                                     <button
                                                         onClick={() => handleShare(job.job_id)}
-                                                        className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50"
+                                                        className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
                                                         title="Copy link to this job"
                                                     >
                                                         {copiedId === job.job_id ? "Copied" : "Share"}
@@ -410,7 +410,7 @@ export default function JobOpeningsJobBrowser({
 
                             {filtered.length === 0 && (
                                 <li className="rounded-xl border border-slate-200 bg-white p-10 text-center">
-                                    <p className="text-sm font-semibold text-slate-900">{emptyState?.title ?? "No results"}</p>
+                                    <p className="text-sm font-medium text-slate-900">{emptyState?.title ?? "No results"}</p>
                                     {emptyState?.body && <p className="mt-1 text-sm text-slate-600">{emptyState.body}</p>}
                                 </li>
                             )}

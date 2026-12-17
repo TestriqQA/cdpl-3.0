@@ -56,7 +56,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Live insights from industry titans to spark your team's next breakthrough",
     shortDescription: "Bring domain experts to your organization. These interactive talks deliver fresh ideas, real-world lessons, and Q&A that transform thinking.",
     fullDescription: "Our Expert Talk sessions bring industry leaders and domain experts directly to your organization. These aren't just presentations—they're interactive knowledge-sharing experiences designed to inspire, educate, and transform the way your team thinks about technology, business, and innovation. Each session is customized to address your organization's specific challenges and goals, ensuring maximum relevance and impact.",
-    color: "from-violet-500 to-sky-600",
+    color: "from-purple-500 to-blue-600",
     features: [
       "Industry leaders and domain experts",
       "Interactive Q&A sessions",
@@ -126,7 +126,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Hands-on learning to master skills, not just talk about them",
     shortDescription: "Tailored sessions (half-day, full-day, 2-5 day, multi-day) to teach new tools, techniques, frameworks—participants leave doing, not just listening.",
     fullDescription: "Our workshops are intensive, hands-on learning experiences designed to build practical skills that participants can immediately apply. Unlike traditional training, our workshops emphasize learning by doing. Participants work on real projects, solve actual problems, and build tangible deliverables. We offer flexible formats from half-day sessions to week-long intensive bootcamps, all customized to your organization's technology stack and business needs.",
-    color: "from-sky-500 to-sky-600",
+    color: "from-blue-500 to-cyan-600",
     features: [
       "Flexible duration (half-day to multi-day)",
       "Hands-on practical exercises",
@@ -198,7 +198,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Learn while doing: real projects, real responsibility, real growth",
     shortDescription: "Embed trainees in live work environments under mentorship. They learn daily in context, gain confidence, and contribute meaningfully.",
     fullDescription: "Our On-the-Job Training (OJT) program is the most effective way to develop talent. Trainees are embedded in your actual work environment, working on real projects under the guidance of experienced mentors. This immersive approach ensures that learning happens in context, skills are immediately applicable, and trainees become productive team members faster. The program combines structured learning with practical experience, creating well-rounded professionals.",
-    color: "from-emerald-500 to-emerald-600",
+    color: "from-green-500 to-emerald-600",
     features: [
       "Real project experience",
       "Dedicated mentorship",
@@ -266,7 +266,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Equip your faculty with latest pedagogy, tools, and industry perspective",
     shortDescription: "Workshops and modules tailored for teachers: new teaching methods, curriculum design, digital tools, student engagement strategies.",
     fullDescription: "Our Faculty Development Programs are designed to transform educators into modern, effective teachers who can prepare students for industry demands. We cover the latest pedagogical approaches, technology integration, curriculum design aligned with industry needs, and student engagement strategies. Faculty members learn not just what to teach, but how to teach effectively in today's digital, fast-paced learning environment.",
-    color: "from-orange-500 to-rose-600",
+    color: "from-orange-500 to-red-600",
     features: [
       "Modern teaching methodologies",
       "Curriculum design workshops",
@@ -335,7 +335,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Build a cadre of trainers who teach others to teach",
     shortDescription: "Train your in-house or external trainers in delivery, instructional design, feedback, assessment—so they replicate excellence.",
     fullDescription: "Our Train-the-Trainer (TTT) program creates skilled internal trainers who can effectively deliver technical and soft skills training within your organization. Participants learn instructional design, delivery techniques, engagement strategies, assessment methods, and how to handle diverse learning styles. This program enables organizations to build sustainable internal training capabilities, reducing dependency on external trainers and ensuring consistent quality.",
-    color: "from-rose-500 to-rose-600",
+    color: "from-pink-500 to-rose-600",
     features: [
       "Instructional design mastery",
       "Delivery techniques",
@@ -414,7 +414,7 @@ export const trainingServices: TrainingService[] = [
     // Both spellings appear deliberately. Searches split between "program" and
     // "programme", and "Programme" previously appeared nowhere on the site.
     fullDescription: "STTP stands for Short Term Training Programme. It is a 1 to 5 day intensive course that covers a single skill in depth rather than a broad syllabus — the format Indian universities and AICTE use for faculty development and rapid upskilling. CDPL runs STTPs on trending technologies including AI, data analytics, software testing and IoT. Each programme is approved by AICTE and recognised by universities, and combines theory with extensive hands-on lab practice so participants leave with skills they can apply immediately. Faculty members can use an STTP towards their professional development requirements; students and working professionals use them to add a specific, current skill without committing to a full course.",
-    color: "from-indigo-500 to-violet-600",
+    color: "from-indigo-500 to-purple-600",
     features: [
       "1-5 day intensive modules",
       "Trending technology topics",
@@ -497,7 +497,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "On-site exposure to real operations—theory meets factory floor",
     shortDescription: "Take learners to companies, factories, labs. Observe processes, interact with professionals, and get inspiration and context beyond textbooks.",
     fullDescription: "Our Industrial Visit programs provide invaluable real-world exposure by taking students and professionals to leading companies, manufacturing facilities, research labs, and tech centers. These visits bridge the gap between theoretical knowledge and practical application, allowing participants to see how concepts learned in classrooms are implemented in real industries. Participants observe live processes, interact with industry professionals, and gain insights that textbooks simply cannot provide.",
-    color: "from-emerald-500 to-sky-600",
+    color: "from-teal-500 to-cyan-600",
     features: [
       "Live industry exposure",
       "Interaction with professionals",
@@ -566,7 +566,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Tailored training programs designed specifically for your organization's unique needs",
     shortDescription: "We design bespoke training programs aligned with your organization's specific goals, technology stack, and business objectives.",
     fullDescription: "Every organization has unique training needs. Our Custom Training Solutions are designed from scratch to address your specific challenges, technology stack, business goals, and team composition. We work closely with your leadership to understand your requirements, assess skill gaps, and design comprehensive training programs that deliver measurable results. Whether you need technical upskilling, process training, or leadership development, we create solutions that fit perfectly.",
-    color: "from-violet-500 to-violet-600",
+    color: "from-violet-500 to-purple-600",
     features: [
       "Fully customized curriculum",
       "Your technology stack and tools",
@@ -634,7 +634,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Transform students into job-ready professionals through structured internships",
     shortDescription: "Comprehensive internship programs that provide students with real-world experience, mentorship, and industry exposure.",
     fullDescription: "Our Internship Programs are designed to bridge the gap between academic learning and industry requirements. We place students in real work environments where they contribute to actual projects while receiving structured mentorship and training. Interns gain hands-on experience with industry-standard tools, work in professional teams, and build portfolios that make them attractive to employers. The program includes technical training, soft skills development, and career guidance.",
-    color: "from-sky-500 to-indigo-600",
+    color: "from-blue-500 to-indigo-600",
     features: [
       "Real project experience",
       "Industry mentorship",
@@ -702,7 +702,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Comprehensive skill-integrated training to transform students into corporate-ready professionals",
     shortDescription: "End-to-end program that prepares students for corporate careers through technical training, soft skills, and placement support.",
     fullDescription: "The Campus to Corporate Program is a holistic transformation journey that takes students from academic environments to successful corporate careers. This comprehensive program integrates technical skill development, soft skills training, industry exposure, and placement assistance. Students learn in-demand technologies, develop professional communication skills, understand corporate culture, and receive dedicated placement support. The program has a proven track record of high placement rates in top companies.",
-    color: "from-emerald-500 to-emerald-600",
+    color: "from-green-500 to-teal-600",
     features: [
       "Comprehensive technical training",
       "Soft skills development",
@@ -773,7 +773,7 @@ export const trainingServices: TrainingService[] = [
     tagline: "Customized corporate training solutions to upskill teams and drive business outcomes",
     shortDescription: "Role-based, project-driven upskilling programs for engineering, data, QA, product, and leadership teams—aligned to your tech stack and KPIs.",
     fullDescription: "Our Corporate Training programs help organizations accelerate capability building across product engineering, QA automation, data & analytics, DevOps, cloud, and leadership. We design role-based learning paths mapped to business objectives and your technology stack. Cohorts learn through expert-led sessions, hands-on labs, code reviews, and capstone projects that translate directly to on-the-job performance. Programs are delivered on-site or virtually, with flexible schedules for distributed teams.",
-    color: "from-sky-600 to-sky-600",
+    color: "from-blue-600 to-cyan-600",
     features: [
       "Needs analysis & role-based learning paths",
       "Live expert sessions + hands-on labs",

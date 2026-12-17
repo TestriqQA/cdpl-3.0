@@ -62,7 +62,7 @@ export const LeadForm: React.FC<LeadFormProps> = ({ variants, onSubmit, classNam
             </p>
             <form onSubmit={handleSubmit} className="mt-6 space-y-4" noValidate>
                 <div>
-                    <label htmlFor="name" className="mb-1 block text-sm font-semibold text-slate-700">
+                    <label htmlFor="name" className="mb-1 block text-sm font-medium text-slate-700">
                         Full Name
                     </label>
                     <input
@@ -71,13 +71,13 @@ export const LeadForm: React.FC<LeadFormProps> = ({ variants, onSubmit, classNam
                         maxLength={35}
                         value={form.name}
                         onChange={(e) => setForm({ ...form, name: e.target.value })}
-                        className={`block w-full rounded-lg border ${fieldErrors.name ? 'border-rose-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
+                        className={`block w-full rounded-lg border ${fieldErrors.name ? 'border-red-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
                         placeholder="Enter your name"
                     />
-                    {fieldErrors.name && <p className="mt-1 text-xs text-rose-500">{fieldErrors.name}</p>}
+                    {fieldErrors.name && <p className="mt-1 text-xs text-red-500">{fieldErrors.name}</p>}
                 </div>
                 <div>
-                    <label htmlFor="email" className="mb-1 block text-sm font-semibold text-slate-700">
+                    <label htmlFor="email" className="mb-1 block text-sm font-medium text-slate-700">
                         Email Address
                     </label>
                     <input
@@ -85,13 +85,13 @@ export const LeadForm: React.FC<LeadFormProps> = ({ variants, onSubmit, classNam
                         type="email"
                         value={form.email}
                         onChange={(e) => setForm({ ...form, email: e.target.value })}
-                        className={`block w-full rounded-lg border ${fieldErrors.email ? 'border-rose-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
+                        className={`block w-full rounded-lg border ${fieldErrors.email ? 'border-red-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
                         placeholder="you@example.com"
                     />
-                    {fieldErrors.email && <p className="mt-1 text-xs text-rose-500">{fieldErrors.email}</p>}
+                    {fieldErrors.email && <p className="mt-1 text-xs text-red-500">{fieldErrors.email}</p>}
                 </div>
                 <div>
-                    <label htmlFor="phone" className="mb-1 block text-sm font-semibold text-slate-700">
+                    <label htmlFor="phone" className="mb-1 block text-sm font-medium text-slate-700">
                         Phone Number
                     </label>
                     <input
@@ -100,10 +100,10 @@ export const LeadForm: React.FC<LeadFormProps> = ({ variants, onSubmit, classNam
                         maxLength={15}
                         value={form.phone}
                         onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                        className={`block w-full rounded-lg border ${fieldErrors.phone ? 'border-rose-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
+                        className={`block w-full rounded-lg border ${fieldErrors.phone ? 'border-red-500' : 'border-slate-300'} text-slate-900 px-3 py-2 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm`}
                         placeholder="+91 98765 43210"
                     />
-                    {fieldErrors.phone && <p className="mt-1 text-xs text-rose-500">{fieldErrors.phone}</p>}
+                    {fieldErrors.phone && <p className="mt-1 text-xs text-red-500">{fieldErrors.phone}</p>}
                 </div>
                 <button
                     type="submit"

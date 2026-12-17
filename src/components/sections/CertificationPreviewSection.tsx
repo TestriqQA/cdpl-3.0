@@ -18,7 +18,7 @@ export function CertificationPreviewSection({ cert, onClick, isLightbox = false 
             alt={`${cert.id} preview`}
             width={1200}
             height={850}
-            className="max-h-[85vh] w-auto max-w-full rounded-md shadow-lg object-contain"
+            className="max-h-[85vh] w-auto max-w-full rounded shadow-lg object-contain"
             priority={true}
             onError={() => setImgOk(false)}
           />

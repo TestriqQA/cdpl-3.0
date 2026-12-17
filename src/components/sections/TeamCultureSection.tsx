@@ -26,10 +26,10 @@ type Tone = "orange" | "blue" | "purple" | "green" | "rose";
 
 const TONE: Record<Tone, { icon: string; bar: string; cta: string }> = {
   orange: { icon: "bg-orange-100 text-orange-600", bar: "from-orange-400 to-amber-400", cta: "bg-orange-500 hover:bg-orange-600" },
-  blue: { icon: "bg-sky-100 text-sky-600", bar: "from-sky-400 to-sky-500", cta: "bg-sky-600 hover:bg-sky-700" },
-  purple: { icon: "bg-violet-100 text-violet-600", bar: "from-violet-400 to-violet-500", cta: "bg-violet-600 hover:bg-violet-700" },
-  green: { icon: "bg-emerald-100 text-emerald-600", bar: "from-emerald-400 to-emerald-500", cta: "bg-emerald-600 hover:bg-emerald-700" },
-  rose: { icon: "bg-rose-100 text-rose-600", bar: "from-rose-400 to-rose-500", cta: "bg-rose-600 hover:bg-rose-700" },
+  blue: { icon: "bg-sky-100 text-sky-600", bar: "from-sky-400 to-blue-500", cta: "bg-sky-600 hover:bg-sky-700" },
+  purple: { icon: "bg-violet-100 text-violet-600", bar: "from-violet-400 to-fuchsia-500", cta: "bg-violet-600 hover:bg-violet-700" },
+  green: { icon: "bg-emerald-100 text-emerald-600", bar: "from-emerald-400 to-teal-500", cta: "bg-emerald-600 hover:bg-emerald-700" },
+  rose: { icon: "bg-rose-100 text-rose-600", bar: "from-rose-400 to-pink-500", cta: "bg-rose-600 hover:bg-rose-700" },
 };
 
 const domains: Array<{
@@ -106,7 +106,7 @@ export default function TeamCultureSection() {
       {/* Domains the team teaches, each linking to its courses */}
       <div className="relative z-10">
         <div className="text-center">
-          <h2 id="our-team-mentors-heading" className="text-headline text-slate-900">
+          <h2 id="our-team-mentors-heading" className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
             What Our <span className="text-brand">Team</span> Teaches
           </h2>
           <p className="mx-auto mt-4 max-w-3xl text-lg text-slate-600">
@@ -136,7 +136,7 @@ export default function TeamCultureSection() {
                 <p className="mt-3 text-sm leading-6 text-slate-600">{d.desc}</p>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {d.tags.map((tag) => (
-                    <span key={tag} className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">
+                    <span key={tag} className="rounded-full bg-slate-100 px-2.5 py-1 text-xs font-medium text-slate-700">
                       {tag}
                     </span>
                   ))}
@@ -168,7 +168,7 @@ export default function TeamCultureSection() {
               Book a free career consultation and talk one-on-one with a mentor about the right learning path,
               real projects and <span className="font-semibold text-white">placement support</span>.
             </p>
-            <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-white/95 lg:justify-start">
+            <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
               {["Free session", "1:1 with a mentor", "Personalised learning path"].map((item) => (
                 <li key={item} className="inline-flex items-center gap-1.5">
                   <CircleCheck className="h-4 w-4" aria-hidden="true" />

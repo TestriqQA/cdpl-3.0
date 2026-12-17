@@ -132,13 +132,13 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
 
             {/* Modal Content */}
             <div className="relative w-full h-[650px] max-w-lg bg-white/90 backdrop-blur-xl border border-white/20 rounded-3xl shadow-2xl overflow-hidden transform transition-all animate-in fade-in zoom-in-95 duration-300" ref={formRef}>
-                <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-brand to-violet-600"></div>
+                <div className="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-brand to-purple-600"></div>
 
                 <div className="absolute top-4 right-4 z-10">
                     <button
                         onClick={onClose}
                         aria-label="Close"
-                        className="p-2 text-slate-400 hover:text-slate-700 transition-colors rounded-full hover:bg-slate-100/50"
+                        className="p-2 text-gray-400 hover:text-gray-700 transition-colors rounded-full hover:bg-gray-100/50"
                     >
                         <X size={20} />
                     </button>
@@ -146,10 +146,10 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
 
                 <div className="p-8 sm:p-10">
                     <div className="text-center mb-8">
-                        <h2 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-slate-900 to-slate-600 mb-2">
+                        <h2 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gray-900 to-gray-600 mb-2">
                             Start Your Journey
                         </h2>
-                        <p className="text-slate-600">
+                        <p className="text-gray-600">
                             Complete your profile to unlock the <span className="font-semibold text-brand">{courseName}</span> mock test.
                         </p>
                     </div>
@@ -158,7 +158,7 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                         <div className="space-y-0">
                             <div className="relative mb-6">
                                 <div className="relative group">
-                                    <User className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-brand transition-colors w-5 h-5" />
+                                    <User className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-brand transition-colors w-5 h-5" />
                                     <input
                                         type="text"
                                         maxLength={35}
@@ -170,16 +170,16 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                                             setErrors(prev => ({ ...prev, name: validateName(val) }));
                                         }}
                                         onBlur={(e) => handleBlur('name', e.target.value)}
-                                        className={`w-full pl-12 pr-4 py-3.5 bg-slate-50 border ${errors.name ? 'border-rose-500' : 'border-slate-200'} rounded-xl focus:ring-2 focus:ring-brand/20 focus:border-brand outline-none transition-all font-semibold text-slate-800 placeholder-slate-400 hover:bg-white`}
+                                        className={`w-full pl-12 pr-4 py-3.5 bg-gray-50 border ${errors.name ? 'border-red-500' : 'border-gray-200'} rounded-xl focus:ring-2 focus:ring-brand/20 focus:border-brand outline-none transition-all font-medium text-gray-800 placeholder-gray-400 hover:bg-white`}
                                         placeholder="Full Name"
                                     />
                                 </div>
-                                {errors.name && <p className="absolute -bottom-5 left-1 text-rose-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.name}</p>}
+                                {errors.name && <p className="absolute -bottom-5 left-1 text-red-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.name}</p>}
                             </div>
 
                             <div className="relative mb-6">
                                 <div className="relative group">
-                                    <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-brand transition-colors w-5 h-5" />
+                                    <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-brand transition-colors w-5 h-5" />
                                     <input
                                         type="email"
                                         value={formData.email}
@@ -190,17 +190,17 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                                             setErrors(prev => ({ ...prev, email: validateEmail(val) }));
                                         }}
                                         onBlur={(e) => handleBlur('email', e.target.value)}
-                                        className={`w-full pl-12 pr-4 py-3.5 bg-slate-50 border ${errors.email ? 'border-rose-500' : 'border-slate-200'} rounded-xl focus:ring-2 focus:ring-brand/20 focus:border-brand outline-none transition-all font-semibold text-slate-800 placeholder-slate-400 hover:bg-white`}
+                                        className={`w-full pl-12 pr-4 py-3.5 bg-gray-50 border ${errors.email ? 'border-red-500' : 'border-gray-200'} rounded-xl focus:ring-2 focus:ring-brand/20 focus:border-brand outline-none transition-all font-medium text-gray-800 placeholder-gray-400 hover:bg-white`}
                                         placeholder="Email Address"
                                     />
                                 </div>
-                                {errors.email && <p className="absolute -bottom-5 left-1 text-rose-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.email}</p>}
+                                {errors.email && <p className="absolute -bottom-5 left-1 text-red-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.email}</p>}
                             </div>
 
                             <div className="relative mb-6">
                                 <div className="relative group">
-                                    <label className="block text-sm font-semibold text-slate-700 mb-1 ml-1">Phone Number</label>
-                                    <div className={`phone-input-wrapper w-full px-3 py-3.5 bg-slate-50 border ${errors.number ? 'border-rose-500' : 'border-slate-200'} rounded-xl focus-within:ring-2 focus-within:ring-brand/20 focus-within:border-brand hover:bg-white transition-all`}>
+                                    <label className="block text-sm font-medium text-gray-700 mb-1 ml-1">Phone Number</label>
+                                    <div className={`phone-input-wrapper w-full px-3 py-3.5 bg-gray-50 border ${errors.number ? 'border-red-500' : 'border-gray-200'} rounded-xl focus-within:ring-2 focus-within:ring-brand/20 focus-within:border-brand hover:bg-white transition-all`}>
                                         <PhoneInput
                                             defaultCountry="IN"
                                             international
@@ -222,21 +222,21 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                                         />
                                     </div>
                                 </div>
-                                {errors.number && <p className="absolute -bottom-5 left-1 text-rose-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.number}</p>}
+                                {errors.number && <p className="absolute -bottom-5 left-1 text-red-500 text-xs animate-in fade-in slide-in-from-top-1">{errors.number}</p>}
                             </div>
                         </div>
 
                         <div className="space-y-2">
-                            <label className="text-sm font-semibold text-slate-700 ml-1 flex items-center gap-2">
+                            <label className="text-sm font-medium text-gray-700 ml-1 flex items-center gap-2">
                                 <Briefcase className="w-4 h-4" /> I am a:
                             </label>
-                            <div className="grid grid-cols-2 gap-3 p-1 bg-slate-100 rounded-xl">
+                            <div className="grid grid-cols-2 gap-3 p-1 bg-gray-100 rounded-xl">
                                 <button
                                     type="button"
                                     onClick={() => setFormData({ ...formData, occupation: "student" })}
                                     className={`py-2.5 rounded-lg text-sm font-semibold transition-all shadow-sm ${formData.occupation === "student"
                                         ? "bg-white text-brand shadow-md transform scale-100"
-                                        : "text-slate-500 hover:text-slate-700 bg-transparent"
+                                        : "text-gray-500 hover:text-gray-700 bg-transparent"
                                         }`}
                                 >
                                     Student
@@ -246,7 +246,7 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                                     onClick={() => setFormData({ ...formData, occupation: "professional" })}
                                     className={`py-2.5 rounded-lg text-sm font-semibold transition-all shadow-sm ${formData.occupation === "professional"
                                         ? "bg-white text-brand shadow-md transform scale-100"
-                                        : "text-slate-500 hover:text-slate-700 bg-transparent"
+                                        : "text-gray-500 hover:text-gray-700 bg-transparent"
                                         }`}
                                 >
                                     Professional
@@ -261,7 +261,7 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                             Start Assessment
                         </button>
 
-                        <p className="text-xs text-center text-slate-400">
+                        <p className="text-xs text-center text-gray-400">
                             By continuing, you agree to our <Link href="/terms-of-service">Terms</Link> & <Link href="/privacy-policy">Privacy Policy</Link>.
                         </p>
                     </form>

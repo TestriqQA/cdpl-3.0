@@ -20,10 +20,10 @@ export default function AffiliateSectionHeader({
       <span className="inline-block rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-brand">
         {eyebrow}
       </span>
-      <h2 id={id} className="mt-3 text-headline text-slate-900">
+      <h2 id={id} className="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
         {title} <span className="text-brand">{accent}</span>
       </h2>
-      {subtitle && <p className="mt-3 text-lead text-slate-600">{subtitle}</p>}
+      {subtitle && <p className="mt-3 text-base leading-7 text-slate-600 sm:text-lg">{subtitle}</p>}
     </header>
   );
 }

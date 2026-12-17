@@ -86,7 +86,7 @@ export function ContactHeroSection() {
                         the form is two-step and both lines change on step 2. */}
                     <ContactHeroForm />
 
-                    <p className="mt-4 text-xs text-slate-500">
+                    <p className="mt-4 text-[12px] text-slate-500">
                       We will contact you over call or WhatsApp to help you choose the right course.
                     </p>
                   </div>
@@ -135,12 +135,12 @@ export function ContactHeroSection() {
                     aria-label="Call Now"
                     className="group inline-flex w-full items-center gap-4 lg:gap-3 xl:gap-4 rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 shadow-sm transition hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 overflow-hidden"
                   >
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/90 text-white shadow-sm">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-green-500/90 text-white shadow-sm">
                       <Phone className="h-6 w-6 lg:h-7 lg:w-7" />
                     </span>
                     <span className="flex min-w-0 flex-1 flex-col">
                       <span className="text-base font-semibold text-slate-900">Call Now</span>
-                      <span className="text-xs text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
+                      <span className="text-[12px] text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
                         +91 84889 88984
                       </span>
                     </span>
@@ -153,12 +153,12 @@ export function ContactHeroSection() {
                     aria-label="Email Us"
                     className="group inline-flex w-full items-center gap-4 lg:gap-3 xl:gap-4 rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 shadow-sm transition hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 overflow-hidden"
                   >
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sky-600/90 text-white shadow-sm">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-600/90 text-white shadow-sm">
                       <Mail className="h-6 w-6 lg:h-7 lg:w-7" />
                     </span>
                     <span className="flex min-w-0 flex-1 flex-col">
                       <span className="text-base font-semibold text-slate-900">Email Us</span>
-                      <span className="text-xs text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
+                      <span className="text-[12px] text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
                         contact@cinutedigital.com
                       </span>
                     </span>
@@ -171,14 +171,14 @@ export function ContactHeroSection() {
                     rel="noopener noreferrer"
                     title="Schedule a Meeting with CDPL Counselor"
                     aria-label="Schedule a Meeting"
-                    className="group inline-flex w-full items-center gap-4 lg:gap-3 xl:gap-4 rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 shadow-sm transition hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 overflow-hidden"
+                    className="group inline-flex w-full items-center gap-4 lg:gap-3 xl:gap-4 rounded-2xl border border-slate-200 bg-white/90 px-4 py-3 shadow-sm transition hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-fuchsia-400 overflow-hidden"
                   >
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-violet-600/90 text-white shadow-sm">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-fuchsia-600/90 text-white shadow-sm">
                       <CalendarDays className="h-6 w-6 lg:h-7 lg:w-7" />
                     </span>
                     <span className="flex min-w-0 flex-1 flex-col">
                       <span className="text-base font-semibold text-slate-900">Schedule Meeting</span>
-                      <span className="text-xs text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
+                      <span className="text-[12px] text-slate-600 group-hover:text-slate-700 truncate whitespace-nowrap">
                         Book a Call
                       </span>
                     </span>
@@ -187,14 +187,14 @@ export function ContactHeroSection() {
               </div>
 
 
-              <p className="mt-5 text-base text-slate-600">
+              <p className="mt-5 text-[15px] text-slate-600">
                 Serving learners across India - Mumbai, Pune, Bengaluru &amp; beyond. Talk to our{" "}
                 <strong>admissions counselors</strong> for <strong>course fees</strong>,{" "}
                 <strong>syllabus &amp; roadmaps</strong>, <strong>placement support</strong>, or{" "}
                 <strong>custom corporate training</strong>.
               </p>
 
-              <p className="mt-3 text-sm text-slate-500">
+              <p className="mt-3 text-[13px] text-slate-500">
                 No spam. Our advisors respond within 24 hours with course advice, career guidance, and next steps.
               </p>
             </div>
@@ -209,7 +209,7 @@ export function ContactHeroSection() {
                       the form is two-step and both lines change on step 2. */}
                   <ContactHeroForm idPrefix="desktop_" />
 
-                  <p className="mt-4 text-xs text-slate-500">
+                  <p className="mt-4 text-[12px] text-slate-500">
                     We will contact you over call or WhatsApp to help you choose the right course.
                   </p>
                 </div>

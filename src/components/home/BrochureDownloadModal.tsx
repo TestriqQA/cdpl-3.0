@@ -211,7 +211,7 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
               ref={formRef}
             >
               {/* Modal Header */}
-              <div className="bg-gradient-to-r from-brand to-orange-500 px-6 py-5 relative">
+              <div className="bg-gradient-to-r from-[#ff8c00] to-[#ff6b00] px-6 py-5 relative">
                 <button
                   onClick={handleClose}
                   disabled={isSubmitting}
@@ -237,14 +237,14 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                   <div
                     className="text-center py-8 cdpl-animate-fade-in"
                   >
-                    <div className="mx-auto w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center mb-4">
-                      <CheckCircle2 className="w-8 h-8 text-emerald-600" />
+                    <div className="mx-auto w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                      <CheckCircle2 className="w-8 h-8 text-green-600" />
                     </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-2">Success!</h3>
-                    <p className="text-slate-600 mb-1">
+                    <h3 className="text-xl font-bold text-gray-900 mb-2">Success!</h3>
+                    <p className="text-gray-600 mb-1">
                       Check your email for the brochure download link.
                     </p>
-                    <p className="text-sm text-slate-500">
+                    <p className="text-sm text-gray-500">
                       Closing in a moment...
                     </p>
                   </div>
@@ -252,11 +252,11 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                   <form onSubmit={handleSubmit} className="space-y-5">
                     {/* Full Name Field */}
                     <div>
-                      <label htmlFor="brochure-fullName" className="block text-sm font-semibold text-slate-700 mb-2">
-                        Full Name <span className="text-rose-500">*</span>
+                      <label htmlFor="brochure-fullName" className="block text-sm font-semibold text-gray-700 mb-2">
+                        Full Name <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
-                        <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400 pointer-events-none" />
+                        <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400 pointer-events-none" />
                         <input
                           type="text"
                           maxLength={35}
@@ -265,25 +265,25 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                           value={formData.fullName}
                           onChange={handleInputChange}
                           placeholder="Enter your full name"
-                          className={`w-full pl-11 pr-4 py-3 border-2 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 transition-all ${fullNameError
-                            ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                            : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                          className={`w-full pl-11 pr-4 py-3 border-2 rounded-lg text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 transition-all ${fullNameError
+                            ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                            : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                             }`}
                           disabled={isSubmitting}
                         />
                       </div>
                       {fullNameError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{fullNameError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{fullNameError}</p>
                       )}
                     </div>
 
                     {/* Email Field */}
                     <div>
-                      <label htmlFor="brochure-email" className="block text-sm font-semibold text-slate-700 mb-2">
-                        Email Address <span className="text-rose-500">*</span>
+                      <label htmlFor="brochure-email" className="block text-sm font-semibold text-gray-700 mb-2">
+                        Email Address <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
-                        <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-slate-400 pointer-events-none" />
+                        <Mail className="absolute left-3.5 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400 pointer-events-none" />
                         <input
                           type="email"
                           id="brochure-email"
@@ -291,22 +291,22 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                           value={formData.email}
                           onChange={handleInputChange}
                           placeholder="Enter your email address"
-                          className={`w-full pl-11 pr-4 py-3 border-2 rounded-lg text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-2 transition-all ${emailError
-                            ? 'border-rose-300 focus:border-rose-500 focus:ring-rose-200'
-                            : 'border-slate-200 focus:border-brand focus:ring-orange-100'
+                          className={`w-full pl-11 pr-4 py-3 border-2 rounded-lg text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 transition-all ${emailError
+                            ? 'border-red-300 focus:border-red-500 focus:ring-red-200'
+                            : 'border-gray-200 focus:border-[#ff8c00] focus:ring-orange-100'
                             }`}
                           disabled={isSubmitting}
                         />
                       </div>
                       {emailError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{emailError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{emailError}</p>
                       )}
                     </div>
 
                     {/* Phone Field (Mandatory) */}
                     <div>
-                      <label htmlFor="brochure-phone" className="block text-sm font-semibold text-slate-700 mb-2">
-                        Mobile Number <span className="text-rose-500">*</span>
+                      <label htmlFor="brochure-phone" className="block text-sm font-semibold text-gray-700 mb-2">
+                        Mobile Number <span className="text-red-500">*</span>
                       </label>
                       <div className="relative">
                         <PhoneInput
@@ -318,15 +318,15 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                           value={formData.phone}
                           onChange={handlePhoneChange}
                           placeholder="Enter your mobile number (e.g., 98765 43210)"
-                          className={`w-full [&>input]:pl-4 [&>input]:pr-4 [&>input]:py-3 [&>input]:border-2 [&>input]:rounded-lg [&>input]:text-slate-900 [&>input]:placeholder:text-slate-400 [&>input]:focus:outline-none [&>input]:focus:ring-2 [&>input]:transition-all [&>input]:placeholder-opacity-100 [&>input]:placeholder-shown:text-slate-400 ${phoneError
-                            ? '[&>input]:border-rose-300 [&>input]:focus:border-rose-500 [&>input]:focus:ring-rose-200'
-                            : '[&>input]:border-slate-200 [&>input]:focus:border-brand [&>input]:focus:ring-orange-100'
+                          className={`w-full [&>input]:pl-4 [&>input]:pr-4 [&>input]:py-3 [&>input]:border-2 [&>input]:rounded-lg [&>input]:text-gray-900 [&>input]:placeholder:text-gray-400 [&>input]:focus:outline-none [&>input]:focus:ring-2 [&>input]:transition-all [&>input]:placeholder-opacity-100 [&>input]:placeholder-shown:text-gray-400 ${phoneError
+                            ? '[&>input]:border-red-300 [&>input]:focus:border-red-500 [&>input]:focus:ring-red-200'
+                            : '[&>input]:border-gray-200 [&>input]:focus:border-[#ff8c00] [&>input]:focus:ring-orange-100'
                             }`}
                           disabled={isSubmitting}
                         />
                       </div>
                       {phoneError && (
-                        <p className="mt-1.5 text-sm text-rose-600">{phoneError}</p>
+                        <p className="mt-1.5 text-sm text-red-600">{phoneError}</p>
                       )}
                     </div>
 
@@ -350,7 +350,7 @@ const BrochureDownloadModal: React.FC<BrochureDownloadModalProps> = ({ isOpen, o
                     </button>
 
                     {/* Privacy Note */}
-                    <p className="text-xs text-center text-slate-500 mt-3">
+                    <p className="text-xs text-center text-gray-500 mt-3">
                       By submitting, you agree to receive course information via email.
                       <br />
                       We respect your privacy and won&apos;t spam you.

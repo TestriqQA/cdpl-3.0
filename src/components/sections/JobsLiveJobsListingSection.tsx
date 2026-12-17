@@ -80,10 +80,10 @@ export function JobsLiveJobsListingSection({ jobs, mode = "list" }: { jobs: Job[
             <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
               Live Openings
             </span>
-            <h2 id="jobs-listing" className="mt-4 text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            <h2 id="jobs-listing" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
               Latest <span className="text-brand">openings</span>
             </h2>
-            <p className="mt-4 text-lg leading-relaxed text-slate-600">
+            <p className="mt-4 text-lg leading-relaxed text-gray-600">
               We verify authenticity before posting. Check venue and timing for walk-ins; carry updated CV and ID.
             </p>
           </div>

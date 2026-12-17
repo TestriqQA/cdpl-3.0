@@ -93,11 +93,11 @@ export default async function EventDetailPage({ params }: PageProps) {
         <nav aria-label="Breadcrumb" className="mb-6">
           <ol className="flex flex-wrap items-center gap-2 text-sm text-slate-600">
             <li className="flex items-center gap-2">
-              <Link href="/" className="hover:text-sky-700 transition-colors">Home</Link>
+              <Link href="/" className="hover:text-blue-600 transition-colors">Home</Link>
             </li>
             <li className="flex items-center gap-2">
               <ChevronRight className="h-4 w-4 text-slate-400" />
-              <Link href="/events" className="hover:text-sky-700 transition-colors">Events</Link>
+              <Link href="/events" className="hover:text-blue-600 transition-colors">Events</Link>
             </li>
             <li className="flex items-center gap-2">
               <ChevronRight className="h-4 w-4 text-slate-400" />

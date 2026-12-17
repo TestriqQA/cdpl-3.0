@@ -31,10 +31,10 @@ export interface Category {
     name: string;
     description: string;
     icon: ReactNode;
-    color: string; // e.g., 'text-sky-700'
-    borderColor: string; // e.g., 'border-sky-200'
-    bgColor: string; // e.g., 'bg-sky-50'
-    iconBgColor: string; // e.g., 'bg-sky-100'
+    color: string; // e.g., 'text-blue-600'
+    borderColor: string; // e.g., 'border-blue-200'
+    bgColor: string; // e.g., 'bg-blue-50'
+    iconBgColor: string; // e.g., 'bg-blue-100'
     courses: Course[];
     href?: string;
     comingSoon?: boolean;
