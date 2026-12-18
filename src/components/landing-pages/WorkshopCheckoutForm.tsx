@@ -5,7 +5,6 @@ import { Check, Loader2, LockKeyhole } from 'lucide-react';
 import styles from './landing.module.css';
 import {
     FORM_COPY,
-    WORKSHOP_LIST_PRICE_RUPEES,
     WORKSHOP_PAGES,
     WORKSHOP_PRICE_RUPEES,
     WORKSHOP_TRACK_OPTIONS,
@@ -63,14 +62,25 @@ function loadCheckoutScript(): Promise<boolean> {
 
 const PENDING_POLL_MS = 5000;
 const PENDING_POLL_FOR_MS = 5 * 60 * 1000;
+const STATUS_TIMEOUT_MS = 8000;
+const BOOKED_RETRY_MS = 10000;
+const MAX_AUTO_REDIRECTS = 2;
 
-let bookingFinished = false;
-let statusInFlight = false;
+let bookedPath: string | null = null;
+let activeCheck: AbortController | null = null;
+
+/** Browsers can drop a navigation started in the background, so this may run again until the booked page opens. */
+function openBookedPage() {
+    if (!bookedPath) return;
+    if (readPendingPayment()) window.location.assign(bookedPath);
+    else bookedPath = null;
+}
 
 /** Purchase tracking happens on the booked page, so redirect and in-page flows report it the same way. */
 function finishBooking(bookedTrack: string, paymentId: string | null | undefined) {
-    if (bookingFinished) return;
-    bookingFinished = true;
+    if (bookedPath) return;
+    const query = new URLSearchParams({ ...(paymentId ? { payment_id: paymentId } : {}), price: String(WORKSHOP_PRICE_RUPEES) });
+    bookedPath = `/workshop/${bookedTrack}/booked?${query}`;
     const prefill = readPrefill();
     saveBooking({
         track: bookedTrack,
@@ -80,21 +90,34 @@ function finishBooking(bookedTrack: string, paymentId: string | null | undefined
         paymentId: paymentId || undefined,
     });
     const pending = readPendingPayment();
-    if (pending) savePendingPayment({ ...pending, redirected: true });
-    window.location.assign(`/workshop/${bookedTrack}/booked`);
+    if (pending) savePendingPayment({ ...pending, redirects: (pending.redirects ?? 0) + 1 });
+    window.location.assign(bookedPath);
+    window.setTimeout(openBookedPage, BOOKED_RETRY_MS);
 }
 
-async function checkPendingPayment(manual = false): Promise<'paid' | 'unpaid' | 'none'> {
+/** 'poll' waits its turn; 'return' and 'manual' replace a check that may have frozen in the background. */
+async function checkPendingPayment(source: 'poll' | 'return' | 'manual'): Promise<'paid' | 'unpaid' | 'none'> {
+    if (bookedPath && source === 'manual') openBookedPage();
+    if (bookedPath) return 'paid';
     const pending = readPendingPayment();
-    if (!pending || bookingFinished || statusInFlight || (pending.redirected && !manual)) return 'none';
-    statusInFlight = true;
-    const res = await fetch('/api/workshop/status', {
+    if (!pending) return 'none';
+    if (source === 'poll' && activeCheck) return 'none';
+    if (source !== 'manual' && (pending.redirects ?? 0) >= MAX_AUTO_REDIRECTS) return 'none';
+
+    activeCheck?.abort();
+    const check = new AbortController();
+    activeCheck = check;
+    const timeout = window.setTimeout(() => check.abort(), STATUS_TIMEOUT_MS);
+    const body: { paid?: boolean; track?: string; paymentId?: string | null } | null = await fetch('/api/workshop/status', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ order_id: pending.orderId }),
-    }).catch(() => null);
-    const body: { paid?: boolean; track?: string; paymentId?: string | null } | null = res?.ok ? await res.json().catch(() => null) : null;
-    statusInFlight = false;
+        signal: check.signal,
+    })
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null);
+    window.clearTimeout(timeout);
+    if (activeCheck === check) activeCheck = null;
     if (!body?.paid || !body.track) return 'unpaid';
     finishBooking(body.track, body.paymentId);
     return 'paid';
@@ -125,22 +148,29 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
     useEffect(() => {
         if (isInAppBrowser()) setInApp(inAppPlatform());
         if (readPendingPayment()) setAwaitingPayment(true);
+        let returnedAt = Date.now();
         const onReturn = () => {
-            if (document.visibilityState === 'visible') void checkPendingPayment();
+            if (document.visibilityState !== 'visible' || Date.now() - returnedAt < 1000) return;
+            returnedAt = Date.now();
+            if (bookedPath) openBookedPage();
+            else void checkPendingPayment('return');
         };
         const poll = window.setInterval(() => {
             const pending = readPendingPayment();
-            if (pending && document.visibilityState === 'visible' && Date.now() - pending.startedAt < PENDING_POLL_FOR_MS) {
-                void checkPendingPayment();
+            const watchFrom = Math.max(returnedAt, pending?.startedAt ?? 0);
+            if (pending && document.visibilityState === 'visible' && Date.now() - watchFrom < PENDING_POLL_FOR_MS) {
+                void checkPendingPayment('poll');
             }
         }, PENDING_POLL_MS);
-        void checkPendingPayment();
+        void checkPendingPayment('return');
         document.addEventListener('visibilitychange', onReturn);
         window.addEventListener('pageshow', onReturn);
+        window.addEventListener('focus', onReturn);
         return () => {
             window.clearInterval(poll);
             document.removeEventListener('visibilitychange', onReturn);
             window.removeEventListener('pageshow', onReturn);
+            window.removeEventListener('focus', onReturn);
         };
     }, []);
 
@@ -161,7 +191,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
 
     const checkPaymentNow = async () => {
         setCheckingPayment(true);
-        const result = await checkPendingPayment(true);
+        const result = await checkPendingPayment('manual');
         setCheckingPayment(false);
         if (result === 'unpaid') {
             setErrors({ form: "We haven't received this payment yet. If you just paid, wait a few seconds and check again." });
@@ -227,6 +257,8 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
         if (Object.keys(next).length > 0 || !whatsapp) return;
 
         setSubmitting(true);
+        // An earlier order may already be paid; never charge twice for it.
+        if ((await checkPendingPayment('manual')) === 'paid') return;
         setStep('checkout');
         const checkoutEventId = newEventId('checkout');
         const content = { value: WORKSHOP_PRICE_RUPEES, currency: 'INR', content_name: `${trackName} Workshop` };
@@ -301,7 +333,8 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                 finishBooking(track, response.razorpay_payment_id);
             },
             modal: {
-                ondismiss: () => {
+                ondismiss: async () => {
+                    if ((await checkPendingPayment('manual')) === 'paid') return;
                     gtag?.('event', 'checkout_closed', { currency: 'INR', value: WORKSHOP_PRICE_RUPEES, items: [gaItem] });
                     fail('Payment was not completed. Your seat is not booked yet, so you can try again.', 'checkout-closed');
                 },
@@ -346,14 +379,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         <p className="text-sm text-blue-100/70">Total</p>
                         <p className="text-xs text-blue-100/60">One-time fee</p>
                     </div>
-                    <p className="flex items-baseline gap-2.5">
-                        <s className="text-xl font-semibold text-blue-100/60 decoration-2">
-                            <span className="sr-only">Original price </span>₹{WORKSHOP_LIST_PRICE_RUPEES}
-                        </s>
-                        <span className={`${styles.display} text-4xl font-extrabold text-white`}>
-                            <span className="sr-only">Now </span>₹{WORKSHOP_PRICE_RUPEES}
-                        </span>
-                    </p>
+                    <p className={`${styles.display} text-4xl font-extrabold text-white`}>₹{WORKSHOP_PRICE_RUPEES}</p>
                 </div>
 
                 <div className="relative mt-6 flex flex-wrap gap-2">

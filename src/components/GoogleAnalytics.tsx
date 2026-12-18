@@ -8,6 +8,7 @@ import { isThankYouPath } from "@/lib/thank-you";
 import AdsConversion from "@/components/AdsConversion";
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const WORKSHOP_BOOKED_PATH = /^\/workshop\/[^/]+\/booked\/?$/;
 
 // ============================================================================
 // INNER COMPONENT - Uses useSearchParams
@@ -59,7 +60,7 @@ const GoogleAnalytics = () => {
   // interacts either, which is why it reports the tag as missing.) Load the
   // library immediately on these routes: they are noindex and come *after*
   // the conversion, so there is no Core Web Vitals benefit left to protect.
-  const isConversionPage = isThankYouPath(pathname);
+  const isConversionPage = isThankYouPath(pathname) || WORKSHOP_BOOKED_PATH.test(pathname);
 
   if (!GA_MEASUREMENT_ID) {
     return null;

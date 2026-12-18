@@ -107,6 +107,19 @@ export async function POST(request: Request) {
                 email: data.email,
                 phone,
                 source: `Workshop checkout - ${workshop.trackName}${slot ? ` - ${slot}` : ''}`,
+                extra: {
+                    lead_type: 'Workshop',
+                    workshop_topic: workshop.trackName,
+                    payment_status: 'Checkout started',
+                    payment_amount: String(WORKSHOP_PRICE_RUPEES),
+                    order_id: order.id,
+                    page_slug: data.page_slug,
+                    landing_page_url: data.landing_page_url || data.event_source_url,
+                    utm_source: data.utm_source,
+                    utm_medium: data.utm_medium,
+                    utm_campaign: data.utm_campaign,
+                    utm_content: data.utm_content,
+                },
             }),
         ]);
     });
