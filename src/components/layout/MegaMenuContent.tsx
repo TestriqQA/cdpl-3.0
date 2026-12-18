@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ChevronRight, Globe } from "lucide-react";
-import { courseCategories, type LogoItem } from "@/data/courses/catalog";
+import { ChevronRight, Globe, GraduationCap } from "lucide-react";
+import { courseCategories, isMasterProgram, mainProgramsFirst, type LogoItem } from "@/data/courses/catalog";
 
 interface MegaMenuContentProps {
     closeMega: () => void;
@@ -19,13 +19,12 @@ export default function MegaMenuContent({ closeMega }: MegaMenuContentProps) {
     const selectedCategoryData = courseCategories.find((cat) => cat.id === selectedCategory)!;
     const hoveredCourseData = selectedCategoryData?.courses.find((c) => c.name === hoveredCourse);
 
-    // Prefer explicit rightColumnImages, else fall back to first two governingBodies
-    const rightColumnBodies: LogoItem[] = (() => {
-        const src = hoveredCourse
-            ? hoveredCourseData?.rightColumnImages ?? hoveredCourseData?.rightColumnImages ?? []
-            : selectedCategoryData?.rightColumnImages ?? selectedCategoryData?.rightColumnImages ?? [];
-        return (src || []).slice(0, 2);
-    })();
+    // Right column logos: the hovered course's, otherwise the category's.
+    const rightColumnBodies: LogoItem[] = (
+        hoveredCourse
+            ? hoveredCourseData?.rightColumnImages ?? []
+            : selectedCategoryData?.rightColumnImages ?? []
+    ).slice(0, 2);
 
     const displayDescription =
         hoveredCourse ? hoveredCourseData?.description : selectedCategoryData?.description;
@@ -83,55 +82,74 @@ export default function MegaMenuContent({ closeMega }: MegaMenuContentProps) {
                 </div>
                 <Link href="/courses" title="View All Courses" className="mt-3 flex items-center text-brand hover:text-brand font-medium text-sm group" onClick={closeMega}>
                     <span className="nav-link-bold" data-text="View All Courses">View All Courses</span>
-                    <ChevronRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                    <ChevronRight className="ml-1 h-4 w-4 group-hover:trangray-x-1 transition-transform" />
                 </Link>
             </div>
 
-            {/* Column 2: Courses */}
+            {/* Column 2: Courses (the main program is highlighted) */}
             <div className="col-span-12 sm:col-span-4 lg:col-span-5 flex min-h-0 flex-col pr-0 sm:pr-4">
                 <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-2">Courses</h3>
                 <div className="grid min-h-0 flex-1 grid-cols-1 content-start gap-0.5 overflow-y-auto pr-2">
-                    {selectedCategoryData?.courses.map((course, index) => {
+                    {mainProgramsFirst(selectedCategoryData?.courses ?? []).map((course, index, list) => {
                         const isHovered = hoveredCourse === course.name;
+                        const isMain = isMasterProgram(course);
+                        const mainCount = list.filter(isMasterProgram).length;
+                        const tracksLabel = mainCount > 0 ? selectedCategoryData?.tracksLabel : undefined;
+                        const trackNo = tracksLabel && !isMain ? index - mainCount + 1 : 0;
                         const href = course.slug ? `/${course.slug}` : undefined;
-                        const itemClasses = `flex items-start px-3 py-1.5 rounded-lg transition-all duration-200 group ${isHovered ? "bg-orange-50 text-brand" : "text-gray-700 hover:bg-orange-50 hover:text-brand"
+                        const itemClasses = `flex items-start px-3 py-1.5 rounded-lg transition-all duration-200 group ${isMain ? "my-0.5 border border-orange-200 bg-orange-50/70 " : ""}${isHovered ? "bg-orange-50 text-brand" : isMain ? "text-gray-900 hover:text-brand" : "text-gray-700 hover:bg-orange-50 hover:text-brand"
                             }`;
 
                         const inner = (
                             <>
-                                <div className="flex-shrink-0 mt-1.5">
-                                    <div
-                                        className={`w-2 h-2 rounded-full transition-transform ${isHovered ? "bg-brand scale-125" : "bg-brand group-hover:scale-125"
-                                            }`}
-                                    />
+                                <div className="flex-shrink-0 mt-0.5">
+                                    {isMain ? (
+                                        <GraduationCap className="h-4 w-4 text-brand" aria-hidden="true" />
+                                    ) : trackNo ? (
+                                        <span className="grid h-5 w-5 place-items-center rounded-md bg-orange-50 text-[11px] font-bold text-brand" aria-hidden="true">
+                                            {trackNo}
+                                        </span>
+                                    ) : (
+                                        <div className="mt-1 ml-1 mr-1">
+                                            <div
+                                                className={`w-2 h-2 rounded-full transition-transform ${isHovered ? "bg-brand scale-125" : "bg-brand group-hover:scale-125"
+                                                    }`}
+                                            />
+                                        </div>
+                                    )}
                                 </div>
-                                <div className="ml-3">
-                                    <p className="font-medium text-sm">{course.name}</p>
+                                <div className="ml-2">
+                                    <p className={`text-sm ${isMain ? "font-semibold" : "font-medium"}`}>{course.name}</p>
                                 </div>
                             </>
                         );
 
-                        return href ? (
-                            <Link
-                                key={index}
-                                href={href}
-                                title={course.name}
-                                onMouseEnter={() => setHoveredCourse(course.name)}
-                                className={itemClasses}
-                                onClick={closeMega}
-                            >
-                                {inner}
-                            </Link>
-                        ) : (
-                            <div
-                                key={index}
-                                onMouseEnter={() => setHoveredCourse(course.name)}
-                                className={itemClasses}
-                                role="button"
-                                tabIndex={0}
-                            >
-                                {inner}
-                            </div>
+                        return (
+                            <Fragment key={index}>
+                                {trackNo === 1 && (
+                                    <p className="mt-3 mb-1 px-3 text-xs font-semibold uppercase tracking-wider text-gray-500">{tracksLabel}</p>
+                                )}
+                                {href ? (
+                                    <Link
+                                        href={href}
+                                        title={course.name}
+                                        onMouseEnter={() => setHoveredCourse(course.name)}
+                                        className={itemClasses}
+                                        onClick={closeMega}
+                                    >
+                                        {inner}
+                                    </Link>
+                                ) : (
+                                    <div
+                                        onMouseEnter={() => setHoveredCourse(course.name)}
+                                        className={itemClasses}
+                                        role="button"
+                                        tabIndex={0}
+                                    >
+                                        {inner}
+                                    </div>
+                                )}
+                            </Fragment>
                         );
                     })}
                 </div>

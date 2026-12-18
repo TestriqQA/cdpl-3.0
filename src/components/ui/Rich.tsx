@@ -1,19 +1,20 @@
 // Tiny inline-markup renderer shared by server and client components.
-//   Rich    — **bold**, *em*, and {rating} {ratingValue} {reviews} {studentsPlaced}
+//   Rich    — **bold**, *em*, [label](url), and {rating} {ratingValue} {reviews} {studentsPlaced}
 //             replaced with the live site stats. `\*` is a literal asterisk.
 //   Heading — [[key phrase]] rendered in the brand colour.
 // stripMarkup() (from lib/richText) returns plain text for JSON-LD and aria labels.
 
 import { Fragment, type ReactNode } from "react";
+import Link from "next/link";
 import { SiteStat } from "@/components/stats/SiteStatsProvider";
-import { escapeStars, unescapeStars } from "@/lib/rich-text";
+import { LINK, escapeStars, unescapeStars } from "@/lib/rich-text";
 
 export { stripMarkup } from "@/lib/rich-text";
 
 const STAT_KEYS = ["rating", "ratingValue", "reviews", "studentsPlaced"] as const;
 type StatKey = (typeof STAT_KEYS)[number];
 
-const TOKEN = /(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\{(?:rating|ratingValue|reviews|studentsPlaced)\})/g;
+const TOKEN = /(\[[^[\]]+\]\((?:https?:\/\/|\/)[^\s()]+\)|\*\*[^*]+\*\*|\*[^*\s][^*]*\*|\{(?:rating|ratingValue|reviews|studentsPlaced)\})/g;
 const STAT_TOKEN = /(\{(?:rating|ratingValue|reviews|studentsPlaced)\})/g;
 
 /** Plain text with stat tokens swapped for live values (used inside bold/em). */
@@ -38,6 +39,20 @@ export function Rich({ text }: { text: string }) {
     <>
       {parts.map((part, i) => {
         if (!part) return null;
+        const link = LINK.exec(part);
+        if (link) {
+          const external = !link[2].startsWith("/");
+          return (
+            <Link
+              key={i}
+              href={link[2]}
+              className="font-medium text-slate-900 underline decoration-brand decoration-2 underline-offset-2 hover:text-brand"
+              {...(external && { target: "_blank", rel: "noopener noreferrer" })}
+            >
+              {link[1]}
+            </Link>
+          );
+        }
         if (part.startsWith("**") && part.endsWith("**")) {
           return (
             <strong key={i} className="font-semibold text-slate-900">

@@ -24,21 +24,20 @@ import { HOME_FAQS } from "@/data/faqs/home";
 // boundaries that caused a hydration layout shift (see BLG-010 / commit 5ffc1db).
 
 import HomeHeroSection from '@/components/home/HomeHeroSection';
-// Static import, not dynamic(): HomeTrustBarSection is a Server Component and
-// ships no client JS, so a lazy wrapper saves no bundle while still adding a
-// Suspense boundary — a skeleton that paints, then a client-side DOM swap
-// forcing style recalc and layout.
-import HomeTrustBarSection from '@/components/home/HomeTrustBarSection';
 // These five are now Server Components (framer-motion removed), so they ship no
 // client JS. dynamic() would only add a Suspense boundary with no bundle saving,
 // so they are imported statically and emit their markup in correct DOM order.
 import HomeLearningExperienceSection from '@/components/home/HomeLearningExperienceSection';
+import HomeStatsSection from '@/components/home/HomeStatsSection';
+import HomeGallerySection from '@/components/home/HomeGallerySection';
+import HomeDemoStrip from '@/components/home/HomeDemoStrip';
+import HomeCampusSection from '@/components/home/HomeCampusSection';
+import WhatsAppFloatingButton from '@/components/home/WhatsAppFloatingButton';
 import HomePlacementSupportSection from '@/components/home/HomePlacementSupportSection';
 import HomePlacementResultsBand from '@/components/home/HomePlacementResultsBand';
 import HomeReviewsSection from '@/components/home/HomeReviewsSection';
 import HomeWhyChooseSection from '@/components/home/HomeWhyChooseSection';
-import HomeLatestBlogSection from '@/components/home/HomeLatestBlogSection';
-// These four are client components, but in the App Router dynamic(ssr:true)
+// These are client components (except the course groups), but in the App Router dynamic(ssr:true)
 // gives them no lazy-loading benefit (route segments are already code-split)
 // while each wrapper adds a client Suspense boundary that swaps the
 // server-rendered section for its fallback on hydration.
@@ -47,9 +46,6 @@ import PlacementsCompanyWallSection from "@/components/sections/PlacementsCompan
 import HomeFaqSection from '@/components/home/HomeFaqSection';
 import HomeFinalCtaSection from '@/components/home/HomeFinalCtaSection';
 
-import { sanityFetch } from "@/sanity/lib/fetch";
-import { LATEST_POSTS_QUERY } from "@/sanity/lib/queries";
-import { SanityPost } from "@/sanity/types";
 import { getHiringPartners } from "@/lib/hiring-partners";
 
 // ============================================================================
@@ -92,13 +88,6 @@ export default async function HomePage(): Promise<React.ReactElement> {
   // ========================================
   // DATA FETCHING
   // ========================================
-  // Draft-aware + cache-tagged via sanityFetch (BLG-139/146).
-  const latestPosts: SanityPost[] = await sanityFetch<SanityPost[]>({
-    query: LATEST_POSTS_QUERY,
-    tags: ['post'],
-    revalidate: 3600,
-  });
-
   // BLG-133 follow-up: editor-managed hiring partners. Falls back to the
   // hard-coded list inside PlacementsCompanyWallSection when Sanity is empty.
   const hiringPartners = await getHiringPartners();
@@ -118,15 +107,12 @@ export default async function HomePage(): Promise<React.ReactElement> {
           which this wrapper div blocks, so without the class none of the home
           page's off-screen sections were being deferred. The hero is the first
           child and is therefore excluded — it carries the LCP heading. */}
-      <div className="relative defer-offscreen-sections">
+      <div className="relative bg-white defer-offscreen-sections">
         {/* ========================================
             PAGE CONTENT
             ======================================== */}
         <HomeHeroSection />
-        <HomeTrustBarSection />
-        <HomeFeaturedCoursesSection />
-        <HomeLearningExperienceSection />
-        <HomePlacementSupportSection />
+        <HomeStatsSection />
         <section
           className="w-full scroll-mt-[96px] md:scroll-mt-[104px] lg:scroll-mt-[112px]"
           data-scroll-target="placements-partners"
@@ -134,29 +120,30 @@ export default async function HomePage(): Promise<React.ReactElement> {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <PlacementsCompanyWallSection
               sanityPartners={hiringPartners}
+              rowCount={2}
               heading={
                 <div className="mx-auto max-w-3xl text-center">
-                  <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
-                    Our Network
-                  </span>
-                  <h2 className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
+                  <h2 className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
                     Hiring <span className="text-brand">Partners</span>
                   </h2>
-                  <p className="mt-4 text-lg text-gray-600">
-                    Companies that hire from our training programs.
-                  </p>
                 </div>
               }
             />
           </div>
         </section>
+        <HomeFeaturedCoursesSection />
+        <HomeWhyChooseSection />
+        <HomeLearningExperienceSection />
+        <HomePlacementSupportSection />
         <HomePlacementResultsBand />
         <HomeReviewsSection />
-        <HomeWhyChooseSection />
-        <HomeLatestBlogSection posts={latestPosts} />
-        <HomeFaqSection />
+        <HomeDemoStrip />
+        <HomeGallerySection />
         <HomeFinalCtaSection />
+        <HomeCampusSection />
+        <HomeFaqSection />
       </div>
+      <WhatsAppFloatingButton />
 
       {/* ========================================
           JSON-LD SCHEMA INJECTION
