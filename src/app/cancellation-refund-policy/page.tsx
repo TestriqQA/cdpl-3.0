@@ -71,6 +71,13 @@ export default function CancellationRefundPolicyPage() {
           </section>
 
           <section className="space-y-4">
+            <h2 className={H2}>6. Paid Workshops</h2>
+            <p className={P}>
+              The workshop fee is non-refundable once your seat is confirmed by call, message or email.
+            </p>
+          </section>
+
+          <section className="space-y-4">
             <h2 className={H2}>Additional Notes:</h2>
             <ul className={UL}>
               <li>

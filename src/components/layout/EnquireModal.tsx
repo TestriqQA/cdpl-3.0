@@ -14,7 +14,7 @@ interface EnquireModalProps {
     isOpen: boolean;
     onClose: () => void;
     source?: string;
-    /** Heading lines; default to the header's "Book a Free Demo" copy. */
+    /** Heading lines; default to the "Book a Free Demo" copy used on course pages. */
     title?: string;
     subtitle?: string;
     description?: string;

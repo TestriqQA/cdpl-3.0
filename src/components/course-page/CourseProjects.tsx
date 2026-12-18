@@ -69,20 +69,40 @@ export default function CourseProjects({
         {data.items.map((p, i) => (
           <li
             key={p.title}
-            className={`${CARD} flex flex-col p-6 transition duration-300 hover:-translate-y-0.5 hover:border-orange-200 hover:shadow-md`}
+            className={`${CARD} flex flex-col overflow-hidden transition duration-300 hover:-translate-y-0.5 hover:border-orange-200 hover:shadow-md`}
           >
+            {data.imageSlots && (
+              <div className="relative grid aspect-video w-full place-items-center border-b border-slate-100 bg-orange-50/60">
+                {p.image ? (
+                  <Image
+                    src={p.image.src}
+                    alt={p.image.alt}
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                    className="object-cover"
+                  />
+                ) : (
+                  (() => {
+                    const Icon = ICONS[p.icon];
+                    return <Icon className="h-10 w-10 text-orange-300" aria-hidden="true" />;
+                  })()
+                )}
+              </div>
+            )}
             {/* Same HTML order as before (title, meta, tools, description,
                 features, link); the tools row sits at the bottom visually. */}
-            <div className="flex flex-1 flex-col">
+            <div className="flex flex-1 flex-col p-6">
               <div className="flex items-start gap-3">
-                <IconTile className={tileColour(i)}>
-                  {(() => {
-                    const Icon = ICONS[p.icon];
-                    return <Icon className="h-5 w-5" />;
-                  })()}
-                </IconTile>
+                {!data.imageSlots && (
+                  <IconTile className={tileColour(i)}>
+                    {(() => {
+                      const Icon = ICONS[p.icon];
+                      return <Icon className="h-5 w-5" />;
+                    })()}
+                  </IconTile>
+                )}
                 <div className="min-w-0">
-                  <h3 className="text-lg font-bold leading-snug text-slate-900">{p.title}</h3>
+                  <h3 className="text-title text-slate-900">{p.title}</h3>
                   {p.meta && <MetaRow meta={p.meta} />}
                 </div>
               </div>
@@ -104,7 +124,7 @@ export default function CourseProjects({
                   ))}
                 </ul>
               )}
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">
+              <p className={`mt-3 text-body-sm text-slate-600 ${p.features?.length ? "" : "mb-5"}`}>
                 <Rich text={p.description} />
               </p>
               {p.features && p.features.length > 0 && (

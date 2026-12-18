@@ -4,7 +4,6 @@ interface TeleCRMField {
     name?: string;
     email?: string;
     phone: string;
-    source?: string;
     [key: string]: any;
 }
 
@@ -13,7 +12,6 @@ interface TeleCRMPayload {
     actions: any[];
 }
 
-/** Keys must match the API names under Lead Fields in TeleCRM, which ignores fields it doesn't have. */
 export interface TeleCRMExtraFields {
     lead_type?: string;
     course_interest?: string;
@@ -38,10 +36,29 @@ export interface TeleCRMExtraFields {
     payment_failure_reason?: string;
 }
 
-/** Temporary: send a field under the name of one that already exists in TeleCRM. */
-const CRM_FIELD_NAMES: Partial<Record<keyof TeleCRMExtraFields, string>> = {
-    lead_type: 'lead-type',
-    workshop_topic: 'Webinar Topic',
+/** API names from Lead Fields in TeleCRM. They must match exactly, or the value isn't saved. */
+const CRM_FIELD_NAMES: Record<keyof TeleCRMExtraFields, string> = {
+    lead_type: 'Lead Type',
+    course_interest: 'Course Interest',
+    current_status: 'Current Status',
+    start_timeline: 'Start Timeline',
+    message: 'Message',
+    page_slug: 'Page Slug',
+    landing_page_url: 'Landing page url',
+    referrer_url: 'Referrer url',
+    utm_source: 'utm source',
+    utm_medium: 'utm medium',
+    utm_campaign: 'utm campaign',
+    utm_content: 'utm content',
+    utm_term: 'utm term',
+    workshop_topic: 'Workshop Topic',
+    payment_status: 'Payment Status',
+    payment_amount: 'Payment Amount',
+    payment_method: 'Payment Method',
+    payment_id: 'Payment Id',
+    order_id: 'Order Id',
+    payment_date: 'Payment Date',
+    payment_failure_reason: 'Payment Failure Reason',
 };
 
 /** Blanks are left out so a later form can't wipe what an earlier one saved on the same lead. */
@@ -49,7 +66,7 @@ function filledFields(extra: TeleCRMExtraFields = {}): Record<string, string> {
     return Object.fromEntries(
         Object.entries(extra)
             .map(([key, value]) => [
-                CRM_FIELD_NAMES[key as keyof TeleCRMExtraFields] || key,
+                CRM_FIELD_NAMES[key as keyof TeleCRMExtraFields],
                 value == null ? '' : String(value).trim(),
             ])
             .filter(([, value]) => value),
@@ -90,7 +107,7 @@ export async function pushLeadToTeleCRM(leadData: {
             // drops the lead while the visitor still sees a success state.
             ...(leadData.email ? { email: leadData.email } : {}),
             phone: cleanPhone,
-            source: leadData.source,
+            'Lead Source': leadData.source,
             status: 'Fresh', // Recommended for new leads to show up in the dashboard
         },
         actions: [],

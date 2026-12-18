@@ -13,7 +13,7 @@ export const softwareTestingLandingPage: CourseLandingPage = {
     hero: {
         heading: { lead: 'Start your career', main: 'Software Testing', tail: 'even if you are new to coding' },
         subheading: [
-            'Learn how to test apps and websites step by step. You get live classes with a mentor, class recordings, real practice projects, a guaranteed internship, mock interviews and help finding a job.',
+            'Learn how to test apps and websites step by step. You get live classes with a mentor, class recordings, real practice projects, an internship, mock interviews and help finding a job.',
         ],
         bullets: [
             ['No coding needed to start'],
@@ -22,7 +22,7 @@ export const softwareTestingLandingPage: CourseLandingPage = {
         ],
         trustStrip: [
             'Live classes and recordings',
-            'Guaranteed internship',
+            'Internship',
             'Beginner friendly',
             'Mock interviews and job support',
             'EMI options',
@@ -166,7 +166,7 @@ export const softwareTestingLandingPage: CourseLandingPage = {
             },
             {
                 icon: 'internship',
-                title: 'Guaranteed internship',
+                title: 'Internship',
                 body: [
                     'Get work experience through an internship, plus help with your resume and practice interviews, both technical and HR.',
                 ],
@@ -197,7 +197,7 @@ export const softwareTestingLandingPage: CourseLandingPage = {
         },
         {
             question: 'Do I get an internship and placement help?',
-            answer: ['Yes. The program includes a guaranteed internship, practice projects, mock interviews and placement assistance.'],
+            answer: ['Yes. The program includes an internship, practice projects, mock interviews and placement assistance.'],
         },
         {
             question: 'What will I learn?',

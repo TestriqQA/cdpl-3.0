@@ -11,8 +11,8 @@ import {
   validatePhone,
   validateFullName as validateFullNameLib
 } from '@/lib/form-validation';
-import { ArrowRight, Briefcase, CheckCircle2, Mail, User, Video, Wallet, Zap } from 'lucide-react';
-import Link from 'next/link';
+import { COURSE_CATEGORIES } from '@/data/courses/registry';
+import { ArrowRight, CheckCircle2, ChevronDown, GraduationCap, Mail, User, Wallet, Zap } from 'lucide-react';
 
 /**
  * HomeFinalCtaSection - Strong Call to Action
@@ -20,13 +20,12 @@ import Link from 'next/link';
  * Final conversion section with lead form, in the homepage's own style.
  */
 
-// Same four benefits as before, each with a solid icon tile like the hero stats.
 const BENEFITS = [
-  { text: 'Start learning within 48 hours', Icon: Zap, tile: 'bg-brand' },
-  { text: 'Live interactive classes with experts', Icon: Video, tile: 'bg-blue-600' },
-  { text: 'Placement support', Icon: Briefcase, tile: 'bg-emerald-600' },
-  { text: 'Flexible payment options available', Icon: Wallet, tile: 'bg-indigo-600' },
+  { text: 'Start learning within 48 hours', Icon: Zap },
+  { text: 'Flexible payment options available', Icon: Wallet },
 ];
+
+const COURSE_OPTIONS = [...new Set(Object.values(COURSE_CATEGORIES).map((c) => c.name))];
 
 export default function HomeFinalCtaSection() {
   const [formData, setFormData] = useState({
@@ -34,6 +33,8 @@ export default function HomeFinalCtaSection() {
     email: '',
     phone: '',
   });
+
+  const [course, setCourse] = useState('');
 
   const [errors, setErrors] = useState({
     fullName: '', // Changed from 'name' to 'fullName' for API consistency
@@ -106,6 +107,7 @@ export default function HomeFinalCtaSection() {
         },
         body: JSON.stringify({
           ...formData,
+          ...(course && { interest: course }),
           source: 'Home Page - Get Started Section',
         }),
       });
@@ -119,6 +121,7 @@ export default function HomeFinalCtaSection() {
           email: '',
           phone: ''
         });
+        setCourse('');
 
         // Only once the API has accepted the lead. The failure paths are
         // untouched, so a rejected submit leaves the visitor on the form.
@@ -154,57 +157,40 @@ export default function HomeFinalCtaSection() {
   };
 
   return (
-    // Same visual language as the homepage hero and section headers: light
-    // slate/blue wash with soft orange and blue glows, an orange label pill,
-    // dark heading with the key word in brand orange, solid icon tiles,
-    // white cards and a brand-orange primary action.
     <section
-      className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50 py-12 lg:py-16"
+      className="bg-white pb-14 lg:pb-20"
       aria-labelledby="final-cta-heading"
     >
-      <div aria-hidden="true" className="pointer-events-none absolute -left-24 top-10 h-96 w-96 rounded-full bg-gradient-to-br from-orange-200 to-orange-100 opacity-40 blur-3xl" />
-      <div aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-0 h-96 w-96 rounded-full bg-gradient-to-tr from-blue-200 to-blue-100 opacity-30 blur-3xl" />
-
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Copy */}
           <div className="text-center lg:col-span-7 lg:text-left">
-            <span className="inline-block rounded-full bg-orange-100 px-4 py-2 text-sm font-semibold text-brand">
-              Get Started
-            </span>
-            <h2 id="final-cta-heading" className="mt-4 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl lg:text-5xl">
-              Ready to <span className="text-brand">Transform</span> Your Career?
+            <h2 id="final-cta-heading" className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
+              Ready to <span className="text-brand">Start</span> Learning?
             </h2>
             <p className="mt-4 text-lg text-gray-600">
-              Join learners who have successfully launched their careers in Software Testing, Data Science, and AI/ML with CDPL&apos;s industry-ready training.
+              Talk to our team about courses in Software Testing, Data Science, and AI/ML, and find the one that fits you.
             </p>
 
             <ul className="mt-8 grid gap-3 text-left sm:grid-cols-2">
-              {BENEFITS.map(({ text, Icon, tile }) => (
+              {BENEFITS.map(({ text, Icon }) => (
                 <li
                   key={text}
-                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white/80 p-3 shadow-sm backdrop-blur-sm transition hover:shadow-md"
+                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 shadow-sm"
                 >
-                  <span className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg ${tile} text-white shadow-md`} aria-hidden="true">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#e1ecfa] text-navy" aria-hidden="true">
                     <Icon className="h-5 w-5" />
                   </span>
                   <span className="text-sm font-semibold text-slate-800">{text}</span>
                 </li>
               ))}
             </ul>
-
-            <Link
-              href="/courses"
-              className="mt-8 inline-flex items-center gap-2 rounded-xl border-2 border-gray-200 bg-white px-6 py-3 font-bold text-gray-800 shadow-md transition-all duration-300 hover:border-brand hover:text-brand"
-            >
-              Explore courses <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
           </div>
 
           {/* Lead form, styled like the hero's "Talk to an Advisor" card */}
-          <div ref={formRef} className="rounded-2xl border border-slate-200 bg-white/95 p-6 shadow-2xl backdrop-blur-xl sm:p-8 lg:col-span-5">
+          <div ref={formRef} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xl sm:p-8 lg:col-span-5">
             <div className="mb-6">
-              <h3 className="text-2xl font-bold text-gray-900">Get Started Today</h3>
+              <h3 className="text-2xl font-bold text-slate-900">Get Started Today</h3>
               <p className="mt-1 text-sm text-gray-600">
                 Fill the form below and our team will contact you within 24 hours.
               </p>
@@ -235,7 +221,7 @@ export default function HomeFinalCtaSection() {
                     onChange={handleChange}
                     onBlur={() => validateFullName(formData.fullName)}
                     required
-                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.fullName ? 'border-red-500' : 'border-gray-300'}`}
+                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-navy ${errors.fullName ? 'border-red-500' : 'border-gray-300'}`}
                     placeholder="Enter your full name"
                     style={{ color: '#1e293b' }}
                   />
@@ -254,7 +240,7 @@ export default function HomeFinalCtaSection() {
                     onChange={handleChange}
                     onBlur={() => validateEmail(formData.email)}
                     required
-                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-orange-500 ${errors.email ? 'border-red-500' : 'border-gray-300'}`}
+                    className={`w-full rounded-lg border py-3 pl-10 pr-4 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-navy ${errors.email ? 'border-red-500' : 'border-gray-300'}`}
                     placeholder="Enter your email address"
                     style={{ color: '#1e293b' }}
                   />
@@ -280,6 +266,26 @@ export default function HomeFinalCtaSection() {
                 {errors.phone && <p className="mt-1 text-xs text-red-500">{errors.phone}</p>}
               </div>
 
+              <div>
+                <label htmlFor="home-cta-course" className="mb-1 block text-sm font-medium text-gray-700">Course (optional)</label>
+                <div className="relative">
+                  <GraduationCap className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
+                  <select
+                    id="home-cta-course"
+                    name="course"
+                    value={course}
+                    onChange={(e) => setCourse(e.target.value)}
+                    className={`w-full appearance-none rounded-lg border border-gray-300 bg-white py-3 pl-10 pr-10 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-navy ${course ? 'text-slate-800' : 'text-gray-500'}`}
+                  >
+                    <option value="">Not sure yet</option>
+                    {COURSE_OPTIONS.map((name) => (
+                      <option key={name} value={name}>{name}</option>
+                    ))}
+                  </select>
+                  <ChevronDown className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-gray-400" />
+                </div>
+              </div>
+
               <button
                 type="submit"
                 disabled={isSubmitting}
@@ -298,15 +304,6 @@ export default function HomeFinalCtaSection() {
                 )}
               </button>
             </form>
-
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-gray-200 pt-5 text-sm text-gray-600">
-              {['100% Privacy', 'No Spam', 'Quick Response'].map((t) => (
-                <span key={t} className="flex items-center gap-1.5">
-                  <CheckCircle2 className="h-4 w-4 text-green-600" />
-                  {t}
-                </span>
-              ))}
-            </div>
           </div>
         </div>
       </div>
@@ -341,8 +338,8 @@ export default function HomeFinalCtaSection() {
           transition: all 0.3s ease !important;
         }
         .phone-input-container .PhoneInputInput:focus {
-          border-color: #f97316 !important;
-          box-shadow: 0 0 0 2px #ffedd5 !important;
+          border-color: #193d6d !important;
+          box-shadow: 0 0 0 2px rgba(25, 61, 109, 0.15) !important;
         }
         .phone-input-container.error .PhoneInputCountry,
         .phone-input-container.error .PhoneInputInput {

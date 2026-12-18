@@ -5,7 +5,6 @@ import { Check, Loader2, LockKeyhole } from 'lucide-react';
 import styles from './landing.module.css';
 import {
     FORM_COPY,
-    WORKSHOP_LIST_PRICE_RUPEES,
     WORKSHOP_PAGES,
     WORKSHOP_PRICE_RUPEES,
     WORKSHOP_TRACK_OPTIONS,
@@ -380,14 +379,7 @@ export default function WorkshopCheckoutForm({ pageSlug }: { pageSlug: string })
                         <p className="text-sm text-blue-100/70">Total</p>
                         <p className="text-xs text-blue-100/60">One-time fee</p>
                     </div>
-                    <p className="flex items-baseline gap-2.5">
-                        <s className="text-xl font-semibold text-blue-100/60 decoration-2">
-                            <span className="sr-only">Original price </span>₹{WORKSHOP_LIST_PRICE_RUPEES}
-                        </s>
-                        <span className={`${styles.display} text-4xl font-extrabold text-white`}>
-                            <span className="sr-only">Now </span>₹{WORKSHOP_PRICE_RUPEES}
-                        </span>
-                    </p>
+                    <p className={`${styles.display} text-4xl font-extrabold text-white`}>₹{WORKSHOP_PRICE_RUPEES}</p>
                 </div>
 
                 <div className="relative mt-6 flex flex-wrap gap-2">

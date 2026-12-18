@@ -102,10 +102,11 @@ interface ReviewsMarqueeProps {
   initialReviews?: Review[];
   initialTotal?: string;
   initialRating?: string;
+  countLabel?: string;
 }
 
 // initialTotal/initialRating are kept for callers; totals come from the site-wide live stats.
-export default function ReviewsMarquee({ initialReviews }: ReviewsMarqueeProps) {
+export default function ReviewsMarquee({ initialReviews, countLabel = 'Verified Reviews' }: ReviewsMarqueeProps) {
   const [reviews, setReviews] = useState<Review[]>(initialReviews || []);
   const [loading, setLoading] = useState(!initialReviews);
 
@@ -171,7 +172,7 @@ export default function ReviewsMarquee({ initialReviews }: ReviewsMarqueeProps) 
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-green-500"></span>
             </span>
             <span className="text-xs font-bold text-slate-600 uppercase tracking-widest">
-              <SiteStat k="reviews" /> Verified Reviews
+              <SiteStat k="reviews" /> {countLabel}
             </span>
           </div>
         </div>
