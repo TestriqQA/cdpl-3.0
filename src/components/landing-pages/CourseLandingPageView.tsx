@@ -191,7 +191,7 @@ export default function CourseLandingPageView({ page, reviews }: { page: CourseL
                         <p className="mt-2 text-center text-lg text-slate-600">Reviews left by CDPL students on Google.</p>
                     </div>
                     <div className="mt-8">
-                        <ReviewsMarquee initialReviews={reviews} />
+                        <ReviewsMarquee initialReviews={reviews} countLabel="Google Reviews" />
                     </div>
                 </section>
             )}
