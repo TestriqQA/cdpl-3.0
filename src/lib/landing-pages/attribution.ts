@@ -118,25 +118,28 @@ export function isPostRegistration(): boolean {
 }
 
 const PENDING_PAYMENT_KEY = 'cdpl_ws_pending_payment';
+const PENDING_PAYMENT_TTL_MS = 60 * 60 * 1000;
 
 export interface PendingPayment {
     orderId: string;
     track: string;
     startedAt: number;
     gaServerPurchase?: boolean;
-    redirected?: boolean;
+    redirects?: number;
 }
 
+/** In localStorage because a payer can come back from the UPI app to a new or reloaded tab. */
 export function savePendingPayment(data: PendingPayment) {
     try {
-        sessionStorage.setItem(PENDING_PAYMENT_KEY, JSON.stringify(data));
+        localStorage.setItem(PENDING_PAYMENT_KEY, JSON.stringify(data));
     } catch {}
 }
 
 export function readPendingPayment(): PendingPayment | null {
     try {
-        const raw = sessionStorage.getItem(PENDING_PAYMENT_KEY);
-        return raw ? JSON.parse(raw) : null;
+        const raw = localStorage.getItem(PENDING_PAYMENT_KEY);
+        const pending: PendingPayment | null = raw ? JSON.parse(raw) : null;
+        return pending && Date.now() - pending.startedAt < PENDING_PAYMENT_TTL_MS ? pending : null;
     } catch {
         return null;
     }
@@ -144,7 +147,7 @@ export function readPendingPayment(): PendingPayment | null {
 
 export function clearPendingPayment() {
     try {
-        sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+        localStorage.removeItem(PENDING_PAYMENT_KEY);
     } catch {}
 }
 

@@ -13,7 +13,7 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
     hero: {
         heading: { lead: 'Start your career', main: 'Data Science and AI', tail: 'one step at a time' },
         subheading: [
-            'Learn how to read, clean and analyse data to solve real business problems. You get live classes with a mentor, class recordings, hands-on projects, a guaranteed internship and help finding a job.',
+            'Learn how to read, clean and analyse data to solve real business problems. You get live classes with a mentor, class recordings, hands-on projects, an internship and help finding a job.',
         ],
         bullets: [
             ['Starts from the basics'],
@@ -22,7 +22,7 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
         ],
         trustStrip: [
             'Live classes and recordings',
-            'Guaranteed internship',
+            'Internship',
             'Hands-on projects',
             'Interview and job support',
             'EMI options',
@@ -167,7 +167,7 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
             },
             {
                 icon: 'internship',
-                title: 'Guaranteed internship',
+                title: 'Internship',
                 body: [
                     'Get work experience through an internship, plus help with your resume, mock interviews and placement assistance.',
                 ],
@@ -198,7 +198,7 @@ export const dataScienceAiLandingPage: CourseLandingPage = {
         },
         {
             question: 'Do I get an internship and placement support?',
-            answer: ['Yes. You get a guaranteed internship, hands-on projects, mock interviews and placement assistance.'],
+            answer: ['Yes. You get an internship, hands-on projects, mock interviews and placement assistance.'],
         },
         {
             question: 'What will I learn?',
