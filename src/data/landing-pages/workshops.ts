@@ -3,7 +3,6 @@ import type { LandingPageFaq, LandingPageOption } from './types';
 /** Off: workshop pages return 404 and course pages skip the workshop offer after the form. */
 export const WORKSHOPS_LIVE = true;
 export const WORKSHOP_PRICE_RUPEES = 99;
-export const WORKSHOP_LIST_PRICE_RUPEES = 999;
 
 export interface WorkshopPage {
     slug: string;

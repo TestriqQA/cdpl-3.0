@@ -14,7 +14,6 @@ export function getCourseLandingPage(slug: string): CourseLandingPage | undefine
 export type { CourseLandingPage, RichText, LandingPageOption, OutcomeIcon } from './types';
 export { START_TIMELINE_OPTIONS, FORM_COPY } from './shared';
 export {
-    WORKSHOP_LIST_PRICE_RUPEES,
     WORKSHOP_PAGES,
     WORKSHOP_PRICE_RUPEES,
     WORKSHOP_SLOT_OPTIONS,
