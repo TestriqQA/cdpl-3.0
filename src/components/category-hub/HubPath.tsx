@@ -24,7 +24,7 @@ export default function HubPath({ id, tone, data, sourceName }: SectionProps<Hub
           >
             <span
               aria-hidden="true"
-              className="flex h-10 w-10 items-center justify-center rounded-xl bg-slate-900 text-sm font-bold text-white"
+              className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy text-sm font-bold text-white"
             >
               {String(i + 1).padStart(2, "0")}
             </span>

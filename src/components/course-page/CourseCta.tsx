@@ -5,7 +5,7 @@ import { GRID_GAP, SPACE, TONE_BG, type Tone } from "./parts/Section";
 import type { CourseCta as Cta } from "@/types/course-page";
 
 /**
- * Closing band in two tones: an orange top with the ask, and a black base
+ * Closing band in two tones: an orange top with the ask, and a navy base
  * with the highlights and location line (shown only when the course has them).
  */
 export default function CourseCta({
@@ -48,9 +48,9 @@ export default function CourseCta({
             </div>
           </div>
 
-          {/* Black base: what you get, where we are */}
+          {/* Navy base: what you get, where we are */}
           {!!(data.highlights?.length || data.footnotes?.length) && (
-            <div className="bg-slate-950 px-6 py-8 sm:px-10">
+            <div className="bg-navy px-6 py-8 sm:px-10">
               {data.highlights && data.highlights.length > 0 && (
                 <ul className={`grid ${GRID_GAP} sm:grid-cols-3`}>
                   {data.highlights.map(({ icon, title, description }) => {
@@ -63,7 +63,7 @@ export default function CourseCta({
                         <div>
                           <p className="font-semibold">{title}</p>
                           {description && (
-                            <p className="text-sm text-slate-400">
+                            <p className="text-sm text-blue-100">
                               <Rich text={description} />
                             </p>
                           )}
@@ -75,7 +75,7 @@ export default function CourseCta({
               )}
 
               {data.footnotes && data.footnotes.length > 0 && (
-                <ul className="mt-6 flex flex-col items-center justify-center gap-3 text-sm text-slate-400 sm:flex-row sm:gap-6">
+                <ul className="mt-6 flex flex-col items-center justify-center gap-3 text-sm text-blue-100 sm:flex-row sm:gap-6">
                   {data.footnotes.map(({ icon, text }) => {
                     const Icon = ICONS[icon];
                     return (

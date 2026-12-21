@@ -187,6 +187,10 @@ export const softwareTestingHub: CategoryHubContent = {
     image: "/og-images/courses-software-testing-course-og.png",
   },
 
+  heroImage: {
+    src: "/events/exploring-career-opportunities-as-a-software-test-engineer-a-roadmap-for-success/exploring-career-opportunities-roadmap.jpg",
+    alt: "CDPL speaker presenting to students at a session on software testing careers",
+  },
   hero: {
     breadcrumb: "Software Testing",
     badges: [
@@ -202,8 +206,6 @@ export const softwareTestingHub: CategoryHubContent = {
     },
     subtitle:
       "Become a Job-Ready QA Professional. Master Manual & Automation Testing (Selenium, Playwright, API) with industry-expert mentors. Placement Support, ISTQB-aligned training, and real-time projects.",
-    description:
-      "CDPL’s Software Testing program covers Manual Testing, Test Automation (Selenium, Playwright), API testing with Postman and REST-assured, performance testing using JMeter, test automation frameworks, CI/CD integration for test pipelines, and ISTQB-aligned test practices. The curriculum is tailored for beginners and working professionals aiming for QA Engineer, Test Analyst, and SDET roles.",
     ctas: [
       { label: "Download Brochure", kind: "brochure", primary: true },
       { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
@@ -224,61 +226,78 @@ export const softwareTestingHub: CategoryHubContent = {
     eyebrow: "Software Testing & Quality Assurance",
     heading: "Expert [[Software Testing Training]]",
     intro:
-      "Industry-ready Software Testing course designed to bridge the gap between education and employment. Master Manual Testing, Automation (Selenium, Java, API), and Performance testing with Job Placement assistance.",
+      "Six skills from our Manual Testing, Automation (Selenium, Java, API) and Database courses. Every point here comes straight from the course syllabus.",
+    // Points are taken from the course syllabi in src/data/courses.
     cards: [
-      {
-        icon: "barChart",
-        title: "Test Reporting & Metrics",
-        description:
-          "Learn to design meaningful test reports, dashboards and QA metrics (pass rate, defect density, MTTR) that demonstrate product quality and guide release decisions.",
-      },
-      {
-        icon: "database",
-        title: "Test Data Management & Environment Setup",
-        description:
-          "Master strategies for creating, masking, and managing test data, provisioning test environments, and using containers/VMs for reproducible QA — essential skills for reliable integration and system testing.",
-      },
       {
         icon: "brain",
         title: "Test Strategy & Test Design",
-        description:
-          "Understand black-box & white-box techniques, risk-based testing, BDD/TDD approaches, and how to craft scalable test cases and test suites that reduce defects and speed up delivery.",
+        description: "Learn to choose what to test and write test cases that catch real defects.",
+        points: [
+          "Equivalence partitioning and boundary value analysis",
+          "Decision tables and state transition testing",
+          "Requirements traceability matrix (RTM)",
+        ],
+        course: "/courses/software-testing-course/manual-testing-course",
       },
       {
-        icon: "trendingUp",
-        title: "Performance & Load Testing",
-        description:
-          "Integrate performance testing into the CI pipeline using industry tools and approaches to detect bottlenecks, optimize throughput and ensure SLAs — covering load, stress and endurance testing best practices.",
+        icon: "barChart",
+        title: "Test Reporting & Metrics",
+        description: "Log bugs clearly and show how a release is doing in numbers a team can act on.",
+        points: [
+          "Bug reports with severity, priority and evidence",
+          "Defect density, test coverage and pass/fail rates",
+          "Projects, sprints and test cases in Jira and TestRail",
+        ],
+        tools: ["Jira", "TestRail", "Zephyr"],
+        course: "/courses/software-testing-course/manual-testing-course",
       },
       {
-        icon: "users",
-        title: "Stakeholder Communication for QA",
-        description:
-          "Learn to translate technical test results into business-impact narratives for PMs and execs, enabling better risk decisions and faster go/no-go calls.",
-      },
-      {
-        icon: "briefcase",
-        title: "Real-World QA Projects",
-        description:
-          "Work on production-like projects: web & mobile testing, API automation, end-to-end pipelines and regression suites — build a portfolio that hiring managers actually look for in QA roles.",
+        icon: "database",
+        title: "Test Data & Database Checks",
+        description: "Use SQL to set up test data and confirm the backend saved what the screen shows.",
+        points: [
+          "SELECT, INSERT, UPDATE and DELETE for testing",
+          "Joins that check data across tables",
+          "Keys, constraints and COMMIT/ROLLBACK to keep data clean",
+        ],
+        tools: ["MySQL"],
+        course: "/courses/software-testing-course/dbms-course",
       },
       {
         icon: "zap",
         title: "Test Automation & Frameworks",
-        description:
-          "Hands-on automation with Selenium, Playwright, Cypress and API automation (Postman / REST-assured) plus designing maintainable test frameworks, page objects, and CI/CD test pipelines.",
+        description: "Go from a first Selenium script to a full framework you build yourself.",
+        points: [
+          "Selenium WebDriver with Java or Python",
+          "TestNG and PyTest, with parallel runs",
+          "Page Object Model and a hybrid framework",
+        ],
+        tools: ["Selenium", "Java", "Python", "Git"],
+        course: "/courses/software-testing-course/automation-testing-course",
+      },
+      {
+        icon: "briefcase",
+        title: "Real-World QA Projects",
+        description: "Test applications from different industries and keep the work for your portfolio.",
+        points: [
+          "E-commerce site: registration, cart, checkout and payment",
+          "Banking app: writing and running test cases",
+          "Healthcare mobile app: defect reports and retesting",
+        ],
+        tools: ["Jira", "Postman"],
+        course: "/courses/software-testing-course/manual-testing-course",
       },
       {
         icon: "award",
         title: "Certification & Interview Prep",
-        description:
-          "Prepare for ISTQB and job interviews with curated practice problems, mock interviews, and role-specific interview kits focused on automation engineers and SDET positions.",
-      },
-      {
-        icon: "shield",
-        title: "Security & QA Best Practices",
-        description:
-          "Cover security testing fundamentals, common vulnerabilities, and QA-oriented secure coding checks to help teams ship safer software while meeting compliance and governance needs.",
+        description: "Prepare for the ISTQB Foundation exam and for QA interviews.",
+        points: [
+          "ISTQB-aligned syllabus",
+          "5+ mock interviews with feedback",
+          "50+ common interview questions and answers",
+        ],
+        course: "/courses/software-testing-course/manual-testing-course",
       },
     ],
     outro: "Ready to launch your QA career or level up as an SDET?",
@@ -303,7 +322,6 @@ export const softwareTestingHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses", title: "View All Courses" },
   },
 
   // The old hub showed every course's full module list in tabs. That syllabus
@@ -372,79 +390,63 @@ export const softwareTestingHub: CategoryHubContent = {
     heading: "Real Results From [[Software Testing Professionals]]",
     intro:
       "Join thousands of QA engineers and testers who accelerated their careers with our comprehensive Software Testing training — mastering manual & automated testing, test design, and modern QA tools.",
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "2,000+", label: "QA Graduates" },
-          { value: "40%", label: "Avg. Salary Increase" },
-          { value: "Live", label: "Mentor-Led Classes" },
-        ],
-      },
-    ],
-    outro: "**Start Your QA Career** — join our next Software Testing cohort and become job-ready.",
-    ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
-  projects: {
+  // Scenarios, tools, length and deliverables come from the project sections of
+  // the course pages in src/data/courses. The photos are stock (Unsplash)
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Industry-Level [[Software Testing Projects]] for Portfolio",
-    intro: "Apply your learning through practical, industry-relevant projects that strengthen your portfolio.",
+    intro:
+      "Three projects from our courses, with what you test, the tools you use and the work you keep to show in interviews.",
     items: [
       {
-        icon: "shoppingCart",
         title: "E-Commerce Platform Testing",
-        description: "Complete testing of an e-commerce application including manual and automation testing.",
-        tags: ["Manual Testing", "Selenium", "Test Case Design", "Bug Reporting"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "lock",
-        title: "Banking Application QA",
-        description: "Security and performance testing of a banking application.",
-        tags: ["Security Testing", "Performance Testing", "API Testing", "Database Testing"],
-        meta: "Advanced",
-      },
-      {
-        icon: "smartphone",
-        title: "Mobile App Testing Suite",
-        description: "Comprehensive testing of a mobile application across multiple devices.",
-        tags: ["Mobile Testing", "Appium", "Cross-Platform Testing", "Device Testing"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "gitBranch",
-        title: "CI/CD Pipeline Implementation",
-        description: "Set up automated testing in a CI/CD pipeline with Jenkins.",
-        tags: ["Automation Testing", "Jenkins", "Git Integration", "Test Reporting"],
-        meta: "Advanced",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Transform from a learner to a job-ready QA professional with hands-on testing and automation experience.",
-      },
-      {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description: "Build professional-grade QA artifacts and test suites that demonstrate your hands-on expertise.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Work on projects that mirror real enterprise QA scenarios across fintech, e-commerce, and mobile.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss real test strategies, automation frameworks and CI/CD integration during interviews.",
-          },
+        meta: "Retail · 2–3 weeks · Intermediate",
+        description:
+          "Test an online store the way a customer uses it: search, cart, checkout, payments, refunds and order tracking, on web and mobile.",
+        deliverables: [
+          "Test cases for the full buying journey",
+          "Cross-browser and responsive test results",
+          "Defect reports with evidence and priority",
         ],
+        tools: ["Jira", "Postman", "BrowserStack"],
+        image: {
+          src: "/images/projects/ecommerce-testing.webp",
+          alt: "Shopper paying online with a bank card on a laptop",
+        },
+      },
+      {
+        title: "Banking Application QA",
+        meta: "Finance · 3–4 weeks · Advanced",
+        description:
+          "Check secure logins, fund transfers, KYC and statements through both the screens and the API behind them.",
+        deliverables: [
+          "Risk-based test scenarios",
+          "A traceability matrix linking tests to requirements",
+          "API tests for login and fund transfer",
+        ],
+        tools: ["TestRail", "Postman", "Swagger"],
+        image: {
+          src: "/images/projects/banking-app-testing.webp",
+          alt: "Money transfer screen in a banking app on a phone",
+        },
+      },
+      {
+        title: "Automation Framework with CI/CD Pipeline",
+        meta: "Retail · Web automation",
+        description:
+          "Automate login, cart, payment and checkout with Selenium and TestNG, then have Jenkins run the tests for you.",
+        deliverables: [
+          "A Page Object Model framework in your own Git repository",
+          "Cross-browser tests with API and database checks",
+          "Jenkins results and test reports",
+        ],
+        tools: ["Selenium", "Java", "TestNG", "Jenkins"],
+        image: {
+          src: "/images/projects/test-automation-framework.webp",
+          alt: "Code open in an editor on a laptop",
+        },
       },
     ],
   },
