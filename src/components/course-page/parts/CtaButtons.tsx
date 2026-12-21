@@ -17,14 +17,14 @@ const EMAIL = "mailto:contact@cinutedigital.com";
 export const WHATSAPP = WHATSAPP_URL;
 
 // Orange is kept for the hero and the closing band; buttons inside the body
-// sections are dark/neutral so the page isn't orange from top to bottom.
+// sections are navy/neutral so the page isn't orange from top to bottom.
 const STYLES = {
   brand: {
     primary: "bg-brand text-white shadow-md shadow-orange-200 hover:brightness-95",
     secondary: "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
   },
   neutral: {
-    primary: "bg-slate-900 text-white shadow-sm hover:bg-slate-800",
+    primary: "bg-navy text-white shadow-sm hover:brightness-125",
     secondary: "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
   },
   band: {
