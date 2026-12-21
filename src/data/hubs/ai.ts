@@ -61,6 +61,10 @@ export const aiHub: CategoryHubContent = {
     image: "/og-images/courses-artificial-intelligence-courses-og.webp",
   },
 
+  heroImage: {
+    src: "/events/industrial-visit-thakur-college-of-science-commerce/thakur-college-program.jpg",
+    alt: "Students in a session around a screen at CDPL",
+  },
   hero: {
     breadcrumb: "Artificial Intelligence",
     badges: [
@@ -72,8 +76,6 @@ export const aiHub: CategoryHubContent = {
     h1: "Master [[Artificial Intelligence]] & Machine Learning - Build intelligent systems",
     subtitle:
       "Industry-ready AI training with hands-on projects using Python, NumPy, Pandas, scikit-learn, TensorFlow and PyTorch. Learn NLP, computer vision, deep learning, model evaluation, explainability, deployment and MLOps. Build a strong AI portfolio and receive placement support for Data Scientist, ML Engineer and AI Research roles.",
-    description:
-      "CDPL's Artificial Intelligence program covers fundamentals of AI and ML, Python for data science, supervised and unsupervised learning, deep learning with TensorFlow and PyTorch, NLP and computer vision, model evaluation and explainability, model deployment, MLOps, and ethical AI practices. The curriculum is designed for beginners and working professionals aiming for Data Scientist, ML Engineer, and AI Research roles.",
     ctas: [
       { label: "Download Brochure", kind: "brochure", primary: true },
       { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
@@ -93,61 +95,76 @@ export const aiHub: CategoryHubContent = {
     eyebrow: "Artificial Intelligence",
     heading: "Build & Deploy [[Cutting-Edge AI Systems]]",
     intro:
-      "Learn practical AI and machine learning skills — from deep learning and NLP to MLOps and ethical AI — designed to help you ship real-world models and products.",
+      "Six skills from our Prompt Engineering with Generative AI course: AI and ML basics, generative AI, large language models, image, video and speech tools, prompting and responsible AI. Every point here comes straight from the course syllabus.",
+    // Points are taken from the course syllabus in src/data/courses/ai.
     cards: [
       {
         icon: "brain",
-        title: "Deep Learning & Neural Networks",
-        description:
-          "Master deep learning architectures (CNNs, RNNs, transformers) and practical techniques for training production-grade neural networks for vision, language and time-series tasks.",
-      },
-      {
-        icon: "cpu",
-        title: "Machine Learning & Model Engineering",
-        description:
-          "Build robust ML pipelines: feature engineering, model selection, evaluation, hyperparameter tuning and deployment best practices for reliable, scalable AI systems.",
-      },
-      {
-        icon: "lineChart",
-        title: "Data Science & Applied Analytics",
-        description:
-          "Learn end-to-end data science workflows — data cleaning, exploratory analysis, statistical inference and storytelling with data to drive AI product decisions.",
-      },
-      {
-        icon: "network",
-        title: "Natural Language Processing (NLP)",
-        description:
-          "Hands-on NLP with transformers, sequence models, fine-tuning large language models, embeddings and retrieval-augmented generation for search, chatbots and summarization.",
-      },
-      {
-        icon: "eye",
-        title: "Computer Vision & Perception",
-        description:
-          "Implement modern computer vision solutions: image classification, object detection, segmentation, and practical approaches for deploying visual AI in real-world applications.",
+        title: "AI & Machine Learning Foundations",
+        description: "Learn what AI is, how it differs from ML and deep learning, and where it is used.",
+        points: [
+          "AI vs. Machine Learning vs. Deep Learning",
+          "Supervised and unsupervised learning",
+          "Basics of neural networks",
+        ],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
       {
         icon: "zap",
-        title: "Generative AI & Foundation Models",
-        description:
-          "Explore generative models, diffusion models, fine-tuning strategies and creative AI workflows to build text, image and multimodal generation products.",
+        title: "Generative AI Concepts",
+        description: "See how generative AI creates new content and how it differs from traditional AI.",
+        points: [
+          "Foundational model families (LLMs, LIMs, LAMs)",
+          "Fine-tuning and transfer learning",
+          "Transformer architecture fundamentals",
+        ],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
       {
-        icon: "server",
-        title: "MLOps & Productionizing AI",
-        description:
-          "Operationalize models with CI/CD for ML, monitoring, model versioning, reproducible training, and scalable serving to keep AI systems healthy in production.",
+        icon: "network",
+        title: "Large Language Models",
+        description: "Understand how LLMs work and how the main models have evolved.",
+        points: [
+          "Zero-shot and few-shot prompting",
+          "Tokenization, embeddings and context windows",
+          "Chat and voice assistant use cases",
+        ],
+        tools: ["ChatGPT", "Claude", "Gemini"],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
+      },
+      {
+        icon: "eye",
+        title: "Image, Video & Speech AI Tools",
+        description: "Use AI tools that see, draw, speak and generate video.",
+        points: [
+          "Image processing and feature extraction",
+          "Large Image Models for image generation",
+          "Text-to-Speech and Speech-to-Text",
+        ],
+        tools: ["Stable Diffusion"],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
+      },
+      {
+        icon: "cpu",
+        title: "Prompt Engineering",
+        description: "Write prompts that work across different AI models, with hands-on practice.",
+        points: [
+          "Prompting foundations",
+          "Zero-shot, one-shot and few-shot techniques",
+          "Prompt design across different AI models",
+        ],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
       {
         icon: "award",
-        title: "AI Ethics, Safety & Responsible AI",
-        description:
-          "Design and deploy AI responsibly by learning fairness, interpretability, privacy-preserving techniques and governance practices for trustworthy AI systems.",
-      },
-      {
-        icon: "barChart",
-        title: "AI Product Design & KPI-Driven Outcomes",
-        description:
-          "Translate business goals into AI success metrics — define KPIs, run experiments, measure impact, and iterate product features driven by data and user feedback.",
+        title: "Responsible AI & Governance",
+        description: "Learn to use AI fairly and safely, with rules and checks in place.",
+        points: [
+          "Ethics and bias in AI models",
+          "Regulations and compliance",
+          "Human-in-the-loop and monitoring",
+        ],
+        course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
     ],
     outro: "Ready to accelerate your AI career and build impactful models?",
@@ -172,7 +189,6 @@ export const aiHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses" },
   },
 
   // The hub has one course, so the learning path is that course's four
@@ -214,88 +230,64 @@ export const aiHub: CategoryHubContent = {
     ctas: [{ label: "See the full Prompt Engineering syllabus", kind: "link", href: "/courses/artificial-intelligence-courses/prompt-engineering-course" }],
   },
 
-  // One stats row: the old page had two (here and under Career). The row kept is
-  // the site-wide one; the other's "92% placement rate", "800+ hiring partners"
-  // and "3,200+ trained" counts are claims BLG-205 removed everywhere else.
   testimonials: {
     eyebrow: "AI Student Success Stories",
     heading: "Real Results From [[Real Artificial Intelligence Professionals]]",
     intro:
       "Join AI practitioners who advanced their careers with our practical, industry-driven Artificial Intelligence & Machine Learning training. Learn MLOps, deep learning, large language models, and real-world deployment — designed to get you hired at top AI teams.",
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "{rating}", label: "Learner Rating" },
-          { value: "40%", label: "Avg. Salary Increase" },
-          { value: "Live", label: "Mentor-Led Classes" },
-        ],
-      },
-    ],
-    outro:
-      "**Start Your AI Career** — join our next Artificial Intelligence cohort: hands-on labs, LLM projects, and hiring support.",
-    ctas: [{ label: "Enroll in AI Program", kind: "enroll" }],
   },
 
-  projects: {
+  // Titles, tags and scenarios come from the projects section of the course page in src/data/courses/ai.
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Hands-On [[Projects]]",
-    intro: "Apply your learning through practical, industry-relevant projects that strengthen your portfolio.",
+    intro:
+      "Three projects from our Prompt Engineering course, with what you build, the techniques you use and the work you keep to show in interviews.",
     items: [
       {
-        icon: "activity",
-        title: "Predictive Maintenance",
-        description: "Predict equipment failure using time-series data and deep learning.",
-        tags: ["Time Series", "Deep Learning", "TensorFlow", "Python"],
-        meta: "Advanced",
-      },
-      {
-        icon: "users",
-        title: "Customer Churn Analysis",
-        description: "Identify and predict customers likely to leave a telecom company.",
-        tags: ["Classification", "Pandas", "Scikit-learn", "Statistics"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "image",
-        title: "Image Recognition System",
-        description: "Develop a deep learning model for image classification.",
-        tags: ["Deep Learning", "CNN", "Keras/PyTorch", "Computer Vision"],
-        meta: "Advanced",
-      },
-      {
-        icon: "trendingUp",
-        title: "Stock Price Forecasting",
-        description: "Use time-series models to predict future stock prices.",
-        tags: ["Time Series", "ARIMA", "LSTM", "Financial Data"],
-        meta: "Intermediate",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Transform from a learner to a job-ready AI professional with hands-on experience.",
-      },
-      {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description: "Build professional-grade AI solutions that demonstrate your expertise to potential employers and clients.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Work on projects based on real business scenarios from Fortune 500 companies across multiple industries.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss actual implementations in interviews with hands-on experience in model training, evaluation, and deployment.",
-          },
+        title: "Customer Support Copilot",
+        meta: "Customer support · Prompt engineering project",
+        description: "Build a retrieval-augmented assistant that cites sources and follows policy reliably.",
+        deliverables: [
+          "Answers with RAG citations",
+          "Policy guardrails and fallback prompts",
+          "Checks on the assistant's answers",
         ],
+        tools: ["Retrieval", "Eval Harness", "Moderator Layer"],
+        image: {
+          src: "/images/projects/support-copilot.webp",
+          alt: "Headset beside a laptop",
+        },
+      },
+      {
+        title: "AI Content Generator",
+        meta: "Content · Prompt engineering project",
+        description: "Generate long-form articles with sectioning, tone control and fact-checking cues.",
+        deliverables: [
+          "Chain-of-Thought prompt templates",
+          "Style and tone controls",
+          "Steps to reduce hallucinations",
+        ],
+        tools: ["Prompt Patterns", "LLM Eval"],
+        image: {
+          src: "/images/projects/ai-content.webp",
+          alt: "Laptop, notebook and coffee on a desk",
+        },
+      },
+      {
+        title: "Image Generation Tool",
+        meta: "Image generation · Prompt engineering project",
+        description: "Prompt a text-to-image model with style presets, seeds and safety filters.",
+        deliverables: [
+          "A dictionary of style prompts",
+          "Negative prompts",
+          "Seeds that reproduce the same result",
+        ],
+        tools: ["Text-to-Image", "Safety Guardrails", "Preset Library"],
+        image: {
+          src: "/images/projects/image-generation.webp",
+          alt: "Abstract computer-generated artwork",
+        },
       },
     ],
   },

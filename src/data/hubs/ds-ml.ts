@@ -154,6 +154,10 @@ export const dsMlHub: CategoryHubContent = {
     image: "/og-images/courses-ds-ml-courses-og.webp",
   },
 
+  heroImage: {
+    src: "/events/power-load-forecasting-using-machine-learning-short-term-training-program/power-load-forecasting.jpeg",
+    alt: "Participants at computers during a CDPL machine learning training program",
+  },
   hero: {
     breadcrumb: "Data Science",
     badges: [
@@ -167,8 +171,6 @@ export const dsMlHub: CategoryHubContent = {
     // quote as-is. The fee sentence is added with the fee table (R7).
     subtitle:
       "CDPL's data science courses teach **Python**, **statistics**, **SQL**, **machine learning**, **deep learning** and **generative AI** through live, mentor-led classes, online or at our Mira Road, Mumbai centre. Courses run from 20 to 255 hours. Every course includes real projects, a QR-verified certificate and placement support for Data Analyst, Data Scientist and ML Engineer roles.",
-    description:
-      "CDPL’s Data Science program covers Data Wrangling (Pandas, NumPy), Exploratory Data Analysis, Statistical Modeling, Supervised & Unsupervised Learning, Deep Learning (TensorFlow/PyTorch), NLP, Time Series, Model Deployment, MLOps, and SQL for data querying. The curriculum is designed for beginners and working professionals aiming for Data Scientist, ML Engineer, and Data Analyst roles.",
     // "Ready to talk" offer: the demo class. Upcoming demo dates join it once
     // batch dates are confirmed (C4-09).
     ctas: [
@@ -203,61 +205,79 @@ export const dsMlHub: CategoryHubContent = {
     eyebrow: "Data Science & ML Excellence",
     heading: "Become a Data Scientist - [[Build & Deploy Models]]",
     intro:
-      "Learn the full data science lifecycle: data engineering, modeling, evaluation, and production deployment. Projects, mentorship and career support included.",
+      "Six skills from our Machine Learning, Data Science and Generative AI courses, taught in Python with Power BI and Tableau. Every point here comes straight from the course syllabus.",
+    // Points are taken from the course syllabi in src/data/courses.
     cards: [
       {
         icon: "brain",
-        title: "Machine Learning Foundations",
-        description:
-          "Understand supervised & unsupervised learning, model selection, evaluation metrics, and build classical ML models (logistic regression, trees, SVMs) with hands-on labs.",
+        title: "Machine Learning Algorithms",
+        description: "Train and compare regression, classification and clustering models in Python.",
+        points: [
+          "Linear, polynomial, Ridge and Lasso regression",
+          "Logistic regression, KNN, decision trees and SVM",
+          "K-Means, hierarchical clustering, DBSCAN and PCA",
+        ],
+        tools: ["Python", "NumPy", "Pandas", "Scikit-learn"],
+        course: href("machine-learning-using-python"),
       },
       {
         icon: "database",
-        title: "Data Wrangling & Feature Engineering",
-        description:
-          "Master data cleaning, transformation, feature creation, and pipelines using pandas, SQL, and best practices to prepare production-grade datasets.",
-      },
-      {
-        icon: "barChart",
-        title: "Exploratory Data Analysis & Visualization",
-        description:
-          "Learn to analyze distributions, correlations, and communicate insights using Matplotlib, Seaborn and interactive dashboards to influence business decisions.",
-      },
-      {
-        icon: "brainCircuit",
-        title: "Deep Learning & Neural Networks",
-        description:
-          "Build, train and tune neural networks for image, text and tabular data using PyTorch/TensorFlow — covering CNNs, RNNs, transformers and best optimization practices.",
-      },
-      {
-        icon: "lineChart",
-        title: "Time Series & Forecasting",
-        description:
-          "Model time-dependent data with ARIMA, Prophet and modern deep learning approaches for robust forecasting and anomaly detection in real-world systems.",
-      },
-      {
-        icon: "rocket",
-        title: "Model Deployment & MLOps",
-        description:
-          "Deploy models to production with Docker, REST endpoints, CI/CD pipelines and monitor model performance using proper logging, retraining strategies and versioning.",
+        title: "Data Wrangling & Preprocessing",
+        description: "Clean and reshape raw data with Pandas so it is ready for analysis and models.",
+        points: [
+          "Missing and duplicate data handling in Pandas",
+          "Merging, joining, grouping and pivot tables",
+          "Scaling, encoding and train/validation/test splits",
+        ],
+        tools: ["Python", "Pandas", "NumPy", "Jupyter Notebook"],
+        course: href("machine-learning-course"),
       },
       {
         icon: "sigma",
-        title: "Statistical Modeling & Experimental Design",
-        description:
-          "Gain statistical intuition: hypothesis testing, A/B testing, causal inference and confidence intervals to make data-driven product decisions.",
+        title: "Statistics & Hypothesis Testing",
+        description: "Learn the statistics behind data science, from probability to significance tests.",
+        points: [
+          "Descriptive statistics, probability and Bayes",
+          "Sampling, CLT and confidence intervals",
+          "Z-test, T-test, ANOVA and chi-square tests",
+        ],
+        course: href("data-science-course"),
+      },
+      {
+        icon: "barChart",
+        title: "Dashboards in Power BI & Tableau",
+        description: "Turn cleaned data into interactive dashboards that show business results.",
+        points: [
+          "Power Query transforms and star-schema modeling",
+          "DAX measures, drill-down and interactive visuals",
+          "Tableau table calculations, dashboards and stories",
+        ],
+        tools: ["Power BI", "Tableau"],
+        course: href("ai-course"),
+      },
+      {
+        icon: "brainCircuit",
+        title: "NLP & Generative AI",
+        description: "Process text and work with large language models in Python.",
+        points: [
+          "Text processing with NLTK and spaCy",
+          "Prompt engineering and large language models",
+          "Image, video and speech tools for generative AI",
+        ],
+        tools: ["NLTK", "spaCy", "TensorFlow"],
+        course: href("generative-ai-course"),
       },
       {
         icon: "eye",
-        title: "NLP & Computer Vision Applications",
-        description:
-          "Implement real-world NLP pipelines (tokenization, embeddings, transformers) and CV tasks (object detection, segmentation) with practical projects.",
-      },
-      {
-        icon: "award",
-        title: "Capstone Projects & Career Support",
-        description:
-          "Complete end-to-end capstones, prepare a portfolio, get interview coaching and hiring connections to land roles as Data Scientist, ML Engineer, or Researcher.",
+        title: "Computer Vision & OCR",
+        description: "Detect objects and read text from images with deep learning.",
+        points: [
+          "Fundamentals of image processing",
+          "Object and character detection",
+          "Medical image analysis project in PyTorch",
+        ],
+        tools: ["Python", "PyTorch"],
+        course: href("generative-ai-course"),
       },
     ],
     outro: "Ready to level up? Start building production-ready ML systems today.",
@@ -281,7 +301,6 @@ export const dsMlHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses", title: "Explore All Professional Courses" },
     extras: [
       {
         kind: "list",
@@ -412,75 +431,60 @@ export const dsMlHub: CategoryHubContent = {
     heading: "Real Results From [[Data Science & ML Graduates]]",
     intro:
       "Join thousands of learners who advanced their careers through hands-on Data Science & Machine Learning training. See how alumni moved into data roles, shipped models to production, and boosted their earnings.",
-    // The review count is not repeated here: the reviews marquee above already
-    // shows a "{reviews} Verified Reviews" badge. The "3,200+ Graduates
-    // Trained" and "45% Avg. Salary Increase" cards were removed: neither had
-    // a source or period. Real figures come back with Cycle 4's C4-03.
-    outro:
-      "**Start Your DS & ML Story** — join our next Data Science & ML cohort: hands-on projects, mentorship, and career support.",
-    ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
-  projects: {
+  // Scenarios, tools and deliverables come from the project sections of the
+  // course pages in src/data/courses. The photos are stock (Unsplash).
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Hands-On [[Data Science & ML Projects]]",
-    intro: "Apply your learning through practical, industry-relevant projects that strengthen your portfolio.",
+    intro:
+      "Three projects from our courses, with what you build, the tools you use and the work you keep to show in interviews.",
     items: [
       {
-        icon: "wrench",
         title: "Predictive Maintenance",
-        description: "Predict equipment failure using time-series data and deep learning.",
-        tags: ["Time Series", "Deep Learning", "TensorFlow", "Python"],
-        meta: "Advanced",
-      },
-      {
-        icon: "users",
-        title: "Customer Churn Analysis",
-        description: "Identify and predict customers likely to leave a telecom company.",
-        tags: ["Classification", "Pandas", "Scikit-learn", "Statistics"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "image",
-        title: "Image Recognition System",
-        description: "Develop a deep learning model for image classification.",
-        tags: ["Deep Learning", "CNN", "Keras/PyTorch", "Computer Vision"],
-        meta: "Advanced",
-      },
-      {
-        icon: "lineChart",
-        title: "Stock Price Forecasting",
-        description: "Use time-series models to predict future stock prices.",
-        tags: ["Time Series", "ARIMA", "LSTM", "Financial Data"],
-        meta: "Intermediate",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Gain hands-on experience from data ingestion to deployed models — the exact skills hiring managers ask for.",
-      },
-      {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description:
-              "Build production-grade ML & DS projects that demonstrate your end-to-end capabilities to employers.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Projects modeled after real business problems used by leading data teams across industries.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss actual implementations in interviews — from feature engineering to model deployment.",
-          },
+        meta: "Industrial equipment · Failure prediction",
+        description: "Forecast equipment failures from sensor data to cut downtime, and set the thresholds that trigger alerts.",
+        deliverables: [
+          "Features built from sensor telemetry",
+          "Classification and survival models compared",
+          "Failure thresholds and alerting rules",
         ],
+        tools: ["Python", "scikit-learn", "XGBoost"],
+        image: {
+          src: "/images/projects/predictive-maintenance.webp",
+          alt: "Engineer working on a laptop beside factory machines",
+        },
+      },
+      {
+        title: "Customer Churn Analysis",
+        meta: "Telecommunication · Classification",
+        description: "Build a model that finds telecom customers likely to leave, so the team can act on retention.",
+        deliverables: [
+          "A classification model for customer churn",
+          "Customer data analysed in Pandas",
+          "Retention actions based on model results",
+        ],
+        tools: ["Python", "Pandas"],
+        image: {
+          src: "/images/projects/customer-churn.webp",
+          alt: "Analytics charts on a laptop screen",
+        },
+      },
+      {
+        title: "Image Recognition System",
+        meta: "Computer vision · Image classification",
+        description: "Train and evaluate a CNN to classify images, then serve it through a small inference API.",
+        deliverables: [
+          "A CNN with augmentation and transfer learning",
+          "F1 score and confusion matrix results",
+          "A FastAPI inference endpoint",
+        ],
+        tools: ["PyTorch", "Torchvision", "FastAPI"],
+        image: {
+          src: "/images/projects/image-recognition.webp",
+          alt: "Camera and lenses on a dark surface",
+        },
       },
     ],
   },

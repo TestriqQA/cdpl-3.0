@@ -5,7 +5,7 @@ import { Heading, Rich } from "@/components/ui/Rich";
  * Spacing and surface tokens for every course-page section, so gaps are the
  * same everywhere:
  *   section padding  py-8 sm:py-12 md:py-16 (site scale, same as ui/FaqSection),
- *                    backgrounds alternate white / slate-50
+ *                    backgrounds alternate white / pale blue
  *   header → body    mt-10 (40px)   SPACE.body
  *   body → note      mt-4  (16px)   SPACE.note   one-line footnotes under a grid
  *   body → outro/CTA mt-10 (40px)  SPACE.block  closing paragraph, button row
@@ -24,7 +24,7 @@ export const GRID_GAP = "gap-4 sm:gap-5";
 export const CARD = "rounded-2xl border border-slate-200 bg-white shadow-sm";
 
 export type Tone = "white" | "muted";
-export const TONE_BG: Record<Tone, string> = { white: "bg-white", muted: "bg-slate-50" };
+export const TONE_BG: Record<Tone, string> = { white: "bg-white", muted: "bg-[#eff5fc]" };
 
 /** Outer wrapper for every course-page body section: anchor, spacing, background. */
 export function CourseSection({ id, tone = "white", children }: { id: string; tone?: Tone; children: ReactNode }) {
