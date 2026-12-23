@@ -4,34 +4,10 @@
 // Placeholders work the same as in the template.
 
 import type { CourseVariants } from "../types";
-import { CAMPUS_ADDRESS } from "@/lib/campus-info";
 
 export const softwareTestingVariants: CourseVariants = {
   metadata: {
     title: { v2: "Software Testing Course in {{city}} | Learn QA Testing" },
-    keywords: {
-      v2: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course uae",
-      v3: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course gujarat",
-      v4: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course rajasthan",
-      v5: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course {{cityLower}}",
-      v6: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course uttar pradesh",
-      v7: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course madhya pradesh",
-      v8: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course kerala",
-      v9: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course andhra pradesh",
-    },
-  },
-  courseDetails: {
-    language: {
-      v2: "English & Arabic",
-      v3: "English & Marathi",
-      v4: "English & Gujarati",
-      v5: "English & Telugu",
-      v6: "English & Bengali",
-      v7: "English & Punjabi",
-      v8: "English & Malayalam",
-    },
-    price: { v2: "AED 4,999" },
-    discountedPrice: { v2: "AED 3,499" },
   },
   heroContent: {
     stats: {
@@ -656,112 +632,9 @@ export const softwareTestingVariants: CourseVariants = {
       ],
     },
   },
-  whyChooseContent: {
-    testimonial: {
-      v2: {
-        text: "This course completely transformed my career. The practical approach and mentorship helped me land a job within 2 months of completion. Highly recommended!",
-        author: "Khalid Al-Mansoori",
-        role: "QA Engineer at TechCorp UAE",
-        rating: 5,
-      },
-      v3: {
-        text: "This course completely transformed my career. The practical approach and mentorship helped me land a job within 2 months of completion. Highly recommended!",
-        author: "Aisha Al-Nahyan",
-        role: "QA Engineer at TechCorp UAE",
-        rating: 5,
-      },
-      v4: {
-        text: "This course completely transformed my career. The practical approach and mentorship helped me land a job within 2 months of completion. Highly recommended!",
-        author: "Fatima Al-Mansoori",
-        role: "QA Engineer at TechCorp UAE",
-        rating: 5,
-      },
-    },
-  },
-  careerPathContent: {
-    paths: {
-      v2: [
-        {
-          role: "QA Engineer",
-          trending: true,
-          description: "Perform manual and automated testing to ensure software quality.",
-          salaryRange: "AED 8K-15K",
-          skills: ["Manual Testing", "Automation", "Test Planning", "Bug Reporting"],
-          opportunities: ["Startups", "IT Companies", "Product Companies", "Consulting Firms"],
-        },
-        {
-          role: "Automation Test Engineer",
-          trending: true,
-          description: "Develop and maintain automated test suites and frameworks.",
-          salaryRange: "AED 12K-20K",
-          skills: ["Selenium", "API Testing", "Framework Design", "Scripting"],
-          opportunities: ["Tech Giants", "Product Companies", "Testing Services", "Startups"],
-        },
-        {
-          role: "Performance Test Engineer",
-          trending: false,
-          description: "Conduct performance and load testing to optimize applications.",
-          salaryRange: "AED 15K-25K",
-          skills: ["JMeter", "LoadRunner", "Performance Analysis", "Optimization"],
-          opportunities: ["Enterprise Companies", "Financial Services", "E-Commerce", "Tech Companies"],
-        },
-        {
-          role: "QA Lead / Manager",
-          trending: false,
-          description: "Lead QA teams and manage testing strategies and processes.",
-          salaryRange: "AED 25K-40K",
-          skills: ["Team Management", "Test Strategy", "Process Improvement", "Leadership"],
-          opportunities: ["IT Companies", "Product Companies", "Consulting Firms", "Startups"],
-        },
-      ],
-    },
-  },
-  faqsContent: {
-    faqs: {
-      v2: [
-        {
-          question: "Do I need prior programming experience?",
-          answer: "No, this course is designed for beginners. We cover all fundamentals from scratch. Basic computer knowledge is sufficient to get started.",
-        },
-        {
-          question: "What is the course duration?",
-          answer: "The course is 12 weeks long with 120+ hours of content. You can complete it at your own pace with flexible learning options.",
-        },
-        {
-          question: "Will I get a certificate?",
-          answer: "Yes, you'll receive an industry-recognized certificate upon completion. The certificate is valued by employers across UAE.",
-        },
-        {
-          question: "What placement support do you provide?",
-          answer: "Our placement team actively assists with job search and interviews after course completion.",
-        },
-        {
-          question: "Can I access the course content after completion?",
-          answer: "Yes, you get lifetime access to all course materials, including future updates and new content additions.",
-        },
-        {
-          question: "Is there any refund policy?",
-          answer: "We offer a 7-day money-back guarantee if you're not satisfied with the course. No questions asked.",
-        },
-        {
-          question: "What tools will I learn?",
-          answer: "You'll learn Selenium, Appium, JMeter, Postman, Jenkins, and other industry-standard testing tools.",
-        },
-        {
-          question: "Is there mentor support?",
-          answer: "Yes, we provide 24/7 mentor support through chat, email, and scheduled calls. Our mentors are experienced QA professionals.",
-        },
-      ],
-    },
-  },
   ctaContent: {
     subtitle: {
-      v2: "Enroll now or talk to our team to find the right batch for you.",
       v3: "Enroll now and get 33% discount for limited time.",
-    },
-    contactInfo: {
-      v2: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
-      v3: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
     },
   },
 };

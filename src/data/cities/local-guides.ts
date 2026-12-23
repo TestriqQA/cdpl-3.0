@@ -108,7 +108,7 @@ const miraRoad: LocalGuide = {
         { kind: "programmes" },
         {
           kind: "p",
-          text: "**Not sure which to pick?** Most beginners start with the Hero Program. If you already work with data in Excel and want dashboards rather than models, our [Business Intelligence course in Mira Road](/business-intelligence-course-in-mira-road) is the better fit.",
+          text: "**Not sure which to pick?** Most beginners start with the Hero Program. If you already work with data in Excel and want dashboards rather than models, our [Business Intelligence course for Mumbai learners](/business-intelligence-course-in-mumbai) is the better fit.",
         },
       ],
     },

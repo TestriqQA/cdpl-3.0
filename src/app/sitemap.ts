@@ -77,8 +77,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     COURSES_DM:         '2026-03-20T00:00:00.000Z',
     COURSE_DETAIL:      '2026-03-20T00:00:00.000Z',
     COURSE_CYBER:       '2026-12-17T00:00:00.000Z',
-    // 2026-08-27 — Tier 1 city pages rewritten with city-specific job-market
-    // content and localised FAQs; the other ~735 moved to noindex (PR #34).
+    // 2026-08-27 — city pages rewritten with city-specific job-market content (PR #34).
     CITY_COURSE:        '2026-08-27T00:00:00.000Z',
     // Services — last update
     // 2026-08-27 — /services/sttp rewritten answer-first, and the FAQ answer
@@ -387,13 +386,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // 1. City-Course Pages (e.g., /data-science-course-in-mumbai)
   //
-  // ONLY Tier 1 cities are listed — see src/lib/city-tiers.ts. The other ~735
-  // city pages now render `noindex`, and a sitemap must never advertise a page
-  // that tells Google not to index it: the two directives contradict each other
-  // and the conflict costs trust in the whole sitemap.
-  //
-  // This drops the sitemap from 765 city URLs to ~30. That is the point — the
-  // 765 were splitting each other's ranking signals, not adding reach.
+  // Only indexable pages are listed (src/lib/city-tiers.ts): a sitemap must never
+  // advertise a page that tells Google not to index it.
   const cityCoursePages: MetadataRoute.Sitemap = Object.values(courseData)
     .filter((course) => isTier1Slug(course.slug))
     .map((course) => ({

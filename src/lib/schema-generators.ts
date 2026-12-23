@@ -4736,7 +4736,7 @@ export function generateReviewsPageAllSchemas(): WithContext<Record<string, unkn
  * BLG-062: city-course pages previously emitted no LocalBusiness entity at
  * all. This uses the single verified Mira Road HQ address (NAP consistency —
  * we never invent a per-city address) and declares the served city via
- * `areaServed`, so each of the 765 city pages contributes a local-SEO entity.
+ * `areaServed`, so the campus pages contribute a local-SEO entity.
  */
 export function generateCityLocalBusinessSchema(
   city: string,
@@ -4821,8 +4821,8 @@ export function generateCityCoursePageSchema(
 
   // 9. City-scoped LocalBusiness (BLG-062), restricted to the campus city.
   //
-  // T-04 (local-SEO audit, Oct 2026): BLG-062 emitted this for all 765 city
-  // pages, which contradicts the rule stated in cityTiers.ts — pages for
+  // T-04 (local-SEO audit, Oct 2026): BLG-062 emitted this for every city
+  // page, which contradicts the rule stated in cityTiers.ts — pages for
   // cities without a physical centre "must NOT imply a local centre, carry a
   // local street address, or emit `LocalBusiness` schema". The HQ address and
   // `areaServed` were accurate, but a LocalBusiness entity per city still
@@ -4862,7 +4862,7 @@ export function generateLocationsPageAllSchemas(
   const webPageSchema = generateWebPageSchema({
     name: "Our Global Presence & Training Locations | CDPL",
     description:
-      "CDPL teaches learners across India and the UAE: in the classroom at its own campus, and live online for every other city. Find software testing, data science and programming courses for your city.",
+      "CDPL teaches learners across India: in the classroom at its own campus, and live online for every other city. Find software testing, data science and programming courses for your city.",
     url: "/locations-we-serve",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -4872,18 +4872,8 @@ export function generateLocationsPageAllSchemas(
   const itemListSchema = generateItemListSchema(
     locations.slice(0, 30).map((loc) => {
       let type: "Country" | "State" | "City" = "City";
-      if (loc === "India" || loc === "UAE") type = "Country";
-      else if (
-        [
-          "Maharashtra",
-          "Karnataka",
-          "Delhi",
-          "Dubai",
-          "Abu Dhabi",
-          "Sharjah",
-        ].includes(loc)
-      )
-        type = "State";
+      if (loc === "India") type = "Country";
+      else if (loc === "Maharashtra") type = "State";
 
       return {
         name: `CDPL Courses for ${loc}`,
@@ -4938,11 +4928,11 @@ export function generateLocationsPageAllSchemas(
     steps: [
       {
         name: "Visit Locations Page",
-        text: "Go to /locations-we-serve to see the complete list of countries and cities we serve.",
+        text: "Go to /locations-we-serve to see the areas we serve.",
       },
       {
         name: "Select Your Region",
-        text: "Browse through the hierarchical list of India or UAE to find your specific state and city centers.",
+        text: "Pick Mumbai, Mira Road or Thane to see the courses for that area.",
       },
       {
         name: "Connect with a Counselor",
