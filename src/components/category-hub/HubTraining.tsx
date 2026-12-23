@@ -62,46 +62,48 @@ export default function HubTraining({
                 return (
                   <li
                     key={title}
-                    className="cdpl-tour-card flex w-full shrink-0 snap-start snap-always flex-col rounded-3xl bg-navy p-5 text-white lg:w-auto lg:bg-[#e1ecfa] lg:p-8 lg:text-navy"
+                    className="cdpl-tour-card flex w-full shrink-0 snap-start snap-always lg:w-auto"
                     style={{ "--i": i } as CSSProperties}
                   >
-                    <div className="flex items-center justify-between" aria-hidden="true">
-                      <span className="grid h-10 w-10 place-items-center rounded-xl bg-white text-brand lg:h-14 lg:w-14 lg:rounded-2xl">
-                        <Icon className="h-5 w-5 lg:h-7 lg:w-7" />
-                      </span>
-                      <span className="text-3xl font-black lg:text-5xl tabular-nums opacity-25">
-                        {String(i + 1).padStart(2, "0")}
-                      </span>
-                    </div>
-                    <h3 className="mt-3 text-xl font-bold leading-snug lg:mt-6 lg:text-2xl">{title}</h3>
-                    {description && (
-                      <p className={`mt-3 text-base leading-relaxed opacity-90 ${points ? "max-lg:hidden" : ""}`}>
-                        <Rich text={description} />
-                      </p>
-                    )}
-                    {points && (
-                      <ul className="mt-3 space-y-2 lg:mt-4">
-                        {points.map((p) => (
-                          <li key={p} className="flex items-start gap-2 text-sm font-medium leading-snug">
-                            <Check className="mt-px h-4 w-4 shrink-0 text-brand" strokeWidth={3} aria-hidden="true" />
-                            <span>
-                              <Rich text={p} />
-                            </span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                    {(tools || taughtIn) && (
-                      <div className="mt-auto pt-4 lg:pt-5">
-                        {tools && <ToolChips tools={tools} />}
-                        {taughtIn && (
-                          <p className="mt-3 border-t border-current/20 pt-3 text-sm lg:mt-4">
-                            Taught in <strong className="font-bold">{taughtIn.title}</strong>{" "}
-                            <span className="whitespace-nowrap">· {taughtIn.duration}</span>
-                          </p>
-                        )}
+                    <div className="cdpl-tour-face flex w-full flex-col rounded-3xl bg-navy p-5 text-white lg:bg-[#e1ecfa] lg:p-8 lg:text-navy">
+                      <div className="flex items-center justify-between" aria-hidden="true">
+                        <span className="grid h-10 w-10 place-items-center rounded-xl bg-white text-brand lg:h-14 lg:w-14 lg:rounded-2xl">
+                          <Icon className="h-5 w-5 lg:h-7 lg:w-7" />
+                        </span>
+                        <span className="text-3xl font-black lg:text-5xl tabular-nums opacity-25">
+                          {String(i + 1).padStart(2, "0")}
+                        </span>
                       </div>
-                    )}
+                      <h3 className="mt-3 text-xl font-bold leading-snug lg:mt-6 lg:text-2xl">{title}</h3>
+                      {description && (
+                        <p className={`mt-3 text-base leading-relaxed opacity-90 ${points ? "max-lg:hidden" : ""}`}>
+                          <Rich text={description} />
+                        </p>
+                      )}
+                      {points && (
+                        <ul className="mt-3 space-y-2 lg:mt-4">
+                          {points.map((p) => (
+                            <li key={p} className="flex items-start gap-2 text-sm font-medium leading-snug">
+                              <Check className="mt-px h-4 w-4 shrink-0 text-brand" strokeWidth={3} aria-hidden="true" />
+                              <span>
+                                <Rich text={p} />
+                              </span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                      {(tools || taughtIn) && (
+                        <div className="mt-auto pt-4 lg:pt-5">
+                          {tools && <ToolChips tools={tools} />}
+                          {taughtIn && (
+                            <p className="mt-3 border-t border-current/20 pt-3 text-sm lg:mt-4">
+                              Taught in <strong className="font-bold">{taughtIn.title}</strong>{" "}
+                              <span className="whitespace-nowrap">· {taughtIn.duration}</span>
+                            </p>
+                          )}
+                        </div>
+                      )}
+                    </div>
                   </li>
                 );
               })}

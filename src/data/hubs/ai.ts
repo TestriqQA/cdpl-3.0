@@ -2,13 +2,7 @@
 // rendered by src/components/category-hub/CategoryHubPage.tsx. Moved from the old
 // src/components/AI-Courses/* sections and their data.ts / faqData.ts.
 //
-// The hub has one course, so the curriculum section shows that course's four
-// modules (no learning path, no track tabs). Copy is kept except repeated
-// filler and lines copied from other hubs: the "SEO Optimized" eyebrow, the second
-// stats row, per-card buttons that only opened the enrol modal, defaults filled
-// into every career card ("Mid" / "Medium Demand" / "N/A"), the "20% discount"
-// promo, and the second consultation form. Lines copied from the BI and testing
-// hubs ("BI professional", "BI Career", "QA careers", the BI FAQ intro) now say AI.
+// The hub has one course; all visible copy describes that 20-hour course.
 
 import type { CategoryHubContent } from "@/types/category-hub";
 import type { CourseCardIcon } from "@/components/courses/CourseCard";
@@ -34,10 +28,10 @@ const RAW_COURSES: RawCourse[] = [
         id: 1,
         title: 'Prompt Engineering with Gen AI',
         category: 'Artificial Intelligence',
-        description: 'Become an AI Expert in Mumbai. Master the fundamentals of AI, deep learning, NLP, and intelligent automation systems with hands-on projects and industry certifications.',
+        description: 'A 20-hour course on using generative AI tools: how large language models work, prompting techniques, image, speech and video tools, and responsible AI.',
         duration: '20 Hours',
         students: '',
-        level: 'Master',
+        level: 'Beginner',
         popular: true,
         link: '/courses/artificial-intelligence-courses/prompt-engineering-course',
         titleAttribute: 'Prompt Engineering with Generative AI Course',
@@ -52,12 +46,11 @@ export const aiHub: CategoryHubContent = {
   sourceName: "Artificial Intelligence Course Category Page",
 
   seo: {
-    // hubMetadata appends " | CDPL"; the old page passed this same string, so the
-    // final <title> stays "Artificial Intelligence Courses in Mumbai | CDPL | CDPL".
-    title: "Artificial Intelligence Courses in Mumbai",
+    // hubMetadata appends " | CDPL".
+    title: "Prompt Engineering & Generative AI Course",
     description:
-      "Advance your career with CDPL Artificial Intelligence courses — prompt engineering, generative AI, NLP & deep learning with hands-on projects and placement assistance.",
-    keywords: ["artificial intelligence course", "AI training", "generative ai course", "deep learning", "NLP training"],
+      "Learn prompting, large language models and AI image, speech and video tools in a 20-hour course with three projects. No prior coding needed.",
+    keywords: ["prompt engineering course", "generative ai course", "ai course for beginners", "large language models course", "ai tools course"],
     image: "/og-images/courses-artificial-intelligence-courses-og.webp",
   },
 
@@ -67,33 +60,19 @@ export const aiHub: CategoryHubContent = {
   },
   hero: {
     breadcrumb: "Artificial Intelligence",
-    badges: [
-      { icon: "sparkles", text: "India's comprehensive Artificial Intelligence Training Institute" },
-      { icon: "users", text: "{studentsPlaced} Students Placed" },
-      { icon: "star", text: "{rating} Student Rating" },
-      { icon: "award", text: "Industry-Led Expert Mentors" },
-    ],
-    h1: "Master [[Artificial Intelligence]] & Machine Learning - Build intelligent systems",
+    h1: "[[Prompt Engineering]] & Generative AI Course",
+    note: {
+      text: "Want to build AI models instead? See the",
+      link: { label: "Deep Learning, NLP and Generative AI course", href: "/courses/ds-ml-courses/generative-ai-course" },
+    },
     subtitle:
-      "Industry-ready AI training with hands-on projects using Python, NumPy, Pandas, scikit-learn, TensorFlow and PyTorch. Learn NLP, computer vision, deep learning, model evaluation, explainability, deployment and MLOps. Build a strong AI portfolio and receive placement support for Data Scientist, ML Engineer and AI Research roles.",
-    ctas: [
-      { label: "Download Brochure", kind: "brochure", primary: true },
-      { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
-    ],
-    highlights: [
-      "100% Live Interactive Classes",
-      "90+ Real-World AI Projects",
-      "Industry Certifications (TensorFlow, AWS, GCP)",
-      "ML Models & Deployment",
-      "Job Support",
-      "Flexible Batches",
-      "Lifetime Access",
-    ],
+      "Learn to use generative AI tools well: how large language models work, prompting techniques such as few-shot and chain-of-thought, image, speech and video tools, and responsible AI. A 20-hour course with three hands-on projects.",
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
   },
 
   why: {
     eyebrow: "Artificial Intelligence",
-    heading: "Build & Deploy [[Cutting-Edge AI Systems]]",
+    heading: "What You Will Learn: [[Generative AI Skills]]",
     intro:
       "Six skills from our Prompt Engineering with Generative AI course: AI and ML basics, generative AI, large language models, image, video and speech tools, prompting and responsible AI. Every point here comes straight from the course syllabus.",
     // Points are taken from the course syllabus in src/data/courses/ai.
@@ -167,15 +146,18 @@ export const aiHub: CategoryHubContent = {
         course: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
     ],
-    outro: "Ready to accelerate your AI career and build impactful models?",
-    ctas: [{ label: "Explore AI Courses", kind: "scroll", href: "courses" }],
+    outro: "Want to use AI tools with more confidence in your work?",
+    ctas: [
+      { label: "See the Course", kind: "scroll", href: "courses" },
+      { label: "See the Full Syllabus", kind: "link", href: "/courses/artificial-intelligence-courses/prompt-engineering-course" },
+    ],
   },
 
   courses: {
-    eyebrow: "Popular Courses",
-    heading: "Explore Our [[Industry-Ready]] Courses",
+    eyebrow: "20 Hours, 3 Projects",
+    heading: "Our [[Generative AI]] Course",
     intro:
-      "Choose from our comprehensive range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
+      "One 20-hour course with three hands-on projects and a CDPL certificate.",
     items: RAW_COURSES.map((c) => ({
       title: c.title,
       description: c.description,
@@ -191,50 +173,11 @@ export const aiHub: CategoryHubContent = {
     })),
   },
 
-  // The hub has one course, so the learning path is that course's four
-  // stages (Modules 1–10) and the section links to the course page once.
-  path: {
-    eyebrow: "Learning Path",
-    heading: "[[Prompt Engineering]] Course Syllabus",
-    intro: "Prompt Engineering with Generative AI: Modules 1–10, from AI foundations to a certified capstone.",
-    stages: [
-      {
-        title: "AI Foundations & Generative AI Introduction",
-        description:
-          "Modules 1–4: AI evolution, the AI ecosystem and machine learning foundations, and the core principles of Generative AI.",
-        topics: ["Introduction to AI", "AI Ecosystem", "Machine Learning Foundations", "Generative AI Concepts"],
-        courses: [],
-      },
-      {
-        title: "Large Language Models & Multimodal AI",
-        description:
-          "Modules 5–7: how large language models work, computer vision with LLMs, and hands-on image, speech and video generation tools.",
-        topics: ["Large Language Models", "Computer Vision & LLMs", "Image Generation", "Speech & Video AI"],
-        courses: [],
-      },
-      {
-        title: "Mastering Prompt Engineering Techniques",
-        description:
-          "Module 8: prompt design, contextual structuring and real-world prompt optimisation, up to agents that call tools.",
-        topics: ["Chain-of-Thought", "Few-Shot / Zero-Shot", "ReAct", "Tree-of-Thoughts", "Structured Outputs", "Function Calling"],
-        courses: [],
-      },
-      {
-        title: "Responsible AI, Governance & Capstone",
-        description:
-          "Modules 9–10: ethics, bias mitigation and prompt security, then an end-to-end generative AI capstone and certification.",
-        topics: ["Responsible AI", "Bias Mitigation", "Prompt Security", "Capstone Project", "Certification"],
-        courses: [],
-      },
-    ],
-    ctas: [{ label: "See the full Prompt Engineering syllabus", kind: "link", href: "/courses/artificial-intelligence-courses/prompt-engineering-course" }],
-  },
-
   testimonials: {
-    eyebrow: "AI Student Success Stories",
-    heading: "Real Results From [[Real Artificial Intelligence Professionals]]",
+    eyebrow: "Student Reviews",
+    heading: "What Learners Say About [[CDPL]]",
     intro:
-      "Join AI practitioners who advanced their careers with our practical, industry-driven Artificial Intelligence & Machine Learning training. Learn MLOps, deep learning, large language models, and real-world deployment — designed to get you hired at top AI teams.",
+      "Google reviews from CDPL learners across our courses.",
   },
 
   // Titles, tags and scenarios come from the projects section of the course page in src/data/courses/ai.
@@ -292,106 +235,67 @@ export const aiHub: CategoryHubContent = {
     ],
   },
 
-  career: {
-    eyebrow: "Career Opportunities",
-    heading: "Launch Your [[AI Career]]",
-    intro:
-      "Explore the high-growth career paths available to our AI graduates, with roles in Machine Learning, Deep Learning, and Data Science.",
-    paths: [
-      {
-        role: "AI Engineer",
-        trending: true,
-        description: "Design, develop, and deploy AI models and systems.",
-        salaryRange: "₹8L - ₹25L+",
-        skills: ["Python", "Deep Learning", "Cloud Platforms"],
-        opportunities: ["Tech Startups", "R&D Labs", "Fintech"],
-      },
-      {
-        role: "Machine Learning Scientist",
-        trending: true,
-        description: "Research and develop new ML algorithms and models.",
-        salaryRange: "₹12L - ₹35L+",
-        skills: ["Statistics", "Algorithm Design", "TensorFlow/PyTorch"],
-        opportunities: ["Academic Research", "Big Tech", "Healthcare"],
-      },
-      {
-        role: "Data Scientist",
-        description: "Analyze complex data to extract insights and drive business decisions.",
-        salaryRange: "₹7L - ₹20L+",
-        skills: ["Data Analysis", "SQL", "Visualization"],
-        opportunities: ["Consulting", "E-commerce", "Banking"],
-      },
-    ],
-    outro: "**Ready to Launch Your AI Career?** Get personalized career guidance and placement support.",
-    ctas: [
-      { label: "Talk to Career Counselor", kind: "careerSession" },
-      { label: "Download Career Guide", kind: "brochure" },
-      { label: "View Job Openings", kind: "link", href: "/jobs/live-jobs" },
-    ],
-  },
-
   // The page and its FAQPage schema already used the same eight questions.
   faq: {
     intro:
-      "Everything you need to know about our Artificial Intelligence course, career opportunities, certifications, and how we help you succeed in the AI industry.",
+      "What to know about the Prompt Engineering with Gen AI course: who it suits, how long it takes, the tools you use and the certificate.",
     items: [
       {
         question: "What is Artificial Intelligence and why should I learn it?",
         answer:
-          "Artificial Intelligence (AI) is the science of building machines and systems that can think, learn, and make decisions like humans. Learning AI opens doors to high-paying careers in Machine Learning, Deep Learning, NLP, Computer Vision, and Generative AI. As companies increasingly adopt automation and AI-driven solutions, the demand for AI engineers has grown by over 40% globally, making it one of the most future-proof careers.",
+          "Artificial Intelligence (AI) is the science of building machines and systems that can think, learn, and make decisions like humans. Learning to use generative AI tools helps in everyday work such as writing, research, marketing, testing and development.",
       },
       {
         question: "Do I need programming experience to start learning AI?",
         answer:
-          "You do not need advanced programming knowledge! Basic Python is recommended, but our AI course starts from fundamentals and gradually moves into Machine Learning, Deep Learning, and Generative AI. Even beginners can follow along with our hands-on approach, guided assignments, and real-world AI projects.",
+          "No. The Prompt Engineering with Gen AI course has no prerequisites, and no prior coding is needed. If you later want to build AI models, our Deep Learning, NLP and Generative AI course expects Python and machine learning basics.",
       },
       {
-        question: "How long does it take to complete the Artificial Intelligence course?",
+        question: "How long is the Prompt Engineering course?",
         answer:
-          "Our comprehensive AI program takes 16–20 weeks with flexible weekend and weekday batches. Fast-track options (10–12 weeks) are available for working professionals. You will learn Python, ML, Deep Learning, NLP, and Generative AI while completing 8+ industry projects, capstone work, and model deployment.",
+          "It is 20 hours of guided learning, usually over about 3 to 4 weeks. It ends with a capstone project and a CDPL certificate.",
       },
       {
         question: "What certifications will I receive after completing the AI course?",
         answer:
-          "You will receive an industry-recognized Artificial Intelligence Professional Certificate upon completion. We also prepare you for global certifications such as TensorFlow Developer, AWS Machine Learning Specialty, and Microsoft AI Engineer (AI-102). Study materials, mock tests, and exam guidance are included.",
+          "You receive a CDPL certificate when you complete the course. Each certificate has a QR code that employers can check on our certificate validation page.",
       },
       {
-        question: "What is the average salary for AI professionals in India?",
+        question: "What can I do after this course?",
         answer:
-          "Entry-level AI Engineers earn ₹8–14 LPA, Machine Learning Engineers earn ₹10–20 LPA, and experienced Deep Learning or Generative AI experts can earn ₹25–45+ LPA. Top tech companies, startups, and research labs offer even higher packages, especially for candidates skilled in LLMs, MLOps, and cloud deployment.",
+          "You can use AI tools better in your current or planned work, such as content, marketing, testing or development, and show three portfolio projects. Roles such as AI Engineer or Data Scientist need longer training, for example our 255-hour Comprehensive Data Science and AI Master Program.",
       },
       {
         question: "What kind of job support do you provide after course completion?",
         answer:
-          "We provide personalized career support including resume building, GitHub/portfolio creation, mock interviews, hackathon preparation, LinkedIn optimization, and direct referrals to our hiring partners. Our AI program has a strong placement record with students joining roles like AI Engineer, ML Engineer, Data Scientist, and Research Analyst.",
+          "We help with your resume, LinkedIn profile, portfolio and mock interviews.",
       },
       {
         question: "What is the batch size and learning format for the AI course?",
         answer:
-          "We keep batch sizes small (maximum 15 learners) to ensure personalized attention from mentors. All sessions are live and interactive. You also get lifetime access to recordings, AI tools, code templates, doubt-solving sessions, interview practice, and our alumni community for ongoing support.",
+          "Batches have up to 25 students. Classes are live and mentor-led, and mentors answer doubts during working hours.",
       },
       {
-        question: "What tools and technologies will I master in this AI course?",
+        question: "What AI tools will I use?",
         answer:
-          "You will gain practical experience with Python, NumPy, Pandas, Scikit-learn, TensorFlow, Keras, PyTorch, OpenCV, NLP (Transformers, BERT, GPT), Generative AI tools, LangChain, LLM apps, cloud platforms (AWS / Azure / GCP), and MLOps tools for model deployment. Everything you learn is directly aligned with current industry demand.",
+          "ChatGPT, Claude, Gemini, Midjourney, DALL·E and Stable Diffusion, with prompting techniques such as few-shot, chain-of-thought, ReAct and structured outputs.",
       },
     ],
   },
 
   cta: {
-    heading: "Ready to Start Your [[AI Career]]?",
-    intro: "Join students who have successfully launched their AI careers.",
+    heading: "Ready to [[Start Learning AI]]?",
+    intro: "Not sure this course is right for you? Talk to us before you enrol.",
     actions: [
-      { label: "Start Your Journey Now", kind: "enroll" },
-      { label: "Download Brochure", kind: "brochure" },
+      { label: "Talk to Expert", kind: "expert" },
     ],
     highlights: [
-      { icon: "award", title: "Industry-recognized certificate" },
-      { icon: "infinity", title: "Lifetime access to course materials" },
-      { icon: "headphones", title: "24/7 mentor support" },
-      { icon: "briefcase", title: "Job placement assistance" },
+      { icon: "award", title: "CDPL certificate you can verify online" },
+      { icon: "users", title: "Batches of up to 25 students" },
+      { icon: "headphones", title: "Doubt support from mentors during working hours" },
       { icon: "code", title: "Real-world projects" },
       { icon: "message", title: "Interview preparation" },
+      { icon: "briefcase", title: "Placement support" },
     ],
     footnotes: [
       { icon: "phone", text: "+91 84889 88984" },

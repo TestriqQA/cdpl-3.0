@@ -13,13 +13,16 @@ export default function HubHero({
   hero,
   image,
   sourceName,
+  topLevel = false,
 }: {
   hero: CourseHero;
   image: { src: string; alt: string };
   sourceName: string;
+  /** The page sits right under Home (the All Courses page), so no Courses crumb. */
+  topLevel?: boolean;
 }) {
   return (
-    <section id="hero" aria-labelledby="course-hero-heading" className="relative overflow-hidden bg-[#fff6ea]">
+    <section id="hero" aria-labelledby="course-hero-heading" className="relative overflow-hidden bg-white">
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="pb-10 pt-6 lg:flex lg:min-h-[34rem] lg:w-[52%] lg:flex-col lg:pb-16 lg:pr-6">
           <nav aria-label="Breadcrumb">
@@ -30,12 +33,14 @@ export default function HubHero({
                   Home
                 </Link>
               </li>
-              <li className="flex items-center gap-1.5">
-                <ChevronRight className="h-4 w-4" aria-hidden="true" />
-                <Link href="/courses" className="transition-colors hover:text-brand">
-                  Courses
-                </Link>
-              </li>
+              {!topLevel && (
+                <li className="flex items-center gap-1.5">
+                  <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  <Link href="/courses" className="transition-colors hover:text-brand">
+                    Courses
+                  </Link>
+                </li>
+              )}
               <li className="flex items-center gap-1.5">
                 <ChevronRight className="h-4 w-4" aria-hidden="true" />
                 <span aria-current="page" className="font-semibold text-slate-800">

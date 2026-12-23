@@ -16,10 +16,7 @@ export default function JobsCareersCtaSection() {
 
     return (
         <section aria-labelledby="careers-cta-heading" className="mx-auto max-w-7xl px-4 pb-16 pt-8 sm:px-6 lg:px-8">
-            <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-orange-500 via-orange-500 to-amber-500 px-6 py-10 text-white shadow-lg sm:px-10 lg:py-12">
-                <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/10 blur-2xl" />
-                <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-amber-300/20 blur-2xl" />
-
+            <div className="relative overflow-hidden rounded-3xl bg-brand px-6 py-10 text-white shadow-lg sm:px-10 lg:py-12">
                 <div className="relative flex flex-col items-center gap-8 text-center lg:flex-row lg:justify-between lg:text-left">
                     <div className="max-w-2xl">
                         <h2 id="careers-cta-heading" className="text-2xl font-bold sm:text-3xl">Don’t see a perfect fit?</h2>

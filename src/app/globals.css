@@ -419,6 +419,20 @@ main > section:not(:first-child),
   .faq-item[open] .faq-answer { animation: none; }
 }
 
+/* Course finder route (CourseFinder): the line draws down the board, then each
+   stop arrives. Replays when a route becomes active. */
+@keyframes cdpl-route-draw { from { transform: scaleY(0); } }
+@keyframes cdpl-route-pop  { from { transform: scale(0); } }
+@keyframes cdpl-route-in   { from { opacity: 0; transform: translateX(1.5rem); } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .cdpl-route[data-active="true"] {
+    .cdpl-route-line { transform-origin: top; animation: cdpl-route-draw 800ms cubic-bezier(0.65, 0, 0.35, 1) backwards; }
+    .cdpl-route-dot  { animation: cdpl-route-pop 380ms cubic-bezier(0.34, 1.5, 0.64, 1) calc(120ms + var(--step) * 220ms) backwards; }
+    .cdpl-route-card { animation: cdpl-route-in 450ms cubic-bezier(0.22, 1, 0.36, 1) calc(160ms + var(--step) * 220ms) backwards; }
+  }
+  .cdpl-route[data-waiting="true"] :is(.cdpl-route-line, .cdpl-route-dot, .cdpl-route-card) { animation: none; opacity: 0; }
+}
+
 /* Category page training topics (HubTraining). Wide screens: the stage sticks
    while the page scrolls through .cdpl-tour, which slides the track sideways
    and lights up one card at a time. On phones
@@ -432,18 +446,25 @@ main > section:not(:first-child),
   from { transform: scaleX(calc(1 / var(--count))); }
   to   { transform: scaleX(1); }
 }
-@keyframes cdpl-tour-light {
-  0%       { background-color: #e1ecfa; color: #193d6d; transform: translateY(36px) scale(0.88); }
-  26%      { background-color: #e1ecfa; color: #193d6d; }
-  34%      { background-color: #193d6d; color: #ffffff; }
-  42%, 60% { background-color: #193d6d; color: #ffffff; transform: none; opacity: 1; }
-  100%     { background-color: #193d6d; color: #ffffff; transform: translateX(40%) rotate(-7deg) scale(0.8); opacity: 0; }
+/* --lit can't be interpolated: it flips midway between its keyframes, which puts
+   every hand-over 40% of the way from one card to the next, so exactly one card
+   is lit at any scroll position. The colour then fades on its own timer
+   (.cdpl-tour-face), so it can't stop half-changed. */
+@keyframes cdpl-tour-focus {
+  0%   { --lit: 0; transform: scale(0.92); }
+  40%  { --lit: 1; }
+  50%  { transform: none; }
+  100% { --lit: 0; transform: scale(0.92); }
 }
-@keyframes cdpl-tour-light-last {
-  0%        { background-color: #e1ecfa; color: #193d6d; transform: translateY(36px) scale(0.88); }
-  52%       { background-color: #e1ecfa; color: #193d6d; }
-  68%       { background-color: #193d6d; color: #ffffff; }
-  84%, 100% { background-color: #193d6d; color: #ffffff; transform: none; }
+@keyframes cdpl-tour-focus-first {
+  0%   { --lit: 1; transform: none; }
+  80%  { --lit: 0; }
+  100% { --lit: 0; transform: scale(0.92); }
+}
+@keyframes cdpl-tour-focus-last {
+  0%   { --lit: 0; transform: scale(0.92); }
+  80%  { --lit: 1; }
+  100% { --lit: 1; transform: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
@@ -492,14 +513,22 @@ main > section:not(:first-child),
       .cdpl-tour-card {
         width: var(--card);
         min-height: 29rem;
-        animation: cdpl-tour-light linear both;
+        animation: cdpl-tour-focus linear both;
         animation-timeline: --cdpl-tour;
         animation-range:
           contain calc((var(--i) - 1) / (var(--count) - 1) * 100%)
           contain calc((var(--i) + 1) / (var(--count) - 1) * 100%);
       }
+      .cdpl-tour-face { transition: background-color 350ms ease, color 350ms ease; }
+      @container style(--lit: 1) {
+        .cdpl-tour-face { background-color: #193d6d; color: #ffffff; }
+      }
+      .cdpl-tour-card:first-child {
+        animation-name: cdpl-tour-focus-first;
+        animation-range: contain 0% contain calc(1 / (var(--count) - 1) * 100%);
+      }
       .cdpl-tour-card:last-child {
-        animation-name: cdpl-tour-light-last;
+        animation-name: cdpl-tour-focus-last;
         animation-range:
           contain calc((var(--i) - 1) / (var(--count) - 1) * 100%)
           contain 100%;
