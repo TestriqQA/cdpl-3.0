@@ -1,104 +1,37 @@
 /**
- * City-page tiering — the single source of truth for which of the 765
- * programmatic city pages Google is allowed to index.
+ * Which city course pages Google may index: the single source of truth for the
+ * robots tag, the sitemap and /locations-we-serve.
  *
- * WHY THIS EXISTS
- * ---------------
- * The city course data (then one file, now src/data/cities) defined 765 city
- * pages across 260 localities, six course families each - 655 since the
- * web-development family was removed. 476 of them are Maharashtra, and after Mumbai, Pune and
- * Nagpur every remaining Maharashtra entry is a Mumbai local-train station
- * (CSMT, Dadar, Byculla, Masjid, Grant Road, Charni Road, Matunga, Sion …).
- * A further 22 target UAE desert towns (Liwa Oasis, Ghayathi, Masafi) while no
- * Dubai / Abu Dhabi / Sharjah page exists at all.
+ * In December 2026 the site went from 655 city pages to 12: near-copies that
+ * brought 371 search clicks in 16 months were removed and redirected (see
+ * src/data/cities/removed-pages.ts). Do not bring back a page per suburb.
  *
- * The cost is measurable. For "data science course in mumbai" — 1,212
- * impressions and ZERO clicks over six months — 96 URLs on this site carry both
- * "Data Science" and "Mumbai" in their <title>, all self-canonical and all
- * indexed. Google has to pick one, link equity splits 96 ways, and none of them
- * accumulates enough to reach page one. Every extra city page makes the Mumbai
- * page weaker, not stronger.
- *
- * WHAT THIS DOES
- * --------------
- * Tier 1 cities stay indexable. Everything else is served with `noindex`,
- * which removes it from search results and stops the cannibalisation, while
- * leaving the page reachable for anyone with a direct link.
- *
- * NOTE ON CRAWLING: `noindex` does NOT stop Googlebot crawling — it must fetch
- * the page to see the directive. Crawl frequency decays over time but never
- * reaches zero. Do NOT also disallow these paths in robots.txt: a blocked page
- * cannot be re-crawled, so Google would never see the noindex and pages already
- * in the index would stay there. Phase 2 (301 redirects) is what actually
- * reclaims crawl budget and transfers link equity into the surviving pages.
+ * Only Mira Road is a physical CDPL campus. Other pages describe live-online
+ * delivery or travel to Mira Road; they must not imply a local centre, carry a
+ * local street address or emit `LocalBusiness` schema.
  */
 
-/**
- * Cities whose pages remain indexable.
- *
- * Chosen from measured GSC demand, not intuition. Six-month impressions on
- * city-qualified course queries: Mumbai 1,212 + 552 + 348 …, Pune 706 + 424,
- * Chennai 559 + 348 + 259, Kolkata 239 + 218 + 206, Hyderabad 257 + 253.
- *
- * Each of these must earn its place with genuinely city-specific content —
- * `localJobMarketInsight`, `localSalaryInsight` and `localizedFaqs` on the
- * corresponding `courseData` records. A Tier 1 page without those is simply a
- * better-targeted thin page and will not rank either.
- *
- * IMPORTANT — only Mira Road (Mumbai) is a physical CDPL campus. Pages for the
- * other cities describe online / live-online delivery and must NOT imply a
- * local centre, carry a local street address, or emit `LocalBusiness` schema.
- */
-/**
- * The one city with a physical CDPL campus (Mira Road East, Thane district).
- *
- * Everything else is online / live-online delivery, so only this city may
- * carry `LocalBusiness` schema - see the rule in the block comment above.
- */
+/** The one city with a physical CDPL campus, so the only one with `LocalBusiness` schema. */
 export const CAMPUS_CITY = 'mira-road';
 
-export const TIER_1_CITIES = [
-    'mumbai',
-    'pune',
-    'chennai',
-    'kolkata',
-    'hyderabad',
-] as const;
+/** Cities whose pages are all indexable. */
+export const TIER_1_CITIES = ['mumbai'] as const;
 
 export type Tier1City = (typeof TIER_1_CITIES)[number];
 
 /**
- * City pages that may be indexed on their own, without promoting their whole
- * city to Tier 1.
- *
- * Mira Road is the campus city, so its pages are the ones worth ranking. It is
- * listed slug-by-slug rather than added to TIER_1_CITIES because Tier 1 is a
- * statement about measured city-level search demand, which Mira Road does not
- * have - its pages earn the index on the strength of the campus being real,
- * not on query volume. Per-slug entries also keep each page a separate
- * decision, so one is only opened when its content is ready for it.
- *
- * All five delivered course families are listed. They were checked against one
- * another first: 8-26% pairwise overlap on 5-word shingles, 56-81% unique copy
- * each, and the ~16% they share is CTA and course-card chrome - so they do not
- * cannibalise each other. Each one does still overlap heavily with its /mumbai
- * twin (the data-science page is 83% contained in it), which is the conflict to
- * watch if Mumbai rankings move.
- *
- * An excluded family is still excluded: listing such a slug here has no
- * effect, because a course CDPL does not deliver must never rank.
+ * Pages indexed one by one. The Software Testing, AI and Digital Marketing
+ * pages for Thane stay noindex until they are rewritten to say CDPL has no
+ * Thane centre; add each slug here when its new copy is live.
  */
 export const INDEXABLE_SLUG_OVERRIDES: readonly string[] = [
     'data-science-course-in-mira-road',
     'software-testing-course-in-mira-road',
-    'artificial-intelligence-course-in-mira-road',
-    'business-intelligence-course-in-mira-road',
     'digital-marketing-course-in-mira-road',
-    // Doc 25 §5: rewritten as an honest "no Thane centre: online or Mira Road" page.
     'data-science-course-in-thane',
 ];
 
-/** Course-family prefixes used by the city slugs, e.g. `data-science-course-in-pune`. */
+/** Course-family prefixes used by the city slugs, e.g. `data-science-course-in-thane`. */
 const SLUG_SUFFIX_RE = /-courses?-in-(.+)$/;
 const SLUG_FAMILY_RE = /^(.+?)-courses?-in-/;
 

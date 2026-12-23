@@ -1,10 +1,11 @@
-// City course pages (/software-testing-course-in-pune and the rest).
+// City course pages (/software-testing-course-in-thane and the rest).
 //
 // Each page is built from its course's template, the shared variants a city picks,
 // and that city's overrides. Where to edit:
 //   templates/<course>.ts  text shared by every city for that course
 //   overrides/<course>.ts  one city's page
 //   cities.ts              which cities exist and which courses they offer
+//   removed-pages.ts       retired pages and where their addresses redirect
 //   local-content.ts       city-wide FAQs and job-market text (merged in by the page)
 
 import type { CourseData } from "@/types/course-data";
@@ -19,21 +20,19 @@ import { dataScienceTemplate } from "./templates/data-science";
 import { dataScienceVariants } from "./variants/data-science";
 import { dataScienceOverrides } from "./overrides/data-science";
 import { businessIntelligenceTemplate } from "./templates/business-intelligence";
-import { businessIntelligenceVariants } from "./variants/business-intelligence";
 import { businessIntelligenceOverrides } from "./overrides/business-intelligence";
 import { artificialIntelligenceTemplate } from "./templates/artificial-intelligence";
 import { artificialIntelligenceVariants } from "./variants/artificial-intelligence";
 import { artificialIntelligenceOverrides } from "./overrides/artificial-intelligence";
 import { digitalMarketingTemplate } from "./templates/digital-marketing";
-import { digitalMarketingVariants } from "./variants/digital-marketing";
 import { digitalMarketingOverrides } from "./overrides/digital-marketing";
 
 const SOURCES: Record<CityCourseKey, CityCourseSource> = {
   "software-testing": { template: softwareTestingTemplate, variants: softwareTestingVariants, overrides: softwareTestingOverrides },
   "data-science": { template: dataScienceTemplate, variants: dataScienceVariants, overrides: dataScienceOverrides },
-  "business-intelligence": { template: businessIntelligenceTemplate, variants: businessIntelligenceVariants, overrides: businessIntelligenceOverrides },
+  "business-intelligence": { template: businessIntelligenceTemplate, variants: {}, overrides: businessIntelligenceOverrides },
   "artificial-intelligence": { template: artificialIntelligenceTemplate, variants: artificialIntelligenceVariants, overrides: artificialIntelligenceOverrides },
-  "digital-marketing": { template: digitalMarketingTemplate, variants: digitalMarketingVariants, overrides: digitalMarketingOverrides },
+  "digital-marketing": { template: digitalMarketingTemplate, variants: {}, overrides: digitalMarketingOverrides },
 };
 
 function buildAll(): Record<string, CourseData> {
