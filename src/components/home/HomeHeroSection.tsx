@@ -5,19 +5,9 @@ import dynamic from 'next/dynamic';
 import Image from 'next/image';
 import HeroCircuit from './HeroCircuit';
 
-import {
-  Headset,
-  Download,
-  Play
-} from 'lucide-react';
-
-// Import BrochureDownloadModal
-const BrochureDownloadModal = dynamic(() => import('./BrochureDownloadModal'), { ssr: false });
+import { Headset } from 'lucide-react';
 
 const EnquireModal = dynamic(() => import('@/components/layout/EnquireModal'), { ssr: false });
-
-// Import YouTubeVideoModal
-const YouTubeVideoModal = dynamic(() => import('./YouTubeVideoModal'), { ssr: false });
 
 const HeroHeadline = (
   <>
@@ -41,33 +31,16 @@ const ACCREDITATIONS = [
   { src: '/images/msme.png', alt: 'MSME Registered', width: 140, height: 160 },
 ];
 
-// Shared shape for the hero buttons. Only the first one is orange.
-const CTA = 'inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm sm:text-base font-semibold shadow-lg ring-1 ring-inset transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl cursor-pointer';
-
-interface HeroDetailsProps {
-  onOpenDemo: () => void;
-  onOpenBrochure: () => void;
-  onOpenVideo: () => void;
-}
-
-const HeroDetails: React.FC<HeroDetailsProps> = ({ onOpenDemo, onOpenBrochure, onOpenVideo }) => (
+const HeroDetails = ({ onOpenDemo }: { onOpenDemo: () => void }) => (
   <div className="mt-7">
-    <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:justify-center">
-      <button type="button" onClick={onOpenDemo} className={`${CTA} bg-brand text-white ring-white/15`}>
-        <Headset className="h-5 w-5" />
-        Talk to Expert
-      </button>
-
-      <button type="button" onClick={onOpenBrochure} className={`${CTA} bg-white text-navy ring-navy/25`}>
-        <Download className="h-5 w-5" />
-        Download Brochure
-      </button>
-
-      <button type="button" onClick={onOpenVideo} className={`${CTA} bg-white text-navy ring-navy/25`}>
-        <Play className="h-5 w-5 fill-navy" />
-        Watch CDPL
-      </button>
-    </div>
+    <button
+      type="button"
+      onClick={onOpenDemo}
+      className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-brand px-8 py-3.5 text-base font-semibold text-white shadow-lg ring-1 ring-inset ring-white/15 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl sm:text-lg"
+    >
+      <Headset className="h-5 w-5" aria-hidden="true" />
+      Talk to Expert
+    </button>
 
     <ul className="mt-9 flex items-center justify-center gap-6 sm:gap-10" aria-label="Accreditations">
       {ACCREDITATIONS.map((logo) => (
@@ -80,20 +53,9 @@ const HeroDetails: React.FC<HeroDetailsProps> = ({ onOpenDemo, onOpenBrochure, o
 );
 
 const HomeHeroSection: React.FC = () => {
-  // Brochure modal state
-  const [isBrochureModalOpen, setIsBrochureModalOpen] = useState(false);
-
   const [isDemoOpen, setIsDemoOpen] = useState(false);
 
-  // Video modal state
-  const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
-
-  // YouTube video URL - UPDATE THIS WITH YOUR VIDEO URL
-  const videoUrl = 'https://www.youtube.com/watch?v=8kB2wESj1n8'; // Replace YOUR_VIDEO_ID with actual video ID
-
-  const openBrochure = useCallback(() => setIsBrochureModalOpen(true), []);
   const openDemo = useCallback(() => setIsDemoOpen(true), []);
-  const openVideo = useCallback(() => setIsVideoModalOpen(true), []);
 
   return (
     <>
@@ -111,7 +73,7 @@ const HomeHeroSection: React.FC = () => {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl text-center">
             {HeroHeadline}
-            <HeroDetails onOpenDemo={openDemo} onOpenBrochure={openBrochure} onOpenVideo={openVideo} />
+            <HeroDetails onOpenDemo={openDemo} />
           </div>
         </div>
       </section>
@@ -119,20 +81,6 @@ const HomeHeroSection: React.FC = () => {
       {isDemoOpen && (
         <EnquireModal isOpen onClose={() => setIsDemoOpen(false)} source="Book Free Demo - Homepage Button" title="Talk to Expert" description="Fill the form below and our team will contact you." />
       )}
-
-      {/* Brochure Download Modal */}
-      <BrochureDownloadModal
-        isOpen={isBrochureModalOpen}
-        onClose={() => setIsBrochureModalOpen(false)}
-        source="Home Page - Hero Section - Download Brochure Button"
-      />
-
-      {/* YouTube Video Modal */}
-      <YouTubeVideoModal
-        isOpen={isVideoModalOpen}
-        onClose={() => setIsVideoModalOpen(false)}
-        videoUrl={videoUrl}
-      />
     </>
   );
 };
