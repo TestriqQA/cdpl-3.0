@@ -1,26 +1,8 @@
 /**
- * City-specific content for the Tier 1 city pages.
+ * City-specific job-market text and FAQs, merged into the city page at read time
+ * on top of templates/ and overrides/ (see ./index.ts). Only Mumbai has an entry.
  *
- * WHY THIS FILE EXISTS
- * --------------------
- * `CourseData` already carries `localJobMarketInsight`, `localSalaryInsight`,
- * `localizedFaqs` and `localizedTestimonials`, and the city-page components
- * already render them (WhyChooseSection, FaqSection, CourseOverviewSection,
- * and the FAQPage/Review JSON-LD in the route). But across all 765 city
- * records those four fields are filled in exactly ZERO times — which is why
- * every city page is the same template with the name swapped, and why 96 URLs
- * ended up competing for "data science course in mumbai".
- *
- * The differentiation machinery was built and never used. This file supplies
- * the data, merged in at read time by the city page on top of the page built
- * from templates/ and overrides/ (see ./index.ts).
- *
- * WHAT MAY GO IN HERE
- * -------------------
- * Only statements that are true and checkable. The IT-geography facts below
- * (Hinjewadi, OMR, HITEC City, Salt Lake Sector V, BKC/SEEPZ) are public
- * knowledge about those cities and are genuinely different from one another,
- * which is the point.
+ * Only statements that are true and checkable may go in here.
  *
  * What must NOT go in here without real data from CDPL:
  *   - placement counts, salary figures, or hiring-partner claims
@@ -40,22 +22,6 @@ export type CityLocalContent = {
     /** Replaces the generic FAQ list, and feeds the page's FAQPage JSON-LD. */
     faqs: { question: string; answer: string }[];
 };
-
-/**
- * Delivery-mode answer shared by every city except Mumbai.
- *
- * CDPL's only classroom is Mira Road, Mumbai. These pages must be explicit
- * that training is delivered live-online rather than implying a local centre.
- */
-function onlineDeliveryFaq(city: string) {
-    return {
-        question: `Is this course conducted offline in ${city}?`,
-        answer:
-            `CDPL runs this programme as live, instructor-led online sessions for learners in ${city} — not recorded video. ` +
-            `You attend scheduled classes with a trainer you can question in real time, and sessions are recorded for revision. ` +
-            `Our only classroom campus is in Mira Road, Mumbai; everything outside Mumbai is delivered live-online.`,
-    };
-}
 
 /** Weekend/after-hours answer, phrased identically everywhere it is true. */
 function batchTimingFaq(city: string) {
@@ -93,74 +59,6 @@ export const CITY_LOCAL_CONTENT: Record<string, CityLocalContent> = {
                 answer:
                     'Most learners join from the Western suburbs (Borivali, Kandivali, Malad, Andheri), the Mira-Bhayandar and Vasai-Virar belt, and Thane and Navi Mumbai. ' +
                     'If travel is impractical on a given day, you can attend that session live online instead of missing it — it is the same batch, not a separate track.',
-            },
-        ],
-    },
-
-    pune: {
-        jobMarketInsight:
-            'Pune\'s technology employment is concentrated in a few well-defined pockets: the Rajiv Gandhi Infotech Park at Hinjewadi (Phases 1 to 3), Magarpatta City in Hadapsar, the EON IT Park at Kharadi, and the Baner-Balewadi corridor. ' +
-            'The city carries an unusual mix for India — large IT-services campuses sit alongside a deep automotive and manufacturing engineering base, so data and quality-engineering skills are hired both by software firms and by industrial companies digitising their operations. ' +
-            'Pune is also a university city, which means a steady supply of entry-level candidates and correspondingly sharper competition for fresher roles.',
-        faqs: [
-            onlineDeliveryFaq('Pune'),
-            batchTimingFaq('Pune'),
-            {
-                question: 'Does this course suit Pune\'s IT and engineering job market?',
-                answer:
-                    'The curriculum is built around the tooling those employers actually use, which maps well onto Pune\'s two hiring streams — IT-services work around Hinjewadi and Kharadi, and the engineering and manufacturing firms digitising their processes. ' +
-                    'Projects are portfolio pieces you can discuss in an interview, which matters in a market with this much fresher competition.',
-            },
-        ],
-    },
-
-    chennai: {
-        jobMarketInsight:
-            'Chennai\'s technology hiring runs along the OMR corridor — Old Mahabalipuram Road — anchored by Tidel Park in Taramani and the SIPCOT campuses at Siruseri, with a second cluster around Ambattur and Guindy. ' +
-            'The city has a long-established base in BFSI back-office and IT-services delivery, and is one of India\'s strongest markets specifically for software testing and quality-engineering work, since so much of the delivery work sited here is testing-led. ' +
-            'That makes structured QA skills — test design, defect reporting, automation fundamentals — unusually portable in this particular city.',
-        faqs: [
-            onlineDeliveryFaq('Chennai'),
-            batchTimingFaq('Chennai'),
-            {
-                question: 'Is Chennai a good market for software testing and data roles?',
-                answer:
-                    'Chennai has one of India\'s deeper concentrations of testing and quality-engineering work because of the delivery centres along OMR and at Siruseri, and its BFSI services base creates steady demand for data and reporting skills. ' +
-                    'The course is taught in English, and the tools and practices covered are the same ones used in those delivery centres.',
-            },
-        ],
-    },
-
-    kolkata: {
-        jobMarketInsight:
-            'Kolkata\'s technology sector centres on Salt Lake Sector V and the newer New Town and Rajarhat developments, which together form eastern India\'s primary IT hub. ' +
-            'The work here skews towards IT services, analytics and back-office delivery for domestic and international clients rather than product engineering, so demand concentrates on data handling, reporting and quality-assurance skills. ' +
-            'Living costs are lower than in Bengaluru or Mumbai, which means candidates here often weigh a local role against relocating — and employers compete accordingly.',
-        faqs: [
-            onlineDeliveryFaq('Kolkata'),
-            batchTimingFaq('Kolkata'),
-            {
-                question: 'Will this course help me find work in Kolkata specifically?',
-                answer:
-                    'The skills taught map onto the services, analytics and back-office delivery work concentrated in Salt Lake Sector V and New Town. ' +
-                    'CDPL provides placement support — interview preparation, portfolio and resume review, and referrals where we have them — but we do not promise a job, and you should be cautious of any institute that does.',
-            },
-        ],
-    },
-
-    hyderabad: {
-        jobMarketInsight:
-            'Hyderabad\'s technology employment is concentrated in HITEC City, Madhapur, Gachibowli and the adjoining Financial District. ' +
-            'What distinguishes this market from most Indian cities is how much of it is product engineering rather than services — several global technology companies run large development centres here, which pulls hiring towards data engineering, machine-learning and platform-quality roles. ' +
-            'Metro connectivity along the Blue Line into HITEC City has widened the commutable area considerably, so candidates across the city compete for the same roles.',
-        faqs: [
-            onlineDeliveryFaq('Hyderabad'),
-            batchTimingFaq('Hyderabad'),
-            {
-                question: 'Is Hyderabad better for data or for testing roles?',
-                answer:
-                    'Both exist, but Hyderabad\'s product-engineering weighting means data engineering, analytics and machine-learning roles are especially well represented around HITEC City and Gachibowli, and quality work here often sits inside product teams rather than separate testing vendors. ' +
-                    'If you are choosing between tracks, that is worth factoring in.',
             },
         ],
     },

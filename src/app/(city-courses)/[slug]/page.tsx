@@ -52,10 +52,6 @@ interface PageProps {
 //
 // City-wide content from local-content.ts is merged in here, on top of the page
 // built in src/data/cities (template + that city's overrides).
-// `CourseData` has carried localJobMarketInsight / localizedFaqs since April
-// 2026 and the components already render them — but across all 765 records
-// they were filled in zero times, which is why every city page reads as the
-// same template with the name swapped. See src/data/cities/local-content.ts.
 function getByInternalSlug(slug: string): CourseData | undefined {
   const key = slug.toLowerCase();
   const base = Object.values(courseData).find(
@@ -146,11 +142,7 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
 
   const allKeywords = [...baseKeywords, ...additionalKeywords];
 
-  // Only Tier 1 cities are indexable — see src/lib/city-tiers.ts. The other ~735
-  // city pages are near-identical location swaps of the same template and were
-  // splitting each other's ranking signals (96 URLs competed for "data science
-  // course in mumbai" alone, at 1,212 impressions and zero clicks). They stay
-  // reachable for anyone holding a direct link; they just leave the index.
+  // See src/lib/city-tiers.ts for which pages are indexable.
   const indexable = isTier1Slug(data.slug);
 
   // Enhanced metadata using generateSEO
