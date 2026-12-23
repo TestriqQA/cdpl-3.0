@@ -1,5 +1,5 @@
 import React from 'react';
-import { Building2, Code, GraduationCap, MapPin, Star } from 'lucide-react';
+import { Briefcase, Building2, Code, GraduationCap, Star } from 'lucide-react';
 import CountUp from '@/components/ui/CountUp';
 import { SiteStat } from '@/components/stats/SiteStatsProvider';
 import { STAT_TEXT } from '@/lib/site-stats';
@@ -10,7 +10,7 @@ const STATS = [
   { Icon: GraduationCap, value: <CountUp value={STAT_TEXT.studentsPlaced} />, label: 'Learners Placed' },
   { Icon: Code, value: <CountUp value="90+" />, label: 'Real-World Projects' },
   { Icon: Building2, value: <CountUp value="50+" />, label: 'Hiring Partners' },
-  { Icon: MapPin, value: <CountUp value="50+" />, label: 'Cities Covered' },
+  { Icon: Briefcase, value: '3 Months', label: 'Paid Internship' },
 ];
 
 /** HomeStatsSection - the homepage's numbers in one navy band. */
