@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, Bug, Brain, ChevronRight, Database, Megaphone, PieChart, Sparkles } from 'lucide-react';
+import { ArrowRight, Bug, Brain, ChevronRight, Database, Megaphone, PieChart, ShieldCheck, Sparkles } from 'lucide-react';
 import { COURSES, COURSE_CATEGORIES, type CourseCategoryKey, type CourseSlug } from '@/data/courses/registry';
 
 // aiTag only where the course syllabus itself covers AI.
@@ -82,6 +82,24 @@ const GROUPS: CourseGroup[] = [
     courses: [{ slug: 'prompt-engineering-course', name: 'Prompt Engineering with Gen AI', hours: 20, aiTag: 'Gen AI Tools' }],
   },
   {
+    category: 'cyber-security',
+    Icon: ShieldCheck,
+    description: 'Networks, Linux, vulnerability scanning, SOC monitoring and incident response.',
+    linkText: 'All Cyber Security courses',
+    tools: [
+      { name: 'Kali Linux', logo: 'kali-linux-logo.svg' },
+      { name: 'Wireshark', logo: 'wireshark-logo.svg' },
+      { name: 'Burp Suite', logo: 'burp-suite-logo.svg' },
+      { name: 'Nmap', logo: 'nmap-logo.png' },
+      { name: 'Splunk', logo: 'splunk-logo.svg' },
+    ],
+    courses: [
+      { slug: 'cyber-security-foundation-course', name: 'Cybersecurity Foundation Programme', hours: 72 },
+      { slug: 'cyber-security-professional-course', name: 'Cybersecurity Professional Programme', hours: 144 },
+      { slug: 'cyber-security-master-program', name: 'Master Cybersecurity Professional Programme', hours: 360, aiTag: 'AI Security' },
+    ],
+  },
+  {
     category: 'digital-marketing',
     Icon: Megaphone,
     description: 'Campaigns, analytics and AI tools for marketers and business owners.',
@@ -100,7 +118,7 @@ const GROUPS: CourseGroup[] = [
   },
 ];
 
-/** HomeFeaturedCoursesSection - the five course groups, each with its top courses. */
+/** HomeFeaturedCoursesSection - the six course groups, each with its top courses. */
 export default function HomeFeaturedCoursesSection() {
   return (
     <section className="bg-navy py-14 lg:py-20" aria-labelledby="featured-courses-heading">
