@@ -33,6 +33,8 @@ export type CtaKind =
   | "careerSession"
   /** Opens the header's "Book a Free Demo" enquiry modal. */
   | "demo"
+  /** The same modal, titled "Talk to Expert" as in the header. */
+  | "expert"
   | "brochure"
   | "video"
   | "scroll"

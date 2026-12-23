@@ -38,10 +38,7 @@ export const cyberSecurityHub: CategoryHubContent = {
     h1: "[[Cyber Security Courses]] in Mumbai",
     subtitle:
       "CDPL teaches **defensive** cyber security: how to watch systems, investigate alerts and respond to incidents. Choose a **3, 6 or 14-month** programme at 6 hours a week, at our Mira Road classroom or live online.",
-    ctas: [
-      { label: "Book a Free Demo", kind: "demo", primary: true },
-      { label: "Compare the Courses", kind: "scroll", href: "compare" },
-    ],
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
     highlights: [
       "Start without coding experience",
       "Supervised labs in a safe setup",
@@ -169,32 +166,6 @@ export const cyberSecurityHub: CategoryHubContent = {
     ctas: [{ label: "Explore Cyber Security Courses", kind: "scroll", href: "courses" }],
   },
 
-  path: {
-    heading: "The [[Learning Path]]",
-    intro: "Each stage builds on the one before. The Professional and Master programmes already include the earlier stages.",
-    stages: [
-      {
-        title: "Foundation",
-        description: "How networks, Linux and Windows work, what attacks look like and what a SOC does.",
-        topics: ["Networking", "Linux", "Windows", "Wireshark", "Nmap", "SOC basics"],
-        courses: [{ title: "Foundation Programme", href: href("cyber-security-foundation-course") }],
-      },
-      {
-        title: "Professional",
-        description: "The daily work of a security analyst: search logs, check alerts, find weaknesses and respond.",
-        topics: ["SIEM", "Splunk", "Microsoft Sentinel", "IDS/IPS", "Vulnerability assessment", "Incident response"],
-        courses: [{ title: "Professional Programme", href: href("cyber-security-professional-course") }],
-      },
-      {
-        title: "Master",
-        description: "Wider skills across code, web, cloud and identity, finishing with a full simulated SOC incident.",
-        topics: ["Python", "Web and API security", "AWS and Azure", "IAM", "AI security", "SOC capstone"],
-        courses: [{ title: "Master Programme", href: href("cyber-security-master-program") }],
-      },
-    ],
-    outro: LAB_RULE,
-  },
-
   testimonials: {
     heading: "What Learners Say About [[CDPL]]",
     intro: "These Google reviews come from learners on our other courses.",
@@ -241,6 +212,7 @@ export const cyberSecurityHub: CategoryHubContent = {
         },
       },
     ],
+    outro: LAB_RULE,
   },
 
   faq: {

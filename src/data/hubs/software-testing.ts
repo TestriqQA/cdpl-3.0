@@ -9,7 +9,6 @@
 import type { CategoryHubContent } from "@/types/category-hub";
 import type { CourseCardIcon } from "@/components/courses/CourseCard";
 
-const ST = "/courses/software-testing-course";
 
 type RawCourse = {
   id: number;
@@ -32,7 +31,7 @@ const RAW_COURSES: RawCourse[] = [
         title: 'Manual Software Testing',
         description: 'Master manual testing, SDLC, STLC, and bug tracking with JIRA. Ideal for beginners starting their QA career.',
         duration: '50 Hours',
-        students: '1200+',
+        students: '',
         level: 'Beginner',
         popular: true,
         link: '/courses/software-testing-course/manual-testing-course',
@@ -48,7 +47,7 @@ const RAW_COURSES: RawCourse[] = [
         // an unqualified superlative, which BLG-205 removes site-wide.
         description: 'Learn Selenium WebDriver with Java, TestNG, and CI/CD pipelines.',
         duration: '85 Hours',
-        students: '950+',
+        students: '',
         level: 'Intermediate',
         popular: true,
         link: '/courses/software-testing-course/automation-testing-course',
@@ -61,7 +60,7 @@ const RAW_COURSES: RawCourse[] = [
         title: 'API Testing using POSTMAN and RestAPIs',
         description: 'Master API testing using Postman, Rest Assured, and Groovy for robust web services validation.',
         duration: '15 Hours',
-        students: '700+',
+        students: '',
         level: 'Intermediate',
         popular: false,
         link: '/courses/software-testing-course/api-testing',
@@ -74,7 +73,7 @@ const RAW_COURSES: RawCourse[] = [
         title: 'ETL Testing Course',
         description: 'Learn Data Warehouse testing, SQL queries, and ETL tools like Talend and Informatica. High-demand skills for QA experts.',
         duration: '100 Hours',
-        students: '500+',
+        students: '',
         level: 'Intermediate',
         popular: true,
         link: '/courses/software-testing-course/etl-testing',
@@ -87,7 +86,7 @@ const RAW_COURSES: RawCourse[] = [
         title: 'Database Management System using MySQL',
         description: 'Master SQL for QA. Learn complex queries, database design, and backend validation techniques essential for software testers.',
         duration: '30 Hours',
-        students: '500+',
+        students: '',
         level: 'Beginner',
         popular: false,
         link: '/courses/software-testing-course/dbms-course',
@@ -168,9 +167,9 @@ export const softwareTestingHub: CategoryHubContent = {
   sourceName: "Software Testing Course Category Page",
 
   seo: {
-    title: "Software Testing Courses & Certification Programs",
+    title: "Software Testing Courses: Manual & Automation",
     description:
-      "Software Testing courses & certification programs at CDPL: master Manual & Automation Testing (Selenium, Java, API) with placement support.",
+      "Compare 9 software testing courses, from 15 to 180 hours: manual testing, Selenium, API, ETL and SQL. Classroom at Mira Road, Mumbai or live online.",
     keywords: [
       "software testing course",
       "software testing courses",
@@ -206,20 +205,7 @@ export const softwareTestingHub: CategoryHubContent = {
     },
     subtitle:
       "Become a Job-Ready QA Professional. Master Manual & Automation Testing (Selenium, Playwright, API) with industry-expert mentors. Placement Support, ISTQB-aligned training, and real-time projects.",
-    ctas: [
-      { label: "Download Brochure", kind: "brochure", primary: true },
-      { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
-    ],
-    highlights: [
-      "100% Live Interactive Classes",
-      "90+ Real-World Testing Projects",
-      "Selenium, Playwright & Automation",
-      "API & Performance Testing",
-      "ISTQB & Industry Certifications",
-      "Job Support",
-      "Flexible Batches",
-      "Lifetime Access",
-    ],
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
   },
 
   why: {
@@ -324,72 +310,11 @@ export const softwareTestingHub: CategoryHubContent = {
     })),
   },
 
-  // The old hub showed every course's full module list in tabs. That syllabus
-  // lives on each course page; the hub shows the order to take them in.
-  path: {
-    eyebrow: "Learning Path",
-    heading: "Latest [[Software Testing Course Syllabus]] 2026-27",
-    intro:
-      "Not sure where to start? Follow the path from QA basics to automation, or take the master program that covers all of it. Each course page has the full module-by-module syllabus.",
-    stages: [
-      {
-        title: "Foundations",
-        description:
-          "Start here if you are new to QA: how software is built and tested, writing test cases and defect reports, and the SQL every tester uses to check data.",
-        topics: ["SDLC & STLC", "Black-Box Test Design", "Test Plan & RTM", "Defect Tracking", "Agile & JIRA", "SQL Queries", "Database Design"],
-        courses: [
-          { title: "Manual Software Testing", href: `${ST}/manual-testing-course` },
-          { title: "Database Management System using MySQL", href: `${ST}/dbms-course` },
-        ],
-      },
-      {
-        title: "Backend Testing",
-        description:
-          "Add the backend skills that set testers apart: validating APIs with Postman and checking data pipelines in ETL and data-warehouse projects.",
-        topics: ["Postman", "REST APIs", "HTTP Assertions", "Environments & Data Files", "Data Warehousing", "ETL Validation with SQL", "Talend & Informatica"],
-        courses: [
-          { title: "API Testing using POSTMAN and RestAPIs", href: `${ST}/api-testing` },
-          { title: "ETL Testing Course", href: `${ST}/etl-testing` },
-        ],
-      },
-      {
-        title: "Automation",
-        description:
-          "Learn a programming language, then build Selenium automation frameworks with TestNG or PyTest, page objects, reporting and CI/CD.",
-        topics: ["Java or Python", "Selenium WebDriver", "TestNG / PyTest", "Page Object Model", "Hybrid Frameworks", "Reports & Logs", "CI/CD (Jenkins)"],
-        courses: [
-          { title: "Python Programming", href: `${ST}/python-course` },
-          { title: "Master Program in Java Programming", href: `${ST}/java-course` },
-          { title: "Advanced Automation Testing", href: `${ST}/automation-testing-course` },
-        ],
-      },
-      {
-        title: "Senior QA",
-        description:
-          "For testers moving into senior roles: test strategy, risk-based planning, coverage and the quality metrics teams report to stakeholders.",
-        topics: ["Risk-Based Testing", "Test Strategy", "Traceability & Coverage", "Test Management", "QA Metrics"],
-        courses: [{ title: "Advanced Software Testing", href: `${ST}/advance-software-testing` }],
-      },
-      {
-        title: "All in One",
-        description:
-          "One 180-hour program that covers the whole path, from manual testing to Selenium, API, database and performance testing, with placement support.",
-        topics: ["Manual Testing", "Selenium Automation", "API & Database Testing", "Performance & Security Basics", "Capstone & Interview Prep"],
-        courses: [
-          {
-            title: "Advanced Manual & Automation Testing — Master Program",
-            href: `${ST}/advance-manual-automation-testing`,
-          },
-        ],
-      },
-    ],
-  },
-
   testimonials: {
     eyebrow: "Student Success Stories",
     heading: "Real Results From [[Software Testing Professionals]]",
     intro:
-      "Join thousands of QA engineers and testers who accelerated their careers with our comprehensive Software Testing training — mastering manual & automated testing, test design, and modern QA tools.",
+      "Google reviews from CDPL learners across our courses.",
   },
 
   // Scenarios, tools, length and deliverables come from the project sections of
@@ -454,7 +379,7 @@ export const softwareTestingHub: CategoryHubContent = {
   career: {
     eyebrow: "Career Opportunities",
     heading: "Software Testing [[Jobs & Career Roles]]",
-    intro: "Launch your career in QA and software testing. Explore the roles our graduates move into after the course.",
+    intro: "Launch your career in QA and software testing. Explore the roles our graduates move into after the course. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
     paths: [
       {
         role: "QA Engineer",
@@ -476,7 +401,7 @@ export const softwareTestingHub: CategoryHubContent = {
         role: "Performance Test Engineer",
         description: "Conduct performance and load testing to optimize applications.",
         salaryRange: "₹6-12 LPA",
-        skills: ["JMeter", "LoadRunner", "Performance Analysis", "Optimization"],
+        skills: ["JMeter", "Performance Analysis", "Optimization"],
         opportunities: ["Enterprise Companies", "Financial Services", "E-Commerce", "Tech Companies"],
       },
       {
@@ -503,9 +428,9 @@ export const softwareTestingHub: CategoryHubContent = {
       "Everything you need to know about our Software Testing courses, tools you’ll learn, certification paths, and career support.",
     items: [
       {
-        question: "Which software testing course should I take for placement?",
+        question: "Which software testing course should I choose?",
         answer:
-          "CDPL offers a comprehensive software testing course with placement assistance. Our curriculum covers Manual Testing, Automation (Selenium), API Testing, and ETL testing, ensuring you are job-ready for top QA roles with industry-recognized certification.",
+          "New to testing: start with Manual Software Testing (50 hours). For automation, add Advanced Automation Testing (85 hours) with Java or Python. For everything in one course, take the Advanced Manual & Automation Testing Master Program (180 hours). Already working in QA: Advanced Software Testing (95 hours).",
       },
       {
         question: "Do I need coding experience for the Software Testing course?",
@@ -515,22 +440,22 @@ export const softwareTestingHub: CategoryHubContent = {
       {
         question: "Is it possible to switch from a non-IT background to QA?",
         answer:
-          "Absolutely! Many of our successful students come from non-IT backgrounds like sales, teaching, or admin. Our step-by-step training makes the transition smooth.",
+          "Yes. You can start without an IT background. Manual Software Testing begins with the basics and does not need coding.",
       },
       {
         question: "What is the duration of the Software Testing course?",
         answer:
-          "The duration varies from 8 to 16 weeks depending on the track you choose (Manual, Automation, or Master Program). Typical batches run for 3-4 months with weekend and weekday options available.",
+          "It depends on the course. Courses run from 15 hours (API Testing) to 180 hours (the Master Program). Manual Software Testing is 50 hours and Advanced Automation Testing is 85 hours. Weekday and weekend batches are available; ask us for the current schedule.",
       },
       {
         question: "Will I get ISTQB certification support?",
         answer:
-          "Yes, our course is fully aligned with the ISTQB Foundation Level syllabus. We provide dedicated training, mock exams, and resources to help you clear the ISTQB certification on your first attempt.",
+          "Yes. The Manual Testing course follows the ISTQB Foundation Level syllabus, so it covers what the exam tests. You register for and take the exam yourself.",
       },
       {
         question: "What is the average salary after a software testing course?",
         answer:
-          "Freshers can expect a salary of ₹3.5 LPA to ₹6 LPA. For candidates with automation skills (Selenium, Playwright, API), the packages can range from ₹6 LPA to ₹12 LPA+, depending on the company and expertise.",
+          "Freshers can expect a salary of ₹3.5 LPA to ₹6 LPA. For candidates with automation skills (Selenium, Playwright, API), the packages can range from ₹6 LPA to ₹12 LPA+, depending on the company and expertise. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
       },
       {
         question: "Does CDPL provide placement support?",
@@ -540,7 +465,7 @@ export const softwareTestingHub: CategoryHubContent = {
       {
         question: "Is there a demo session available?",
         answer:
-          "Absolutely! We encourage students to attend a free interactive demo session at one of our centers (or online) to experience our teaching style and interact with our expert mentors.",
+          "Absolutely! We encourage students to attend a free interactive demo session at our Mira Road centre (or online) to experience our teaching style and interact with our expert mentors.",
       },
       {
         question: "What tools will I learn in this QA training?",
@@ -553,18 +478,17 @@ export const softwareTestingHub: CategoryHubContent = {
   cta: {
     heading: "Start Your [[Software Testing Career]] Today!",
     intro:
-      "Join successful graduates who have launched their QA careers with our expert-led training. Placement Support & ISTQB-Aligned Curriculum.",
+      "Not sure which course suits you? Talk to us before you enrol.",
     actions: [
-      { label: "Enroll Now", kind: "enroll" },
-      { label: "Download Brochure", kind: "brochure" },
+      { label: "Talk to Expert", kind: "expert" },
     ],
     highlights: [
-      { icon: "award", title: "Industry-recognized certificate" },
-      { icon: "infinity", title: "Lifetime access to course materials" },
-      { icon: "headphones", title: "24/7 mentor support" },
-      { icon: "briefcase", title: "Job placement assistance" },
+      { icon: "award", title: "CDPL certificate you can verify online" },
+      { icon: "users", title: "Batches of up to 25 students" },
+      { icon: "headphones", title: "Doubt support from mentors during working hours" },
       { icon: "code", title: "Real-world projects" },
       { icon: "message", title: "Interview preparation" },
+      { icon: "briefcase", title: "Placement support" },
     ],
     footnotes: [
       { icon: "phone", text: "+91 84889 88984" },

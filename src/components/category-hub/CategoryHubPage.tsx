@@ -13,7 +13,6 @@ import HubHero from "./HubHero";
 import HubTraining from "./HubTraining";
 import HubShowcase from "./HubShowcase";
 import HubCourses from "./HubCourses";
-import HubPath from "./HubPath";
 import HubCareer from "./HubCareer";
 import HubText from "./HubText";
 import HubMobileContactBar from "./HubMobileContactBar";
@@ -32,7 +31,7 @@ export function hubMetadata(hub: CategoryHubContent): Metadata {
 
 /**
  * Shared category hub. Built from the course-page
- * sections plus hub-only ones: course cards, a learning path and career paths. JSON-LD stays in each hub's page.tsx.
+ * sections plus hub-only ones: course cards and career paths. JSON-LD stays in each hub's page.tsx.
  */
 export default function CategoryHubPage({ hub }: { hub: CategoryHubContent }) {
   const { sourceName } = hub;
@@ -51,14 +50,6 @@ export default function CategoryHubPage({ hub }: { hub: CategoryHubContent }) {
         render: (p: Base) => (
           <div className="[&_.lucide-arrow-down]:rotate-180">
             <HubTraining {...p} data={hub.why!} courses={hub.courses.items} />
-          </div>
-        ),
-      },
-      hub.path && {
-        id: "curriculum",
-        render: (p: Base) => (
-          <div className="[&_h2]:text-balance">
-            <HubPath {...p} data={hub.path!} />
           </div>
         ),
       },

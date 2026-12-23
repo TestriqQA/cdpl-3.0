@@ -43,21 +43,6 @@ export type HubShowcase = SectionBase & {
   }[];
 };
 
-/** One step of a learning path: what it covers and which courses teach it. */
-export type HubPathStage = {
-  title: string;
-  description: Text;
-  /** Short topic chips (keywords from the courses' syllabi). */
-  topics: string[];
-  courses: { title: string; href: string }[];
-};
-
-/**
- * The order to take the category's courses in, linking to each course page
- * for its full syllabus.
- */
-export type HubLearningPath = SectionBase & { stages: HubPathStage[] };
-
 export type HubCareerPath = {
   role: string;
   trending?: boolean;
@@ -91,7 +76,6 @@ export type CategoryHubContent = {
   courses: HubCourses;
   /** Short answer sections right after the course grid, in order. */
   afterCourses?: { id: string; data: HubTextSection }[];
-  path?: HubLearningPath;
   testimonials?: CourseTestimonials;
   projects?: CourseProjects;
   /** Case-study version of `projects`; use one or the other. */
