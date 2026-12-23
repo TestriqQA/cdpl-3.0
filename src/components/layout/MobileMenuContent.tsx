@@ -16,17 +16,15 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
 
     const [mobileSections, setMobileSections] = useState<{
         courses: boolean;
-        jobs: boolean;
         about: boolean;
         openCategoryId: string | null;
     }>({
         courses: false,
-        jobs: false,
         about: false,
         openCategoryId: null,
     });
 
-    const toggleMobileSection = (key: "courses" | "jobs" | "about") => {
+    const toggleMobileSection = (key: "courses" | "about") => {
         setMobileSections((s) => {
             const next = { ...s, [key]: !s[key] };
             if (key === "courses" && s.courses) next.openCategoryId = null;
@@ -42,14 +40,6 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
 
     return (
         <div className="px-4 pt-2 pb-6 space-y-1">
-            <Link
-                href="/"
-                title="Home"
-                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/" ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
-                onClick={closeMenu}
-            >
-                <span className="nav-link-bold" data-text="Home">Home</span>
-            </Link>
 
             {/* Mobile Courses Accordion */}
             <div className="space-y-2">
@@ -149,54 +139,29 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
                 <span className="nav-link-bold" data-text="Services">Services</span>
             </Link>
 
-            {/* Mobile Jobs Accordion */}
-            <div className="space-y-2">
-                <button
-                    onClick={() => toggleMobileSection("jobs")}
-                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/jobs") && pathname !== "/jobs/careers" ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
-                    aria-expanded={mobileSections.jobs}
-                    aria-controls="mobile-jobs"
-                >
-                    <span className="nav-link-bold" data-text="Jobs">Jobs</span>
-                    <ChevronDown
-                        className={`h-4 w-4 transition-transform duration-200 ${mobileSections.jobs ? "rotate-180" : ""}`}
-                    />
-                </button>
-                {mobileSections.jobs && (
-                    <div id="mobile-jobs" className="pl-4 space-y-1">
-                        <Link
-                            href="/jobs/live-jobs"
-                            title="Live Jobs"
-                            className={`block px-4 py-2 text-sm rounded-lg transition-colors active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/jobs/live-jobs" ? "text-brand font-semibold bg-white" : "text-gray-600 hover:text-brand hover:bg-white"}`}
-                            onClick={closeMenu}
-                        >
-                            &bull; <span className="nav-link-bold" data-text="Live Jobs">Live Jobs</span>
-                        </Link>
-                        <Link
-                            href="/jobs/placements"
-                            title="Placements"
-                            className={`block px-4 py-2 text-sm rounded-lg transition-colors active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/jobs/placements" ? "text-brand font-semibold bg-white" : "text-gray-600 hover:text-brand hover:bg-white"}`}
-                            onClick={closeMenu}
-                        >
-                            &bull; <span className="nav-link-bold" data-text="Placements">Placements</span>
-                        </Link>
-                        <Link
-                            href="/jobs/job-openings"
-                            title="Job Openings"
-                            className={`block px-4 py-2 text-sm rounded-lg transition-colors active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/jobs/job-openings" ? "text-brand font-semibold bg-white" : "text-gray-600 hover:text-brand hover:bg-white"}`}
-                            onClick={closeMenu}
-                        >
-                            &bull; <span className="nav-link-bold" data-text="Job Openings">Job Openings</span>
-                        </Link>
-                    </div>
-                )}
-            </div>
+            {/* Mobile Placements Link */}
+            <Link
+                href="/jobs/placements"
+                title="Placements"
+                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/jobs/placements") ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
+                onClick={closeMenu}
+            >
+                <span className="nav-link-bold" data-text="Placements">Placements</span>
+            </Link>
 
+            <Link
+                href="/blog"
+                title="Blog"
+                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/blog") ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
+                onClick={closeMenu}
+            >
+                <span className="nav-link-bold" data-text="Blog">Blog</span>
+            </Link>
             {/* Mobile About Accordion */}
             <div className="space-y-2">
                 <button
                     onClick={() => toggleMobileSection("about")}
-                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname === "/jobs/careers" ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
+                    className={`w-full flex items-center justify-between px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname.startsWith("/mentors") || pathname === "/jobs/careers" ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
                     aria-expanded={mobileSections.about}
                     aria-controls="mobile-about"
                 >
@@ -224,6 +189,14 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
                             &bull; <span className="nav-link-bold" data-text="Our Team">Our Team</span>
                         </Link>
                         <Link
+                            href="/mentors"
+                            title="Mentors"
+                            className={`block px-4 py-2 text-sm rounded-lg transition-colors active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/mentors" ? "text-brand font-semibold bg-white" : "text-gray-600 hover:text-brand hover:bg-white"}`}
+                            onClick={closeMenu}
+                        >
+                            &bull; <span className="nav-link-bold" data-text="Mentors">Mentors</span>
+                        </Link>
+                        <Link
                             href="/jobs/careers"
                             title="Careers"
                             className={`block px-4 py-2 text-sm rounded-lg transition-colors active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname === "/jobs/careers" ? "text-brand font-semibold bg-white" : "text-gray-600 hover:text-brand hover:bg-white"}`}
@@ -234,31 +207,6 @@ export default function MobileMenuContent({ closeMenu, openEnquire }: MobileMenu
                     </div>
                 )}
             </div>
-
-            <Link
-                href="/events"
-                title="Events"
-                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/events") ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
-                onClick={closeMenu}
-            >
-                <span className="nav-link-bold" data-text="Event">Event</span>
-            </Link>
-            <Link
-                href="/mentors"
-                title="Mentors"
-                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/mentors") ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
-                onClick={closeMenu}
-            >
-                <span className="nav-link-bold" data-text="Mentors">Mentors</span>
-            </Link>
-            <Link
-                href="/blog"
-                title="Blog"
-                className={`block px-4 py-3 rounded-lg transition-colors text-sm sm:text-base active:bg-white active:text-orange-500 focus:text-orange-500 active:transition-none focus:transition-none outline-none ${pathname.startsWith("/blog") ? "text-brand font-semibold bg-white" : "text-gray-700 hover:text-brand hover:bg-white"}`}
-                onClick={closeMenu}
-            >
-                <span className="nav-link-bold" data-text="Blog">Blog</span>
-            </Link>
             <Link
                 href="/contact-us"
                 title="Contact Us"

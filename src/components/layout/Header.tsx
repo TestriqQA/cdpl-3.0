@@ -22,20 +22,15 @@ const EnquireModal = dynamic(() => import("@/components/layout/EnquireModal"), {
 // Dummy comment to force build refresh
 
 /* ------------------ Small dropdown menus ------------------ */
-// Jobs and About share one panel style that matches the Courses mega menu:
+// About uses the same panel style that matches the Courses mega menu:
 // orange top border, rounded bottom, uppercase label, rounded rows with a
 // chevron, and the current page highlighted.
 type NavLinkItem = { label: string; href: string };
 
-const JOBS_LINKS: NavLinkItem[] = [
-  { label: "Live Jobs", href: "/jobs/live-jobs" },
-  { label: "Placements", href: "/jobs/placements" },
-  { label: "Job Openings", href: "/jobs/job-openings" },
-];
-
 const ABOUT_LINKS: NavLinkItem[] = [
   { label: "About CDPL", href: "/about-us" },
   { label: "Our Team", href: "/our-team" },
+  { label: "Mentors", href: "/mentors" },
   { label: "Careers", href: "/jobs/careers" },
 ];
 
@@ -45,12 +40,14 @@ function NavDropdownPanel({
   links,
   pathname,
   menuRef,
+  align = "left",
 }: {
   id: string;
   label: string;
   links: NavLinkItem[];
   pathname: string;
   menuRef: React.RefObject<HTMLDivElement | null>;
+  align?: "left" | "right";
 }) {
   return (
     <div
@@ -58,7 +55,7 @@ function NavDropdownPanel({
       ref={menuRef}
       role="menu"
       aria-label={label}
-      className="absolute left-0 top-full z-50 w-44 overflow-hidden rounded-b-2xl border-t-4 border-brand bg-white p-2 shadow-2xl"
+      className={`absolute top-full z-50 w-44 overflow-hidden rounded-b-2xl border-t-4 border-brand bg-white p-2 shadow-2xl ${align === "right" ? "right-0" : "left-0"}`}
     >
       <p className="px-3 pb-1.5 pt-1 text-xs font-semibold uppercase tracking-wider text-gray-500">{label}</p>
       {links.map(({ label: text, href }) => {
@@ -117,13 +114,10 @@ const Header = () => {
 
   const isCoursesMenuOpen = isMegaMenuOpen || isCourseActive || isCoursesBaseActive;
 
-  // Other dropdowns
-  const [isJobsOpen, setIsJobsOpen] = useState(false);
+  // About dropdown
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const aboutButtonRef = useRef<HTMLButtonElement | null>(null);
   const aboutMenuRef = useRef<HTMLDivElement | null>(null);
-  const jobsButtonRef = useRef<HTMLButtonElement | null>(null);
-  const jobsMenuRef = useRef<HTMLDivElement | null>(null);
 
 
 
@@ -156,12 +150,11 @@ const Header = () => {
   const openMega = () => {
     cancelClose();
     cancelDropdownClose();
-    setIsJobsOpen(false);
     setIsAboutOpen(false);
     setIsMegaMenuOpen(true);
   };
 
-  // Jobs / About dropdowns: same delayed close; opening one closes the others at once.
+  // About dropdown: same delayed close; opening the mega menu closes it at once.
   const dropdownTimerRef = useRef<number | null>(null);
 
   const cancelDropdownClose = () => {
@@ -171,18 +164,16 @@ const Header = () => {
     }
   };
 
-  const openDropdown = (which: "jobs" | "about") => {
+  const openDropdown = (which: "about") => {
     cancelDropdownClose();
     cancelClose();
     setIsMegaMenuOpen(false);
-    setIsJobsOpen(which === "jobs");
     setIsAboutOpen(which === "about");
   };
 
   const scheduleDropdownClose = () => {
     cancelDropdownClose();
     dropdownTimerRef.current = window.setTimeout(() => {
-      setIsJobsOpen(false);
       setIsAboutOpen(false);
     }, 300);
   };
@@ -199,19 +190,10 @@ const Header = () => {
     }
   };
 
-  // Close Jobs/About and mega on outside click / ESC
+  // Close About and mega on outside click / ESC
   useEffect(() => {
     const onClickOutside = (e: MouseEvent) => {
       const t = e.target as Node;
-      if (
-        isJobsOpen &&
-        jobsMenuRef.current &&
-        !jobsMenuRef.current.contains(t) &&
-        jobsButtonRef.current &&
-        !jobsButtonRef.current.contains(t)
-      ) {
-        setIsJobsOpen(false);
-      }
       if (
         isAboutOpen &&
         aboutMenuRef.current &&
@@ -242,7 +224,6 @@ const Header = () => {
     };
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setIsJobsOpen(false);
         setIsAboutOpen(false);
         closeMega();
       }
@@ -255,7 +236,7 @@ const Header = () => {
       cancelClose();
       cancelDropdownClose();
     };
-  }, [isJobsOpen, isAboutOpen, isMegaMenuOpen, isMenuOpen]);
+  }, [isAboutOpen, isMegaMenuOpen, isMenuOpen]);
 
   // Mobile toggles
   const toggleMenu = () => {
@@ -279,9 +260,6 @@ const Header = () => {
           </div>
 
           <nav className="hidden lg:flex items-center justify-start">
-            <Link href="/" title="Home" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname === "/" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
-              <span className="nav-link-bold" data-text="Home">Home</span>
-            </Link>
 
             {/* Mega Menu Trigger */}
             <div className="">
@@ -325,42 +303,13 @@ const Header = () => {
               <span className="nav-link-bold" data-text="Services">Services</span>
             </Link>
 
-            <Link href="/events" title="Events" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/events") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
-              <span className="nav-link-bold" data-text="Event">Event</span>
+            <Link href="/jobs/placements" title="Placements" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/jobs/placements") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+              <span className="nav-link-bold" data-text="Placements">Placements</span>
             </Link>
 
-            <Link href="/mentors" title="Mentors" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/mentors") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
-              <span className="nav-link-bold" data-text="Mentors">Mentors</span>
+            <Link href="/blog" title="Blog" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/blog") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
+              <span className="nav-link-bold" data-text="Blog">Blog</span>
             </Link>
-
-            {/* Jobs Dropdown (Desktop) */}
-            <div className="relative" onMouseEnter={() => openDropdown("jobs")} onMouseLeave={scheduleDropdownClose}>
-              <button
-                ref={jobsButtonRef}
-                onClick={() => setIsJobsOpen((v) => !v)}
-                onKeyDown={(e) => {
-                  if (e.key === "ArrowDown") {
-                    e.preventDefault();
-                    setIsJobsOpen(true);
-                    requestAnimationFrame(() => {
-                      const first = jobsMenuRef.current?.querySelector<HTMLAnchorElement>('a[role="menuitem"]');
-                      first?.focus();
-                    });
-                  }
-                }}
-                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 active:text-brand ${pathname.startsWith("/jobs") && pathname !== "/jobs/careers" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
-                aria-haspopup="menu"
-                aria-expanded={isJobsOpen}
-                aria-controls="jobs-menu"
-              >
-                <span className="nav-link-bold" data-text="Jobs">Jobs</span>
-                <ChevronDown className="ml-1 h-4 w-4" />
-              </button>
-
-              {isJobsOpen && (
-                <NavDropdownPanel id="jobs-menu" label="Jobs" links={JOBS_LINKS} pathname={pathname} menuRef={jobsMenuRef} />
-              )}
-            </div>
 
             {/* About Dropdown (Desktop) */}
             <div className="relative" onMouseEnter={() => openDropdown("about")} onMouseLeave={scheduleDropdownClose}>
@@ -377,7 +326,7 @@ const Header = () => {
                     });
                   }
                 }}
-                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname === "/jobs/careers" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
+                className={`transition-colors flex items-center text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/about") || pathname.startsWith("/our-team") || pathname.startsWith("/mentors") || pathname === "/jobs/careers" ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}
                 aria-haspopup="menu"
                 aria-expanded={isAboutOpen}
                 aria-controls="about-menu"
@@ -391,9 +340,6 @@ const Header = () => {
               )}
             </div>
 
-            <Link href="/blog" title="Blog" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/blog") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
-              <span className="nav-link-bold" data-text="Blog">Blog</span>
-            </Link>
             <Link href="/contact-us" title="Contact Us" className={`transition-colors text-sm xl:text-base px-2 xl:px-4 py-5 ${pathname.startsWith("/contact-us") ? "text-brand font-semibold" : "text-gray-700 hover:text-brand"}`}>
               <span className="nav-link-bold" data-text="Contact">Contact</span>
             </Link>
