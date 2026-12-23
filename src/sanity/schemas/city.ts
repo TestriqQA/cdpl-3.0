@@ -1,6 +1,6 @@
 import { defineField, defineType } from 'sanity'
 
-// BLG-133: Sanity-managed city pages. Today the 765 city course pages are
+// BLG-133: Sanity-managed city pages. Today the city course pages are
 // driven by TS data files; this schema lets the SEO/content team CMS-manage
 // each city's hero/meta/local-business copy without an engineering change
 // — directly unblocks BLG-187 (city-page meta description rewrite at scale).

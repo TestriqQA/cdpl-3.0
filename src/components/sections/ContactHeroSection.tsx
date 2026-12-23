@@ -188,7 +188,7 @@ export function ContactHeroSection() {
 
 
               <p className="mt-5 text-[15px] text-slate-600">
-                Serving learners across India - Mumbai, Pune, Bengaluru &amp; beyond. Talk to our{" "}
+                Classroom in Mira Road, live online across India. Talk to our{" "}
                 <strong>admissions counselors</strong> for <strong>course fees</strong>,{" "}
                 <strong>syllabus &amp; roadmaps</strong>, <strong>placement support</strong>, or{" "}
                 <strong>custom corporate training</strong>.

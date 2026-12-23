@@ -1,4 +1,4 @@
-// The shape of one city course page (/software-testing-course-in-pune and the rest).
+// The shape of one city course page (/software-testing-course-in-thane and the rest).
 // The pages themselves are built in src/data/cities - see src/data/cities/index.ts.
 
 export interface CourseData {
@@ -136,7 +136,7 @@ export interface CourseData {
   // =========================================================================
   // These optional fields provide unique, city-specific content to
   // differentiate city-course pages from each other. Without them, Google
-  // classifies 765 near-identical pages as "thin content" and refuses to
+  // classifies near-identical pages as "thin content" and refuses to
   // index them ("Crawled – currently not indexed").
   //
   // When present, these OVERRIDE the generic equivalents on the page.

@@ -25,25 +25,19 @@ import LocationsServicesSection from "@/components/sections/LocationsServicesSec
 // ENHANCED METADATA FOR SEO
 // ============================================================================
 export const metadata: Metadata = generateStaticPageMetadata({
-  // T-10 (local-SEO audit, Oct 2026): the UAE/Dubai city pages are noindex,
-  // so promising them in the title and description sets an expectation the
-  // search result cannot meet. Scope the copy to the cities we actually
-  // serve and index.
   // generateStaticPageMetadata appends " | CDPL" to a plain string, which
   // doubled the suffix here. An absolute title opts out of that append.
   title: { absolute: "Locations We Serve | CDPL Training Across India" },
   description:
-    "CDPL software testing, data science & programming courses across India — classroom training at our Mira Road campus plus online batches for Mumbai, Pune, Chennai, Kolkata, Hyderabad and more.",
+    "CDPL software testing, data science & programming courses across India — classroom training at our Mira Road campus plus live online batches for Mumbai, Thane and learners anywhere in India.",
   keywords: [
     "software testing courses locations India",
     "programming training centers Maharashtra",
     "CDPL training centers",
     "Cinute Digital locations",
     "software testing Mumbai",
-    "programming courses Pune",
-    "tech training Hyderabad",
-    "software courses Chennai",
-    "software testing course Kolkata",
+    "software testing Thane",
+    "software testing Mira Road",
     "training centers India",
     "course locations near me"
   ],
@@ -72,18 +66,13 @@ export default function LocationsWeServePage() {
   const countriesData = buildLocationsHierarchy(courses);
 
   // Extract unique locations for structured data
-  const uniqueStates = new Set<string>();
-  const uniqueCities = new Set<string>();
-
-  courses.forEach(course => {
-    if (course.state) uniqueStates.add(course.state);
-    if (course.location) uniqueCities.add(course.location);
-  });
-
+  const states = countriesData.flatMap(c => c.states);
+  const stateNames = states.map(s => s.state);
+  const cityNames = states.flatMap(s => s.districts.flatMap(d => d.cities.map(city => city.name)));
 
   // Generate 8-point Schemas dynamically
   const uniqueCountries = countriesData.map(c => c.country);
-  const locationNames = Array.from(new Set([...uniqueCountries, ...Array.from(uniqueStates), ...Array.from(uniqueCities)]));
+  const locationNames = Array.from(new Set([...uniqueCountries, ...stateNames, ...cityNames]));
   const schemas = generateLocationsPageAllSchemas(locationNames);
 
   return (
@@ -97,7 +86,7 @@ export default function LocationsWeServePage() {
       {/* Each section sets its own background and container. */}
       <div className="w-full bg-white" itemScope itemType="https://schema.org/WebPage">
         <meta itemProp="name" content="Locations We Serve | CDPL Training Across India" />
-        <meta itemProp="description" content="CDPL courses across India: classroom training at our Mira Road campus plus live-online batches for Mumbai, Pune, Chennai, Kolkata, Hyderabad and more." />
+        <meta itemProp="description" content="CDPL courses across India: classroom training at our Mira Road campus plus live-online batches for Mumbai, Thane and learners anywhere in India." />
 
         <LocationsHeroSection />
         <HierarchicalLocationsSection data={countriesData} />

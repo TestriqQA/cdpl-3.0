@@ -1,76 +1,19 @@
 // Writes each page's JSON-LD to a .json file next to this script, for checking.
 // Run from the repo root: npx tsx dev-artifacts/schema/test_schema.ts
-import { generateAllCoursesPageSchema, generateHomePageSchema, generateSoftwareTestingCategoryPageSchema, generateDataScienceMachineLearningCategoryPageSchema, generateBusinessIntelligenceCategoryPageSchema, generateArtificialIntelligenceCategoryPageSchema, generateDigitalMarketingCategoryPageSchema, generateContactPageAllSchemas, generateAboutPageAllSchemas } from '../../src/lib/schema-generators';
-import { softwareTestingHub } from "../../src/data/hubs/software-testing";
-import { dsMlHub } from "../../src/data/hubs/ds-ml";
+import { generateHomePageSchema, generateContactPageAllSchemas, generateAboutPageAllSchemas } from '../../src/lib/schema-generators';
+import { allCoursesSchemas } from "../../src/data/hubs/all-courses-schema";
+import { HUB_PAGES } from "../../src/data/hubs/hub-pages";
 import fs from 'fs';
 import path from 'path';
 
-const schemas = generateAllCoursesPageSchema();
+const schemas = allCoursesSchemas();
 const homeSchemas = generateHomePageSchema([]);
 
-// Need dummy parameters since the original components aren't loaded here (it's safe just for testing syntax)
-const stSchemas = generateSoftwareTestingCategoryPageSchema(
-  {
-    name: "Software Testing Full Course (Manual + Automation)",
-    description: "Looking for the best Software Testing Course in Mumbai?",
-    url: '/courses/software-testing-course',
-    slug: "software-testing-course",
-  },
-  softwareTestingHub.faq.items.map(f => ({ question: f.question, answer: f.answer })),
-  [{ name: "Home", url: "/" }, { name: "Courses", url: "/courses" }, { name: "Software Testing Course", url: '/courses/software-testing-course' }]
-);
-
-// The hub's course cards; the live page also swaps in each course page's own
-// schema description (src/app/courses/ds-ml-courses/page.tsx).
-const dsSchemas = generateDataScienceMachineLearningCategoryPageSchema(
-  {
-    description: dsMlHub.seo.description,
-    courses: dsMlHub.courses.items.map((card) => ({
-      name: card.title,
-      description: card.description,
-      url: card.link,
-      level: card.level,
-      hours: parseInt(card.duration, 10),
-    })),
-  },
-  [{ question: "Dummy Q?", answer: "Dummy A" }],
-  [{ name: "Home", url: "/" }, { name: "Courses", url: "/courses" }, { name: "Data Science & ML Courses", url: "/courses/ds-ml-courses" }]
-);
-
-const biSchemas = generateBusinessIntelligenceCategoryPageSchema(
-  {
-    name: "Business Intelligence Master Course",
-    description: "Master Data Analytics & Visualization with Power BI, Tableau, and Big Data Engineering.",
-    url: '/courses/bi-courses',
-    slug: "bi-courses",
-  },
-  [{ question: "Dummy Q?", answer: "Dummy A" }],
-  [{ name: "Home", url: "/" }, { name: "Courses", url: "/courses" }, { name: "BI Courses", url: "/courses/bi-courses" }]
-);
-
-const aiSchemas = generateArtificialIntelligenceCategoryPageSchema(
-  {
-    name: "Artificial Intelligence Master Course",
-    description: "Advance your career with our specialized Artificial Intelligence courses. Learn Generative AI, NLP, Deep Learning, and more.",
-    url: '/courses/artificial-intelligence-courses',
-    slug: "artificial-intelligence-courses",
-  },
-  [{ question: "Dummy Q?", answer: "Dummy A" }],
-  [{ name: "Home", url: "/" }, { name: "Courses", url: "/courses" }, { name: "Artificial Intelligence Courses", url: "/courses/artificial-intelligence-courses" }]
-);
-
-const dmSchemas = generateDigitalMarketingCategoryPageSchema(
-  {
-    name: "Digital Marketing Master Course",
-    description: "Become a certified digital marketer with our industry-focused courses. Learn SEO, PPC, social media marketing, and content strategy.",
-    url: '/courses/digital-marketing-courses',
-    slug: "digital-marketing-courses",
-  },
-  [{ question: "Dummy Q?", answer: "Dummy A" }],
-  [{ name: "Home", url: "/" }, { name: "Courses", url: "/courses" }, { name: "Digital Marketing Courses", url: "/courses/digital-marketing-courses" }]
-);
-
+const stSchemas = HUB_PAGES["software-testing"].schemas();
+const dsSchemas = HUB_PAGES["ds-ml"].schemas();
+const biSchemas = HUB_PAGES.bi.schemas();
+const aiSchemas = HUB_PAGES.ai.schemas();
+const dmSchemas = HUB_PAGES["digital-marketing"].schemas();
 
 // Individual course pages: built from their content files, exactly as the
 // shared template (src/components/course-page) builds them for the page.

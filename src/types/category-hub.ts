@@ -8,7 +8,7 @@ import type {
   CourseHero,
   CourseProjects,
   CourseTestimonials,
-  CourseWhy,
+  IconItem,
   SectionBase,
   Text,
 } from "@/types/course-page";
@@ -18,23 +18,30 @@ import type { CourseCardData } from "@/components/courses/CourseCard";
 export type HubCourses = SectionBase & {
   /** Rendered with the site-wide CourseCard. */
   items: CourseCardData[];
-  viewAll?: { label: string; href: string; title?: string };
 };
 
-/** One step of a learning path: what it covers and which courses teach it. */
-export type HubPathStage = {
-  title: string;
-  description: Text;
-  /** Short topic chips (keywords from the courses' syllabi). */
-  topics: string[];
-  courses: { title: string; href: string }[];
+/** What the category teaches, one card per topic. */
+export type HubTraining = SectionBase & {
+  cards: (IconItem & {
+    /** Tool names with a logo in HubTraining. */
+    tools?: string[];
+    /** Link of the course in this hub that teaches the topic; its name and hours are shown. */
+    course?: string;
+  })[];
 };
 
-/**
- * The order to take the category's courses in, linking to each course page
- * for its full syllabus.
- */
-export type HubLearningPath = SectionBase & { stages: HubPathStage[] };
+export type HubShowcase = SectionBase & {
+  items: {
+    title: string;
+    /** Industry, length and level, e.g. "Retail · 2–3 weeks · Intermediate". */
+    meta: string;
+    description: Text;
+    deliverables: string[];
+    tools: string[];
+    /** 16:9, 1280 × 720 or larger. */
+    image: { src: string; alt: string };
+  }[];
+};
 
 export type HubCareerPath = {
   role: string;
@@ -63,13 +70,16 @@ export type CategoryHubContent = {
   sourceName: string;
   seo: { title: string; description: string; keywords?: string[]; image: string; noindex?: boolean };
   hero: CourseHero;
-  why?: CourseWhy;
+  /** Photo filling the right half of the hero. */
+  heroImage: { src: string; alt: string };
+  why?: HubTraining;
   courses: HubCourses;
   /** Short answer sections right after the course grid, in order. */
   afterCourses?: { id: string; data: HubTextSection }[];
-  path?: HubLearningPath;
   testimonials?: CourseTestimonials;
   projects?: CourseProjects;
+  /** Case-study version of `projects`; use one or the other. */
+  showcase?: HubShowcase;
   career?: HubCareer;
   /** "Where we teach": the campus and online delivery, linking to the city page. */
   where?: HubTextSection;

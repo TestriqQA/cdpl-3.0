@@ -1,6 +1,6 @@
 import type { CourseData } from "@/types/course-data";
 
-/** Course families that have city pages, e.g. /data-science-course-in-pune. */
+/** Course families that have city pages, e.g. /data-science-course-in-thane. */
 export type CityCourseKey =
   | "software-testing"
   | "data-science"

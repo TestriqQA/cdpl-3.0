@@ -30,8 +30,7 @@ export type Country = {
 
 const norm = (s: string) => s.trim().toLowerCase();
 
-/** ALL STATES PRESERVED — NO REDUCTION */
-const COUNTRY_BY_STATE: Record<string, "India" | "UAE"> = {
+const COUNTRY_BY_STATE: Record<string, "India"> = {
   // === INDIA - 28 STATES + 8 UTs (add more keys as needed) ===
   [norm("Andhra Pradesh")]: "India",
   [norm("Arunachal Pradesh")]: "India",
@@ -67,15 +66,6 @@ const COUNTRY_BY_STATE: Record<string, "India" | "UAE"> = {
   [norm("Chandigarh")]: "India",
   [norm("Jammu and Kashmir")]: "India",
   [norm("Ladakh")]: "India",
-
-  // === UAE - 7 EMIRATES ===
-  [norm("Abu Dhabi")]: "UAE",
-  [norm("Dubai")]: "UAE",
-  [norm("Sharjah")]: "UAE",
-  [norm("Ajman")]: "UAE",
-  [norm("Umm Al Quwain")]: "UAE",
-  [norm("Ras Al Khaimah")]: "UAE",
-  [norm("Fujairah")]: "UAE",
 };
 
 /** Extract course type from slug */
@@ -195,8 +185,6 @@ export function buildLocationsHierarchy(courses: CourseData[]): Country[] {
       cities.sort((a, b) => a.name.localeCompare(b.name));
 
       // T-09: a state whose cities were all filtered out has nothing to show.
-      // Leaving it in rendered rows like "22 States - 5 Locations", and kept an
-      // entire empty UAE branch advertising coverage that does not exist.
       if (cities.length === 0) continue;
 
       const districts: District[] = [
@@ -218,6 +206,5 @@ export function buildLocationsHierarchy(courses: CourseData[]): Country[] {
     countries.push({ country, states });
   }
 
-  // Sort countries: India first, then UAE
-  return countries.sort((a, b) => (a.country === "India" ? -1 : b.country === "India" ? 1 : 0));
+  return countries;
 }

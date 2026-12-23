@@ -3,7 +3,7 @@
 // old src/components/DS&ML-Courses/* sections and their data files.
 //
 // Cleanup on the move: the hero's "Sub-Courses" link list (the course grid and
-// the learning path link every course), the stat strip repeated in the career
+// the course cards link every course), the stat strip repeated in the career
 // section, per-card buttons that only opened the enrol modal, the FAQ "Still
 // have questions?" box, the closing consultation form (the hero already has the
 // lead form) and a "Limited Time: 20% Discount" promo. Course links point at
@@ -37,7 +37,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning and Data Science with Python - Hero Program",
     description:
-      "Master Machine Learning & Data Science with Python in our Hero Program! Hands-on projects, expert mentorship & job-ready skills. Enroll now & launch your tech career!",
+      "Master Machine Learning & Data Science with Python in our Hero Program! Hands-on projects, expert mentorship & job-ready skills.",
     duration: "95 Hours",
     level: "Beginner",
     popular: true,
@@ -50,7 +50,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Deep Learning, NLP and Generative AI",
     description:
-      "Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects. Enroll now & lead the AI revolution!",
+      "Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects.",
     duration: "55 Hours",
     level: "Advanced",
     popular: true,
@@ -63,7 +63,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Advanced Data Science and Machine Learning Masterclass",
     description:
-      "Elevate your career with Advanced Data Science & Machine Learning Masterclass! Deep-dive into algorithms, big data & AI. Expert-led, project-based. Enroll today!",
+      "Elevate your career with Advanced Data Science & Machine Learning Masterclass! Deep-dive into algorithms, big data & AI. Expert-led, project-based.",
     duration: "200 Hours",
     level: "Beginner to Advanced",
     popular: false,
@@ -76,7 +76,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Comprehensive Data Science and AI - Master Program",
     description:
-      "Unlock expertise in Comprehensive Data Science & AI Master Program! From ML to deep learning, big data & ethics. Hands-on, industry-aligned. Enroll now & shape the future!",
+      "Unlock expertise in Comprehensive Data Science & AI Master Program! From ML to deep learning, big data & ethics. Hands-on, industry-aligned.",
     duration: "255 Hours",
     level: "Beginner to Advanced",
     popular: true,
@@ -89,7 +89,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning Algorithms using Python Programming",
     description:
-      "Master Machine Learning Algorithms using Python Programming! Implement regression, classification, clustering & more with scikit-learn. Hands-on code, real projects. Enroll now!",
+      "Master Machine Learning Algorithms using Python Programming! Implement regression, classification, clustering & more with scikit-learn. Hands-on code, real projects.",
     duration: "45 Hours",
     level: "Intermediate",
     popular: true,
@@ -102,7 +102,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning and Data Visualization using R Programming",
     description:
-      "Master Machine Learning & Data Visualization using R Programming! Explore ggplot2, tidyverse, ML models & interactive dashboards. Hands-on projects. Enroll now & excel in data!",
+      "Master Machine Learning & Data Visualization using R Programming! Explore ggplot2, tidyverse, ML models & interactive dashboards. Hands-on projects.",
     duration: "20 Hours",
     level: "Intermediate",
     popular: true,
@@ -136,13 +136,13 @@ export const dsMlHub: CategoryHubContent = {
   // science courses", "... certification", "... with placement"); course pages
   // own their skill and the city pages own the local searches.
   seo: {
-    // Final <title>: "Data Science Courses Online with Placement Support | CDPL"
-    // (57 chars). "Fees" joins the title, description and H1 only once the
+    // Final <title>: "Data Science & Machine Learning Courses | CDPL"
+    // (46 chars). "Fees" joins the title, description and H1 only once the
     // fee table is on the page (Cycle 4 R7) - a title promising fees on a page
     // with none sends searchers straight back to Google.
-    title: "Data Science Courses Online with Placement Support",
+    title: "Data Science & Machine Learning Courses",
     description:
-      "Compare 7 live data science courses, 20 to 255 hours, online or at Mira Road, Mumbai. See syllabus, certification and placement support.",
+      "Compare 7 live data science courses, 20 to 255 hours, online or at Mira Road, Mumbai. See the syllabus, tools, projects and certificate for each.",
     keywords: [
       "data science courses",
       "online data science courses",
@@ -154,6 +154,10 @@ export const dsMlHub: CategoryHubContent = {
     image: "/og-images/courses-ds-ml-courses-og.webp",
   },
 
+  heroImage: {
+    src: "/events/power-load-forecasting-using-machine-learning-short-term-training-program/power-load-forecasting.jpeg",
+    alt: "Participants at computers during a CDPL machine learning training program",
+  },
   hero: {
     breadcrumb: "Data Science",
     badges: [
@@ -167,25 +171,7 @@ export const dsMlHub: CategoryHubContent = {
     // quote as-is. The fee sentence is added with the fee table (R7).
     subtitle:
       "CDPL's data science courses teach **Python**, **statistics**, **SQL**, **machine learning**, **deep learning** and **generative AI** through live, mentor-led classes, online or at our Mira Road, Mumbai centre. Courses run from 20 to 255 hours. Every course includes real projects, a QR-verified certificate and placement support for Data Analyst, Data Scientist and ML Engineer roles.",
-    description:
-      "CDPL’s Data Science program covers Data Wrangling (Pandas, NumPy), Exploratory Data Analysis, Statistical Modeling, Supervised & Unsupervised Learning, Deep Learning (TensorFlow/PyTorch), NLP, Time Series, Model Deployment, MLOps, and SQL for data querying. The curriculum is designed for beginners and working professionals aiming for Data Scientist, ML Engineer, and Data Analyst roles.",
-    // "Ready to talk" offer: the demo class. Upcoming demo dates join it once
-    // batch dates are confirmed (C4-09).
-    ctas: [
-      { label: "Book a Free Demo Class", kind: "demo", primary: true },
-      { label: "Download Brochure", kind: "brochure" },
-      { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
-    ],
-    highlights: [
-      "100% Live Interactive Classes",
-      "90+ Real-World Data Projects",
-      "Python, Pandas & Machine Learning",
-      "Machine Learning & Model Deployment",
-      "Industry Certifications",
-      "Job Support",
-      "Flexible Batches",
-      "Lifetime Access",
-    ],
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
     // Key facts box. Fees, next batch and "fee last updated" join it with
     // the fee table (R7) and confirmed batch dates (C4-09).
     featuresTitle: "Data science courses: key facts",
@@ -203,61 +189,79 @@ export const dsMlHub: CategoryHubContent = {
     eyebrow: "Data Science & ML Excellence",
     heading: "Become a Data Scientist - [[Build & Deploy Models]]",
     intro:
-      "Learn the full data science lifecycle: data engineering, modeling, evaluation, and production deployment. Projects, mentorship and career support included.",
+      "Six skills from our Machine Learning, Data Science and Generative AI courses, taught in Python with Power BI and Tableau. Every point here comes straight from the course syllabus.",
+    // Points are taken from the course syllabi in src/data/courses.
     cards: [
       {
         icon: "brain",
-        title: "Machine Learning Foundations",
-        description:
-          "Understand supervised & unsupervised learning, model selection, evaluation metrics, and build classical ML models (logistic regression, trees, SVMs) with hands-on labs.",
+        title: "Machine Learning Algorithms",
+        description: "Train and compare regression, classification and clustering models in Python.",
+        points: [
+          "Linear, polynomial, Ridge and Lasso regression",
+          "Logistic regression, KNN, decision trees and SVM",
+          "K-Means, hierarchical clustering, DBSCAN and PCA",
+        ],
+        tools: ["Python", "NumPy", "Pandas", "Scikit-learn"],
+        course: href("machine-learning-using-python"),
       },
       {
         icon: "database",
-        title: "Data Wrangling & Feature Engineering",
-        description:
-          "Master data cleaning, transformation, feature creation, and pipelines using pandas, SQL, and best practices to prepare production-grade datasets.",
-      },
-      {
-        icon: "barChart",
-        title: "Exploratory Data Analysis & Visualization",
-        description:
-          "Learn to analyze distributions, correlations, and communicate insights using Matplotlib, Seaborn and interactive dashboards to influence business decisions.",
-      },
-      {
-        icon: "brainCircuit",
-        title: "Deep Learning & Neural Networks",
-        description:
-          "Build, train and tune neural networks for image, text and tabular data using PyTorch/TensorFlow — covering CNNs, RNNs, transformers and best optimization practices.",
-      },
-      {
-        icon: "lineChart",
-        title: "Time Series & Forecasting",
-        description:
-          "Model time-dependent data with ARIMA, Prophet and modern deep learning approaches for robust forecasting and anomaly detection in real-world systems.",
-      },
-      {
-        icon: "rocket",
-        title: "Model Deployment & MLOps",
-        description:
-          "Deploy models to production with Docker, REST endpoints, CI/CD pipelines and monitor model performance using proper logging, retraining strategies and versioning.",
+        title: "Data Wrangling & Preprocessing",
+        description: "Clean and reshape raw data with Pandas so it is ready for analysis and models.",
+        points: [
+          "Missing and duplicate data handling in Pandas",
+          "Merging, joining, grouping and pivot tables",
+          "Scaling, encoding and train/validation/test splits",
+        ],
+        tools: ["Python", "Pandas", "NumPy", "Jupyter Notebook"],
+        course: href("machine-learning-course"),
       },
       {
         icon: "sigma",
-        title: "Statistical Modeling & Experimental Design",
-        description:
-          "Gain statistical intuition: hypothesis testing, A/B testing, causal inference and confidence intervals to make data-driven product decisions.",
+        title: "Statistics & Hypothesis Testing",
+        description: "Learn the statistics behind data science, from probability to significance tests.",
+        points: [
+          "Descriptive statistics, probability and Bayes",
+          "Sampling, CLT and confidence intervals",
+          "Z-test, T-test, ANOVA and chi-square tests",
+        ],
+        course: href("data-science-course"),
+      },
+      {
+        icon: "barChart",
+        title: "Dashboards in Power BI & Tableau",
+        description: "Turn cleaned data into interactive dashboards that show business results.",
+        points: [
+          "Power Query transforms and star-schema modeling",
+          "DAX measures, drill-down and interactive visuals",
+          "Tableau table calculations, dashboards and stories",
+        ],
+        tools: ["Power BI", "Tableau"],
+        course: href("ai-course"),
+      },
+      {
+        icon: "brainCircuit",
+        title: "NLP & Generative AI",
+        description: "Process text and work with large language models in Python.",
+        points: [
+          "Text processing with NLTK and spaCy",
+          "Prompt engineering and large language models",
+          "Image, video and speech tools for generative AI",
+        ],
+        tools: ["NLTK", "spaCy", "TensorFlow"],
+        course: href("generative-ai-course"),
       },
       {
         icon: "eye",
-        title: "NLP & Computer Vision Applications",
-        description:
-          "Implement real-world NLP pipelines (tokenization, embeddings, transformers) and CV tasks (object detection, segmentation) with practical projects.",
-      },
-      {
-        icon: "award",
-        title: "Capstone Projects & Career Support",
-        description:
-          "Complete end-to-end capstones, prepare a portfolio, get interview coaching and hiring connections to land roles as Data Scientist, ML Engineer, or Researcher.",
+        title: "Computer Vision & OCR",
+        description: "Detect objects and read text from images with deep learning.",
+        points: [
+          "Fundamentals of image processing",
+          "Object and character detection",
+          "Medical image analysis project in PyTorch",
+        ],
+        tools: ["Python", "PyTorch"],
+        course: href("generative-ai-course"),
       },
     ],
     outro: "Ready to level up? Start building production-ready ML systems today.",
@@ -281,7 +285,6 @@ export const dsMlHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses", title: "Explore All Professional Courses" },
     extras: [
       {
         kind: "list",
@@ -314,9 +317,9 @@ export const dsMlHub: CategoryHubContent = {
     {
       id: "online",
       data: {
-        heading: "Online Data Science Courses ([[Live]], Not Recorded)",
+        heading: "Online Data Science Courses ([[Live]] Classes)",
         intro:
-          "Every CDPL data science course runs as a live online batch as well as in the classroom. Trainers teach live from our Mira Road classroom and each session is streamed to that batch's online learners, so you ask questions in real time and get the same projects, certificate and placement support as classroom students. Sessions are recorded for revision, and weekday and weekend batches suit students and working professionals.",
+          "Every CDPL data science course runs as a live online batch as well as in the classroom. Trainers teach live from our Mira Road classroom and each session is streamed to that batch's online learners, so you ask questions in real time and get the same projects, certificate and placement support as classroom students. Weekday and weekend batches suit students and working professionals.",
         ctas: [{ label: "Book a Free Demo Class", kind: "demo" }],
       },
     },
@@ -337,150 +340,65 @@ export const dsMlHub: CategoryHubContent = {
     },
   ],
 
-  // The old hub showed every course's full module list in tabs. That syllabus
-  // lives on each course page; the hub shows the order to take them in.
-  path: {
-    eyebrow: "Learning Path",
-    heading: "Data Science & Machine Learning [[Course Syllabus]]",
-    intro:
-      "Structured for maximum learning and career readiness. Start with Python, learn the core machine learning algorithms, then move into deep learning and generative AI, or take a master program that covers the whole path. Each course page has the full module-by-module syllabus.",
-    stages: [
-      {
-        title: "Python Foundations",
-        description:
-          "Start here if you are new to programming: Python syntax, data structures and object-oriented code, the base every data science and machine learning course builds on.",
-        topics: ["Python Core Syntax", "Functions & Modules", "Data Structures", "File Handling & Errors", "Object-Oriented Programming", "Standard Library"],
-        courses: [{ title: "Python Programming", href: href("python-course") }],
-      },
-      {
-        title: "Machine Learning",
-        description:
-          "Learn the core machine learning algorithms on real datasets: scikit-learn and pandas in Python, or ML algorithms, ggplot2 and statistical modeling in R. The 95-hour hero program covers supervised and unsupervised ML end to end, from data wrangling and EDA to model deployment.",
-        topics: [
-          "Data Wrangling & EDA",
-          "Regression & Classification",
-          "Decision Trees & Ensembles",
-          "Gradient Boosting",
-          "SVM & KNN",
-          "Clustering & Dimensionality Reduction",
-          "ggplot2 in R",
-        ],
-        courses: [
-          { title: "Machine Learning Algorithms using Python Programming", href: href("machine-learning-using-python") },
-          { title: "Machine Learning and Data Visualization using R Programming", href: href("data-visualization-in-r-programming") },
-          { title: "Machine Learning and Data Science with Python - Hero Program", href: href("machine-learning-course") },
-        ],
-      },
-      {
-        title: "Deep Learning & Generative AI",
-        description:
-          "Neural networks, natural language processing and generative AI in Python: CNNs for computer vision, sequence models and transformers, then diffusion models and large language models.",
-        topics: [
-          "Neural Networks",
-          "CNNs & Computer Vision",
-          "RNNs & LSTMs",
-          "Transformers & Attention",
-          "NLP Pipelines",
-          "Diffusion Models",
-          "LLMs & Prompt Engineering",
-        ],
-        courses: [{ title: "Deep Learning, NLP and Generative AI", href: href("generative-ai-course") }],
-      },
-      {
-        title: "Master Programs",
-        description:
-          "The whole path in one program, with capstone projects: the 200-hour masterclass runs from EDA and ML algorithms through to model deployment and end-to-end pipelines; the 255-hour master program spans Python, ML, deep learning, NLP, generative AI and cloud deployment.",
-        topics: [
-          "Statistics for AI",
-          "Feature Engineering",
-          "Model Interpretability",
-          "MLOps & Production",
-          "Big Data & Distributed ML",
-          "Reinforcement Learning & AutoML",
-          "AI Ethics & Governance",
-        ],
-        courses: [
-          { title: "Advanced Data Science and Machine Learning Masterclass", href: href("data-science-course") },
-          { title: "Comprehensive Data Science and AI - Master Program", href: href("ai-course") },
-        ],
-      },
-    ],
-  },
-
   testimonials: {
     eyebrow: "Student Success Stories",
     heading: "Real Results From [[Data Science & ML Graduates]]",
     intro:
-      "Join thousands of learners who advanced their careers through hands-on Data Science & Machine Learning training. See how alumni moved into data roles, shipped models to production, and boosted their earnings.",
-    // The review count is not repeated here: the reviews marquee above already
-    // shows a "{reviews} Verified Reviews" badge. The "3,200+ Graduates
-    // Trained" and "45% Avg. Salary Increase" cards were removed: neither had
-    // a source or period. Real figures come back with Cycle 4's C4-03.
-    outro:
-      "**Start Your DS & ML Story** — join our next Data Science & ML cohort: hands-on projects, mentorship, and career support.",
-    ctas: [{ label: "Enroll Now", kind: "enroll" }],
+      "Google reviews from CDPL learners across our courses.",
   },
 
-  projects: {
+  // Scenarios, tools and deliverables come from the project sections of the
+  // course pages in src/data/courses. The photos are stock (Unsplash).
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Hands-On [[Data Science & ML Projects]]",
-    intro: "Apply your learning through practical, industry-relevant projects that strengthen your portfolio.",
+    intro:
+      "Three projects from our courses, with what you build, the tools you use and the work you keep to show in interviews.",
     items: [
       {
-        icon: "wrench",
         title: "Predictive Maintenance",
-        description: "Predict equipment failure using time-series data and deep learning.",
-        tags: ["Time Series", "Deep Learning", "TensorFlow", "Python"],
-        meta: "Advanced",
-      },
-      {
-        icon: "users",
-        title: "Customer Churn Analysis",
-        description: "Identify and predict customers likely to leave a telecom company.",
-        tags: ["Classification", "Pandas", "Scikit-learn", "Statistics"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "image",
-        title: "Image Recognition System",
-        description: "Develop a deep learning model for image classification.",
-        tags: ["Deep Learning", "CNN", "Keras/PyTorch", "Computer Vision"],
-        meta: "Advanced",
-      },
-      {
-        icon: "lineChart",
-        title: "Stock Price Forecasting",
-        description: "Use time-series models to predict future stock prices.",
-        tags: ["Time Series", "ARIMA", "LSTM", "Financial Data"],
-        meta: "Intermediate",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Gain hands-on experience from data ingestion to deployed models — the exact skills hiring managers ask for.",
-      },
-      {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description:
-              "Build production-grade ML & DS projects that demonstrate your end-to-end capabilities to employers.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Projects modeled after real business problems used by leading data teams across industries.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss actual implementations in interviews — from feature engineering to model deployment.",
-          },
+        meta: "Industrial equipment · Failure prediction",
+        description: "Forecast equipment failures from sensor data to cut downtime, and set the thresholds that trigger alerts.",
+        deliverables: [
+          "Features built from sensor telemetry",
+          "Classification and survival models compared",
+          "Failure thresholds and alerting rules",
         ],
+        tools: ["Python", "scikit-learn", "XGBoost"],
+        image: {
+          src: "/images/projects/predictive-maintenance.webp",
+          alt: "Engineer working on a laptop beside factory machines",
+        },
+      },
+      {
+        title: "Customer Churn Analysis",
+        meta: "Telecommunication · Classification",
+        description: "Build a model that finds telecom customers likely to leave, so the team can act on retention.",
+        deliverables: [
+          "A classification model for customer churn",
+          "Customer data analysed in Pandas",
+          "Retention actions based on model results",
+        ],
+        tools: ["Python", "Pandas"],
+        image: {
+          src: "/images/projects/customer-churn.webp",
+          alt: "Analytics charts on a laptop screen",
+        },
+      },
+      {
+        title: "Image Recognition System",
+        meta: "Computer vision · Image classification",
+        description: "Train and evaluate a CNN to classify images, then serve it through a small inference API.",
+        deliverables: [
+          "A CNN with augmentation and transfer learning",
+          "F1 score and confusion matrix results",
+          "A FastAPI inference endpoint",
+        ],
+        tools: ["PyTorch", "Torchvision", "FastAPI"],
+        image: {
+          src: "/images/projects/image-recognition.webp",
+          alt: "Camera and lenses on a dark surface",
+        },
       },
     ],
   },
@@ -488,7 +406,7 @@ export const dsMlHub: CategoryHubContent = {
   career: {
     eyebrow: "Career Opportunities",
     heading: "Data Science & ML [[Career Paths]]",
-    intro: "Launch your career in Data Science and Analytics. Explore diverse career paths after completing the course.",
+    intro: "Launch your career in Data Science and Analytics. Explore diverse career paths after completing the course. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
     paths: [
       {
         role: "Data Scientist",
@@ -597,7 +515,7 @@ export const dsMlHub: CategoryHubContent = {
       {
         question: "What salary can I expect after a data science course in India?",
         answer:
-          "Typical ranges in India are ₹5L - ₹12L+ a year for a Data Analyst (0-2 years), ₹8L - ₹25L+ for a Data Scientist (1-3+ years) and ₹10L - ₹30L+ for a Machine Learning Engineer (2-4+ years). Actual offers depend on your experience, portfolio and interview performance.",
+          "Typical ranges in India are ₹5L - ₹12L+ a year for a Data Analyst (0-2 years), ₹8L - ₹25L+ for a Data Scientist (1-3+ years) and ₹10L - ₹30L+ for a Machine Learning Engineer (2-4+ years). Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
       },
       {
         question: "Will I get a certificate after the course?",
@@ -617,31 +535,30 @@ export const dsMlHub: CategoryHubContent = {
       {
         question: "Are the classes online or in the classroom?",
         answer:
-          "Both. Classes are live and mentor-led, online or in the classroom, with flexible weekday and weekend batches for students and working professionals, and lifetime access to course materials.",
+          "Both. Classes are live and mentor-led, online or in the classroom, with flexible weekday and weekend batches for students and working professionals.",
       },
       {
         question: "Is the online data science course the same as the classroom course?",
         answer:
-          "Yes. Online learners join the same live sessions as the classroom batch, streamed from our Mira Road centre, with the same syllabus, mentors and projects. Sessions are recorded for revision.",
+          "Yes. Online learners join the same live sessions as the classroom batch, streamed from our Mira Road centre, with the same syllabus, mentors and projects.",
       },
     ],
   },
 
   cta: {
     heading: "Ready to Start Your [[Data Revolution]] Career?",
-    intro: "Join students who have successfully launched their data science careers.",
+    intro: "Not sure which course suits you? Talk to us before you enrol.",
     actions: [
-      { label: "Enroll Now", kind: "enroll" },
+      { label: "Talk to Expert", kind: "expert" },
       { label: "Book a Free Demo Class", kind: "demo" },
-      { label: "Download Brochure", kind: "brochure" },
     ],
     highlights: [
-      { icon: "award", title: "Industry-recognized certificate" },
-      { icon: "infinity", title: "Lifetime access to course materials" },
-      { icon: "headphones", title: "24/7 mentor support" },
-      { icon: "briefcase", title: "Job placement assistance" },
+      { icon: "award", title: "CDPL certificate you can verify online" },
+      { icon: "users", title: "Batches of up to 25 students" },
+      { icon: "headphones", title: "Doubt support from mentors during working hours" },
       { icon: "code", title: "Real-world projects" },
       { icon: "message", title: "Interview preparation" },
+      { icon: "briefcase", title: "Placement support" },
     ],
     footnotes: [
       { icon: "phone", text: "+91 84889 88984" },

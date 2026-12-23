@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { removedPageRedirects } from "./src/data/cities/removed-pages";
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const withBundleAnalyzer = require('@next/bundle-analyzer')({
@@ -72,6 +73,8 @@ const nextConfig: NextConfig = {
   // convert these back to `permanent: true` without a real reason.
   async redirects() {
     return [
+      // Removed city course pages. Must stay above the -courses-in-:city rules below.
+      ...removedPageRedirects,
       // BLG-035: legacy ?jobId= URLs redirect to the new clean /[jobId] path.
       {
         source: '/jobs/live-jobs',

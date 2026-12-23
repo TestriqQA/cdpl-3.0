@@ -14,7 +14,6 @@
 import type { CategoryHubContent } from "@/types/category-hub";
 import type { CourseCardIcon } from "@/components/courses/CourseCard";
 
-const DM = "/courses/digital-marketing-courses";
 
 type RawCourse = {
   id: number;
@@ -85,13 +84,17 @@ export const digitalMarketingHub: CategoryHubContent = {
   sourceName: "Digital Marketing Course Category Page",
 
   seo: {
-    title: "Digital Marketing Courses | SEO, SEM, SMM & More",
+    title: "Digital Marketing Courses: SEO, Ads, GA4 & AI",
     description:
-      "Become a certified digital marketer with our industry-focused courses. Learn SEO, PPC, social media marketing, and content strategy.",
+      "Compare 3 digital marketing courses at CDPL: SEO, Google Ads, Meta Ads, GA4 and AI tools. For beginners, career changers and business owners.",
     keywords: ["digital marketing course", "SEO training", "social media marketing", "PPC course", "digital marketing certification"],
     image: "/og-images/courses-digital-marketing-courses-og.webp",
   },
 
+  heroImage: {
+    src: "/events/industrial-visit-viva-institute-of-technology/viva-program.jpg",
+    alt: "Students with a CDPL trainer in the classroom",
+  },
   hero: {
     breadcrumb: "Digital Marketing",
     badges: [
@@ -102,83 +105,91 @@ export const digitalMarketingHub: CategoryHubContent = {
     ],
     h1: "Master [[Digital Marketing]] & Analytics - Build measurable impact",
     subtitle:
-      "Hands-on live projects, real growth stacks and mentor-led coaching to help you transition into high-growth marketing roles. Portfolio-ready work and recruiter introductions included.",
-    description:
-      "CDPL’s program covers SEO, Google Ads, Meta Ads, content marketing, email campaigns, analytics (GA4), and conversion optimization — tailored for working professionals and freshers looking for measurable growth.",
-    ctas: [
-      { label: "Download Brochure", kind: "brochure", primary: true },
-      { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
-    ],
-    highlights: [
-      "100% Live Interactive Classes",
-      "90+ Real-World Projects",
-      "GA4 & Looker Dashboards",
-      "Industry Certifications",
-      "Job Support",
-      "Flexible Batches",
-      "Lifetime Access",
-    ],
+      "Learn SEO, Google Ads, Meta Ads, GA4 analytics, email and WhatsApp automation, and AI tools for marketing, with live projects. Three courses for beginners, career changers and business owners.",
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
+    note: {
+      text: "Looking for a classroom batch? View the",
+      link: { label: "Digital Marketing Course in Mumbai", href: "/digital-marketing-course-in-mumbai" },
+    },
   },
 
   why: {
     eyebrow: "Digital Marketing Excellence",
     heading: "Become a Digital Marketer - [[Grow Traffic & Revenue]]",
     intro:
-      "Learn the full digital marketing stack: SEO, PPC, social media, content marketing, analytics and automation. Hands-on campaigns, real business projects and career support to drive measurable growth.",
+      "Six skills from our three digital marketing courses: SEO, paid ads, social media, copywriting, GA4 analytics and automation. Every point here comes straight from the course syllabus.",
+    // Points are taken from the course syllabi in src/data/courses.
     cards: [
       {
         icon: "search",
-        title: "SEO Strategy & Technical SEO",
-        description:
-          "Master search engine optimization (SEO) with keyword research, on-page SEO, technical SEO audits, schema markup, site speed optimization and backlink strategies to rank higher in Google Search.",
+        title: "SEO & Technical SEO",
+        description: "Learn on-page and technical SEO, then check results in Search Console.",
+        points: [
+          "Keyword research and placement",
+          "Schema markup and rich snippets",
+          "Sitemap, robots.txt and page speed",
+        ],
+        tools: ["Google Search Console"],
+        course: "/courses/digital-marketing-courses/ai-bootcamp",
       },
       {
         icon: "mousePointerClick",
-        title: "Paid Media & Google Ads (PPC)",
-        description:
-          "Learn Google Ads search, display & shopping campaigns, bid strategies, audience targeting, remarketing, and optimization techniques for measurable ROI in performance marketing.",
+        title: "Paid Media & Google Ads",
+        description: "Build Google and Meta ad campaigns, set bids and test what works.",
+        points: [
+          "Search, Display and YouTube campaigns",
+          "Keyword match types and bidding strategies",
+          "Meta Pixel, audiences and lead generation ads",
+        ],
+        tools: ["Google Ads", "Meta Ads"],
+        course: "/courses/digital-marketing-courses/ai-bootcamp",
       },
       {
         icon: "share2",
-        title: "Social Media Marketing & Community Growth",
-        description:
-          "Create high-converting campaigns on Facebook, Instagram, LinkedIn and YouTube — content planning, paid social ads, organic growth tactics and community management for brand engagement.",
+        title: "Social Media & LinkedIn Marketing",
+        description: "Plan content by channel and run paid campaigns on LinkedIn.",
+        points: [
+          "B2C and B2B content strategy by channel",
+          "Content ideas and creation with AI tools",
+          "LinkedIn lead gen forms and retargeting",
+        ],
+        tools: ["LinkedIn"],
+        course: "/courses/digital-marketing-courses/ai-in-digital-marketing",
       },
       {
         icon: "penTool",
-        title: "Content Marketing & SEO Copywriting",
-        description:
-          "Develop content strategies, blog and video SEO, pillar-cluster models and persuasive copywriting that drives organic traffic, backlinks and lead generation.",
+        title: "Copywriting & Landing Pages",
+        description: "Write ad and page copy that gets clicks, then test it.",
+        points: [
+          "Headlines and subheadings that grab attention",
+          "Landing page goals and structure",
+          "Testing and iterating ad variations",
+        ],
+        course: "/courses/digital-marketing-courses/ai-in-digital-marketing",
       },
       {
         icon: "lineChart",
-        title: "Analytics, GA4 & Conversion Rate Optimization (CRO)",
-        description:
-          "Use Google Analytics 4, Search Console, tag management and A/B testing to track funnels, improve conversion rates and make data-driven marketing decisions.",
+        title: "Analytics, GA4 & Reporting",
+        description: "Track conversions and turn campaign data into dashboards.",
+        points: [
+          "GA4 funnels, paths, cohorts and attribution",
+          "GTM and e-commerce tracking",
+          "Looker Studio reports with filters",
+        ],
+        tools: ["GA4", "Looker Studio"],
+        course: "/courses/digital-marketing-courses/digital-marketing-course",
       },
       {
         icon: "mail",
-        title: "Email Marketing & Marketing Automation",
-        description:
-          "Build high-performing email funnels, segmentation and automation using tools like Mailchimp and Klaviyo to nurture leads, reduce churn and boost LTV (customer lifetime value).",
-      },
-      {
-        icon: "shoppingCart",
-        title: "Ecommerce & Marketplace Advertising",
-        description:
-          "Optimize product listings, run Amazon ads and performance campaigns for Shopify/BigCommerce stores — learn catalog management, dynamic retargeting and ROAS optimization.",
-      },
-      {
-        icon: "users",
-        title: "Influencer, Affiliate & Growth Hacking",
-        description:
-          "Scale customer acquisition with influencer collaborations, affiliate programs, viral growth loops and pragmatic growth-hacking experiments tailored for rapid user acquisition.",
-      },
-      {
-        icon: "award",
-        title: "Capstone Projects & Career Support",
-        description:
-          "Complete real-world capstones: multi-channel campaigns, analytics dashboards and portfolio case studies. Get interview prep, resume reviews and placement assistance for digital marketing roles.",
+        title: "Email & WhatsApp Automation",
+        description: "Build email and WhatsApp campaigns and automate them.",
+        points: [
+          "Email best practices and key metrics",
+          "Blending email and WhatsApp journeys",
+          "Automated campaigns built with Zapier",
+        ],
+        tools: ["Zapier"],
+        course: "/courses/digital-marketing-courses/ai-in-digital-marketing",
       },
     ],
     outro: "Ready to level up? Start running performance-driven marketing campaigns today.",
@@ -203,146 +214,66 @@ export const digitalMarketingHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses", title: "View All Courses" },
-  },
-
-  // The old hub showed each course's full module list in tabs. That syllabus
-  // lives on each course page; the hub shows which one to take.
-  path: {
-    eyebrow: "Comprehensive Curriculum",
-    heading: "[[Digital Marketing Course Syllabus]] & Learning Path",
-    intro:
-      "Not sure where to start? Begin with the AI bootcamp, take the business owners’ program to grow your own brand, or go end to end with the master program. Each course page has the full module-by-module syllabus.",
-    stages: [
-      {
-        title: "AI Bootcamp",
-        description:
-          "Start here if you are new to marketing: strategy, buyer personas and local optimization, SEO tools and GA4, Google Ads and Meta Ads, then a capstone multi-channel strategy.",
-        topics: [
-          "Strategy Building",
-          "Google Business Profile & WhatsApp Business",
-          "SEO Fundamentals & Tools",
-          "Google Ads Mastery",
-          "Meta Ads & Social Content",
-          "Engagement & Email Automation",
-          "Capstone Project",
-        ],
-        courses: [{ title: "Digital Marketing With AI Bootcamp", href: `${DM}/ai-bootcamp` }],
-      },
-      {
-        title: "For Business Owners",
-        description:
-          "For founders, CEOs and solopreneurs growing their own brand with AI: SEO and social media, persuasive copy, paid ads on Google, Facebook and LinkedIn, conversion tracking and CRO, and email and WhatsApp automation.",
-        topics: [
-          "SEO & Social Media Marketing",
-          "Persuasive Copywriting",
-          "Google & Facebook Ads",
-          "LinkedIn & Other Platforms",
-          "Conversion Tracking & CRO",
-          "Media Planning & Dashboards",
-          "Attribution Models",
-          "Email & WhatsApp Automation",
-        ],
-        courses: [{ title: "Digital Marketing and AI (For Business Owners)", href: `${DM}/ai-in-digital-marketing` }],
-      },
-      {
-        title: "Master Program",
-        description:
-          "The full career track, from marketing fundamentals to SEO, social media and PPC campaigns, email funnels and GA4 analytics, ending in a full-funnel capstone, a portfolio and interview prep.",
-        topics: [
-          "Digital Marketing Fundamentals",
-          "SEO & Content Mastery",
-          "Social Media & PPC Campaigns",
-          "Email & Automation Funnels",
-          "Analytics & Data-Driven Decisions",
-          "CRO & Media Planning",
-          "Capstone & Interview Prep",
-        ],
-        courses: [{ title: "AI-Driven Digital Marketing & Analytics", href: `${DM}/digital-marketing-course` }],
-      },
-    ],
   },
 
   testimonials: {
     eyebrow: "Digital Marketing Success Stories",
     heading: "Real Results From [[Digital Marketing Graduates]]",
     intro:
-      "Join thousands of marketers who scaled careers with advanced Digital Marketing training — SEO, Google Ads (PPC), Facebook & Instagram Ads, content marketing, email automation and analytics (GA4). Our alumni run performance marketing campaigns, boost organic traffic, increase conversions and grow revenue for eCommerce and SaaS brands.",
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "{rating}", label: "Learner Rating" },
-          { value: "58%", label: "Avg. Campaign ROI Increase" },
-          { value: "Live", label: "Mentor-Led Classes" },
-        ],
-      },
-    ],
-    outro:
-      "**Start Your Digital Marketing Journey** — join our next Digital Marketing cohort: hands-on campaigns, SEO & PPC projects, and career support to land roles in performance marketing and eCommerce growth.",
-    ctas: [{ label: "Enroll in Digital Marketing", kind: "enroll" }],
+      "Google reviews from CDPL learners across our courses.",
   },
 
-  projects: {
+  // Scenarios, tools and deliverables come from the project sections of the course pages in src/data/courses.
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Hands-On [[Digital Marketing Projects]]",
-    intro: "Apply your learning through practical, industry-relevant projects that strengthen your portfolio.",
+    intro:
+      "Three projects from our courses, with what you build, the tools you use and the work you keep to show in interviews.",
     items: [
       {
-        icon: "search",
         title: "E-Commerce SEO Campaign",
-        description: "Full SEO audit and optimization for an online store.",
-        tags: ["SEO", "Keyword Research", "On-Page Optimization", "Analytics"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "megaphone",
-        title: "Social Media Brand Launch",
-        description: "Create and run a 30-day social media campaign.",
-        tags: ["Social Media", "Content Creation", "Paid Ads", "Engagement"],
-        meta: "Intermediate",
-      },
-      {
-        icon: "mousePointerClick",
-        title: "PPC Lead Generation",
-        description: "Set up Google Ads for lead gen with ROI tracking.",
-        tags: ["PPC", "Google Ads", "Conversion Tracking", "Remarketing"],
-        meta: "Advanced",
-      },
-      {
-        icon: "layoutDashboard",
-        title: "Full-Funnel Analytics Dashboard",
-        description: "Build GA4 dashboard for multi-channel campaign analysis.",
-        tags: ["Google Analytics", "Data Visualization", "Attribution", "Reporting"],
-        meta: "Advanced",
-      },
-    ],
-    extras: [
-      {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Gain hands-on experience from keyword research to live ad campaigns and analytics dashboards — the exact skills hiring managers ask for.",
-      },
-      {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description:
-              "Build production-grade Digital Marketing projects that demonstrate your end-to-end capabilities to employers.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Projects modeled after real business problems faced by marketing teams across industries.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss actual implementations in interviews — from SEO audits to paid campaign optimization.",
-          },
+        meta: "E-commerce · Technical SEO audit",
+        description: "Audit an online store for technical SEO problems, then fix its sitemap, robots.txt and page speed.",
+        deliverables: [
+          "A full technical SEO audit of the store",
+          "An optimised sitemap and robots.txt",
+          "Page speed fixes",
         ],
+        tools: ["Technical SEO", "Site Speed"],
+        image: {
+          src: "/images/projects/ecommerce-seo.webp",
+          alt: "Growth chart drawn on paper",
+        },
+      },
+      {
+        title: "Full-Funnel Paid Campaign",
+        meta: "Performance marketing · Google Ads and Meta Ads",
+        description: "Launch and tune a Google Search and Meta Ads campaign, from pixel setup to audience groups and A/B tests.",
+        deliverables: [
+          "Live Google Search and Meta Ads campaigns",
+          "Meta Pixel installation and audience segments",
+          "A/B test results on your ads",
+        ],
+        tools: ["Google Ads", "Meta Ads"],
+        image: {
+          src: "/images/projects/paid-campaign.webp",
+          alt: "Social media apps on a phone",
+        },
+      },
+      {
+        title: "GA4 Setup and Reporting",
+        meta: "Analytics · Intermediate · 2 weeks",
+        description: "Set up Google Analytics 4 for a business and build custom reports for data-driven decisions.",
+        deliverables: [
+          "A working GA4 setup for a business",
+          "Custom reports for data-driven decisions",
+          "Events, funnels and explorations",
+        ],
+        tools: ["GA4"],
+        image: {
+          src: "/images/projects/ga4-reporting.webp",
+          alt: "Dashboard with graphs on a screen",
+        },
       },
     ],
   },
@@ -350,7 +281,7 @@ export const digitalMarketingHub: CategoryHubContent = {
   career: {
     eyebrow: "Career Opportunities",
     heading: "Digital Marketing [[Jobs & Career Roles]]",
-    intro: "Launch your career in digital marketing. Explore diverse career paths after completing the course.",
+    intro: "Launch your career in digital marketing. Explore diverse career paths after completing the course. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
     paths: [
       {
         role: "Digital Marketing Executive",
@@ -367,7 +298,6 @@ export const digitalMarketingHub: CategoryHubContent = {
           "Coordinate with design and content teams",
         ],
         opportunities: ["Startups", "Agencies", "E-Commerce", "Brands"],
-        hiringCompanies: ["Zomato", "Swiggy", "Nykaa", "Myntra"],
       },
       {
         role: "SEO Specialist",
@@ -384,7 +314,6 @@ export const digitalMarketingHub: CategoryHubContent = {
           "Analyze competitor performance and traffic trends",
         ],
         opportunities: ["Agencies", "Tech Companies", "E-Commerce", "Consulting"],
-        hiringCompanies: ["Amazon", "Flipkart", "MakeMyTrip", "BookMyShow"],
       },
       {
         role: "PPC Analyst",
@@ -400,7 +329,6 @@ export const digitalMarketingHub: CategoryHubContent = {
           "Analyze ROAS and CPA metrics",
         ],
         opportunities: ["Agencies", "Brands", "Performance Marketing Firms"],
-        hiringCompanies: ["Google", "Facebook", "Adobe", "Salesforce"],
       },
       {
         role: "Digital Marketing Manager",
@@ -416,7 +344,6 @@ export const digitalMarketingHub: CategoryHubContent = {
           "Oversee all digital channels and performance metrics",
         ],
         opportunities: ["Corporates", "Agencies", "Startups", "Brands"],
-        hiringCompanies: ["HUL", "P&G", "Reliance", "Tata Digital"],
       },
     ],
     // The old bold line "Ready to Launch Your Digital Marketing Career?" is the
@@ -448,50 +375,49 @@ export const digitalMarketingHub: CategoryHubContent = {
       {
         question: "How long does the Digital Marketing course take to complete?",
         answer:
-          "Our flagship program runs 12–16 weeks with flexible weekend and weekday batches. Expect 6–10 hours/week of live classes, hands-on projects and campaign work. We also offer accelerated bootcamps (4–6 weeks) and self-paced options for working professionals.",
+          "It depends on the course. The Digital Marketing With AI Bootcamp is the shortest at 30 hours, and the business owner and master courses are longer. Weekday and weekend batches are available; ask us for the current schedule.",
       },
       {
         question: "Which certifications will I get or be prepared for?",
         answer:
-          "You will receive an industry-recognized Digital Marketing Certificate and get guided prep for Google Ads Certification, Google Analytics 4 (GA4) Certification, Meta Blueprint, and email/automation certificates. Our curriculum includes exam simulators, practical labs and portfolio-ready projects to showcase skills to employers.",
+          "You receive a CDPL certificate when you complete the course. The syllabus also covers the skills tested in the Google Ads, Google Analytics 4 and Meta Blueprint exams. You register for and take those exams yourself.",
       },
       {
         question: "What salary or career outcomes can I expect after this course?",
         answer:
-          "Entry-level digital marketers in India typically start at ₹3-6 LPA; specialists in PPC, SEO or growth marketing can earn ₹5-12 LPA and senior/performance roles command higher packages. Many grads also secure freelance or contract work, increasing total earnings. Results depend on experience, location and demonstrated campaign outcomes.",
+          "Entry-level digital marketers in India typically start at ₹3-6 LPA; specialists in PPC, SEO or growth marketing can earn ₹5-12 LPA and senior/performance roles command higher packages. Many grads also secure freelance or contract work, increasing total earnings. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
       },
       {
         question: "What job support and placement assistance do you offer?",
         answer:
-          "We provide end-to-end career support: resume & LinkedIn optimization, interview coaching, live portfolio reviews, and direct referrals to hiring partners and marketing agencies. Graduates get access to our job board, freelance gig opportunities, and ongoing mentorship until they land roles in performance marketing, agencies, or in-house growth teams.",
+          "We provide end-to-end career support: resume & LinkedIn optimization, interview coaching, live portfolio reviews, and direct referrals to hiring partners and marketing agencies. Graduates get access to our job board, freelance gig opportunities, and mentor guidance while they apply for roles in performance marketing, agencies or in-house teams.",
       },
       {
         question: "What is the batch size and learning format?",
         answer:
-          "We keep small cohort sizes (max 20) for personalised feedback. Classes are live and interactive with industry practitioners; every student works on real campaign projects. You also get lifetime access to recordings, templates, and our alumni community for networking and continuous learning.",
+          "Batches have up to 25 students. Classes are live and interactive with industry practitioners, every student works on real campaign projects, and mentors answer doubts during working hours.",
       },
       {
         question: "Which tools and platforms will I learn in this course?",
         answer:
-          "Hands-on experience includes Google Ads, Google Analytics 4 (GA4), Search Console, Meta Ads Manager, SEMrush/Ahrefs for keyword research, Mailchimp/Klaviyo for email automation, Google Tag Manager, Shopify/Shopify Ads basics and analytics dashboards. We focus on tools recruiters demand for performance marketing and eCommerce growth.",
+          "Hands-on experience includes Google Ads, Google Analytics 4 (GA4), Search Console, Meta Ads Manager, SEMrush/Ahrefs for keyword research, Mailchimp for email automation, Google Tag Manager, Shopify/Shopify Ads basics and analytics dashboards. We focus on tools recruiters demand for performance marketing and eCommerce growth.",
       },
     ],
   },
 
   cta: {
     heading: "Ready to Launch Your [[Digital Marketing Career]]?",
-    intro: "Join students who launched careers in SEO, PPC, Social Media & Growth Marketing.",
+    intro: "Not sure which course suits you? Talk to us before you enrol.",
     actions: [
-      { label: "Enroll Now", kind: "enroll" },
-      { label: "Download Brochure", kind: "brochure" },
+      { label: "Talk to Expert", kind: "expert" },
     ],
     highlights: [
-      { icon: "search", title: "Comprehensive SEO & Technical SEO training" },
-      { icon: "mousePointerClick", title: "Google Ads (PPC) & Meta Ads mastery" },
-      { icon: "lineChart", title: "GA4, Tag Manager & Marketing Analytics" },
-      { icon: "share2", title: "Content Marketing & Social Media Growth" },
-      { icon: "workflow", title: "Email Automation & Marketing Funnels" },
-      { icon: "shoppingCart", title: "Ecommerce & Performance Marketing Projects" },
+      { icon: "award", title: "CDPL certificate you can verify online" },
+      { icon: "users", title: "Batches of up to 25 students" },
+      { icon: "headphones", title: "Doubt support from mentors during working hours" },
+      { icon: "code", title: "Real-world projects" },
+      { icon: "message", title: "Interview preparation" },
+      { icon: "briefcase", title: "Placement support" },
     ],
     footnotes: [
       { icon: "phone", text: "+91 84889 88984" },

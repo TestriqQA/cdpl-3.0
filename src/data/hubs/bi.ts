@@ -1,12 +1,9 @@
 import type { CategoryHubContent } from "@/types/category-hub";
 
 // Content for /courses/bi-courses, moved from the old src/components/BI-Courses/*
-// sections and their data.ts / faqData.ts. Copy is kept word for word except
-// repeated filler (duplicate stat strips, per-card buttons that only opened the
-// enrol modal, a stale "20% discount" promo); the closing line said "QA careers"
-// (copied from the testing hub) and now says "BI careers".
-
-const BI = "/courses/bi-courses";
+// sections and their data.ts / faqData.ts. Repeated filler was dropped (duplicate
+// stat strips, per-card buttons that only opened the enrol modal, a stale
+// "20% discount" promo) and unsupported claims have since been corrected.
 
 const RAW_COURSES = [
     {
@@ -103,7 +100,7 @@ const RAW_COURSES = [
 
 const RAW_CAREER = {
     title: "BI Career Outlook",
-    description: "Explore high-growth career paths and salary expectations for BI professionals.",
+    description: "Explore high-growth career paths and salary expectations for BI professionals. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer.",
     subtitle: "Top Roles",
     paths: [
         {
@@ -129,11 +126,6 @@ const RAW_CAREER = {
                 "IT Services",
                 "Finance",
                 "E-commerce"
-            ],
-            hiringCompanies: [
-                "Deloitte",
-                "Accenture",
-                "TCS"
             ]
         },
         {
@@ -158,72 +150,7 @@ const RAW_CAREER = {
             opportunities: [
                 "Product Companies",
                 "Consulting Firms"
-            ],
-            hiringCompanies: [
-                "Microsoft",
-                "Amazon",
-                "Infosys"
             ]
-        },
-        {
-            id: 3,
-            role: "Data Scientist (BI Focus)",
-            trending: false,
-            demandLevel: "Very High",
-            experience: "3+ Years",
-            description: "Leverages BI data for predictive modeling and advanced statistical analysis.",
-            salaryRange: "\u20b912 LPA - \u20b930 LPA",
-            skills: [
-                "Python",
-                "R",
-                "Machine Learning",
-                "Statistical Modeling"
-            ],
-            responsibilities: [
-                "Build predictive models",
-                "Perform statistical analysis",
-                "Collaborate with stakeholders"
-            ],
-            opportunities: [
-                "R&D",
-                "FinTech",
-                "Healthcare"
-            ],
-            hiringCompanies: [
-                "Google",
-                "Facebook",
-                "IBM"
-            ]
-        }
-    ]
-};
-
-const RAW_PROJECTS = {
-    title: "Hands-on BI Projects",
-    description: "Build a professional portfolio with real-world case studies.",
-    subtitle: "Featured Projects",
-    projects: [
-        {
-            name: "Sales Performance Dashboard",
-            description: "Develop a comprehensive sales dashboard using Power BI to track KPIs, identify trends, and forecast future performance.",
-            skills: [
-                "Power BI",
-                "DAX",
-                "Data Modeling",
-                "KPI Tracking"
-            ],
-            difficulty: "Advanced"
-        },
-        {
-            name: "Customer Churn Analysis",
-            description: "Use Tableau to visualize customer data and identify key factors contributing to churn, providing actionable insights for retention strategies.",
-            skills: [
-                "Tableau",
-                "Data Cleaning",
-                "Statistical Analysis",
-                "Data Storytelling"
-            ],
-            difficulty: "Intermediate"
         }
     ]
 };
@@ -231,7 +158,7 @@ const RAW_PROJECTS = {
 const RAW_FAQS = [
     {
         id: 1,        q: "What is Business Intelligence and why should I learn it?",
-        a: "Business Intelligence (BI) is the process of transforming raw data into actionable insights for better decision-making. Learning BI opens doors to high-paying careers as organizations increasingly rely on data-driven strategies. With average salaries of ₹6-15 LPA, BI professionals are among the most sought-after in today's job market."
+        a: "Business Intelligence (BI) is the process of transforming raw data into actionable insights for better decision-making. Learning BI opens doors to careers in reporting, dashboards and data analysis as organizations increasingly rely on data-driven strategies."
     },
     {
         id: 2,        q: "Do I need coding experience to learn Business Intelligence?",
@@ -239,27 +166,27 @@ const RAW_FAQS = [
     },
     {
         id: 3,        q: "How long does it take to complete the BI course?",
-        a: "Our comprehensive BI program takes 16 weeks (4 months) with flexible weekend and weekday batches. Fast-track options are available for 10 weeks. Each week includes 8-10 hours of live sessions, assignments, and project work. You'll gain job-ready skills and complete 6+ industry projects by the end of the program."
+        a: "It depends on the course. The Excel, Python, Power BI and Tableau courses are 20 hours each. The Advanced Data Analytics Hero Program is 90 hours (about 4 months), and the BI and Big Data Engineering Master Program is 155 hours (about 5.5 months)."
     },
     {
         id: 4,        q: "What certifications will I receive after completing the course?",
-        a: "Upon completion, you'll receive an industry-recognized Business Intelligence Professional Certificate. We also prepare you for Microsoft Power BI Data Analyst (PL-300) and Tableau Desktop Specialist certifications. Our course includes exam prep materials, practice tests, and guidance to help you ace these certifications and stand out to employers."
+        a: "You receive a CDPL certificate when you complete the course. The syllabus also covers the skills tested in the Microsoft PL-300 (Power BI Data Analyst) and Tableau Desktop Specialist exams. You register for and take those exams yourself."
     },
     {
         id: 5,        q: "What is the average salary for BI professionals in India?",
-        a: "Entry-level BI Analysts earn ₹6-12 LPA, BI Developers earn ₹8-15 LPA, and Analytics Managers can earn ₹15-25 LPA. Our graduates report an average 40% salary increase after completing the program. Top performers at companies like TCS, Infosys, Accenture, and Deloitte earn even higher, with experienced professionals reaching ₹30+ LPA."
+        a: "Entry-level BI Analysts earn ₹6-12 LPA, BI Developers earn ₹8-15 LPA, and Analytics Managers can earn ₹15-25 LPA. Salary ranges are averages in India as reported on job and hiring platforms. Actual offers depend on your experience, skills and the employer."
     },
     {
         id: 6,        q: "What kind of job support do you provide after course completion?",
-        a: "We offer comprehensive career support including resume building, portfolio creation, mock interviews with industry experts, and direct referrals to our hiring partner network. Our dedicated placement team works with you until you land your dream BI role."
+        a: "We offer comprehensive career support including resume building, portfolio creation, mock interviews with industry experts, and direct referrals to our hiring partner network. Our placement team helps you prepare and apply. Results depend on your projects and interviews."
     },
     {
         id: 7,        q: "What is the batch size and learning format?",
-        a: "We maintain small batch sizes of maximum 15 students to ensure personalized attention. All sessions are live and interactive with experienced instructors who have 10+ years in the BI industry. You'll get lifetime access to recorded sessions, course materials, and our alumni community for continuous learning and networking."
+        a: "Batches have up to 25 students. All sessions are live and interactive, and mentors answer doubts during working hours."
     },
     {
         id: 8,        q: "What tools and technologies will I master in this course?",
-        a: "You'll gain hands-on expertise in Power BI, Tableau, SQL (MySQL, PostgreSQL, SQL Server), Excel for analytics, Python (Pandas, NumPy), ETL tools (SSIS, Azure Data Factory), data warehousing concepts, and cloud platforms (Azure, AWS). All tools are industry-standard and highly demanded by employers."
+        a: "You use Excel with Power Query, MySQL, Power BI with DAX, Tableau, and Python with pandas, NumPy, Matplotlib and Seaborn. The Master Program adds Hadoop, Apache Spark and Databricks."
     }
 ];
 
@@ -268,13 +195,17 @@ export const biHub: CategoryHubContent = {
   sourceName: "Business Intelligence Course Category Page",
 
   seo: {
-    title: "Business Intelligence Courses | Power BI & Tableau",
+    title: "Business Intelligence & Data Analytics Courses",
     description:
-      "Explore our professional Business Intelligence courses. Master Power BI, Tableau, and data visualization skills with hands-on training and placement support.",
+      "Compare 6 business intelligence courses, 20 to 155 hours: Excel, SQL, Power BI, Tableau, Python and big data. Live online or at Mira Road, Mumbai.",
     keywords: ["business intelligence course", "power bi training", "tableau course", "data visualization", "data analysis"],
     image: "/og-images/courses-bi-courses-og.webp",
   },
 
+  heroImage: {
+    src: "/events/the-application-of-power-bi-at-vidyavardhinis-college-of-engineering-and-technology/the-application-of-power-bi-at-vidyavardhinis.jpg",
+    alt: "CDPL session on Power BI at Vidyavardhini’s College of Engineering and Technology",
+  },
   hero: {
     breadcrumb: "Business Intelligence",
     badges: [
@@ -284,84 +215,92 @@ export const biHub: CategoryHubContent = {
       { icon: "award", text: "Industry-Led Expert Mentors" },
     ],
     h1: "Master [[Business Intelligence]] & Data Analytics - Turn data into actionable insights",
+    note: {
+      text: "Looking for a classroom batch in Mumbai? View the",
+      link: { label: "Business Intelligence Course in Mumbai", href: "/business-intelligence-course-in-mumbai" },
+    },
     subtitle:
       "Industry-focused training in Business Intelligence with hands-on projects using SQL, Power BI, Tableau, Python (Pandas), and ETL workflows. Learn data modeling, KPI design, dashboarding, storytelling with data, and best practices for data governance. Build a BI portfolio and get placement support for BI Analyst, Data Analyst, and Analytics Engineer roles.",
-    description:
-      "CDPL’s Business Intelligence program covers Data Integration (ETL), SQL for analytics, Data Modeling, Dashboarding with Power BI and Tableau, Advanced Excel, Python for data manipulation, KPI design, storytelling with data, and governance best practices. The curriculum is tailored for beginners and working professionals aiming for BI Analyst, Data Analyst, and Analytics Engineer roles.",
-    ctas: [
-      { label: "Download Brochure", kind: "brochure", primary: true },
-      { label: "Watch CDPL", kind: "video", href: "https://www.youtube.com/watch?v=8kB2wESj1n8" },
-    ],
-    highlights: [
-      "100% Live Interactive Classes",
-      "90+ Real-World BI Projects",
-      "Industry Certifications (Power BI, Tableau, SQL)",
-      "Data Visualization & Dashboards",
-      "Job Support",
-      "Flexible Batches",
-      "Lifetime Access",
-    ],
+    ctas: [{ label: "Talk to Expert", kind: "expert", primary: true }],
   },
 
   why: {
     eyebrow: "Business Intelligence Excellence",
     heading: "Transform Data Into [[Strategic Decisions]]",
     intro:
-      "Master enterprise Business Intelligence tools and techniques. Build production-ready dashboards, analytics solutions, and become a certified BI professional with hands-on industry projects.",
+      "Six skills from our Excel, SQL, Power BI, Tableau, Python and Big Data courses. Every point here comes straight from the course syllabus.",
     cards: [
       {
         icon: "barChart",
         title: "Advanced Data Visualization",
-        description:
-          "Master Power BI, Tableau, and modern visualization tools to transform complex data into compelling business insights and interactive dashboards.",
-      },
-      {
-        icon: "database",
-        title: "ETL & Data Warehousing",
-        description:
-          "Learn enterprise-grade ETL processes, data modeling, and warehousing techniques using SQL, Azure, and AWS to build scalable BI solutions.",
-      },
-      {
-        icon: "brain",
-        title: "Business Analytics & KPIs",
-        description:
-          "Develop expertise in defining metrics, creating KPI frameworks, and delivering actionable insights that drive strategic business decisions.",
-      },
-      {
-        icon: "trendingUp",
-        title: "Predictive Analytics",
-        description:
-          "Integrate forecasting models and predictive analytics into BI workflows to help organizations anticipate trends and optimize performance.",
-      },
-      {
-        icon: "users",
-        title: "Stakeholder Communication",
-        description:
-          "Master the art of presenting data stories to executives and stakeholders, translating technical insights into business value.",
-      },
-      {
-        icon: "briefcase",
-        title: "Real-World BI Projects",
-        description:
-          "Work on industry-standard projects including sales analytics, financial reporting, and customer segmentation with actual business scenarios.",
+        description: "Build Tableau charts, maps and dashboards that business users can explore.",
+        points: [
+          "Treemaps, heatmaps, Gantt and bullet charts",
+          "Geographic maps with custom geocoding",
+          "Dashboards and Stories with filters and actions",
+        ],
+        tools: ["Tableau"],
+        course: "/courses/bi-courses/data-analytics-with-tableau",
       },
       {
         icon: "zap",
-        title: "Fast-Track Career Support",
-        description:
-          "Get personalized resume reviews, mock interviews, and direct connections to hiring managers at top companies seeking BI professionals.",
+        title: "Power BI Models & DAX",
+        description: "Connect data, model it and publish reports others can use.",
+        points: [
+          "Star schema, relationships and cardinality",
+          "DAX calculated columns and measures",
+          "Publish and share reports in Power BI Service",
+        ],
+        tools: ["Power BI", "Power Query"],
+        course: "/courses/bi-courses/power-bi-course",
       },
       {
-        icon: "award",
-        title: "Industry Certification Prep",
-        description:
-          "Prepare for Microsoft Power BI, Tableau Desktop Specialist, and other leading BI certifications with guided study materials and practice exams.",
+        icon: "table",
+        title: "Excel Analysis & Dashboards",
+        description: "Clean data, summarise it with PivotTables and present it in dashboards.",
+        points: [
+          "XLOOKUP, INDEX-MATCH and nested formulas",
+          "PivotTables, slicers and PivotCharts",
+          "Power Query cleaning and interactive dashboards",
+        ],
+        tools: ["Excel", "Power Query"],
+        course: "/courses/bi-courses/data-analytics-and-visualization",
       },
       {
-        icon: "shield",
-        title: "Data Governance & Security",
-        description:
-          "Understand data privacy regulations, security best practices, and governance frameworks essential for enterprise BI implementations.",
+        icon: "code",
+        title: "SQL for Data Analytics",
+        description: "Design MySQL databases and write the queries analysts use every day.",
+        points: [
+          "Joins, subqueries and window functions",
+          "ER modeling and normalization",
+          "Views, stored procedures and triggers",
+        ],
+        tools: ["MySQL"],
+        course: "/courses/bi-courses/data-analytics",
+      },
+      {
+        icon: "trendingUp",
+        title: "Python Analytics & ML Basics",
+        description: "Analyze and chart data in Python, then see a first machine learning model.",
+        points: [
+          "pandas cleaning, merging and grouping",
+          "Matplotlib and Seaborn charts",
+          "Logistic regression with accuracy and ROC curve",
+        ],
+        tools: ["Python", "Pandas", "NumPy", "Matplotlib"],
+        course: "/courses/bi-courses/data-analytics-python",
+      },
+      {
+        icon: "database",
+        title: "ETL & Big Data Pipelines",
+        description: "Move from analyst work to pipelines that handle data at scale.",
+        points: [
+          "Hadoop with HDFS and MapReduce",
+          "PySpark programming on Databricks",
+          "ETL/ELT pipelines built end to end",
+        ],
+        tools: ["Hadoop", "Spark", "Databricks", "Python"],
+        course: "/courses/bi-courses/masters-in-data-engineering",
       },
     ],
     outro: "Ready to start your BI career journey?",
@@ -386,118 +325,68 @@ export const biHub: CategoryHubContent = {
       syllabusLink: c.syllabusLink,
       icon: c.icon,
     })),
-    viewAll: { label: "View All Courses", href: "/courses", title: "Explore All Professional Courses" },
-  },
-
-  // The old hub showed every course's full module list in tabs. That syllabus
-  // lives on each course page; the hub shows the order to take them in.
-  path: {
-    eyebrow: "Comprehensive Curriculum",
-    heading: "[[Business Intelligence Course Syllabus]] & Learning Path",
-    intro:
-      "Not sure where to start? Begin with Excel, add Power BI and Tableau, then Python, or take a program that covers all of it. Each course page has the full module-by-module syllabus.",
-    stages: [
-      {
-        title: "Excel Foundations",
-        description:
-          "Start here if you are new to analytics: clean and shape data in Excel, write lookup formulas, summarise it with PivotTables and Power Query, and build your first dashboards.",
-        topics: ["Data Handling & Essential Functions", "XLOOKUP & INDEX-MATCH", "PivotTables", "Power Query", "Forecasting", "Dashboard Projects"],
-        courses: [{ title: "Advanced Excel for Data Analytics & Visualization", href: `${BI}/data-analytics-and-visualization` }],
-      },
-      {
-        title: "BI Dashboards",
-        description:
-          "Learn the two BI tools employers ask for: model data and write DAX in Power BI, build interactive Tableau dashboards and stories, and publish reports for business users.",
-        topics: ["Power BI Desktop & Data Modeling", "Star Schema", "DAX & Time Intelligence", "Power BI Service Publishing", "Tableau Calculated Fields", "LOD Expressions", "Geospatial Mapping"],
-        courses: [
-          { title: "Data Analytics & Visualization with Power BI", href: `${BI}/power-bi-course` },
-          { title: "Data Analytics & Visualization with Tableau", href: `${BI}/data-analytics-with-tableau` },
-        ],
-      },
-      {
-        title: "Python Analytics",
-        description:
-          "Go beyond the BI tools with Python: clean and explore data with Pandas and NumPy, then build custom and animated charts with Matplotlib and Seaborn.",
-        topics: ["Pandas Mastery", "Exploratory Data Analysis", "Matplotlib & Seaborn", "Statistical Plots & Heatmaps", "NumPy Scientific Computing"],
-        courses: [{ title: "Advanced Data Analytics with Python Libraries", href: `${BI}/data-analytics-python` }],
-      },
-      {
-        title: "All in One",
-        description:
-          "One 90-hour program that covers the analyst path end to end, from MySQL and Advanced Excel to Power BI, Tableau and Python, with 5+ capstone projects and placement support.",
-        topics: ["Database Management with MySQL", "Advanced Excel", "Power BI & Tableau Mastery", "Python for Data Visualization", "Capstone Projects & Interview Prep"],
-        courses: [{ title: "Advanced Data Analytics - Hero Program", href: `${BI}/data-analytics` }],
-      },
-      {
-        title: "Big Data Engineering",
-        description:
-          "For analysts who want to work with data at scale: the master program adds Hadoop, Apache Spark and Databricks ETL pipelines to the full visualization stack and ends in a BI + Big Data capstone.",
-        topics: ["Complete Visualization Mastery", "MySQL & Advanced SQL", "Big Data with Hadoop", "Apache Spark & Databricks", "PySpark & Spark SQL", "ETL Pipelines", "BI + Big Data Capstone"],
-        courses: [
-          {
-            title: "Data Analytics With BI And Big Data Engineering Master Program",
-            href: `${BI}/masters-in-data-engineering`,
-          },
-        ],
-      },
-    ],
   },
 
   testimonials: {
     eyebrow: "Student Success Stories",
     heading: "Real Results From [[Real BI Professionals]]",
     intro:
-      "Join successful graduates who transformed their careers with our industry-leading Business Intelligence training. See how our students landed roles at top companies with significant salary increases.",
-    extras: [
-      {
-        kind: "stats",
-        items: [
-          { value: "{rating}", label: "Learner Rating" },
-          { value: "40%", label: "Avg. Salary Increase" },
-          { value: "Live", label: "Mentor-Led Classes" },
-        ],
-      },
-    ],
-    outro: "**Start Your Success Story** — join our next BI cohort starting soon.",
-    ctas: [{ label: "Enroll Now", kind: "enroll" }],
+      "Google reviews from CDPL learners across our courses.",
   },
 
-  projects: {
+  showcase: {
     eyebrow: "Capstone Projects",
     heading: "Hands-on [[BI Projects]]",
-    intro: RAW_PROJECTS.description,
-    items: RAW_PROJECTS.projects.map((p) => ({
-      icon: "barChart" as const,
-      title: p.name,
-      description: p.description,
-      tags: p.skills,
-      meta: p.difficulty,
-    })),
-    extras: [
+    intro:
+      "Three projects from our courses, with what you analyze, the tools you use and the work you keep to show in interviews.",
+    items: [
       {
-        kind: "text",
-        title: "Why Build These Projects?",
-        text: "Transform from a learner to a job-ready BI professional with hands-on experience.",
+        title: "Retail Banking Churn Analysis",
+        meta: "BFSI · Customer retention analysis",
+        description:
+          "Find the transaction and engagement patterns behind retail banking customers who leave, and present retention insights.",
+        deliverables: [
+          "SQL analysis with CTEs and window functions",
+          "High-risk customer segments and retention KPIs",
+          "Interactive retention visuals for leadership",
+        ],
+        tools: ["MySQL", "Excel", "Power BI"],
+        image: {
+          src: "/images/projects/banking-churn.webp",
+          alt: "Sorting financial papers with a calculator",
+        },
       },
       {
-        kind: "cards",
-        items: [
-          {
-            icon: "briefcase",
-            title: "Portfolio-Ready Projects",
-            description: "Build professional-grade BI solutions that demonstrate your expertise to potential employers and clients.",
-          },
-          {
-            icon: "award",
-            title: "Industry Recognition",
-            description: "Work on projects based on real business scenarios from Fortune 500 companies across multiple industries.",
-          },
-          {
-            icon: "zap",
-            title: "Interview Confidence",
-            description: "Discuss actual implementations in interviews with hands-on experience in ETL, dashboards, and analytics.",
-          },
+        title: "Patient Care Dashboard",
+        meta: "Healthcare · Dashboard design",
+        description:
+          "Analyze admission rates, treatment outcomes and wait times to improve a hospital network's operational efficiency.",
+        deliverables: [
+          "Dashboards on admissions and wait times",
+          "Care bottlenecks highlighted in visuals",
+          "Resource allocation guidance from the data",
         ],
+        tools: ["Power BI", "DAX"],
+        image: {
+          src: "/images/projects/patient-care.webp",
+          alt: "Stethoscope on a cloth",
+        },
+      },
+      {
+        title: "Retail Sales Performance",
+        meta: "Retail · Excel analysis",
+        description:
+          "Evaluate sales across a retail chain's stores to find top products, regions and trends for inventory and marketing.",
+        deliverables: [
+          "PivotTables by product, region and store",
+          "Excel charts of sales trends",
+          "Conditional formatting on sales results",
+        ],
+        tools: ["Excel"],
+        image: {
+          src: "/images/projects/retail-sales.webp",
+          alt: "Clothes on display in a retail store",
+        },
       },
     ],
   },
@@ -516,7 +405,6 @@ export const biHub: CategoryHubContent = {
       skills: p.skills,
       responsibilities: p.responsibilities,
       opportunities: p.opportunities,
-      hiringCompanies: p.hiringCompanies,
     })),
     outro: "**Ready to Launch Your BI Career?** Get personalized career guidance and placement support.",
     ctas: [
@@ -533,18 +421,17 @@ export const biHub: CategoryHubContent = {
 
   cta: {
     heading: "Ready to Start Your [[Data Revolution]] Career?",
-    intro: "Join students who have successfully launched their BI careers.",
+    intro: "Not sure which course suits you? Talk to us before you enrol.",
     actions: [
-      { label: "Start Your Journey Now", kind: "enroll" },
-      { label: "Download Brochure", kind: "brochure" },
+      { label: "Talk to Expert", kind: "expert" },
     ],
     highlights: [
-      { icon: "award", title: "Industry-recognized certificate" },
-      { icon: "infinity", title: "Lifetime access to course materials" },
-      { icon: "headphones", title: "24/7 mentor support" },
-      { icon: "briefcase", title: "Job placement assistance" },
+      { icon: "award", title: "CDPL certificate you can verify online" },
+      { icon: "users", title: "Batches of up to 25 students" },
+      { icon: "headphones", title: "Doubt support from mentors during working hours" },
       { icon: "code", title: "Real-world projects" },
       { icon: "message", title: "Interview preparation" },
+      { icon: "briefcase", title: "Placement support" },
     ],
     footnotes: [
       { icon: "phone", text: "+91 84889 88984" },

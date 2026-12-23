@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ArrowDown, CalendarCheck, CloudDownload, Download, Mail, Phone, Play } from "lucide-react";
+import { ArrowRight, ArrowDown, CalendarCheck, CloudDownload, Download, Headset, Mail, Phone, Play } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import EnrollButton from "@/components/course-islands/EnrollButton";
 import SyllabusButton from "@/components/course-islands/SyllabusButton";
@@ -17,14 +17,14 @@ const EMAIL = "mailto:contact@cinutedigital.com";
 export const WHATSAPP = WHATSAPP_URL;
 
 // Orange is kept for the hero and the closing band; buttons inside the body
-// sections are dark/neutral so the page isn't orange from top to bottom.
+// sections are navy/neutral so the page isn't orange from top to bottom.
 const STYLES = {
   brand: {
     primary: "bg-brand text-white shadow-md shadow-orange-200 hover:brightness-95",
     secondary: "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
   },
   neutral: {
-    primary: "bg-slate-900 text-white shadow-sm hover:bg-slate-800",
+    primary: "bg-navy text-white shadow-sm hover:brightness-125",
     secondary: "border border-slate-300 bg-white text-slate-800 hover:border-slate-400 hover:bg-slate-50",
   },
   band: {
@@ -44,7 +44,7 @@ export const buttonClass = (tone: keyof typeof STYLES, primary = true) =>
   `${BASE} ${STYLES[tone][primary ? "primary" : "secondary"]}`;
 
 // Kinds whose icon sits before the label (contact actions, play).
-const LEADING_ICON: CtaAction["kind"][] = ["tel", "mailto", "whatsapp", "video", "demo"];
+const LEADING_ICON: CtaAction["kind"][] = ["tel", "mailto", "whatsapp", "video", "demo", "expert"];
 
 function ActionIcon({ kind }: { kind: CtaAction["kind"] }) {
   const cls = "h-5 w-5 shrink-0";
@@ -65,6 +65,8 @@ function ActionIcon({ kind }: { kind: CtaAction["kind"] }) {
       return <FaWhatsapp className={cls} aria-hidden="true" />;
     case "demo":
       return <CalendarCheck className={cls} aria-hidden="true" />;
+    case "expert":
+      return <Headset className={cls} aria-hidden="true" />;
     default:
       return <ArrowRight className={`${cls} transition-transform group-hover:translate-x-1`} aria-hidden="true" />;
   }
@@ -138,6 +140,19 @@ export default function CtaButtons({
           case "demo":
             return (
               <DemoButton key={i} className={cls} source={leadSource} ariaLabel={a.ariaLabel}>
+                {content}
+              </DemoButton>
+            );
+          case "expert":
+            return (
+              <DemoButton
+                key={i}
+                className={cls}
+                source={leadSource}
+                ariaLabel={a.ariaLabel}
+                title="Talk to Expert"
+                description="Fill the form below and our team will contact you."
+              >
                 {content}
               </DemoButton>
             );

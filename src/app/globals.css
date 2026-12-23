@@ -419,3 +419,150 @@ main > section:not(:first-child),
   .faq-item[open] .faq-answer { animation: none; }
 }
 
+/* Course finder route (CourseFinder): the line draws down the board, then each
+   stop arrives. Replays when a route becomes active. */
+@keyframes cdpl-route-draw { from { transform: scaleY(0); } }
+@keyframes cdpl-route-pop  { from { transform: scale(0); } }
+@keyframes cdpl-route-in   { from { opacity: 0; transform: translateX(1.5rem); } }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .cdpl-route[data-active="true"] {
+    .cdpl-route-line { transform-origin: top; animation: cdpl-route-draw 800ms cubic-bezier(0.65, 0, 0.35, 1) backwards; }
+    .cdpl-route-dot  { animation: cdpl-route-pop 380ms cubic-bezier(0.34, 1.5, 0.64, 1) calc(120ms + var(--step) * 220ms) backwards; }
+    .cdpl-route-card { animation: cdpl-route-in 450ms cubic-bezier(0.22, 1, 0.36, 1) calc(160ms + var(--step) * 220ms) backwards; }
+  }
+  .cdpl-route[data-waiting="true"] :is(.cdpl-route-line, .cdpl-route-dot, .cdpl-route-card) { animation: none; opacity: 0; }
+}
+
+/* Category page training topics (HubTraining). Wide screens: the stage sticks
+   while the page scrolls through .cdpl-tour, which slides the track sideways
+   and lights up one card at a time. On phones
+   it is a carousel (CarouselControls). */
+.cdpl-tour-track { scrollbar-width: none; }
+.cdpl-tour-track::-webkit-scrollbar { display: none; }
+@keyframes cdpl-tour-slide {
+  to { transform: translateX(calc((var(--count) - 1) * -1 * (var(--card) + var(--gap)))); }
+}
+@keyframes cdpl-tour-fill {
+  from { transform: scaleX(calc(1 / var(--count))); }
+  to   { transform: scaleX(1); }
+}
+/* --lit can't be interpolated: it flips midway between its keyframes, which puts
+   every hand-over 40% of the way from one card to the next, so exactly one card
+   is lit at any scroll position. The colour then fades on its own timer
+   (.cdpl-tour-face), so it can't stop half-changed. */
+@keyframes cdpl-tour-focus {
+  0%   { --lit: 0; transform: scale(0.92); }
+  40%  { --lit: 1; }
+  50%  { transform: none; }
+  100% { --lit: 0; transform: scale(0.92); }
+}
+@keyframes cdpl-tour-focus-first {
+  0%   { --lit: 1; transform: none; }
+  80%  { --lit: 0; }
+  100% { --lit: 0; transform: scale(0.92); }
+}
+@keyframes cdpl-tour-focus-last {
+  0%   { --lit: 0; transform: scale(0.92); }
+  80%  { --lit: 1; }
+  100% { --lit: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @media (min-width: 1024px) and (min-height: 680px) {
+      .cdpl-tour {
+        --card: 25rem;
+        --gap: 1.5rem;
+        --edge: max(2rem, calc((100vw - 80rem) / 2 + 2rem));
+        view-timeline: --cdpl-tour block;
+        view-timeline-inset: 0px;
+        height: calc(100vh + (var(--count) - 1) * 170px);
+      }
+      .cdpl-tour-stage {
+        position: sticky;
+        top: 0;
+        display: grid;
+        grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
+        grid-template-rows: 1fr auto auto 1fr;
+        column-gap: 2rem;
+        height: 100vh;
+        max-width: none;
+        padding: 4.5rem 0 0 var(--edge);
+        overflow: clip;
+      }
+      .cdpl-tour-intro { grid-area: 2 / 1; padding: 0; text-align: left; }
+      .cdpl-tour-close { grid-area: 3 / 1; padding: 0; text-align: left; }
+      .cdpl-tour-close > :is(div, ul) { justify-content: flex-start; }
+      .cdpl-tour-window {
+        grid-area: 1 / 2 / -1 / 3;
+        align-self: center;
+        overflow: clip;
+        padding-block: 2rem;
+        mask-image: linear-gradient(to right, transparent, #000 4rem);
+      }
+      .cdpl-tour-track {
+        display: flex;
+        gap: var(--gap);
+        width: max-content;
+        margin: 0;
+        padding: 0 0 0 4rem;
+        overflow: visible;
+        animation: cdpl-tour-slide linear both;
+        animation-timeline: --cdpl-tour;
+        animation-range: contain;
+      }
+      .cdpl-tour-card {
+        width: var(--card);
+        min-height: 29rem;
+        animation: cdpl-tour-focus linear both;
+        animation-timeline: --cdpl-tour;
+        animation-range:
+          contain calc((var(--i) - 1) / (var(--count) - 1) * 100%)
+          contain calc((var(--i) + 1) / (var(--count) - 1) * 100%);
+      }
+      .cdpl-tour-face { transition: background-color 350ms ease, color 350ms ease; }
+      @container style(--lit: 1) {
+        .cdpl-tour-face { background-color: #193d6d; color: #ffffff; }
+      }
+      .cdpl-tour-card:first-child {
+        animation-name: cdpl-tour-focus-first;
+        animation-range: contain 0% contain calc(1 / (var(--count) - 1) * 100%);
+      }
+      .cdpl-tour-card:last-child {
+        animation-name: cdpl-tour-focus-last;
+        animation-range:
+          contain calc((var(--i) - 1) / (var(--count) - 1) * 100%)
+          contain 100%;
+      }
+      .cdpl-tour-bar { display: block; margin: 2rem var(--edge) 0 4rem; }
+      .cdpl-tour-fill {
+        animation: cdpl-tour-fill linear both;
+        animation-timeline: --cdpl-tour;
+        animation-range: contain;
+      }
+    }
+  }
+}
+
+/* Category page career steps: each step rises as it scrolls in, first to last. */
+@keyframes cdpl-card-rise {
+  from { opacity: 0; transform: translateY(72px) scale(0.92); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .cdpl-climb > li {
+      --step-delay: 0px;
+      view-timeline: --cdpl-step block;
+    }
+    .cdpl-climb-step {
+      animation: cdpl-card-rise ease-out both;
+      animation-timeline: --cdpl-step;
+      animation-range: entry calc(0% + var(--step-delay)) entry calc(0% + var(--step-delay) + 200px);
+    }
+    @media (min-width: 1024px) {
+      .cdpl-climb > li:nth-child(2) { --step-delay: 70px; }
+      .cdpl-climb > li:nth-child(3) { --step-delay: 140px; }
+      .cdpl-climb > li:nth-child(4) { --step-delay: 210px; }
+    }
+  }
+}
