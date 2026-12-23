@@ -4,6 +4,7 @@ import { useRef } from 'react';
 import { useFormErrorReset } from '@/hooks/useFormErrorReset';
 
 import React, { useState, useCallback } from 'react';
+import Image from 'next/image';
 import PhoneInput from '@/components/ui/PhoneNumberInput';
 import CustomFlag from '@/components/ui/CustomFlag';
 
@@ -158,17 +159,26 @@ export default function HomeFinalCtaSection() {
 
   return (
     <section
-      className="bg-white pb-14 lg:pb-20"
+      className="relative isolate overflow-hidden bg-navy py-16 lg:py-24"
       aria-labelledby="final-cta-heading"
     >
+      {/* Classroom photo under a navy wash, darker on the text side */}
+      <Image
+        src="/events/industrial-visit-thakur-college-of-science-commerce/thakur-college-program.jpg"
+        alt=""
+        fill
+        sizes="100vw"
+        className="-z-20 object-cover"
+      />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(25,61,109,0.95),rgba(25,61,109,0.88)_50%,rgba(25,61,109,0.72))]" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
           {/* Copy */}
           <div className="text-center lg:col-span-7 lg:text-left">
-            <h2 id="final-cta-heading" className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">
+            <h2 id="final-cta-heading" className="text-3xl font-bold leading-tight text-white sm:text-4xl">
               Ready to <span className="text-brand">Start</span> Learning?
             </h2>
-            <p className="mt-4 text-lg text-gray-600">
+            <p className="mt-4 text-lg text-blue-100">
               Talk to our team about courses in Software Testing, Data Science, and AI/ML, and find the one that fits you.
             </p>
 
@@ -176,19 +186,19 @@ export default function HomeFinalCtaSection() {
               {BENEFITS.map(({ text, Icon }) => (
                 <li
                   key={text}
-                  className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 shadow-sm"
+                  className="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 p-3 backdrop-blur-sm"
                 >
-                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-[#e1ecfa] text-navy" aria-hidden="true">
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-brand text-white" aria-hidden="true">
                     <Icon className="h-5 w-5" />
                   </span>
-                  <span className="text-sm font-semibold text-slate-800">{text}</span>
+                  <span className="text-sm font-semibold text-white">{text}</span>
                 </li>
               ))}
             </ul>
           </div>
 
           {/* Lead form, styled like the hero's "Talk to an Advisor" card */}
-          <div ref={formRef} className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xl sm:p-8 lg:col-span-5">
+          <div ref={formRef} className="rounded-2xl bg-white p-6 shadow-2xl sm:p-8 lg:col-span-5">
             <div className="mb-6">
               <h3 className="text-2xl font-bold text-slate-900">Get Started Today</h3>
               <p className="mt-1 text-sm text-gray-600">
