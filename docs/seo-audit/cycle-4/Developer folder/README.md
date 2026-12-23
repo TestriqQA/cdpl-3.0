@@ -35,6 +35,8 @@
 | **25** | **[25-data-science-local-pages.md](25-data-science-local-pages.md)** | ✍️ **Ready-to-publish copy** for the three Data Science local pages that stay (Mira Road, Mumbai, Thane), the keyword-ownership map, the false claims to remove first, and the redirect plan for 8 city pages (ticket C4-44) |
 | **26** | **[26-cyber-security-soc-page.md](26-cyber-security-soc-page.md)** | ✍️ **New page.** Ready-to-publish copy and spec for the Cyber Security & SOC Analyst course: competitor gaps, keyword map, 13 FAQs, schema, build list (ticket C4-45), brochure errors to fix, and the seven answers needed from Management |
 | **27** | **[27-cyber-brochure-corrections.md](27-cyber-brochure-corrections.md)** | 🎨 **For the brochure designer.** Page-by-page replacement text for the cyber security PDF, picture fixes, proposed Modules 1–4 for approval, and five questions before printing |
+| **28** | **[28-category-pages-seo-audit.md](28-category-pages-seo-audit.md)** | 🔎 **SEO audit of the six course category pages.** Scores, competitor and keyword gap tables, stuffing and duplicate reports, new titles and outlines, P0–P3 plan. Start with the wrong course facts on the AI page, which are also live |
+| **29** | **[29-category-pages-developer-handover.md](29-category-pages-developer-handover.md)** | 🛠 **For the developer.** Line-by-line find-and-replace for the P0 fixes on the six category pages, the schema fix, new titles and descriptions, and a test checklist |
 | data | [data/](../data/) | Live crawl CSV (217 URLs), the 151-keyword volume/KD CSV, the course price/trainer CSV, **the 14-dead-URL redirect map**, **72 job profiles**, sitemaps, competitor URL sets, method log |
 
 ## Evidence labelling
