@@ -26,10 +26,7 @@ export default function CourseCta({
       <div className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 ${SPACE.section}`}>
         <div className="overflow-hidden rounded-3xl text-white shadow-lg">
           {/* Orange top: the ask */}
-          <div className="relative overflow-hidden bg-gradient-to-br from-orange-500 via-orange-500 to-amber-500 px-6 py-10 sm:px-10 lg:py-12">
-            <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/15 blur-2xl" />
-            <div aria-hidden="true" className="pointer-events-none absolute -bottom-20 -left-10 h-56 w-56 rounded-full bg-amber-300/30 blur-2xl" />
-
+          <div className="relative overflow-hidden bg-brand px-6 py-10 sm:px-10 lg:py-12">
             <div className="relative mx-auto max-w-3xl text-center">
               {data.eyebrow && (
                 <span className="inline-block rounded-full bg-white/20 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">

@@ -16,11 +16,15 @@ export default function DemoButton({
   className,
   source,
   ariaLabel,
+  title,
+  description,
 }: {
   children: React.ReactNode;
   className?: string;
   source?: string;
   ariaLabel?: string;
+  title?: string;
+  description?: string;
 }) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -29,7 +33,7 @@ export default function DemoButton({
       <button type="button" onClick={() => setIsOpen(true)} className={className} aria-label={ariaLabel}>
         {children}
       </button>
-      {isOpen && <EnquireModal isOpen={isOpen} onClose={() => setIsOpen(false)} source={source} />}
+      {isOpen && <EnquireModal isOpen={isOpen} onClose={() => setIsOpen(false)} source={source} title={title} description={description} />}
     </>
   );
 }
