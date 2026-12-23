@@ -1,10 +1,10 @@
 .root {
-    font-family: var(--font-lp-body), system-ui, sans-serif;
+    font-family: var(--font-lp-body-ext), var(--font-lp-body), system-ui, sans-serif;
     color: #0f172a;
 }
 
 .display {
-    font-family: var(--font-lp-display), var(--font-lp-body), system-ui, sans-serif;
+    font-family: var(--font-lp-display-ext), var(--font-lp-display), var(--font-lp-body), system-ui, sans-serif;
     font-optical-sizing: auto;
     letter-spacing: -0.025em;
 }
