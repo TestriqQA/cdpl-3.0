@@ -16,7 +16,7 @@ export const digitalMarketingOverrides: CityOverrides = {
     heroContent: {
       title: "Digital Marketing Courses in Mumbai",
       subtitle: "Master SEO, PPC, and Social Media Marketing",
-      description: "Looking for the **comprehensive digital marketing courses in Mumbai** with placement? Fast-track your career with Cinute Digital's comprehensive training. We specialize in **SEO, Google Ads, Content Marketing, and Social Media Marketing**, ensuring you gain practical, job-ready skills. Whether you are a student exploring **marketing courses in India** or a professional upskilling in **search engine optimization course in Mumbai**, our program is tailored for you. Join successful alumni who have launched careers in top agencies and firms. With **affordable fees** and dedicated **placement support**, we are the leading choice for **digital marketing course Mumbai** aspirants.",
+      description: "Looking for the **comprehensive digital marketing courses in Mumbai** with placement? Fast-track your career with Cinute Digital's full training. We specialize in **SEO, Google Ads, Content Marketing, and Social Media Marketing**, ensuring you gain practical, job-ready skills. Our program suits students exploring **marketing courses in India** and professionals upskilling in **search engine optimization course in Mumbai**. Join successful alumni who have launched careers in top agencies and firms. With **affordable fees** and dedicated **placement support**, we are the leading choice for **digital marketing course Mumbai** aspirants.",
       certifications: ["Google Ads & Analytics Certified", "Meta Marketing Associate", "ISTQB & Industry-Recognized"],
       stats: [
         {
@@ -36,7 +36,7 @@ export const digitalMarketingOverrides: CityOverrides = {
     },
     courseOverviewContent: {
       title: "Digital Marketing Syllabus & Modules",
-      description: "Our Mumbai-centric curriculum covers the entire digital landscape. From **SEO classes in Mumbai** to advanced **PPC course Mumbai** strategies, we prepare you for high-paying roles found in **digital marketing jobs in Mumbai**.",
+      description: "Our Mumbai-centric curriculum covers the whole digital field. From **SEO classes in Mumbai** to advanced **PPC course Mumbai** strategies, we prepare you for high-paying roles found in **digital marketing jobs in Mumbai**.",
       subtitle: "Program Modules",
     },
     projectsContent: {

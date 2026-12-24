@@ -85,8 +85,8 @@ export const MENTORS: Mentor[] = [
   {
     id: "dnyaneshwar-bhabad",
     name: "Dnyaneshwar Bhabad",
-    title: "Assistant Manager – Technology",
-    company: "Deloitte – Technology Academy (India)",
+    title: "Assistant Manager - Technology",
+    company: "Deloitte - Technology Academy (India)",
     domain: "Full-Stack",
     experience: "9+ years",
     highlights: ["JavaScript", "Training", "Backend", "System Design"],
@@ -107,7 +107,7 @@ export const MENTORS: Mentor[] = [
   {
     id: "urvi-verma",
     name: "Urvi Verma",
-    title: "AVP – Data Engineering",
+    title: "AVP - Data Engineering",
     company: "Deutsche Bank (Germany)",
     domain: "Cloud",
     experience: "10+ years",

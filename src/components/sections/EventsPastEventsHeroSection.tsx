@@ -58,7 +58,7 @@ export default function EventsPastEventsHeroSection() {
               className="mt-4 max-w-2xl text-[15px] leading-7 text-slate-700 sm:text-base md:text-lg"
               style={{ color: '#334155' }}
             >
-              Explore our portfolio of successfully conducted <strong>Corporate Training Programs</strong>, <strong>Technical Workshops</strong>, and <strong>Industry Seminars</strong>. From <strong>Software Testing</strong> and <strong>Data Science</strong> to <strong>AI/ML</strong>, we empower organizations and professionals with job-ready skills and hands-on expertise.
+              Explore our portfolio of successfully conducted <strong>Corporate Training Programs</strong>, <strong>Technical Workshops</strong>, and <strong>Industry Seminars</strong>. From <strong>Software Testing</strong> and <strong>Data Science</strong> to <strong>AI/ML</strong>, we give organizations and professionals job-ready skills and hands-on expertise.
             </p>
 
             {/* Buttons & Modal Logic (Client Component) - Dynamically Hydrated */}

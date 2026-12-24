@@ -94,7 +94,7 @@ export default function AffiliateHeroSection() {
             <div aria-hidden="true" className="absolute inset-8 rounded-full bg-brand/20 blur-3xl" />
             <Image
               src="/affiliate_images/affiliate_hero.png"
-              alt="CDPL Affiliate Program — partner growth illustration"
+              alt="CDPL Affiliate Program: partner growth illustration"
               width={1600}
               height={1200}
               priority

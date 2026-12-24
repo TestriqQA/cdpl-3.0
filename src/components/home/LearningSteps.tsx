@@ -11,7 +11,7 @@ const STEPS = [
   },
   {
     icon: FileText,
-    title: 'Comprehensive Materials',
+    title: 'Study Materials',
     description: 'Access to detailed study materials, recorded sessions, and lifetime learning resources.',
   },
   {

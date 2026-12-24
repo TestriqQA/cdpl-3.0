@@ -9,7 +9,7 @@ import { getServices } from "@/lib/services";
 // ============================================================================
 export const metadata: Metadata = generateStaticPageMetadata({
   title: "Our Services | Corporate Training & Consulting",
-  description: "CDPL corporate training, software testing consulting, custom automation solutions & technical workshops — upskill your team with industry-expert trainers.",
+  description: "CDPL corporate training, software testing consulting, custom automation solutions & technical workshops: upskill your team with industry-expert trainers.",
   keywords: [
     "CDPL services",
     "corporate training",

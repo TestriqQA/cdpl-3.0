@@ -16,7 +16,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
     // 45-hour course.
     title: "Machine Learning Algorithms with Python Course | CDPL",
     description:
-      "45-hour course in ML algorithms using Python — scikit-learn, pandas, real datasets & hands-on projects with placement assistance in Mumbai.",
+      "45-hour course in ML algorithms using Python: scikit-learn, pandas, real datasets & hands-on projects with placement assistance in Mumbai.",
     keywords: [
       "machine learning with python course mumbai",
       "python for data science training",
@@ -37,11 +37,11 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       name: "How to Enroll in CDPL Machine Learning with Python Course",
       description: "A step-by-step guide to enrolling in our 45 hours intensive Machine Learning with Python training program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive python, machine learning, and AI algorithms modules." },
+        { name: "Review Curriculum", text: "Evaluate the python, machine learning, and AI algorithms modules." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master data preprocessing, regression, classification, model evaluation, and unsupervised learning in Python, then build a capstone project!",
+          text: "Master data preprocessing, regression, classification, model evaluation, and unsupervised learning in Python, then build a capstone project.",
         },
       ],
     },
@@ -84,7 +84,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       {
         kind: "text",
         title: "The Machine Learning & AI Boom - Build a High-Growth Career",
-        text: "Companies across **finance**, **healthcare**, **e-commerce**, **cybersecurity**, **ed-tech** and **marketing** are investing heavily in **Machine Learning engineers** and **AI specialists** to automate decisions, personalise user experiences and unlock insights from big data. Our **job-oriented Machine Learning course in India** bridges the gap between theory and real-world deployment so you can confidently apply for **ML Engineer, Data Scientist, AI Engineer** and **ML Ops** roles.",
+        text: "Companies across **finance**, **healthcare**, **e-commerce**, **cybersecurity**, **ed-tech** and **marketing** are investing heavily in **Machine Learning engineers** and **AI specialists** to automate decisions, personalise user experiences and get insights from big data. Our **job-oriented Machine Learning course in India** bridges the gap between theory and real-world deployment so you can confidently apply for **ML Engineer, Data Scientist, AI Engineer** and **ML Ops** roles.",
       },
       {
         kind: "list",
@@ -101,7 +101,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
   why: {
     heading: "Advanced Data Science: [[A Complete Overview]]",
     intro:
-      "A mentor-led, job-ready journey through Python, Data Visualization, Statistics & Probability, and Machine Learning - built around hands-on labs and real portfolio projects.",
+      "A mentor-led, job-ready path through Python, Data Visualization, Statistics & Probability, and Machine Learning, built around hands-on labs and real portfolio projects.",
     points: [
       { icon: "code", text: "Hands-on Projects" },
       { icon: "briefcase", text: "Job-Ready" },
@@ -131,7 +131,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
   },
 
   curriculum: {
-    heading: "Comprehensive Course [[Curriculum]]",
+    heading: "Full Course [[Curriculum]]",
     intro: "A structured 45-hour program covering foundational concepts to advanced ML algorithms with real-world applications.",
     modules: [
       {
@@ -289,7 +289,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
   roadmap: {
     heading: "Your 6-Step Career Roadmap to [[ML Engineering]]",
     intro:
-      "A structured journey from inquiry to becoming a market-ready machine learning engineer with industry expertise.",
+      "A structured path from inquiry to becoming a market-ready machine learning engineer with industry expertise.",
     steps: [
       {
         title: "You Enquired",
@@ -304,7 +304,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       },
       {
         title: "You Enroll",
-        description: "Start your machine learning journey",
+        description: "Start studying machine learning",
         icon: "penTool",
         points: [
           "Complete enrollment and registration",
@@ -337,7 +337,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       },
       {
         title: "Job Readiness",
-        description: "Prepare for your dream role",
+        description: "Prepare for the role you want",
         icon: "target",
         points: [
           "Intensive interview preparation",
@@ -352,7 +352,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
         icon: "rocket",
         points: [
           "Secure your ideal ML engineering role",
-          "Start your professional journey",
+          "Start your professional career",
           "Continuous learning and growth",
           "Lifetime community and support access",
         ],
@@ -403,8 +403,8 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       },
       {
         kind: "text",
-        title: "Complete Your Journey In 45 Hours",
-        text: "Structured training spread across 7 comprehensive modules with real-world projects, expert mentorship, and job support.",
+        title: "Complete Your Training In 45 Hours",
+        text: "Structured training spread across 7 modules with real-world projects, expert mentorship, and job support.",
       },
     ],
     ctas: [{ label: "Get Personalized Roadmap", kind: "careerSession" }],
@@ -506,7 +506,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
   testimonials: {
     heading: "What Our [[Students Say]]",
     intro:
-      "Join hundreds of successful graduates who have transformed their careers through our comprehensive ML program.",
+      "Join hundreds of successful graduates who have transformed their careers through our ML program.",
     extras: [
       {
         kind: "stats",
@@ -539,7 +539,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
     extras: [
       {
         kind: "steps",
-        title: "Our Comprehensive Placement Program",
+        title: "Our Placement Program",
         items: [
           { title: "Craft a Winning Portfolio", description: "Build a standout portfolio and network to showcase your skills and projects." },
           { title: "Polish Your Resume", description: "Our experts will update your resume with the latest skills and projects." },
@@ -551,7 +551,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       },
       {
         kind: "text",
-        title: "Launch Your Career Journey",
+        title: "Launch Your Career",
         text: "Get our support to secure your ideal role and kickstart your professional path in machine learning.",
       },
     ],
@@ -559,7 +559,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
 
   audience: {
     heading: "Who Should Enroll in This [[Program]]?",
-    intro: "This comprehensive ML program is designed for learners at various stages of their career journey.",
+    intro: "This ML program is designed for learners at various stages of their careers.",
     items: [
       {
         icon: "rocket",
@@ -583,7 +583,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
         icon: "briefcase",
         title: "Working Professionals",
         description:
-          "Individuals looking to upskill and stay competitive in the rapidly evolving machine learning and AI landscape.",
+          "Individuals looking to upskill and stay competitive in machine learning and AI.",
       },
     ],
     extras: [
@@ -648,10 +648,10 @@ export const machineLearningUsingPythonCourse: CourseContent = {
   },
 
   cta: {
-    eyebrow: "Limited Time Offer: Get 20% Off on Early Enrollment!",
+    eyebrow: "Limited Time Offer: Get 20% Off on Early Enrollment",
     heading: "Ready to [[Transform Your Career]]?",
     intro:
-      "Join hundreds of successful graduates who have landed high-paying ML engineering roles. Start your journey today with our comprehensive 45-hour course.",
+      "Join hundreds of successful graduates who have landed high-paying ML engineering roles. Start today with our 45-hour course.",
     actions: [
       { label: "Enroll Now & Get Started", kind: "enroll" },
       { label: "Schedule Free Demo", kind: "careerSession" },
@@ -661,7 +661,7 @@ export const machineLearningUsingPythonCourse: CourseContent = {
       {
         icon: "clock",
         title: "45 Hours of Expert Training",
-        description: "7 Comprehensive Modules • Real-World Capstone Projects",
+        description: "7 Modules • Real-World Capstone Projects",
       },
       { icon: "users", title: "1:1 Doubt Solving Sessions", description: "Lifetime Community Access" },
       {

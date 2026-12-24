@@ -58,7 +58,7 @@ const RAW_COURSES: RawCourse[] = [
     {
         id: 3,
         title: 'API Testing using POSTMAN and RestAPIs',
-        description: 'Master API testing using Postman, Rest Assured, and Groovy for robust web services validation.',
+        description: 'Master API testing using Postman, Rest Assured, and Groovy for web services validation.',
         duration: '15 Hours',
         students: '',
         level: 'Intermediate',
@@ -97,7 +97,7 @@ const RAW_COURSES: RawCourse[] = [
     {
         id: 6,
         title: 'Advanced Software Testing',
-        description: 'Go beyond the basics—build test strategies, manage risk, and master QA metrics for senior roles.',
+        description: 'Go beyond the basics: build test strategies, manage risk, and master QA metrics for senior roles.',
         duration: '95 Hours',
         students: '',
         level: 'Beginner',
@@ -129,7 +129,7 @@ const RAW_COURSES: RawCourse[] = [
     },
     {
         id: 8,
-        title: 'Advanced Manual & Automation Testing — Master Program',
+        title: 'Advanced Manual & Automation Testing - Master Program',
         description: 'Integrated program: Advanced Manual Testing + Selenium + API + JMeter + placement support.',
         duration: '180 Hours',
         students: '',
@@ -193,7 +193,7 @@ export const softwareTestingHub: CategoryHubContent = {
   hero: {
     breadcrumb: "Software Testing",
     badges: [
-      { icon: "sparkles", text: "India's comprehensive Software Testing Training Institute" },
+      { icon: "sparkles", text: "Software Testing Training Institute in India" },
       { icon: "users", text: "{studentsPlaced} Students Placed" },
       { icon: "star", text: "{rating} Student Rating" },
       { icon: "award", text: "Industry-Led Expert Mentors" },
@@ -286,7 +286,7 @@ export const softwareTestingHub: CategoryHubContent = {
         course: "/courses/software-testing-course/manual-testing-course",
       },
     ],
-    outro: "Ready to launch your QA career or level up as an SDET?",
+    outro: "Ready to launch your QA career or move up to an SDET role?",
     ctas: [{ label: "Explore Software Testing Courses", kind: "scroll", href: "courses" }],
   },
 
@@ -294,7 +294,7 @@ export const softwareTestingHub: CategoryHubContent = {
     eyebrow: "Popular Courses",
     heading: "Best [[Software Testing Courses]]",
     intro:
-      "Choose from our comprehensive range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
+      "Choose from our range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
     items: RAW_COURSES.map((c) => ({
       title: c.title,
       description: c.description,
@@ -465,7 +465,7 @@ export const softwareTestingHub: CategoryHubContent = {
       {
         question: "Is there a demo session available?",
         answer:
-          "Absolutely! We encourage students to attend a free interactive demo session at our Mira Road centre (or online) to experience our teaching style and interact with our expert mentors.",
+          "Yes. We encourage students to attend a free interactive demo session at our Mira Road centre (or online) to experience our teaching style and interact with our expert mentors.",
       },
       {
         question: "What tools will I learn in this QA training?",
@@ -476,7 +476,7 @@ export const softwareTestingHub: CategoryHubContent = {
   },
 
   cta: {
-    heading: "Start Your [[Software Testing Career]] Today!",
+    heading: "Start Your [[Software Testing Career]] Today",
     intro:
       "Not sure which course suits you? Talk to us before you enrol.",
     actions: [

@@ -46,7 +46,7 @@ export const etlTestingCourse: CourseContent = {
       steps: [
         { name: "Review Curriculum", text: "Analyze the ETL vs ELT operations, data pipelining, and query optimization structure." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Master data reconciliation, build extraction architectures, and get certified!" },
+        { name: "Start Learning", text: "Master data reconciliation, build extraction architectures, and get certified." },
       ],
     },
   },
@@ -57,9 +57,9 @@ export const etlTestingCourse: CourseContent = {
       { icon: "clock", text: "100-Hour Master Program" },
       { icon: "calendar", text: "Weekend & Evening Slots" },
     ],
-    h1: "Master [[ETL Testing]] with SQL & Enterprise Tools – Placement Support",
+    h1: "Master [[ETL Testing]] with SQL & Enterprise Tools: Placement Support",
     subtitle:
-      "Understand **what is ETL testing** and validate data at every stage—**extract**, **transform**, and **load**. Learn practical skills in *dataset profiling, schema checks, reconciliation, and automation* to ensure accurate BI & analytics. This **ETL testing course** is your gateway to becoming an **ETL developer**.",
+      "Understand **what is ETL testing** and validate data at every stage: **extract**, **transform**, and **load**. Learn practical skills in *dataset profiling, schema checks, reconciliation, and automation* to ensure accurate BI & analytics. This **ETL testing course** is your gateway to becoming an **ETL developer**.",
     description:
       "Topics: **ETL vs ELT**, **what is ETL in data warehouse**, SQL data quality rules, SCD types, partitioning, orchestration basics, CI/CD integration, and audit-ready reporting. Master **ETL testing tools** like Informatica and Talend.",
     ctas: [
@@ -85,7 +85,7 @@ export const etlTestingCourse: CourseContent = {
   stats: {
     heading: "Real-World Outcomes: [[ETL Testing]] Program Snapshot",
     intro:
-      "Figures sourced from the official ETL Testing & Development brochure: total training time, curriculum depth, hands-on capstones, and mapped job roles-so you know exactly what you’ll get.",
+      "Figures sourced from the official ETL Testing & Development brochure: total training time, curriculum depth, hands-on capstones, and mapped job roles, so you know exactly what you’ll get.",
     items: [
       { value: "100 Hours", label: "Total Training" },
       { value: "10 Modules", label: "Structured Curriculum" },
@@ -100,7 +100,7 @@ export const etlTestingCourse: CourseContent = {
   why: {
     heading: "Why Master [[ETL Testing]] in 2026?",
     intro:
-      "Data powers every decision. **What is ETL testing?** It ensures your datasets are **accurate**, **compliant**, and **analytics-ready**—from raw extract to trusted dashboards. The **ETL process** is the backbone of any **data warehouse**.",
+      "Data powers every decision. **What is ETL testing?** It ensures your datasets are **accurate**, **compliant**, and **analytics-ready**, from raw extract to trusted dashboards. The **ETL process** is the backbone of any **data warehouse**.",
     cards: [
       {
         icon: "check",
@@ -125,7 +125,7 @@ export const etlTestingCourse: CourseContent = {
       {
         icon: "globe",
         title: "Global Demand",
-        description: "Every industry depends on governed data—finance, health, e-commerce, SaaS. The ETL developer role is critical.",
+        description: "Every industry depends on governed data: finance, health, e-commerce, SaaS. The ETL developer role is critical.",
       },
       {
         icon: "trendingUp",
@@ -209,7 +209,7 @@ export const etlTestingCourse: CourseContent = {
     eyebrow: "Enterprise-grade stack • Job-ready workflows",
     heading: "[[Tools]] You’ll Master",
     intro:
-      "Learn the **ETL & orchestration** platforms used across data teams—hands-on, project-driven, and hiring manager approved.",
+      "Learn the **ETL & orchestration** platforms used across data teams: hands-on, project-driven, and hiring manager approved.",
     items: [
       { name: "SQL Developer", logo: "/techstack_logos/Oracle-logo.svg" },
       { name: "Informatica", logo: "/techstack_logos/informatica-logo.svg" },
@@ -238,7 +238,7 @@ export const etlTestingCourse: CourseContent = {
       {
         icon: "shoppingCart",
         title: "E-Commerce ETL Pipeline",
-        description: "Verify orders, inventory, and customer entities across multi-source feeds with robust data-quality rules.",
+        description: "Verify orders, inventory, and customer entities across multi-source feeds with solid data-quality rules.",
         features: ["Duplicate Check", "NULL Handling", "Reference Integrity", "Threshold Alerts"],
       },
       {
@@ -309,7 +309,7 @@ export const etlTestingCourse: CourseContent = {
       },
     ],
     outro:
-      "Build confidence with **real ETL/ELT scenarios**, **SQL reconciliation**, and **audit-ready reporting**—skills that hiring managers value for Data QA and DWH roles.",
+      "Build confidence with **real ETL/ELT scenarios**, **SQL reconciliation**, and **audit-ready reporting**, skills that hiring managers value for Data QA and DWH roles.",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 

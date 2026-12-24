@@ -14,7 +14,7 @@ const STATEMENTS = [
     id: "mission-heading",
     label: "Our Mission",
     statement:
-      "Empower learners with real-world skills via live projects, mentor feedback, and interview preparation so they can perform from day one in QA/Testing, Automation, Data, and AI/ML.",
+      "Give learners real-world skills via live projects, mentor feedback, and interview preparation so they can perform from day one in QA/Testing, Automation, Data, and AI/ML.",
     points: [
       "Portfolio-first learning with capstones & case studies",
       "Manual, Automation & API testing aligned to employer tooling",
@@ -26,7 +26,7 @@ const STATEMENTS = [
     id: "vision-heading",
     label: "Our Vision",
     statement:
-      "Build an inclusive EdTech ecosystem where lifelong learning, innovation, and career outcomes converge—creating talent that drives high-impact products and services.",
+      "Build an inclusive EdTech ecosystem where lifelong learning, innovation, and career outcomes converge, creating talent that drives high-impact products and services.",
     points: [
       "Continuously current with in-demand skills & certifications",
       "Scalable mentor network and hiring partnerships",
@@ -37,9 +37,9 @@ const STATEMENTS = [
 ];
 
 const PILLARS = [
-  { title: "Empowerment", body: "Mentor-led, collaborative learning that pairs real-world practice with constructive feedback to build confidence and capability." },
+  { title: "Confidence", body: "Mentor-led, collaborative learning that pairs real-world practice with constructive feedback to build confidence and capability." },
   { title: "Readiness", body: "Job-ready training with live projects, interview preparation, and portfolio building aligned to hiring needs." },
-  { title: "Innovation", body: "Continuously updated content and tools—Manual & Automation Testing, API Testing, Data, AI/ML—reflecting industry workflows." },
+  { title: "Innovation", body: "Continuously updated content and tools (Manual & Automation Testing, API Testing, Data, AI/ML) reflecting industry workflows." },
   { title: "Outcomes", body: "Placement-focused guidance, hiring partner referrals, and a clear path from practice to offers for high-growth roles." },
 ];
 

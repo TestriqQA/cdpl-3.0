@@ -20,7 +20,7 @@ export const DATA_ANALYTICS_PYTHON_FAQS: QA[] = [
     {
         category: "Course Content",
         question: "What is data analysis in python and what tools will I learn?",
-        answer: "What is data analysis in python is about using Python libraries to clean, manipulate, and visualize data. You'll learn how to use python in data analysis with Pandas, NumPy, Matplotlib, Seaborn, and Plotly—the core data analytics subjects used in industry.",
+        answer: "What is data analysis in python is about using Python libraries to clean, manipulate, and visualize data. You'll learn how to use python in data analysis with Pandas, NumPy, Matplotlib, Seaborn, and Plotly, the core data analytics subjects used in industry.",
     },
     {
         category: "Enrollment",
@@ -30,7 +30,7 @@ export const DATA_ANALYTICS_PYTHON_FAQS: QA[] = [
     {
         category: "Certification",
         question: "Do you provide data analytics certification?",
-        answer: "Yes! Upon completion, you'll receive a globally recognized data analytics certification with unique QR code validation. This credential is recognized by top employers and enhances your career in data analytics prospects.",
+        answer: "Yes. Upon completion, you'll receive a globally recognized data analytics certification with unique QR code validation. This credential is recognized by top employers and enhances your career in data analytics prospects.",
     },
     {
         category: "Career",
@@ -40,7 +40,7 @@ export const DATA_ANALYTICS_PYTHON_FAQS: QA[] = [
     {
         category: "Course Content",
         question: "How to use python data analysis for business?",
-        answer: "Our course teaches how to use python data analysis for real business scenarios. You'll learn how to analyse data using python for sales forecasting, customer segmentation, marketing analysis, and KPI dashboards—exactly what skills are required for data analyst positions.",
+        answer: "Our course teaches how to use python data analysis for real business scenarios. You'll learn how to analyse data using python for sales forecasting, customer segmentation, marketing analysis, and KPI dashboards. That covers exactly what skills are required for data analyst positions.",
     },
 ];
 

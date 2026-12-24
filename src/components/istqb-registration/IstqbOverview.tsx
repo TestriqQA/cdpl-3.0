@@ -30,7 +30,7 @@ export default function IstqbOverview() {
 
             <p className="mt-5 text-[15px] leading-relaxed text-slate-600">
                 Software testing ensures a product is reliable before release, and the demand for skilled testers
-                keeps growing. At CDPL, we offer comprehensive ISTQB certification training at multiple levels, from
+                keeps growing. At CDPL, we offer ISTQB certification training at multiple levels, from
                 your first Foundation exam to Advanced and Agile tracks.
             </p>
 

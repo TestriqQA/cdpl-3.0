@@ -19,7 +19,7 @@ export const DATA_SCIENCE_FAQS: QA[] = [
     },
     {
         question: "Do you provide model deployment and AI training?",
-        answer: "Yes, this is a comprehensive ai and data science course. We cover everything from model building to deploying them using Flask, Docker, and Cloud platforms.",
+        answer: "Yes, this is a full ai and data science course. We cover everything from model building to deploying them using Flask, Docker, and Cloud platforms.",
         category: "Curriculum",
     },
 ];

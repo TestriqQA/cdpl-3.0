@@ -4,12 +4,12 @@ import { SITE_STATS } from "@/lib/site-stats";
 export const JAVA_FAQS: QA[] = [
     {
         question: "Do I need coding experience?",
-        answer: "No—this Java course is beginner-friendly. We start with programming fundamentals, Core Java, and hands-on exercises before moving to Spring Boot and Microservices. You’ll get guided labs and mentor feedback to accelerate learning.",
+        answer: "No, this Java course is beginner-friendly. We start with programming fundamentals, Core Java, and hands-on exercises before moving to Spring Boot and Microservices. You’ll get guided labs and mentor feedback to accelerate learning.",
         category: "General",
     },
     {
         question: "Will I get placement support?",
-        answer: "Yes. We provide job assistance—resume building, mock interviews, profile optimization, and referrals where applicable. You’ll graduate with portfolio projects that showcase production-style Java, REST APIs, and Cloud.",
+        answer: "Yes. We provide job assistance: resume building, mock interviews, profile optimization, and referrals where applicable. You’ll graduate with portfolio projects that showcase production-style Java, REST APIs, and Cloud.",
         category: "Career",
     },
     {

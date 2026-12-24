@@ -11,8 +11,8 @@ export const artificialIntelligenceOverrides: CityOverrides = {
   thane: {
     location: "Thane Station, Mumbai",
     metadata: {
-      title: "Artificial Intelligence Course in Thane | Comprehensive AI Training",
-      description: "Join the comprehensive Artificial Intelligence course in Thane Station, Mumbai. Learn Machine Learning, Deep Learning, NLP, and more from industry experts. placement assistance in Thane.",
+      title: "Artificial Intelligence Course in Thane | Complete AI Training",
+      description: "Join the complete Artificial Intelligence course in Thane Station, Mumbai. Learn Machine Learning, Deep Learning, NLP, and more from industry experts. placement assistance in Thane.",
     },
     breadcrumbs: [
       { label: "Home", href: "/" },

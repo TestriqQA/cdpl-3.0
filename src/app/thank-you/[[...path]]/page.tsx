@@ -83,7 +83,7 @@ export async function generateMetadata({
   return generateSEOMetadata({
     title: {
       absolute: label
-        ? `${intent.heading} — ${label} | CDPL`
+        ? `${intent.heading}: ${label} | CDPL`
         : `${intent.heading} | CDPL - Cinute Digital`,
     },
     description: intent.metaDescription,

@@ -61,7 +61,7 @@ export default function MentorHeroSection() {
             <p className="mt-6 mx-auto lg:mx-0 max-w-3xl text-base leading-7 text-slate-700 sm:text-lg">
               Learn directly from CDPL mentors across <strong>Software Testing (QA)</strong>,{" "}
               <strong>Data Science &amp; AI/ML</strong>, <strong>Product</strong>, and{" "}
-              <strong>Engineering</strong>. Build a job-ready portfolio with real projects, get tailored
+              <strong>Engineering</strong>. Build a job-ready portfolio with real projects, get personal
               feedback and mock interviews, and follow a clear placement roadmap across India.
             </p>
 

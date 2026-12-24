@@ -14,7 +14,7 @@ export const javaCourse: CourseContent = {
   seo: {
     title: "Java Programming Course in Mumbai | CDPL",
     description:
-      "Job-ready Java course in Mumbai — Core Java, OOP, collections, JUnit & Selenium automation foundations with live projects and placement assistance.",
+      "Job-ready Java course in Mumbai: Core Java, OOP, collections, JUnit & Selenium automation foundations with live projects and placement assistance.",
     keywords: [
       "java course mumbai",
       "core java training",
@@ -30,18 +30,18 @@ export const javaCourse: CourseContent = {
   schema: {
     name: "Java Programming Master Course",
     description:
-      "Comprehensive Java course in Mumbai with Core Java, Spring Boot, Microservices, AWS. placement. Live projects, global certificate.",
+      "Full Java course in Mumbai with Core Java, Spring Boot, Microservices, AWS. placement. Live projects, global certificate.",
     duration: "PT30H",
     howTo: {
       name: "How to Enroll in CDPL Java Master Course",
       // The old schema text trailed off into ~25 repeated adverbs ("safely safely natively…"); trimmed to the sentence.
-      description: "A step-by-step guide to enrolling in our robust Java Development master program.",
+      description: "A step-by-step guide to enrolling in our Java Development master program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive Core Java, Spring Boot, Microservices, and Automation modules." },
+        { name: "Review Curriculum", text: "Evaluate the Core Java, Spring Boot, Microservices, and Automation modules." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern full-stack backend development and automated scripting methodologies with strong placement support!",
+          text: "Master modern full-stack backend development and automated scripting methodologies with strong placement support.",
         },
       ],
     },
@@ -82,23 +82,23 @@ export const javaCourse: CourseContent = {
   stats: {
     heading: "Why [[Java]] is the [[#1]] Enterprise Language",
     intro:
-      "Java remains the #1 enterprise language for building secure, cloud-native, high-performance applications at scale. With Spring Boot, Microservices, Kubernetes, and the JVM, teams ship resilient software faster-backed by a vast talent pool and Fortune 500 adoption.",
+      "Java remains the #1 enterprise language for building secure, cloud-native, high-performance applications at scale. With Spring Boot, Microservices, Kubernetes, and the JVM, teams ship resilient software faster, backed by a vast talent pool and Fortune 500 adoption.",
     items: [
       { value: "25%", label: "Market Growth (2020–2030)", note: "Steady expansion of Java opportunities" },
       { value: "101,000+", label: "Job Vacancies in India", note: "Open roles aligned to Java skills" },
       { value: "4 LPA", label: "Fresher Avg Salary", note: "Java Programmer (entry level)" },
       { value: "75%", label: "Job Satisfaction", note: "Healthy satisfaction among pros" },
       { value: "32%", label: "India’s Global Share", note: "Share in the worldwide market" },
-      { value: "30 Hours", label: "Course Duration", note: "Focused, fast-paced training" },
+      { value: "30 Hours", label: "Course Duration", note: "Focused, quick training" },
     ],
     extras: [
       {
         kind: "list",
         title: "Built for Cloud-Native Enterprise at Scale",
         items: [
-          "Robust security model, mature JVM, and enterprise-grade tooling",
+          "Strong security model, mature JVM, and enterprise-grade tooling",
           "Spring Boot, Quarkus, and Micronaut accelerate microservices",
-          "Seamless DevOps with Docker, Kubernetes, and CI/CD pipelines",
+          "Smooth DevOps with Docker, Kubernetes, and CI/CD pipelines",
           "Excellent performance tuning (GC, JIT, Virtual Threads)",
           "Huge ecosystem, libraries, and community support",
           "Backed by Fortune 500 adoption and long-term stability",
@@ -114,7 +114,7 @@ export const javaCourse: CourseContent = {
   why: {
     heading: "Your Gateway to [[Job-Ready Java Developer]]",
     intro:
-      "Job-ready Java training covering Core Java, Spring Boot, REST APIs, Microservices, SQL, and Cloud fundamentals-designed for high-growth engineering careers.",
+      "Job-ready Java training covering Core Java, Spring Boot, REST APIs, Microservices, SQL, and Cloud fundamentals, designed for high-growth engineering careers.",
     cards: [
       { icon: "timer", title: "Total Duration", description: "30 Hours" },
       { icon: "github", title: "Hands-on Projects", description: "50+ Projects" },
@@ -221,7 +221,7 @@ export const javaCourse: CourseContent = {
       {
         title: "Capstone Project",
         topics: [],
-        outcome: "Build a console app using OOP, collections, sorting & regex with robust error handling.",
+        outcome: "Build a console app using OOP, collections, sorting & regex with error handling.",
       },
     ],
     extras: [
@@ -234,7 +234,7 @@ export const javaCourse: CourseContent = {
           "Control flow mastery with nested loops & switch",
           "OOP with classes, inheritance, interfaces & constructors",
           "Collections (List/Set/Map), sorting & comparisons",
-          "Regex validation and robust exception handling",
+          "Regex validation and exception handling",
         ],
       },
     ],
@@ -315,7 +315,7 @@ export const javaCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Learn from anywhere. **Your journey to a Java career starts here.**",
+    outro: "Learn from anywhere. **Your Java career starts here.**",
     ctas: [{ label: "Get Personalized Roadmap", kind: "careerSession", ariaLabel: "Get personalized roadmap guidance" }],
   },
 
@@ -433,12 +433,12 @@ export const javaCourse: CourseContent = {
     eyebrow: "Beginner Friendly • Mentor-Led • Portfolio Projects • Placement Support",
     heading: "Who is this [[Java course]] for?",
     intro:
-      "Beginner-friendly yet industry-focused: whether you’re starting out or upskilling, our Java program gets you job-ready with Spring Boot, REST APIs, Microservices, and Cloud fundamentals.",
+      "Beginner-friendly yet industry-focused: our Java program suits people who are starting out or upskilling, and gets you job-ready with Spring Boot, REST APIs, Microservices, and Cloud fundamentals.",
     items: [
       {
         icon: "graduationCap",
         title: "Students & Freshers",
-        description: "Start from zero—no prior coding required",
+        description: "Start from zero, no prior coding required",
         points: ["Core Java fundamentals", "Hands-on projects", "Interview prep"],
       },
       {
@@ -467,7 +467,7 @@ export const javaCourse: CourseContent = {
   },
 
   faq: {
-    intro: "Everything you need to know about our Java program—admissions, outcomes, tools, certificates, and weekly schedule.",
+    intro: "Everything you need to know about our Java program: admissions, outcomes, tools, certificates, and weekly schedule.",
     items: JAVA_FAQS,
   },
 
@@ -475,7 +475,7 @@ export const javaCourse: CourseContent = {
     eyebrow: "Limited seats • Mentor-led batches • Interview preparation included",
     heading: "Become a [[Job-Ready Java Developer]]",
     intro:
-      "Enroll now for mentor-led, job-ready training in Core Java, Spring Boot, Microservices, Docker, and AWS—with interview prep and portfolio projects.",
+      "Enroll now for mentor-led, job-ready training in Core Java, Spring Boot, Microservices, Docker, and AWS, with interview prep and portfolio projects.",
     actions: [
       { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions at +91 78883 83788" },
       { label: "Email", kind: "mailto", ariaLabel: "Email us for course details and syllabus" },

@@ -73,7 +73,7 @@ export default function AboutStatsSection() {
                 <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-6 text-slate-500">
                     Build <strong>job-ready skills</strong> with an <strong>industry-aligned edtech program</strong> in{" "}
                     <strong>software testing</strong>, <strong>automation</strong>,{" "}
-                    <strong>data science</strong>, and <strong>AI/ML</strong>—with{" "}
+                    <strong>data science</strong>, and <strong>AI/ML</strong>, with{" "}
                     <strong>mentorship</strong>, <strong>portfolio projects</strong>, and{" "}
                     <strong>placement assistance</strong>.
                 </p>

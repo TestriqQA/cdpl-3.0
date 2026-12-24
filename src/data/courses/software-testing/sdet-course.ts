@@ -59,7 +59,7 @@ export const sdetCourse: CourseContent = {
     // the snippet, because the queries driving this page are definitional.
     title: "SDET Full Form: Software Development Engineer in Test | CDPL",
     description:
-      "SDET stands for Software Development Engineer in Test — a tester who writes code. See the full syllabus, how it differs from manual QA, and the career path.",
+      "SDET stands for Software Development Engineer in Test: a tester who writes code. See the full syllabus, how it differs from manual QA, and the career path.",
     keywords: [
       "SDET",
       "SDET full form",
@@ -80,7 +80,7 @@ export const sdetCourse: CourseContent = {
   schema: {
     name: "SDET (Software Development Engineer in Test) Training",
     description:
-      "SDET stands for Software Development Engineer in Test — a tester who writes code. CDPL's SDET track covers Java or Python, Selenium, API testing with Postman and REST Assured, SQL, Git and CI.",
+      "SDET stands for Software Development Engineer in Test, a tester who writes code. CDPL's SDET track covers Java or Python, Selenium, API testing with Postman and REST Assured, SQL, Git and CI.",
     // price is deliberately omitted — see the header.
     learningOutcomes: [
       "Write automated tests in Java or Python",
@@ -96,7 +96,7 @@ export const sdetCourse: CourseContent = {
       steps: [
         {
           name: "Browse Courses",
-          text: "Explore the software testing courses that make up the SDET track — programming, testing fundamentals, UI automation, API testing, SQL and CI.",
+          text: "Explore the software testing courses that make up the SDET track: programming, testing fundamentals, UI automation, API testing, SQL and CI.",
         },
         { name: "Review Syllabus", text: "See what each of the six SDET layers covers and how they build on one another." },
         { name: "Contact Admissions", text: "Talk to a CDPL counsellor about the current fee, the next batch date, and the right track for you." },
@@ -109,7 +109,7 @@ export const sdetCourse: CourseContent = {
     breadcrumb: "SDET Course",
     h1: "SDET Full Form: [[Software Development Engineer in Test]]",
     subtitle:
-      "**SDET stands for Software Development Engineer in Test** — a tester who writes code. Instead of checking software by hand, an SDET builds the automated tests that check it, and the framework those tests run in.",
+      "**SDET stands for Software Development Engineer in Test**, a tester who writes code. Instead of checking software by hand, an SDET builds the automated tests that check it, and the framework those tests run in.",
     description:
       "The role sits between testing and development: you need real programming ability in Java or Python, and the testing judgement to know what is worth automating in the first place.",
     // No counsellor button: the callback form sits right beside the hero.
@@ -130,15 +130,15 @@ export const sdetCourse: CourseContent = {
         columns: ["", "Manual tester", "SDET"],
         rows: [
           ["Core work", "Runs the application and reports defects", "Writes code that tests the application automatically"],
-          ["Programming", "Not required", "Required — usually Java or Python"],
+          ["Programming", "Not required", "Required, usually Java or Python"],
           ["Main tools", "Test case management, bug trackers", "Selenium, REST Assured, Postman, Git, CI pipelines"],
           ["Works with", "QA team", "Development team, often inside it"],
-          ["Typical pay", "Entry level for QA", "Higher — closer to a developer's band"],
+          ["Typical pay", "Entry level for QA", "Higher, closer to a developer's band"],
         ],
       },
     ],
     outro:
-      "Moving from manual QA to SDET is a common and realistic step — the testing judgement already transfers, and what you add is the coding layer.",
+      "Moving from manual QA to SDET is a common and realistic step: the testing judgement already transfers, and what you add is the coding layer.",
   },
 
   curriculum: {
@@ -151,7 +151,7 @@ export const sdetCourse: CourseContent = {
         topics: [],
         link: { label: "Java course", href: "/courses/software-testing-course/java-course" },
         outcome:
-          "Java or Python — the language you write every test in. Variables through to OOP, because frameworks are built with classes and inheritance.",
+          "Java or Python: the language you write every test in. Variables through to OOP, because frameworks are built with classes and inheritance.",
       },
       {
         title: "Testing fundamentals",
@@ -164,7 +164,7 @@ export const sdetCourse: CourseContent = {
         title: "UI automation",
         topics: [],
         link: { label: "Automation testing course", href: "/courses/software-testing-course/automation-testing-course" },
-        outcome: "Selenium and modern alternatives — locating elements, handling waits, and structuring suites so they do not turn flaky.",
+        outcome: "Selenium and modern alternatives: locating elements, handling waits, and structuring suites so they do not turn flaky.",
       },
       {
         title: "API testing",
@@ -196,17 +196,17 @@ export const sdetCourse: CourseContent = {
       {
         question: "What is the full form of SDET?",
         answer:
-          "SDET stands for Software Development Engineer in Test. It is a tester who writes code — building automated test suites and the frameworks that run them, rather than checking software by hand.",
+          "SDET stands for Software Development Engineer in Test. It is a tester who writes code, building automated test suites and the frameworks that run them, rather than checking software by hand.",
       },
       {
         question: "What is the difference between an SDET and a manual tester?",
         answer:
-          "A manual tester exercises the application directly and reports what breaks. An SDET writes programs that do that checking automatically, and maintains the framework those programs run in. The SDET role therefore requires real programming ability — typically Java or Python — alongside testing judgement, and it usually sits closer to the development team.",
+          "A manual tester exercises the application directly and reports what breaks. An SDET writes programs that do that checking automatically, and maintains the framework those programs run in. The SDET role therefore requires real programming ability (typically Java or Python) alongside testing judgement, and it usually sits closer to the development team.",
       },
       {
         question: "What does an SDET course syllabus cover?",
         answer:
-          "A complete SDET syllabus has four layers: a programming language (Java or Python) to write tests in; a UI automation framework such as Selenium; API testing with tools like Postman and REST Assured; and the supporting skills — database querying with SQL, version control with Git, and running suites automatically in a CI pipeline. Testing fundamentals sit underneath all of it: without knowing what to test, automation only produces failures faster.",
+          "A complete SDET syllabus has four layers: a programming language (Java or Python) to write tests in; a UI automation framework such as Selenium; API testing with tools like Postman and REST Assured; and the supporting skills: database querying with SQL, version control with Git, and running suites automatically in a CI pipeline. Testing fundamentals sit underneath all of it: without knowing what to test, automation only produces failures faster.",
       },
       {
         question: "Do I need to know programming before starting an SDET course?",
@@ -216,12 +216,12 @@ export const sdetCourse: CourseContent = {
       {
         question: "How long does it take to become an SDET?",
         answer:
-          "For someone starting without programming experience, the realistic path is a few months of consistent study covering the language, an automation framework, API testing and CI. Manual testers already familiar with test design usually move faster because the testing judgement is already there — it is the coding layer they are adding.",
+          "For someone starting without programming experience, the realistic path is a few months of consistent study covering the language, an automation framework, API testing and CI. Manual testers already familiar with test design usually move faster because the testing judgement is already there. It is the coding layer they are adding.",
       },
       {
         question: "What is the SDET course fee at CDPL?",
         answer:
-          "Fees depend on the track and batch format you choose. Speak to a CDPL counsellor for the current fee and the next batch date — the enquiry form on this page reaches them directly.",
+          "Fees depend on the track and batch format you choose. Speak to a CDPL counsellor for the current fee and the next batch date. The enquiry form on this page reaches them directly.",
       },
       {
         question: "Is SDET a good career choice?",

@@ -43,7 +43,7 @@ import { SanityCategory, SanityPost } from "@/sanity/types";
 export const metadata: Metadata = generateSEOMetadata({
   title: { absolute: "Blog Categories - Explore Tech Topics | CDPL" },
   description:
-    "Browse the CDPL tech blog by category — software testing, web development, AI & machine learning, data science, and DevOps. Find the right learning resource.",
+    "Browse the CDPL tech blog by category: software testing, web development, AI & machine learning, data science, and DevOps. Find the right learning resource.",
   keywords: [
     "blog categories",
     "software testing category",
@@ -191,10 +191,10 @@ export default async function CategoriesPage() {
                 Blog Categories - Explore Tech <span className="text-brand">Topics</span>
               </h1>
               <p className="mt-6 mb-4 text-lg leading-relaxed text-gray-700 md:text-xl">
-                Explore our comprehensive collection of {totalPosts}+ expert articles organized into{" "}
-                {totalCategories} specialized categories. Whether you&apos;re interested in software
-                testing, web development, artificial intelligence, data science, or DevOps, we&apos;ve
-                curated content to help you master modern technology and advance your career.
+                Explore our collection of {totalPosts}+ expert articles organized into{" "}
+                {totalCategories} specialized categories. We&apos;ve curated content on software
+                testing, web development, artificial intelligence, data science, and DevOps
+                to help you master modern technology and advance your career.
               </p>
               <p className="text-base leading-relaxed text-gray-600 md:text-lg">
                 Each category contains in-depth tutorials, best practices, industry insights, and
@@ -231,14 +231,14 @@ export default async function CategoriesPage() {
               </h2>
               <div className="grid gap-4 text-gray-600 leading-relaxed lg:grid-cols-3 lg:gap-8">
                 <p>
-                  Our blog is your comprehensive resource for the latest in software engineering,
+                  Our blog is your resource for the latest in software engineering,
                   quality assurance, and technology innovation, organized into curated categories so
                   you can find relevant information quickly.
                 </p>
                 <p>
                   From foundational concepts to advanced techniques, our articles cover the full
-                  spectrum of modern software development, whether you&apos;re a beginner in
-                  programming, an experienced developer, or a tech leader following industry trends.
+                  spectrum of modern software development for beginners in
+                  programming, experienced developers, and tech leaders following industry trends.
                 </p>
                 <p>
                   Each category is regularly updated with the latest best practices, emerging
@@ -333,7 +333,7 @@ export default async function CategoriesPage() {
               <div className={WHY_CARD}>
                 <WhyIcon icon={Layers} />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">
-                  Comprehensive Coverage
+                  Complete Coverage
                 </h3>
                 <p className="text-gray-600 leading-relaxed">
                   We cover the entire technology stack, from frontend frameworks to backend
@@ -354,7 +354,7 @@ export default async function CategoriesPage() {
                 <WhyIcon icon={RefreshCw} />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Regularly Updated</h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Technology evolves rapidly, and so does our content. We publish new articles
+                  Technology changes quickly, and so does our content. We publish new articles
                   weekly and update existing content to reflect the latest best practices, tools,
                   and industry standards.
                 </p>

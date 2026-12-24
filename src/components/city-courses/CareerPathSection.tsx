@@ -115,9 +115,9 @@ const CareerPathSection: React.FC<CareerPathSectionProps> = ({ data }) => {
         <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand/25 blur-3xl" />
         <div className="relative mx-auto max-w-2xl">
           <span className="inline-block rounded-full bg-white/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-orange-300">Start Today</span>
-          <h3 className="mt-3 text-2xl font-bold sm:text-3xl">Ready to Launch Your Dream Career?</h3>
+          <h3 className="mt-3 text-2xl font-bold sm:text-3xl">Ready to Launch Your Career?</h3>
           <p className="mt-3 text-base text-slate-300 sm:text-lg">
-            Join our comprehensive program with expert mentorship, real-world projects, and dedicated job placement support. Your future starts now.
+            Join our program with expert mentorship, real-world projects, and dedicated job placement support.
           </p>
           <button type="button" onClick={() => openModal(`${sourcePrefix} - Enroll Now`)} className={`${buttonClass("brand")} mt-8`}>
             Enroll Now & Transform Your Future
