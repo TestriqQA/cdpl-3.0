@@ -25,8 +25,8 @@ export const cyberSecurityHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/one-day-program-mastering-automation-testing-and-crafting-your-path-to-proficiency/Royal-college-program.jpg",
-    alt: "CDPL trainer teaching in a computer lab",
+    src: "/images/hubs/hub-hero-cyber-security-desk.webp",
+    alt: "Dark desk with several monitors showing code",
   },
   hero: {
     breadcrumb: "Cyber Security",

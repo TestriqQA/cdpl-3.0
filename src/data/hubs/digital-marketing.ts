@@ -92,8 +92,8 @@ export const digitalMarketingHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/industrial-visit-viva-institute-of-technology/viva-program.jpg",
-    alt: "Students with a CDPL trainer in the classroom",
+    src: "/images/hubs/hub-hero-digital-marketing-dashboard.webp",
+    alt: "Search performance dashboard with impressions, click-through rate and average position",
   },
   hero: {
     breadcrumb: "Digital Marketing",
