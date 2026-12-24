@@ -35,7 +35,7 @@ export default function MentorsImpactSection({ mentors }: { mentors: Mentor[] })
 
       <div className="mx-auto max-w-3xl text-center">
         <h2 id="mentors-impact-title" className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-          Learn Faster with <span className="text-brand">CDPL World-Class Mentors</span>
+          Learn Faster with <span className="text-brand">CDPL Expert Mentors</span>
         </h2>
         <p className="mt-4 text-lg text-slate-600">
           Accelerate your career with <strong className="font-semibold text-slate-800">outcome-driven mentorship</strong> from

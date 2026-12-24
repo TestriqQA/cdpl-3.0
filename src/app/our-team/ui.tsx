@@ -37,7 +37,7 @@ export function TeamCard({ m }: { m: TeamMember }) {
                     <div className="relative h-40 w-40 md:w-35 md:h-35 overflow-hidden rounded-full ring-1 ring-slate-200">
                         <Image
                             src={m.avatar}
-                            alt={`${m.name} — ${m.title}`}
+                            alt={`${m.name}, ${m.title}`}
                             width={160}
                             height={160}
                             className="object-cover"

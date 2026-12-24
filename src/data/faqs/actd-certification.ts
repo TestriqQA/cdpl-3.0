@@ -5,7 +5,7 @@ export type ActdFaq = { question: string; answer: string };
 export const ACTD_FAQS: ActdFaq[] = [
   {
     question: "What does ACTD stand for?",
-    answer: "ACTD stands for Agile, Cloud, and Test-Driven Development. It's a comprehensive certification that covers modern testing practices in agile and cloud environments.",
+    answer: "ACTD stands for Agile, Cloud, and Test-Driven Development. It's a certification that covers modern testing practices in agile and cloud environments.",
   },
   {
     question: "How long is the ACTD certification program?",

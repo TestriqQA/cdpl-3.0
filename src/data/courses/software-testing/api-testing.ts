@@ -13,7 +13,7 @@ export const apiTestingCourse: CourseContent = {
   seo: {
     title: "API Testing Course with Postman & REST APIs | CDPL",
     description:
-      "Master API testing with Postman & REST APIs in 15 hours — request chaining, validation, automation & live projects with placement assistance.",
+      "Master API testing with Postman & REST APIs in 15 hours: request chaining, validation, automation & live projects with placement assistance.",
     image: "/og-images/courses-software-testing-course-api-testing-og.webp",
   },
 
@@ -27,7 +27,7 @@ export const apiTestingCourse: CourseContent = {
       steps: [
         { name: "Review Syllabus", text: "Analyze the Postman, JSON structure, and automation framework curriculum." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Master network requests, perform backend validations, and get certified!" },
+        { name: "Start Learning", text: "Master network requests, perform backend validations, and get certified." },
       ],
     },
   },
@@ -41,7 +41,7 @@ export const apiTestingCourse: CourseContent = {
     ],
     h1: "Master [[API Testing]] & [[Automation]] with Postman, REST & GraphQL",
     subtitle:
-      "Build high-demand skills in **API automation testing**, **REST API examples**, and **security validation**. Learn **how to test API** endpoints efficiently with **Postman**, ensure robust backend performance, and secure your career with our **placement support**.",
+      "Build high-demand skills in **API automation testing**, **REST API examples**, and **security validation**. Learn **how to test API** endpoints efficiently with **Postman**, ensure solid backend performance, and secure your career with our **placement support**.",
     description:
       "Topics include Postman Collections & Newman, REST principles, GraphQL queries & mutations, Swagger/OpenAPI, OAuth2 & JWT, data-driven tests, Jenkins/GitHub Actions, and reporting with evidence for enterprise-grade QA.",
     ctas: [
@@ -67,7 +67,7 @@ export const apiTestingCourse: CourseContent = {
   stats: {
     heading: "Real-World Outcomes: [[API Testing]] Careers & Training Impact",
     intro:
-      "Discover key metrics that matter for **API Testing** careers in India—job openings, fresher salary ranges, market growth, and our concise **15-hour** intensive program designed to make you **job-ready** quickly.",
+      "Discover key metrics that matter for **API Testing** careers in India: job openings, fresher salary ranges, market growth, and our concise **15-hour** intensive program designed to make you **job-ready** quickly.",
     items: [
       { value: "25%", label: "Market growth from 2020 to 2030" },
       { value: "1,01,000+", label: "Job Vacancies in India" },
@@ -147,7 +147,7 @@ export const apiTestingCourse: CourseContent = {
       {
         title: "HTTP Requests in Postman",
         topics: [
-          "Creating Requests – GET, POST, PUT, PATCH & DELETE",
+          "Creating Requests: GET, POST, PUT, PATCH & DELETE",
           "HTTP Request Validation in POSTMAN",
           "Request/Response Structure",
         ],
@@ -220,14 +220,14 @@ export const apiTestingCourse: CourseContent = {
   projects: {
     heading: "Build Your [[Portfolio]] with [[Real Projects]]",
     intro:
-      "Don't just **learn API testing** theory. Execute **API testing examples** on live apps. Practice **api testing means** delivering bug-free code with these capstones.",
+      "**Learn API testing** theory and execute **API testing examples** on live apps. Practice **api testing means** delivering bug-free code with these capstones.",
     items: [
       {
         icon: "smartphone",
         title: "Contact List CRUD API",
         description:
           "Full-stack contact manager with user authentication, request validation, and country-wise filtering for modern micro-frontends.",
-        features: ["JWT Authentication", "CRUD Operations", "Data Validation", "Robust Error Handling"],
+        features: ["JWT Authentication", "CRUD Operations", "Data Validation", "Error Handling"],
       },
       {
         icon: "shield",
@@ -245,7 +245,7 @@ export const apiTestingCourse: CourseContent = {
       },
     ],
     outro:
-      "These portfolio projects demonstrate **API automation**, **schema validation**, **contract testing**, and **security best practices**. Showcase measurable outcomes—coverage reports, response time trends, and CI/CD pipelines—to stand out for **QA Engineer** and **Automation Tester** roles.",
+      "These portfolio projects demonstrate **API automation**, **schema validation**, **contract testing**, and **security best practices**. Showcase measurable outcomes (coverage reports, response time trends, and CI/CD pipelines) when you apply for **QA Engineer** and **Automation Tester** roles.",
   },
 
   testimonials: {

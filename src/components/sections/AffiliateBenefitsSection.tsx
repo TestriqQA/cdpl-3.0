@@ -5,9 +5,9 @@ const benefits: { icon: LucideIcon; tile: string; title: string; sub: string }[]
     { icon: Wallet, tile: "bg-brand", title: "Up to 25% Commission", sub: "Competitive, scalable rates across training, events, and services." },
     { icon: TimerReset, tile: "bg-sky-600", title: "Fast Payouts", sub: "Monthly payouts with transparent ledger and downloadable invoices." },
     { icon: BarChart3, tile: "bg-emerald-600", title: "Conversion-Ready Funnels", sub: "Optimized SEO pages, landing pages, and nurture emails by CDPL." },
-    { icon: FileSearch, tile: "bg-indigo-600", title: "Real-time Analytics", sub: "Track clicks, trials, and conversions — all in one dashboard." },
+    { icon: FileSearch, tile: "bg-indigo-600", title: "Real-time Analytics", sub: "Track clicks, trials, and conversions, all in one dashboard." },
     { icon: Megaphone, tile: "bg-rose-500", title: "Marketing Assets", sub: "Banners, email copy, post templates, and co-branded decks." },
-    { icon: Gift, tile: "bg-amber-500", title: "Bonus Tiers", sub: "Hit milestones to unlock higher rates & quarterly bonuses." },
+    { icon: Gift, tile: "bg-amber-500", title: "Bonus Tiers", sub: "Hit milestones to get higher rates & quarterly bonuses." },
 ];
 
 export default function AffiliateBenefitsSection() {
@@ -18,7 +18,7 @@ export default function AffiliateBenefitsSection() {
                 eyebrow="Why CDPL"
                 title="Why partner with"
                 accent="CDPL?"
-                subtitle="CDPL’s ecosystem spans corporate upskilling, public workshops, and productized services — giving affiliates multiple ways to earn with a single audience."
+                subtitle="CDPL’s ecosystem spans corporate upskilling, public workshops, and productized services, giving affiliates multiple ways to earn with a single audience."
             />
 
             <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

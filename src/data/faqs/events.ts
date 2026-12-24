@@ -18,6 +18,6 @@ export const PAST_EVENTS_FAQS: PastEventsFaq[] = [
     },
     {
         question: "Are CDPL events free or paid?",
-        answer: "CDPL offers both free and paid events. Webinars and community meetups are often free, while comprehensive training workshops and certification programs are paid events with certificates of completion.",
+        answer: "CDPL offers both free and paid events. Webinars and community meetups are often free, while full training workshops and certification programs are paid events with certificates of completion.",
     },
 ];

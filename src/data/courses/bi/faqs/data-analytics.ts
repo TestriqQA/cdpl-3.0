@@ -19,7 +19,7 @@ export const DATA_ANALYTICS_FAQS: QA[] = [
     },
     {
         question: "Do you provide business intelligence and dashboarding training?",
-        answer: "Yes, this is a comprehensive business intelligence course. We cover everything from data modeling in SQL to creating interactive dashboards in Power BI and Tableau.",
+        answer: "Yes, this is a full business intelligence course. We cover everything from data modeling in SQL to creating interactive dashboards in Power BI and Tableau.",
         category: "Curriculum",
     },
     {

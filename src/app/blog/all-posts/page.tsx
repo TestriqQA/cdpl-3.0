@@ -17,7 +17,7 @@ import { getFullUrl } from "@/lib/seo-config";
 export const metadata: Metadata = {
   ...generateStaticPageMetadata({
   title: "All Blog Posts | CDPL Tech Articles & Tutorials",
-  description: "Explore CDPL's full collection of expert articles on software testing, data science, AI/ML, BI and digital marketing — tutorials, best practices and industry insights.",
+  description: "Explore CDPL's full collection of expert articles on software testing, data science, AI/ML, BI and digital marketing: tutorials, best practices and industry insights.",
   keywords: [
     "CDPL blog",
     "software testing blog",
@@ -89,7 +89,7 @@ export default async function AllPostsPage() {
         "@id": getFullUrl("/blog/all-posts#collectionpage"),
         "url": getFullUrl("/blog/all-posts"),
         "name": "All Blog Posts - Software Testing & Development Resources | CDPL",
-        "description": "Comprehensive collection of expert articles on software testing, web development, AI, data science, and modern development practices from CDPL",
+        "description": "Collection of expert articles on software testing, web development, AI, data science, and modern development practices from CDPL",
         "isPartOf": {
           "@id": getFullUrl("/blog#blog")
         },
@@ -170,10 +170,10 @@ export default async function AllPostsPage() {
                 All Blog Posts - Expert Software Development & Testing Resources from CDPL
               </h1>
               <p className="text-xl text-gray-700 mb-4 leading-relaxed">
-                Discover CDPL&apos;s comprehensive collection of {allPosts.length}+ expert articles covering software testing, web development, artificial intelligence, data science, and modern development practices. Our in-depth guides and tutorials help developers, testers, and tech professionals stay ahead in the rapidly evolving technology landscape.
+                Discover CDPL&apos;s collection of {allPosts.length}+ expert articles covering software testing, web development, artificial intelligence, data science, and modern development practices. Our in-depth guides and tutorials help developers, testers, and tech professionals keep up with fast-changing technology.
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
-                Whether you&apos;re looking to master test automation, learn the latest web frameworks, dive into machine learning, or optimize your DevOps workflow, our curated content provides actionable insights and best practices from CDPL industry experts. Browse by category below or use the search feature to find exactly what you need.
+                Master test automation, learn the latest web frameworks, study machine learning or optimize your DevOps workflow with practical insights and best practices from CDPL industry experts. Browse by category below or use the search feature to find exactly what you need.
               </p>
 
               {/* Stats Section for SEO */}

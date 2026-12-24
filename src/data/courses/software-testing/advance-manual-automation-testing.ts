@@ -14,7 +14,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
   seo: {
     title: "Manual + Automation Testing Master Program | CDPL",
     description:
-      "180-hour QA master program — Selenium, Cypress, API & mobile automation plus manual testing fundamentals. Live projects & placement assistance in Mumbai.",
+      "180-hour QA master program: Selenium, Cypress, API & mobile automation plus manual testing fundamentals. Live projects & placement assistance in Mumbai.",
     keywords: [
       "what is selenium testing",
       "what is ui testing",
@@ -55,7 +55,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern full-stack manual and automated QA methodologies for strong placement support!",
+          text: "Master modern full-stack manual and automated QA methodologies for strong placement support.",
         },
       ],
     },
@@ -69,7 +69,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
       { icon: "graduationCap", text: "Beginner Friendly" },
       { icon: "briefcase", text: "Placement Assistance" },
     ],
-    h1: "Master [[Manual & Automation Testing]] – Learn [[What is Selenium Testing]] & Get Placed",
+    h1: "Master [[Manual & Automation Testing]]: Learn [[What is Selenium Testing]] & Get Placed",
     subtitle:
       "Understand **what is selenium testing** and **what is ui testing** from scratch. Master **ISTQB Manual Testing**, **Selenium**, **Cypress**, **API**, **Mobile**, and **CI/CD**. Build a portfolio with production-like projects using **selenium practice sites** and get **placement assistance**. Ideal for **tester fresher** candidates.",
     description:
@@ -97,7 +97,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
   stats: {
     heading: "Real-World [[QA]] & [[SDET]] Metrics",
     intro:
-      "Up-to-date insights on **QA jobs in India**, typical **SDET salaries**, **market growth**, and our **industry-focused training duration**-everything you need to plan a high-paying QA career.",
+      "Up-to-date insights on **QA jobs in India**, typical **SDET salaries**, **market growth**, and our **industry-focused training duration**, everything you need to plan a high-paying QA career.",
     items: [
       { value: "1,01,000+", label: "Job Vacancies in India" },
       { value: "₹6 LPA", label: "Freshers’ Avg Salary" },
@@ -106,13 +106,13 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
     ],
     footnote: "Verified metrics for *QA*, *Automation Testing*, and *SDET* roles across India.",
     outro:
-      "With rising demand for **test automation**, **API testing**, **mobile testing**, and **CI/CD** skills, candidates trained on *Selenium, Cypress, Playwright, REST Assured* and robust *framework design* consistently land interviews faster and negotiate higher packages.",
+      "With rising demand for **test automation**, **API testing**, **mobile testing**, and **CI/CD** skills, candidates trained on *Selenium, Cypress, Playwright, REST Assured* and *framework design* consistently land interviews faster and negotiate higher packages.",
   },
 
   why: {
     heading: "Why This [[Master Program]] for Selenium & UI Testing?",
     intro:
-      "Become a **complete QA engineer**: build an *ISTQB-level foundation* and advance to **automation frameworks** used in modern pipelines— Selenium, Cypress, Playwright, API, Mobile, **CI/CD**, and **AI-assisted testing**. Learn **what is cypress testing**, **mobile automation testing**, and more.",
+      "Become a **complete QA engineer**: build an *ISTQB-level foundation* and advance to **automation frameworks** used in modern pipelines: Selenium, Cypress, Playwright, API, Mobile, **CI/CD**, and **AI-assisted testing**. Learn **what is cypress testing**, **mobile automation testing**, and more.",
     cards: [
       {
         icon: "clipboardCheck",
@@ -142,13 +142,13 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
       },
     ],
     outro:
-      "This dual-track approach accelerates hiring for **QA Engineer**, **SDET**, and **Automation Engineer** roles by proving mastery across *test strategy*, *tooling*, and *release engineering*—skills recruiters and engineering managers actively search for. Learn **what is selenium testing tool used for** and practice on **test website for automation**.",
+      "This dual-track approach accelerates hiring for **QA Engineer**, **SDET**, and **Automation Engineer** roles by proving mastery across *test strategy*, *tooling*, and *release engineering*, skills recruiters and engineering managers actively search for. Learn **what is selenium testing tool used for** and practice on **test website for automation**.",
   },
 
   curriculum: {
-    heading: "Complete [[QA Master Curriculum]] – Selenium, Cypress & Mobile Testing",
+    heading: "Complete [[QA Master Curriculum]]: Selenium, Cypress & Mobile Testing",
     intro:
-      "Manual to Automation — **180 hours** of job-ready, project-based training over **6.5 months**. Learn **what is selenium testing**, **what is ui testing**, **mobile app automation testing**, and more.",
+      "Manual to Automation: **180 hours** of job-ready, project-based training over **6.5 months**. Learn **what is selenium testing**, **what is ui testing**, **mobile app automation testing**, and more.",
     modules: [
       {
         title: "Manual Software Testing",
@@ -218,13 +218,13 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
       { name: "Git", logo: "/techstack_logos/git-logo.svg", description: "Git version control, branching strategy, code reviews, PRs" },
     ],
     outro:
-      "Learn how these tools work together in **framework design**, **test management**, **API & UI automation**, and **continuous delivery**-so you can ship high-quality software faster.",
+      "Learn how these tools work together in **framework design**, **test management**, **API & UI automation**, and **continuous delivery**, so you can ship high-quality software faster.",
   },
 
   projects: {
     heading: "Build Your [[QA Portfolio]]",
     intro:
-      "Real applications, real defects, **production-like data**, and **CI/CD-ready frameworks**. These projects showcase *manual testing* depth and *automation* mastery-exactly what recruiters search for.",
+      "Real applications, real defects, **production-like data**, and **CI/CD-ready frameworks**. These projects showcase *manual testing* depth and *automation* mastery, exactly what recruiters search for.",
     items: [
       {
         icon: "building",
@@ -246,20 +246,20 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
       },
     ],
     outro:
-      "Each project demonstrates **test strategy**, **defect reporting**, **traceability**, and **automation depth** (UI • API • Mobile) with CI/CD and dashboards-making you stand out for **QA Engineer**, **Automation Tester**, and **SDET** roles.",
+      "Each project demonstrates **test strategy**, **defect reporting**, **traceability**, and **automation depth** (UI • API • Mobile) with CI/CD and dashboards, preparing you for **QA Engineer**, **Automation Tester**, and **SDET** roles.",
   },
 
   testimonials: {
     heading: "Student [[Success Stories]]",
     intro: "Join {studentsPlaced} CDPL learners placed in top firms",
     outro:
-      "All reviews cite **job outcomes**, **real project work**, and **automation-first skills** (Selenium, Cypress, Playwright, API, CI/CD)-the exact keywords hiring managers search for.",
+      "All reviews cite **job outcomes**, **real project work**, and **automation-first skills** (Selenium, Cypress, Playwright, API, CI/CD), the exact keywords hiring managers search for.",
   },
 
   career: {
     heading: "High-Paying [[QA Careers]] After Selenium Training",
     intro:
-      "Master **what is selenium testing**, **ui testing**, and **mobile automation testing** to unlock top QA roles. Prepare for **web testing interview questions** and pass the **selenium quiz** with confidence. **4,00,000+ QA openings** • Typical salary **₹5–20 LPA**.",
+      "Master **what is selenium testing**, **ui testing**, and **mobile automation testing** to qualify for top QA roles. Prepare for **web testing interview questions** and pass the **selenium quiz** with confidence. **4,00,000+ QA openings** • Typical salary **₹5–20 LPA**.",
     rolesTitle: "In-Demand Job Roles",
     roles: ["QA Engineer", "SDET", "Test Lead", "Manual Tester", "Automation Tester", "API Tester", "Mobile Tester", "QA Manager"],
     companiesTitle: "Top Hiring Companies",
@@ -271,7 +271,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
     eyebrow: "Beginner Friendly • Mentor-Led Cohort • Portfolio Projects • Interview Prep",
     heading: "Who Should [[Enroll]]?",
     intro:
-      "No prior experience required. Ideal for **tester fresher** candidates, **career switchers**, **fresh graduates**, **manual testers**, and **developers** seeking *job-ready QA & SDET skills*—framework design, **ci testing**, and real **automation testing projects with selenium**.",
+      "No prior experience required. Ideal for **tester fresher** candidates, **career switchers**, **fresh graduates**, **manual testers**, and **developers** seeking *job-ready QA & SDET skills*: framework design, **ci testing**, and real **automation testing projects with selenium**.",
     items: [
       {
         icon: "users",
@@ -281,7 +281,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
       {
         icon: "graduationCap",
         title: "Fresh Graduates",
-        description: "BTech • BCA • BCom — get job-ready skills fast. Perfect for tester fresher candidates.",
+        description: "BTech • BCA • BCom: get job-ready skills fast. Perfect for tester fresher candidates.",
       },
       {
         icon: "briefcase",
@@ -305,7 +305,7 @@ export const advanceManualAutomationTestingCourse: CourseContent = {
   },
 
   cta: {
-    heading: "Become a [[Complete QA Engineer]] – Master Selenium & UI Testing",
+    heading: "Become a [[Complete QA Engineer]]: Master Selenium & UI Testing",
     intro:
       "Learn **what is selenium testing**, **what is ui testing**, and **mobile automation testing** in our 180-hour Master Program. Next cohort starts in **2 days**. Limited seats in Mumbai/Thane.",
     actions: [

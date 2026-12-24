@@ -20,7 +20,7 @@ const SERVICES: Service[] = [
     {
         id: "testing",
         title: "Software Testing",
-        description: "Manual & automation QA, frameworks, CI/CD, and real project workflows for robust product quality.",
+        description: "Manual & automation QA, frameworks, CI/CD, and real project workflows for reliable product quality.",
         Icon: ShieldCheck,
         href: "/courses/software-testing-course",
        

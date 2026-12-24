@@ -162,7 +162,7 @@ const BrochureDownloadForm: React.FC<BrochureDownloadFormProps> = ({ onClose }) 
   const FormFields = () => (
     <form onSubmit={handleSubmit} className="space-y-4">
       <p className="text-sm text-gray-600 mb-4">
-        Fill out the form below to receive the comprehensive CDPL syllabus directly in your inbox.
+        Fill out the form below to receive the full CDPL syllabus directly in your inbox.
       </p>
 
       {/* Full Name Input */}

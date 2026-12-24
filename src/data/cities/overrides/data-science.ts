@@ -34,7 +34,7 @@ export const dataScienceOverrides: CityOverrides = {
   },
   "mira-road": {
     metadata: {
-      title: "Data Science Course in Mira Road | Classroom – CDPL",
+      title: "Data Science Course in Mira Road: Classroom | CDPL",
       description: "Learn data science in a classroom opposite Mira Road station (E). Python, machine learning and AI programmes, same fee online or offline. Visit us.",
     },
     heroContent: {
@@ -49,7 +49,7 @@ export const dataScienceOverrides: CityOverrides = {
   },
   thane: {
     metadata: {
-      title: "Data Science Course in Thane – Online or Mira Road | CDPL",
+      title: "Data Science Course in Thane: Online or Mira Road | CDPL",
       description: "Data science course for Thane learners: join live online, or study in our Mira Road classroom via Ghodbunder Road. Same fee either way, incl. GST.",
     },
     heroContent: {

@@ -147,10 +147,10 @@ const RegistrationModal = ({ isOpen, onClose, onRegister, courseName }: Registra
                 <div className="p-8 sm:p-10">
                     <div className="text-center mb-8">
                         <h2 className="text-3xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gray-900 to-gray-600 mb-2">
-                            Start Your Journey
+                            Get Started
                         </h2>
                         <p className="text-gray-600">
-                            Complete your profile to unlock the <span className="font-semibold text-brand">{courseName}</span> mock test.
+                            Complete your profile to access the <span className="font-semibold text-brand">{courseName}</span> mock test.
                         </p>
                     </div>
 

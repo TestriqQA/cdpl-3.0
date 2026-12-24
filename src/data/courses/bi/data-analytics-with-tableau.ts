@@ -15,7 +15,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
   seo: {
     title: "Data Analytics with Tableau Course in Mumbai | CDPL",
     description:
-      "20-hour master program in Tableau — data connections, calculated fields, dashboards & visual analytics with hands-on projects and placement assistance.",
+      "20-hour master program in Tableau: data connections, calculated fields, dashboards & visual analytics with hands-on projects and placement assistance.",
     keywords: [
       "tableau course in mumbai",
       "data analytics with tableau training",
@@ -93,7 +93,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
       { value: "32%", label: "India's Share", note: "In global market" },
     ],
     outro:
-      "These statistics show the incredible demand for Tableau professionals in today's job market. **Join successful graduates** who have built rewarding careers in data analytics.",
+      "These statistics show the incredible demand for Tableau professionals in the job market. **Join successful graduates** who have built rewarding careers in data analytics.",
     ctas: [{ label: "Book a Free Career Session", kind: "careerSession" }],
   },
 
@@ -115,7 +115,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
     extras: [
       {
         kind: "cards",
-        title: "Comprehensive Course Features",
+        title: "Course Features",
         items: [
           { icon: "graduationCap", title: "Certification", description: "Globally recognized certificate with QR code validation" },
           { icon: "briefcase", title: "Job Placement", description: "job assistance with top companies" },
@@ -128,7 +128,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
 
   curriculum: {
     eyebrow: "Total Duration: 20 Hours",
-    heading: "Comprehensive Curriculum",
+    heading: "Full Curriculum",
     intro: "Master 12 modules covering everything from Tableau basics to advanced analytics and dashboard design",
     modules: [
       {
@@ -277,7 +277,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
     extras: [
       {
         kind: "steps",
-        title: "Your Learning Journey",
+        title: "Your Learning Path",
         items: [
           { title: "Foundation", description: "Modules 1-2: Learn BI concepts and Tableau setup" },
           { title: "Core Skills", description: "Modules 3-6: Master data integration and visualization" },
@@ -300,38 +300,38 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
       {
         name: "Tableau",
         logo: "/techstack_logos/tableau-logo.svg",
-        description: "**Visualization** — Leading data visualization and business intelligence platform",
+        description: "**Visualization**: Leading data visualization and business intelligence platform",
       },
       {
         name: "Calculated Fields",
         icon: "calculator",
-        description: "**Data Manipulation** — Create custom calculations and derived fields in Tableau",
+        description: "**Data Manipulation**: Create custom calculations and derived fields in Tableau",
       },
       {
         name: "Tableau Server",
         logo: "/techstack_logos/tableau-logo.svg",
-        description: "**Collaboration** — Publish and share interactive dashboards across organizations",
+        description: "**Collaboration**: Publish and share interactive dashboards across organizations",
       },
       {
         name: "Tableau Public",
         logo: "/techstack_logos/tableau-logo.svg",
-        description: "**Sharing** — Share interactive visualizations with the public",
+        description: "**Sharing**: Share interactive visualizations with the public",
       },
       {
         name: "Data Blending",
         icon: "link",
-        description: "**Data Integration** — Combine data from multiple sources seamlessly",
+        description: "**Data Integration**: Combine data from multiple sources",
       },
       {
         name: "Advanced Analytics",
         icon: "trendingUp",
-        description: "**Analysis** — Perform statistical analysis and forecasting",
+        description: "**Analysis**: Perform statistical analysis and forecasting",
       },
     ],
     extras: [
       {
         kind: "cards",
-        title: "Comprehensive Tool Coverage",
+        title: "Full Tool Coverage",
         items: [
           {
             icon: "target",
@@ -464,8 +464,8 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Ready to start your career transformation? Join our next batch today!",
-    ctas: [{ label: "Enroll Now and Begin Your Journey", kind: "enroll" }],
+    outro: "Ready to start your career transformation? Join our next batch today.",
+    ctas: [{ label: "Enroll Now and Start Learning", kind: "enroll" }],
   },
 
   projects: {
@@ -517,7 +517,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
             icon: "target",
             title: "Portfolio Building",
             description:
-              "Create impressive projects for your portfolio to showcase to potential employers and stand out in interviews.",
+              "Create impressive projects for your portfolio to showcase to potential employers and get noticed in interviews.",
           },
           {
             icon: "globe",
@@ -544,7 +544,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
 
   career: {
     heading: "Career Opportunities",
-    intro: "Explore diverse career paths and job roles available for Tableau professionals in today's job market",
+    intro: "Explore diverse career paths and job roles available for Tableau professionals in the current job market",
     rolesTitle: "Job Roles You Can Apply For",
     roles: [
       "HR Analyst",
@@ -634,7 +634,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Ready to launch your career as a Tableau professional? Start your journey today!",
+    outro: "Ready to launch your career as a Tableau professional? Start learning today.",
     ctas: [
       { label: "Enroll Now & Secure Your Future", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus" },
@@ -696,14 +696,14 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
         kind: "cards",
         title: "What You Get After Enrollment",
         items: [
-          { icon: "book", title: "Comprehensive Content", description: "12 modules with detailed curriculum and learning materials" },
+          { icon: "book", title: "Full Content", description: "12 modules with detailed curriculum and learning materials" },
           { icon: "users", title: "Expert Guidance", description: "1:1 support from industry experts and experienced instructors" },
           { icon: "target", title: "Real Projects", description: "Work on industry-relevant projects for portfolio building" },
           { icon: "trophy", title: "Certification", description: "Globally recognized certificate with QR code validation" },
         ],
       },
     ],
-    outro: "If you match any of the above profiles, this course is perfect for you!",
+    outro: "If you match any of the above profiles, this course is perfect for you.",
   },
 
   faq: {
@@ -714,7 +714,7 @@ export const dataAnalyticsWithTableauCourse: CourseContent = {
   cta: {
     heading: "Ready to Transform Your Career?",
     intro:
-      "Join hundreds of successful professionals who have mastered Tableau and launched rewarding careers in data analytics. Start your journey today with our comprehensive 20-hour course.",
+      "Join hundreds of successful professionals who have mastered Tableau and launched rewarding careers in data analytics. Start learning today with our 20-hour course.",
     actions: [
       { label: "Enroll Now & Get Started", kind: "enroll" },
       { label: "Download Free Syllabus", kind: "syllabus" },

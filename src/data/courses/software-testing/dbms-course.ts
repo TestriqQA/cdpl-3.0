@@ -39,7 +39,7 @@ export const dbmsCourse: CourseContent = {
       steps: [
         { name: "Review Curriculum", text: "Analyze the MySQL operations, database design, and query optimization structure." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Master relational data processing, build backend architectures, and get certified!" },
+        { name: "Start Learning", text: "Master relational data processing, build backend architectures, and get certified." },
       ],
     },
   },
@@ -97,13 +97,13 @@ export const dbmsCourse: CourseContent = {
     cards: [
       { icon: "database", title: "Powers Modern Platforms", description: "Run product catalogs, user data & analytics on proven MySQL engines." },
       { icon: "zap", title: "Optimized Query Speed", description: "Master indexing, EXPLAIN plans, caching, and query optimization." },
-      { icon: "shield", title: "Secure & Compliant", description: "Built-in encryption, RBAC, auditing—supports GDPR & HIPAA controls." },
+      { icon: "shield", title: "Secure & Compliant", description: "Built-in encryption, RBAC, auditing. Supports GDPR & HIPAA controls." },
       { icon: "globe", title: "Scales to Millions", description: "Replication, clustering, and sharding for high-traffic apps." },
       { icon: "lock", title: "ACID Transactions", description: "Guarantee data integrity with InnoDB isolation & recovery." },
       { icon: "trendingUp", title: "High-Demand Skill", description: "Top hiring keyword across QA, Data, Backend & DevOps roles." },
     ],
     outro:
-      "Learn **schema design**, **index strategies**, **query optimization**, **replication & backups**, and **security hardening** to stand out for **Database Developer**, **Backend Engineer**, and **Data Analyst** roles.",
+      "Learn **schema design**, **index strategies**, **query optimization**, **replication & backups**, and **security hardening** to prepare for **Database Developer**, **Backend Engineer**, and **Data Analyst** roles.",
   },
 
   curriculum: {
@@ -220,7 +220,7 @@ export const dbmsCourse: CourseContent = {
     eyebrow: "Portfolio-ready • Industry use cases",
     heading: "Build [[Real Databases]]",
     intro:
-      "Design, optimize, and deploy **production-grade MySQL** schemas. Practice **indexing**, **transactions**, **query optimization**, and **backup & recovery**—skills recruiters search for.",
+      "Design, optimize, and deploy **production-grade MySQL** schemas. Practice **indexing**, **transactions**, **query optimization**, and **backup & recovery**, skills recruiters search for.",
     items: [
       {
         icon: "shoppingCart",
@@ -255,7 +255,7 @@ export const dbmsCourse: CourseContent = {
     eyebrow: "1,50,000+ openings • ₹5–12 LPA (India)",
     heading: "High-Paying [[MySQL]] Careers",
     intro:
-      "Target roles across **Data**, **Backend**, and **BI** tracks. Build in-demand skills—schema design, indexing, SQL optimization, transactions, and analytics.",
+      "Target roles across **Data**, **Backend**, and **BI** tracks. Build in-demand skills: schema design, indexing, SQL optimization, transactions, and analytics.",
     rolesTitle: "Job Roles",
     roles: [
       "Database Administrator",
@@ -271,7 +271,7 @@ export const dbmsCourse: CourseContent = {
     companies: ["TCS", "Infosys", "Wipro", "Cognizant", "Accenture", "Capgemini", "IBM", "Oracle"],
     companiesNote: "Plus fast-growing startups and global enterprises across fintech, e-commerce, SaaS, and consulting.",
     outro:
-      "Stand out with **EXPLAIN plan analysis**, **index strategies**, **ETL pipelines**, and **reporting models**.",
+      "Show your skills with **EXPLAIN plan analysis**, **index strategies**, **ETL pipelines**, and **reporting models**.",
     ctas: [{ label: "Get Placement Support", kind: "careerSession", ariaLabel: "Get placed with MySQL skills" }],
   },
 
@@ -287,7 +287,7 @@ export const dbmsCourse: CourseContent = {
       { icon: "target", title: "Developers", description: "Add database design, indexing & optimization to your stack" },
     ],
     outro:
-      "Learn the essentials—**ER modeling**, **index strategies**, **transactions**, and **query optimization**—to stand out for **SQL Developer**, **Database Administrator**, and **Data Analyst** roles.",
+      "Learn the essentials (**ER modeling**, **index strategies**, **transactions**, and **query optimization**) to prepare for **SQL Developer**, **Database Administrator**, and **Data Analyst** roles.",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 

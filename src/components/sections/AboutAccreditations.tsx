@@ -12,12 +12,12 @@ import SectionHeader from "@/components/ui/SectionHeader";
 const LOGOS = [
   { src: "/images/Skill-India-Color.svg", alt: "Skill India (NSDC)", title: "Skill India (NSDC)" },
   { src: "/images/ISO-9001.png", alt: "ISO 9001:2015 Certified", title: "ISO 9001:2015 Certified" },
-  { src: "/images/Testriq-Logo-1.webp", alt: "Testriq – Hiring Partner", title: "Testriq – Hiring Partner" },
+  { src: "/images/Testriq-Logo-1.webp", alt: "Testriq: Hiring Partner", title: "Testriq: Hiring Partner" },
 ];
 
 const HIGHLIGHTS = [
   { title: "Industry-recognized standards", text: "Curriculum aligned to ISO 9001:2015 quality practices and Skill India (NSDC) outcomes, ensuring rigorous delivery and assessment." },
-  { title: "Job-ready certifications", text: "Earn verifiable certificates in Software Testing, Automation, API Testing, Data Science, AI/ML, and Analytics—optimized for employer ATS and LinkedIn." },
+  { title: "Job-ready certifications", text: "Earn verifiable certificates in Software Testing, Automation, API Testing, Data Science, AI/ML, and Analytics, optimized for employer ATS and LinkedIn." },
   { title: "Hiring partner network", text: "Screened placement pipeline with product companies, startups, and consulting partners for internships and full‑time roles." },
   { title: "Modern tooling", text: "Hands-on projects with Selenium, Playwright, Postman, Git, CI/CD, Python, SQL, and cloud sandboxes that mirror real engineering workflows." },
 ];

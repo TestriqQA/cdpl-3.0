@@ -25,7 +25,7 @@ const STAT_NUMBER_GRADS = [
 
 export default function EventsPastEventsCtaSection({
   title = "Want Similar Training for Your Organization?",
-  subtitle = "We’ll tailor any of these programs for your team, hands-on, outcomes-driven, delivered on your schedule.",
+  subtitle = "We’ll adapt any of these programs for your team, hands-on, outcomes-driven, delivered on your schedule.",
   bullets = [
     { label: "Customized curriculum", sub: "Mapped to your tools, workflows & KPIs" },
     { label: "Real project labs", sub: "Scenarios from your domain for faster transfer" },
@@ -129,7 +129,7 @@ export default function EventsPastEventsCtaSection({
                 {/* Actions */}
                 <div className="mt-6 flex w-full flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                   <button
-                    onClick={() => openModal('workshop', 'Corporate Training Request', 'Tailored training programs for your team.', 'CTA - Request Training')}
+                    onClick={() => openModal('workshop', 'Corporate Training Request', 'Custom training programs for your team.', 'CTA - Request Training')}
                     className="cursor-pointer group inline-flex w-full max-w-full items-center justify-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold text-white shadow-md ring-1 ring-black/5 transition hover:opacity-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 sm:w-auto sm:px-5 sm:py-2.5"
                     style={{ backgroundColor: "#0069A8" }}
                   >

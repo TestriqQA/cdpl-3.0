@@ -19,7 +19,7 @@ export const ADVANCE_MANUAL_AUTOMATION_FAQS: QA[] = [
     },
     {
         question: "Do I need any experience to join as a tester fresher?",
-        answer: "No — we start from the basics. Logical thinking helps, and we guide you step-by-step with selenium practice tasks on selenium practice websites. Perfect for tester fresher candidates.",
+        answer: "No, we start from the basics. Logical thinking helps, and we guide you step-by-step with selenium practice tasks on selenium practice websites. Perfect for tester fresher candidates.",
         category: "General",
     },
     {

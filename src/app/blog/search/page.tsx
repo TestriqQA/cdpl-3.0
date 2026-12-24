@@ -25,7 +25,7 @@ export async function generateMetadata({
       ? `Search Results for "${query}" | Tech Blog - Software Testing & Development`
       : "Search Blog Posts | Find Expert Articles on Software Testing, Web Development & AI",
     description: query
-      ? `Discover ${query} articles and tutorials. Search our comprehensive blog covering software testing, web development, AI, machine learning, data science, DevOps, and modern development practices.`
+      ? `Discover ${query} articles and tutorials. Search our blog covering software testing, web development, AI, machine learning, data science, DevOps, and modern development practices.`
       : "Search our extensive tech blog for expert articles, tutorials, and guides on software testing, web development, AI, machine learning, data science, DevOps, and more. Find exactly what you need.",
     keywords: query
       ? [query, `${query} tutorials`, `${query} articles`, `${query} guides`, 'tech blog search', 'programming search']
@@ -33,8 +33,8 @@ export async function generateMetadata({
     openGraph: {
       title: query ? `Search: "${query}" | Tech Blog` : "Search Tech Blog",
       description: query
-        ? `Find articles about ${query} in our comprehensive tech blog`
-        : "Search our comprehensive tech blog for expert articles and tutorials",
+        ? `Find articles about ${query} in our tech blog`
+        : "Search our tech blog for expert articles and tutorials",
       type: "website",
       url: query ? `${SITE_CONFIG.url}/blog/search?q=${encodeURIComponent(query)}` : `${SITE_CONFIG.url}/blog/search`,
       siteName: SITE_CONFIG.name,
@@ -215,7 +215,7 @@ export default async function SearchPage({
                     Search through {allPosts.length}+ expert articles on software testing, web development, AI, machine learning, data science, and DevOps. Find tutorials, guides, and best practices to advance your skills.
                   </p>
                   <p className="text-lg text-gray-600 leading-relaxed">
-                    Use the search bar above to find specific topics, technologies, or concepts. Our comprehensive search covers titles, descriptions, tags, and content to help you discover exactly what you need.
+                    Use the search bar above to find specific topics, technologies, or concepts. Our search covers titles, descriptions, tags, and content to help you discover exactly what you need.
                   </p>
                 </>
               )}

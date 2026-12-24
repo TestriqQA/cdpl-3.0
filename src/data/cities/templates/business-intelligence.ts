@@ -30,7 +30,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
   heroContent: {
     title: "Master Business Intelligence in {{city}}",
     subtitle: "Industry-Recognized Business Intelligence Course",
-    description: "Our comprehensive Business Intelligence program in {{city}} is designed to transform you into a job-ready BI professional. Master Power BI, Tableau, and advanced SQL from industry experts and secure your dream job with our dedicated placement support.",
+    description: "Our Business Intelligence program in {{city}} is designed to transform you into a job-ready BI professional. Master Power BI, Tableau, and advanced SQL from industry experts and find the right job with our dedicated placement support.",
     certifications: [
       "Microsoft Power BI Certified",
       "Tableau Desktop Specialist",
@@ -40,7 +40,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
       {
         number: "150+",
         label: "Hours of Training",
-        description: "Comprehensive curriculum covering all BI essentials.",
+        description: "Curriculum covering all BI essentials.",
       },
       {
         number: "10+",
@@ -58,14 +58,14 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
   },
   courseOverviewContent: {
     title: "Course Modules",
-    description: "Comprehensive modules covering all aspects of Business Intelligence",
+    description: "Modules covering all aspects of Business Intelligence",
     subtitle: "Learn industry-relevant skills with hands-on projects and real-world scenarios.",
     modules: [
       {
         icon: "Database",
         trending: true,
         name: "Advanced Data Analytics - Hero Program",
-        description: "Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused. Enroll now & lead analytics!",
+        description: "Step up to pro level with Advanced Data Analytics Hero Program. Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused. Enroll now.",
         topics: ["Advanced Analytics Hero", "Data Analytics Mastery", "Predictive Analytics Pro"],
         link: "data-analytics",
       },
@@ -73,7 +73,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
         icon: "ChartBar",
         trending: true,
         name: "Advanced Data Analytics with Python Libraries",
-        description: "Master Advanced Data Analytics with Python Libraries! Harness Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn for insights & predictions. Hands-on projects. Enroll now!",
+        description: "Master Advanced Data Analytics with Python Libraries. Use Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn for insights & predictions. Hands-on projects. Enroll now.",
         topics: ["Python Data Analytics", "Advanced Analytics Libraries", "Pandas NumPy Mastery"],
         link: "data-analytics-python",
       },
@@ -81,7 +81,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
         icon: "Brain",
         trending: false,
         name: "Excel for Data Analytics & Visualization",
-        description: "Master Excel for Data Analytics & Visualization! Unlock PivotTables, Power Query, charts, dashboards & advanced formulas. Hands-on, real-world projects. Enroll now & excel in data!",
+        description: "Master Excel for Data Analytics & Visualization. Learn PivotTables, Power Query, charts, dashboards & advanced formulas. Hands-on, real-world projects. Enroll now & excel in data.",
         topics: ["Excel Data Analytics", "Data Visualization Excel", "Excel Analytics Mastery"],
         link: "data-analytics-and-visualization",
       },
@@ -89,7 +89,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
         icon: "Briefcase",
         trending: false,
         name: "Data Analytics & Visualization with Tableau",
-        description: "Master Data Analytics & Visualization with Tableau! Build interactive dashboards, explore data with drag-and-drop, uncover insights & tell stories. Hands-on projects. Enroll now!",
+        description: "Master Data Analytics & Visualization with Tableau. Build interactive dashboards, explore data with drag-and-drop, uncover insights & tell stories. Hands-on projects. Enroll now.",
         topics: ["Tableau Data Analytics", "Visualization Mastery Tableau", "Interactive Dashboards Tableau"],
         link: "data-analytics-with-tableau",
       },
@@ -97,7 +97,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
         icon: "Briefcase",
         trending: false,
         name: "Data Analytics & Visualization with Power BI",
-        description: "Master Data Analytics & Visualization with Power BI! Create stunning dashboards, DAX formulas, data modeling & insights. Hands-on projects for business intelligence. Enroll now!",
+        description: "Master Data Analytics & Visualization with Power BI. Create stunning dashboards, DAX formulas, data modeling & insights. Hands-on projects for business intelligence. Enroll now.",
         topics: ["Power BI Analytics", "Data Visualization Power BI", "Power BI Mastery"],
         link: "power-bi-course",
       },
@@ -105,7 +105,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
         icon: "Briefcase",
         trending: false,
         name: "Data Analytics With BI And Big Data Engineering Master Program",
-        description: "Master Data Analytics with BI & Big Data Engineering Master Program! Harness Power BI, Tableau, Spark, Hadoop & ETL pipelines for scalable insights. Hands-on, industry-ready. Enroll now!",
+        description: "Master Data Analytics with BI & Big Data Engineering Master Program. Use Power BI, Tableau, Spark, Hadoop & ETL pipelines for scalable insights. Hands-on, industry-ready. Enroll now.",
         topics: ["BI Big Data Analytics", "Data Engineering Master", "Analytics BI Program"],
         link: "masters-in-data-engineering",
       },
@@ -338,7 +338,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
     projects: [
       {
         name: "Sales Performance Dashboard",
-        description: "Develop a comprehensive sales dashboard using Power BI to track KPIs, identify trends, and forecast future performance.",
+        description: "Develop a full sales dashboard using Power BI to track KPIs, identify trends, and forecast future performance.",
         skills: ["Power BI", "DAX", "Data Modeling", "KPI Tracking"],
         difficulty: "Advanced",
       },
@@ -374,7 +374,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
       {
         role: "Data Scientist (BI Focus)",
         trending: false,
-        description: "Leverages BI data for predictive modeling and advanced statistical analysis.",
+        description: "Uses BI data for predictive modeling and advanced statistical analysis.",
         salaryRange: "₹12 LPA - ₹30 LPA",
         skills: ["Python", "R", "Machine Learning", "Statistical Modeling"],
         opportunities: ["R&D", "FinTech", "Healthcare"],
@@ -387,7 +387,7 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
     faqs: [
       {
         question: "What is the duration of the Business Intelligence course?",
-        answer: "The comprehensive BI program is designed to be completed in 6 months, with flexible scheduling options.",
+        answer: "The BI program is designed to be completed in 6 months, with flexible scheduling options.",
       },
       {
         question: "Is prior coding knowledge required for the BI course?",
@@ -401,8 +401,8 @@ export const businessIntelligenceTemplate: CityCourseTemplate = {
   },
   ctaContent: {
     title: "Ready to Become a Certified BI Professional?",
-    description: "Unlock your potential in the world of data. Enroll now to get a free demo class and a personalized career consultation.",
-    subtitle: "Limited Seats Available for the Next Batch!",
+    description: "Start working with data. Enroll now to get a free demo class and a personalized career consultation.",
+    subtitle: "Limited Seats Available for the Next Batch",
     benefits: ["Expert-Led Live Classes", "1:1 Mentorship", "Job Placement Assistance"],
     contactInfo: { phone: "+91 84889 88984", email: "contact@cinutedigital.com", address: CAMPUS_ADDRESS },
   },

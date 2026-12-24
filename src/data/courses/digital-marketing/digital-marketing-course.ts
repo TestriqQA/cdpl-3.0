@@ -14,7 +14,7 @@ export const digitalMarketingCourse: CourseContent = {
   seo: {
     title: "Digital Marketing Course in Mumbai with AI | CDPL",
     description:
-      "80+ hour digital marketing course in Mumbai — AI-driven SEO, PPC, Google Ads, social media & analytics with hands-on training and placement assistance.",
+      "80+ hour digital marketing course in Mumbai: AI-driven SEO, PPC, Google Ads, social media & analytics with hands-on training and placement assistance.",
     keywords: [
       "digital marketing course Mumbai",
       "digital marketing course in Mumbai with placement",
@@ -31,7 +31,7 @@ export const digitalMarketingCourse: CourseContent = {
   schema: {
     name: "Advanced AI-Driven Digital Marketing & Analytics Master Program",
     description:
-      "A comprehensive 80-hour digital marketing mastery program in Mumbai covering SEO, SEM, SMM, Content Marketing, and AI Tools with placement assistance.",
+      "An 80-hour digital marketing mastery program in Mumbai covering SEO, SEM, SMM, Content Marketing, and AI Tools with placement assistance.",
     duration: "P3M",
     howTo: {
       name: "How to Enroll in CDPL Digital Marketing Course",
@@ -55,7 +55,7 @@ export const digitalMarketingCourse: CourseContent = {
     badges: [
       { icon: "star", text: "{rating} Rating (Professional)" },
       { icon: "users", text: "5,000+ Careers Launched" },
-      { icon: "globe2", text: "Comprehensive Training in Mumbai & Thane" },
+      { icon: "globe2", text: "Full Training in Mumbai & Thane" },
     ],
     h1: "[[Digital Marketing Course]] in Mumbai with [[Placement]]",
     subtitle:
@@ -85,7 +85,7 @@ export const digitalMarketingCourse: CourseContent = {
   stats: {
     heading: "Why Pursue a [[Digital Marketing Career]] in Mumbai?",
     intro:
-      "Digital Marketing is the fast-track to a high-growth career. Master **AI-Driven SEO, Performance Ads, and Data Analytics** with the comprehensive Digital Marketing course in Mumbai.",
+      "Digital Marketing is the fast-track to a high-growth career. Master **AI-Driven SEO, Performance Ads, and Data Analytics** with the Digital Marketing course in Mumbai.",
     items: [
       { value: "$671.86 B", label: "Market Size", note: "Global digital marketing market by 2028" },
       { value: "4th", label: "Most High-Income Skill", note: "Recommended to learn in 2024 (Forbes)" },
@@ -100,7 +100,7 @@ export const digitalMarketingCourse: CourseContent = {
   why: {
     heading: "Why Choose CDPL for [[Digital Marketing Training]]?",
     intro:
-      "Our mentor-led program is recognized as the comprehensive Digital Marketing course in Mumbai. Master **SEO, Performance Marketing, GA4, and AI Tools** with placement support to launch your career.",
+      "Our mentor-led program is recognized as a complete Digital Marketing course in Mumbai. Master **SEO, Performance Marketing, GA4, and AI Tools** with placement support to launch your career.",
     points: [
       { icon: "calendar", text: "2-Months Duration" },
       { icon: "clock", text: "40–50 Learning Hours" },
@@ -150,7 +150,7 @@ export const digitalMarketingCourse: CourseContent = {
   curriculum: {
     heading: "Advanced [[Digital Marketing Course]] Modules",
     intro:
-      "Our comprehensive **14-module curriculum** is designed for the 2025-2026 job market. Learn from the comprehensive Digital Marketing institute in Mumbai with placement focus on SEO, SEM, SMM, and Analytics.",
+      "Our **14-module curriculum** is designed for the 2025-2026 job market. Learn from a Digital Marketing institute in Mumbai with placement focus on SEO, SEM, SMM, and Analytics.",
     // The old modules had an outcome paragraph instead of topic bullets.
     modules: [
       {
@@ -205,7 +205,7 @@ export const digitalMarketingCourse: CourseContent = {
         title: "CRO (Basic → Advanced)",
         topics: [],
         outcome:
-          "Run the CRO loop—Observe, Ideate, Test, Deploy; perform heuristic, quantitative & qualitative analysis; craft hypotheses and prioritize (e.g., ICE); execute tests and measure; make ship/no-ship decisions; follow best practices with a practical CRO checklist.",
+          "Run the CRO loop: Observe, Ideate, Test, Deploy; perform heuristic, quantitative & qualitative analysis; craft hypotheses and prioritize (e.g., ICE); execute tests and measure; make ship/no-ship decisions; follow best practices with a practical CRO checklist.",
       },
       {
         title: "Media Planning",
@@ -328,14 +328,14 @@ export const digitalMarketingCourse: CourseContent = {
   testimonials: {
     heading: "What Our [[Students Say]]",
     intro:
-      "Real experiences from learners who leveled up their careers with **job-ready marketing skills**, analytics, and **AI-driven execution**.",
+      "Real experiences from learners who moved up in their careers with **job-ready marketing skills**, analytics, and **AI-driven execution**.",
     ctas: [{ label: "Join the next cohort", kind: "enroll" }],
   },
 
   career: {
     heading: "Secure a High-Paying [[Digital Marketing Job]] in Mumbai",
     intro:
-      "Demand for Digital Marketing professionals in Mumbai is at an all-time high. Master **SEO, Performance Ads (PPC), and Analytics** with the comprehensive institute to secure placement in top MNCs and Agencies.",
+      "Demand for Digital Marketing professionals in Mumbai is at an all-time high. Master **SEO, Performance Ads (PPC), and Analytics** with our institute to secure placement in top MNCs and Agencies.",
     rolesTitle: "Job Roles",
     roles: [
       "Digital Marketing Manager",
@@ -384,7 +384,7 @@ export const digitalMarketingCourse: CourseContent = {
     eyebrow: "Portfolio Projects • Verified Certificate • Placement Support",
     heading: "Who Should Join Our [[Digital Marketing Course]]?",
     intro:
-      "Our program is comprehensive **Digital Marketing training in Mumbai** for anyone looking to scale their career. Ideal for **freshers, working professionals, and entrepreneurs** who want to master SEO, SEM, and Analytics.",
+      "Our program is **Digital Marketing training in Mumbai** for anyone looking to scale their career. Ideal for **freshers, working professionals, and entrepreneurs** who want to master SEO, SEM, and Analytics.",
     items: [
       {
         icon: "users",
@@ -394,7 +394,7 @@ export const digitalMarketingCourse: CourseContent = {
       {
         icon: "graduationCap",
         title: "Fresh Graduates",
-        description: "BCom • BBA • BSc • BE/ BTech — get job-ready with projects and certification.",
+        description: "BCom • BBA • BSc • BE/ BTech: get job-ready with projects and certification.",
       },
       {
         icon: "briefcase",
@@ -408,12 +408,12 @@ export const digitalMarketingCourse: CourseContent = {
       { icon: "cpu", title: "Data-Driven Learners", description: "Master GA4, Looker Studio dashboards, cohorts and attribution models." },
     ],
     outro:
-      "Whether you’re launching a new career or scaling an existing one, you’ll build hands-on experience with **GA4 & GTM**, **Meta/Google Ads**, **SEO & Content**, **Looker Studio** dashboards and **conversion rate optimization** - the exact stack employers hire for.",
+      "If you’re launching a new career or scaling an existing one, you’ll build hands-on experience with **GA4 & GTM**, **Meta/Google Ads**, **SEO & Content**, **Looker Studio** dashboards and **conversion rate optimization**, the exact stack employers hire for.",
   },
 
   faq: {
     heading: "[[Digital Marketing Course Mumbai - FAQs]]",
-    intro: "Everything you need to know about the program - certifications, placements, projects, and schedules.",
+    intro: "Everything you need to know about the program: certifications, placements, projects, and schedules.",
     items: DIGITAL_MARKETING_FAQS,
   },
 

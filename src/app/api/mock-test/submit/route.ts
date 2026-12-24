@@ -31,15 +31,15 @@ export async function POST(req: Request) {
         let featuredEmoji = "";
 
         if (percentage >= 80) {
-            featuredText = "Outstanding Performance!";
+            featuredText = "Outstanding Performance";
             featuredColor = "#10b981"; // Emerald
             featuredEmoji = "🏆";
         } else if (percentage >= 60) {
-            featuredText = "Great Job!";
+            featuredText = "Great Job";
             featuredColor = "#3b82f6"; // Blue
             featuredEmoji = "🌟";
         } else {
-            featuredText = "Keep Learning!";
+            featuredText = "Keep Learning";
             featuredColor = "#f59e0b"; // Amber
             featuredEmoji = "📚";
         }

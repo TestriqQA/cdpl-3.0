@@ -9,7 +9,7 @@ import { generateStaticPageMetadata } from "@/lib/metadata-generator";
 export const metadata = generateStaticPageMetadata({
   title: "ISTQB Registration | Certified Training Partner",
   description:
-    "Register for ISTQB Foundation Certification with CDPL — an ISTQB Certified Training Partner. Global recognition, lifetime validity, expert-led prep.",
+    "Register for ISTQB Foundation Certification with CDPL, an ISTQB Certified Training Partner. Global recognition, lifetime validity, expert-led prep.",
   url: "/istqb-registration",
   image: "/og-images/istqb-registration-og.webp",
 });
@@ -48,7 +48,7 @@ export default function IstqbRegistrationPage() {
       },
       {
         name: "Preparation",
-        text: "Access industry-aligned training materials and start your certification journey.",
+        text: "Access industry-aligned training materials and start preparing for your certification.",
       },
     ],
     levels: [

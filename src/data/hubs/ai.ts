@@ -55,8 +55,8 @@ export const aiHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/industrial-visit-thakur-college-of-science-commerce/thakur-college-program.jpg",
-    alt: "Students in a session around a screen at CDPL",
+    src: "/images/hubs/hub-hero-artificial-intelligence.webp",
+    alt: "White humanoid robot looking at the camera",
   },
   hero: {
     breadcrumb: "Artificial Intelligence",

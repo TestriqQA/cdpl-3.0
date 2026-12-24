@@ -249,7 +249,7 @@ export const COURSE_CATEGORIES = [
     id: 'software-testing',
     name: 'Software Testing',
     slug: 'software-testing',
-    description: 'Comprehensive software testing courses covering manual and automation testing',
+    description: 'Software testing courses covering manual and automation testing',
   },
   {
     id: 'data-science',
@@ -285,7 +285,7 @@ export const FEATURED_COURSES = [
   {
     name: 'Manual Software Testing',
     slug: 'courses/software-testing-course/manual-testing-course',
-    description: 'Learn to facilitate Scrum teams and drive Agile projects effectively with comprehensive manual testing training.',
+    description: 'Learn to facilitate Scrum teams and drive Agile projects effectively with full manual testing training.',
     duration: 'P12W', // 12 weeks in ISO 8601 format
     level: 'Beginner',
     rating: SITE_STATS.rating,
@@ -305,7 +305,7 @@ export const FEATURED_COURSES = [
   {
     name: 'Advanced Data Science and Machine Learning Masterclass',
     slug: 'courses/ds-ml-courses/data-science-course',
-    description: 'Master coding challenges and technical questions with comprehensive data science training.',
+    description: 'Master coding challenges and technical questions with full data science training.',
     duration: 'P20W',
     level: 'Advanced',
     rating: SITE_STATS.rating,
@@ -353,7 +353,7 @@ export const CERTIFICATIONS = [
 // ============================================================================
 
 export const AI_OPTIMIZATION = {
-  summary: 'CDPL provides comprehensive training in Software Testing, Data Science, AI/ML with placement support. Expert-led courses with hands-on projects and industry certifications.',
+  summary: 'CDPL provides training in Software Testing, Data Science, AI/ML with placement support. Expert-led courses with hands-on projects and industry certifications.',
   keyPoints: [
     'Software Testing Training',
     'Data Science Courses',

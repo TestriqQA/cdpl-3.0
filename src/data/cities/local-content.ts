@@ -29,8 +29,8 @@ function batchTimingFaq(city: string) {
         question: `Are there weekend or evening batches for working professionals in ${city}?`,
         answer:
             `Yes. Alongside weekday batches, CDPL runs weekend and evening cohorts for people already working in ${city}, ` +
-            `so you can train without taking leave. Exact timings for the next cohort are confirmed by our counsellors — ` +
-            `session recordings mean an occasional missed class does not set you back.`,
+            `so you can train without taking leave. Exact timings for the next cohort are confirmed by our counsellors. ` +
+            `Session recordings mean an occasional missed class does not set you back.`,
     };
 }
 
@@ -50,7 +50,7 @@ export const CITY_LOCAL_CONTENT: Record<string, CityLocalContent> = {
             {
                 question: 'Where is CDPL\'s campus in Mumbai?',
                 answer:
-                    'CDPL\'s campus is in Mira Road, on the Western line — reachable from Borivali, Bhayandar, Vasai and Virar without changing trains, and connected to Thane and Navi Mumbai by road. ' +
+                    'CDPL\'s campus is in Mira Road, on the Western line, reachable from Borivali, Bhayandar, Vasai and Virar without changing trains, and connected to Thane and Navi Mumbai by road. ' +
                     'This is our only classroom location, so Mumbai learners can choose between attending in person and joining the same batch live online.',
             },
             batchTimingFaq('Mumbai'),
@@ -58,7 +58,7 @@ export const CITY_LOCAL_CONTENT: Record<string, CityLocalContent> = {
                 question: 'Which parts of Mumbai do learners usually travel from?',
                 answer:
                     'Most learners join from the Western suburbs (Borivali, Kandivali, Malad, Andheri), the Mira-Bhayandar and Vasai-Virar belt, and Thane and Navi Mumbai. ' +
-                    'If travel is impractical on a given day, you can attend that session live online instead of missing it — it is the same batch, not a separate track.',
+                    'If travel is impractical on a given day, you can attend that session live online instead of missing it. It is the same batch, not a separate track.',
             },
         ],
     },
@@ -92,7 +92,7 @@ export const COURSE_CITY_FAQS: Record<string, { question: string; answer: string
             answer:
                 'The fee depends on the programme you choose, is inclusive of GST and is the same for classroom and live online batches. ' +
                 'The fee covers manual + automation testing modules, ISTQB exam prep, hands-on projects, and placement support. ' +
-                'Batch-wise offers may apply — talk to our counsellors for the current fee and any active discount.',
+                'Batch-wise offers may apply. Talk to our counsellors for the current fee and any active discount.',
         },
         {
             question: 'Is the Software Testing Course in Mumbai ISTQB-certified, and how long does it take?',

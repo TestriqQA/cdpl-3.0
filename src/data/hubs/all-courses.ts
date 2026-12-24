@@ -193,7 +193,7 @@ const faq: CourseFaq = {
 };
 
 export const ALL_COURSES_SEO = {
-  title: "All Courses — Software Testing, Data Science, BI & AI",
+  title: "All Courses: Software Testing, Data Science, BI & AI",
   description: `Compare ${courseCount} courses in software testing, data science, data analytics, AI, digital marketing and cyber security. Live online or at Mira Road, Mumbai.`,
   image: "/og-images/courses-og.webp",
   keywords: ["software testing courses", "data science training", "business intelligence courses", "it courses mumbai", "tech courses with placement"],
@@ -203,8 +203,8 @@ export const allCoursesPage = {
   sourceName: "All Courses Page",
   hero,
   heroImage: {
-    src: "/events/industrial-visit-sdsm-college-palghar/sdsm-IV.jpg",
-    alt: "College students with the CDPL team during a visit to the CDPL office",
+    src: "/images/hubs/hub-hero-all-courses.webp",
+    alt: "Laptop with code on a white desk",
   },
   courses: {
     heading: "Explore [[All Courses]]",
@@ -215,6 +215,6 @@ export const allCoursesPage = {
   faq,
   cta: {
     ...HUB_PAGES["software-testing"].hub.cta,
-    heading: "Start Your [[Learning Journey]] Today!",
+    heading: "Start [[Learning]] Today",
   } satisfies CourseCta,
 };

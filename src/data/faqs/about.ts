@@ -14,7 +14,7 @@ export const ABOUT_FAQS: AboutFaq[] = [
   {
     category: "Programs",
     question: "Are the programs beginner friendly?",
-    answer: "Absolutely. Each program starts with fundamentals and hands-on guided labs. No prior coding experience is required for our beginner tracks.",
+    answer: "Yes. Each program starts with fundamentals and hands-on guided labs. No prior coding experience is required for our beginner tracks.",
   },
   {
     category: "Learning",
@@ -28,7 +28,7 @@ export const ABOUT_FAQS: AboutFaq[] = [
   },
   {
     category: "Learning",
-    question: "How are classes delivered—online or in-person?",
+    question: "How are classes delivered: online or in-person?",
     answer: "We run live online cohorts with recordings and Q&A, plus weekend doubt-clearing sessions. Select cities also host optional in-person meetups and hiring drives.",
   },
   {

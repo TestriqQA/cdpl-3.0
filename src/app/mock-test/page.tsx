@@ -21,7 +21,7 @@ export default function MockTestLandingPage() {
       {
         question: "What domains are covered in the mock tests?",
         answer:
-          "We provide comprehensive mock assessments for Software Testing, Databases, Cloud Computing, Automation, Security, and Web Development.",
+          "We provide mock assessments for Software Testing, Databases, Cloud Computing, Automation, Security, and Web Development.",
       },
       {
         question: "Are the mock test results instant?",

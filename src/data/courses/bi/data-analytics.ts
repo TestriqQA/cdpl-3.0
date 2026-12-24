@@ -37,7 +37,7 @@ export const dataAnalyticsCourse: CourseContent = {
       name: "How to Enroll in CDPL Advanced Data Analytics Program",
       description: "A step-by-step guide to enrolling in our 90-hour intensive Data Analytics training program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive MySQL, Excel, Power BI, Tableau, and Python tracks." },
+        { name: "Review Curriculum", text: "Evaluate the MySQL, Excel, Power BI, Tableau, and Python tracks." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
@@ -88,7 +88,7 @@ export const dataAnalyticsCourse: CourseContent = {
     heading: "Why Choose Our [[Advanced Data Analytics]] Hero Program?",
     intro: "Hands-on **data analytics training** in Mumbai and Thane, rated {rating} by our learners.",
     items: [
-      { value: "90 Hours", label: "Comprehensive Training", note: "MySQL • Excel • Power BI • Tableau • Python" },
+      { value: "90 Hours", label: "Full Training", note: "MySQL • Excel • Power BI • Tableau • Python" },
       { value: "80 : 20", label: "Practical : Theory", note: "Projects • Labs • Code Reviews" },
       { value: "14+", label: "Years Expertise", note: "Mentor-led • Industry-Aligned" },
       { value: "100%", label: "Job Assistance", note: "Resume • Mock Interviews • Referrals" },
@@ -585,13 +585,13 @@ export const dataAnalyticsCourse: CourseContent = {
   audience: {
     heading: "Is This Data Analyst Full Course Right for You?",
     intro:
-      "Whether you’re starting out or leveling up, this Advanced Data Analytics program turns Python, SQL, BI, and ML fundamentals into measurable career outcomes-portfolio projects, practical tooling, and interview-ready confidence.",
+      "If you’re starting out or leveling up, this Advanced Data Analytics program turns Python, SQL, BI, and ML fundamentals into measurable career outcomes: portfolio projects, practical tooling, and interview-ready confidence.",
     items: [
       {
         icon: "graduationCap",
         title: "Students & Fresh Graduates",
         description:
-          "Start your analytics journey from zero: learn Python/SQL, BI dashboards, and decision-making with real datasets.",
+          "Start learning analytics from zero: Python/SQL, BI dashboards, and decision-making with real datasets.",
         points: ["No prior experience required", "Guided projects + mentor feedback"],
       },
       {

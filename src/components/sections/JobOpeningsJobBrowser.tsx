@@ -325,7 +325,7 @@ export default function JobOpeningsJobBrowser({
                                             className="w-24 rounded-md border border-slate-300 bg-white px-2 py-1 text-sm"
                                             aria-label="Minimum experience in years"
                                         />
-                                        <span className="text-slate-400">—</span>
+                                        <span className="text-slate-400">to</span>
                                         <input
                                             type="number"
                                             min={exp[0]}

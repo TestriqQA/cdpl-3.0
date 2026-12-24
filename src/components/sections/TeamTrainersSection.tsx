@@ -103,7 +103,7 @@ export default function TeamTrainersSection({
       </div>
 
       {/* Grid */}
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className={`mt-10 grid gap-6 sm:grid-cols-2 ${filtered.length === 2 ? "mx-auto max-w-4xl" : "lg:grid-cols-3"}`}>
         {filtered.map((t) => (
           <article
             key={t.id}

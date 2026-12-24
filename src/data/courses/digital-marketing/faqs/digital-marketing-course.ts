@@ -12,8 +12,8 @@ export type DigitalMarketingFaq = {
 
 export const DIGITAL_MARKETING_FAQS: DigitalMarketingFaq[] = [
     {
-        question: 'Who provides the comprehensive Digital Marketing Course in Mumbai with placement?',
-        answer: 'CDPL offers the comprehensive Digital Marketing course in Mumbai with placement assistance. Our program is mentor-led, AI-driven, and focuses on practical skills like SEO, PPC, and Analytics.',
+        question: 'Who provides the Digital Marketing Course in Mumbai with placement?',
+        answer: 'CDPL offers a Digital Marketing course in Mumbai with placement assistance. Our program is mentor-led, AI-driven, and focuses on practical skills like SEO, PPC, and Analytics.',
         accent: { ring: 'focus:ring-sky-300', border: 'border-sky-200', chip: 'bg-sky-100 text-sky-800' },
     },
     {
@@ -33,7 +33,7 @@ export const DIGITAL_MARKETING_FAQS: DigitalMarketingFaq[] = [
     },
     {
         question: 'Does this course cover AI in Digital Marketing?',
-        answer: 'Absolutely. We cover AI tools like ChatGPT, Gemini, and automation workflows for SEO, content creation, and ad optimization to keep you ahead of the curve.',
+        answer: 'Yes. We cover AI tools like ChatGPT, Gemini, and automation workflows for SEO, content creation, and ad optimization.',
         accent: { ring: 'focus:ring-rose-300', border: 'border-rose-200', chip: 'bg-rose-100 text-rose-900' },
     },
 ];

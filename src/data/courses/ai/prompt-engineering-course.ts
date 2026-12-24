@@ -14,7 +14,7 @@ export const promptEngineeringCourse: CourseContent = {
   seo: {
     title: "Prompt Engineering with Generative AI Course | CDPL",
     description:
-      "20-hour Hero Program in prompt engineering with generative AI — LLM workflows, RAG, AI agents & hands-on projects with placement assistance in Mumbai.",
+      "20-hour Hero Program in prompt engineering with generative AI: LLM workflows, RAG, AI agents & hands-on projects with placement assistance in Mumbai.",
     keywords: [
       "prompt engineering course mumbai",
       "generative ai training",
@@ -62,7 +62,7 @@ export const promptEngineeringCourse: CourseContent = {
     ],
     h1: "Master Program in [[Prompt Engineering]] with [[Generative AI]]",
     subtitle:
-      "Learn **prompt patterns** (rewrite, critique, tree-of-thought), build **RAG pipelines**, leverage **function/tool calling & agents**, add **guardrails & evaluation**, and deploy real apps. Earn a **QR-verified certificate** and a recruiter-proof portfolio.",
+      "Learn **prompt patterns** (rewrite, critique, tree-of-thought), build **RAG pipelines**, use **function/tool calling & agents**, add **guardrails & evaluation**, and deploy real apps. Earn a **QR-verified certificate** and a recruiter-proof portfolio.",
     description:
       "Includes prompt optimization, embeddings, vector DBs, safety best practices, latency/cost tuning, and CI/CD for LLM apps.",
     ctas: [
@@ -97,7 +97,7 @@ export const promptEngineeringCourse: CourseContent = {
   },
 
   why: {
-    heading: "Prompt Engineering with Gen AI — [[A Complete Overview]]",
+    heading: "Prompt Engineering with Gen AI: [[A Complete Overview]]",
     intro:
       "Learn to **design prompts that perform** across models and use-cases. Build automation and content systems with **measurable quality**, **safety**, and **cost control**.",
     cards: [
@@ -213,7 +213,7 @@ export const promptEngineeringCourse: CourseContent = {
         ],
       },
       {
-        title: "Computer Vision & LIMs — Teaching AI to See",
+        title: "Computer Vision & LIMs: Teaching AI to See",
         topics: [
           "Intro to Computer Vision",
           "Image processing and feature extraction",
@@ -270,7 +270,7 @@ export const promptEngineeringCourse: CourseContent = {
       {
         name: "ChatGPT",
         logo: "/techstack_logos/OpenAI-logo.png",
-        description: "Design system prompts, few-shot examples, and structured outputs for robust assistants.",
+        description: "Design system prompts, few-shot examples, and structured outputs for reliable assistants.",
       },
       {
         name: "DALL·E",
@@ -368,7 +368,7 @@ export const promptEngineeringCourse: CourseContent = {
   projects: {
     heading: "Real-World [[Prompt Projects]]",
     intro:
-      "Create **AI-powered applications** the right way: robust **prompt patterns**, **guardrails**, **structured outputs**, and **LLM evaluation**.",
+      "Create **AI-powered applications** the right way: **prompt patterns**, **guardrails**, **structured outputs**, and **LLM evaluation**.",
     items: [
       {
         icon: "fileText",
@@ -414,13 +414,13 @@ export const promptEngineeringCourse: CourseContent = {
       },
     ],
     outro:
-      "These **industry-aligned projects** emphasize **prompt reliability**, **safety**, and **evaluation**-exactly what hiring managers want for **Prompt Engineer**, **AI Automations**, and **Applied AI** roles.",
+      "These **industry-aligned projects** emphasize **prompt reliability**, **safety**, and **evaluation**, exactly what hiring managers want for **Prompt Engineer**, **AI Automations**, and **Applied AI** roles.",
   },
 
   testimonials: {
     heading: "What Our [[Students Say]]",
     intro:
-      "Real feedback from graduates of our **Prompt Engineering with Gen AI** program-covering **prompt frameworks**, **evaluation**, **guardrails**, and **automation**. Portfolio-first and job-focused outcomes.",
+      "Real feedback from graduates of our **Prompt Engineering with Gen AI** program, covering **prompt frameworks**, **evaluation**, **guardrails**, and **automation**. Portfolio-first and job-focused outcomes.",
   },
 
   career: {
@@ -456,7 +456,7 @@ export const promptEngineeringCourse: CourseContent = {
       {
         icon: "lightbulb",
         title: "Beginners Interested in AI",
-        description: "Start from the fundamentals of LLMs, prompt patterns, and safe usage—no prior experience required.",
+        description: "Start from the fundamentals of LLMs, prompt patterns, and safe usage. No prior experience required.",
         points: ["Zero-to-one learning path", "Mentor-led practice & feedback"],
       },
       {
@@ -476,7 +476,7 @@ export const promptEngineeringCourse: CourseContent = {
         icon: "repeat",
         title: "Career Switchers to AI",
         description:
-          "Build a recruiter-ready portfolio with real projects in chat, RAG, and automation—plus job assistance.",
+          "Build a recruiter-ready portfolio with real projects in chat, RAG, and automation, plus job assistance.",
         points: ["Interview prep & ATS resume", "Portfolio reviews"],
       },
       {
@@ -496,10 +496,10 @@ export const promptEngineeringCourse: CourseContent = {
   },
 
   cta: {
-    eyebrow: "Seats are limited – secure yours today",
+    eyebrow: "Seats are limited. Secure yours today",
     heading: "Ready to Master [[Prompt Engineering & GenAI]]?",
     intro:
-      "Join a project-first program with **global certification**, **20+ guided hours**, and **job assistance**-covering frameworks, evaluation, guardrails, and automation with leading LLMs.",
+      "Join a project-first program with **global certification**, **20+ guided hours**, and **job assistance**, covering frameworks, evaluation, guardrails, and automation with leading LLMs.",
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Prompt Engineering syllabus" },

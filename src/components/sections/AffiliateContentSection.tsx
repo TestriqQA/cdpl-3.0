@@ -33,7 +33,7 @@ export default function AffiliateContentSection() {
                             The demand for skilled tech professionals is at an all-time high. By partnering with CDPL, you are promoting courses that lead to real career outcomes. Our <strong className="text-slate-900">placement support</strong> and <strong className="text-slate-900">project-based learning</strong> approach make our courses highly attractive to students and professionals looking to upskill. This ensures high conversion rates and consistent revenue for our affiliates.
                         </p>
                         <p>
-                            Start your journey towards financial freedom today. Join the <strong className="text-slate-900">comprehensive education affiliate program in India</strong> and help shape the future of tech talent while growing your income.
+                            Start working towards financial freedom today. Join our <strong className="text-slate-900">education affiliate program in India</strong> and help shape the future of tech talent while growing your income.
                         </p>
                     </div>
                 </div>

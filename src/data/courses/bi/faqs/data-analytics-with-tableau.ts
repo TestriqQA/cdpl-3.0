@@ -14,7 +14,7 @@ export const DATA_ANALYTICS_TABLEAU_FAQS: QA[] = [
     },
     {
         question: "What topics are covered in the curriculum?",
-        answer: "The curriculum covers 12 comprehensive modules including BI concepts, Tableau setup, data integration, visualization techniques, dashboard design, advanced analytics, and hands-on projects.",
+        answer: "The curriculum covers 12 modules including BI concepts, Tableau setup, data integration, visualization techniques, dashboard design, advanced analytics, and hands-on projects.",
         category: "Curriculum",
     },
     {
@@ -24,7 +24,7 @@ export const DATA_ANALYTICS_TABLEAU_FAQS: QA[] = [
     },
     {
         question: "Can I attend classes online?",
-        answer: "Yes, absolutely! We provide live online classes with interactive sessions. You can attend from anywhere and interact with instructors and fellow students in real-time.",
+        answer: "Yes, absolutely. We provide live online classes with interactive sessions. You can attend from anywhere and interact with instructors and fellow students in real-time.",
         category: "Learning Format",
     },
     {

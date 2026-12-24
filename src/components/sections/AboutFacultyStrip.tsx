@@ -24,10 +24,10 @@ type Props = {
 };
 
 const DEFAULT_MENTORS: Mentor[] = [
-  { name: "Pravin Mhaske", role: "Data Science Manager at Infosys(India)", avatar: "/mentors_images/Pravin-Maske.jpg", experience: "12+ yrs", tag: "Data", desc: "Pravin Maske is a seasoned professional with over two decades of comprehensive experience in the realm of data science, analytics, and machine learning." },
+  { name: "Pravin Mhaske", role: "Data Science Manager at Infosys(India)", avatar: "/mentors_images/Pravin-Maske.jpg", experience: "12+ yrs", tag: "Data", desc: "Pravin Maske is a seasoned professional with over two decades of experience in data science, analytics, and machine learning." },
   { name: "Piyali Mondal", role: "Program Leader | M.Sc (Data science AI & ML) at Exeed College (UAE)", avatar: "/mentors_images/Piyali-Mondal.jpg", experience: "10+ yrs", tag: "Data", desc: "Piyali Mondal is an accomplished academician, engineering professor, and Ph.D. scholar with a wealth of experience in the field." },
   { name: "Revathi Soundarrajan", role: "Data Scientist (PHD) at Electra vehicles (USA)", avatar: "/mentors_images/Revathi-Soundarrajan.jpg", experience: "11+ yrs", tag: "Automation", desc: "Dr. S. Revathi, an accomplished Data Scientist, brings over a decade of expertise in research, teaching, and practical application of machine learning across diverse domains." },
-  { name: "Urvi Verma", role: "AVP – Data engineering at Deutsche bank (Germany)", avatar: "/mentors_images/Urvi-Verma.jpg", experience: "9+ yrs", tag: "AI/ML", desc: "I work as Data engineer in deutsche bank. I have experience with big data technologies, java, python, SQL and cloud services like AWS, GCP. I have experience of 5+ years in the industry." },
+  { name: "Urvi Verma", role: "AVP, Data engineering at Deutsche bank (Germany)", avatar: "/mentors_images/Urvi-Verma.jpg", experience: "9+ yrs", tag: "AI/ML", desc: "I work as Data engineer in deutsche bank. I have experience with big data technologies, java, python, SQL and cloud services like AWS, GCP. I have experience of 5+ years in the industry." },
 ];
 
 const TAG_ICONS = { QA: ShieldCheck, Data: FlaskConical, Automation: Users, "AI/ML": Bot } as const;

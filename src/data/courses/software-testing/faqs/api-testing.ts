@@ -4,7 +4,7 @@ import { SITE_STATS } from "@/lib/site-stats";
 export const API_TESTING_FAQS: QA[] = [
     {
         question: "What is API testing and why is it important?",
-        answer: "**API testing** involves verifying APIs (Application Programming Interfaces) directly—checking their functionality, reliability, performance, and security. Unlike UI testing, **api testing means** validating the logic layer. It’s crucial because it catches bugs early (Shift-Left) and ensures different software systems communicate correctly.",
+        answer: "**API testing** involves verifying APIs (Application Programming Interfaces) directly, checking their functionality, reliability, performance, and security. Unlike UI testing, **api testing means** validating the logic layer. It matters because it catches bugs early (Shift-Left) and ensures different software systems communicate correctly.",
         category: "General",
     },
     {
@@ -19,7 +19,7 @@ export const API_TESTING_FAQS: QA[] = [
     },
     {
         question: "Can I learn API testing without coding?",
-        answer: "Yes! Tools like **Postman** allow you to perform extensive testing with minimal coding. We teach you the necessary JavaScript snippets for validation, making it easy to **learn API testing** even if you are a beginner.",
+        answer: "Yes. Tools like **Postman** allow you to perform extensive testing with minimal coding. We teach you the necessary JavaScript snippets for validation, making it easy to **learn API testing** even if you are a beginner.",
         category: "General",
     },
     {

@@ -24,7 +24,7 @@ export default function TrainersCardSection({ t }: { t: Trainer }) {
                 {t.avatar ? (
                     <Image
                         src={t.avatar}
-                        alt={`${t.name} — ${t.title}`}
+                        alt={`${t.name}, ${t.title}`}
                         fill
                         className="object-cover"
                         sizes="(max-width: 768px) 100vw, 600px"
