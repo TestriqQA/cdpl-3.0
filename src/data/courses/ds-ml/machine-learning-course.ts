@@ -38,12 +38,12 @@ export const machineLearningCourse: CourseContent = {
       steps: [
         {
           name: "Review Curriculum",
-          text: "Evaluate the comprehensive Python, Pandas, Statistics, and scikit-learn modules.",
+          text: "Evaluate the Python, Pandas, Statistics, and scikit-learn modules.",
         },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master the Python Data Science and Machine Learning stack with strong placement support!",
+          text: "Master the Python Data Science and Machine Learning stack with strong placement support.",
         },
       ],
     },
@@ -113,7 +113,7 @@ export const machineLearningCourse: CourseContent = {
   why: {
     heading: "Advanced Data Science: [[A Complete Overview]]",
     intro:
-      "A mentor-led, job-ready journey through Python, Data Visualization, Statistics & Probability, and Machine Learning, built around hands-on labs and real portfolio projects.",
+      "A mentor-led, job-ready path through Python, Data Visualization, Statistics & Probability, and Machine Learning, built around hands-on labs and real portfolio projects.",
     points: [
       { icon: "clock", text: "95 Hours" },
       { icon: "award", text: "4 Certificates" },
@@ -153,7 +153,7 @@ export const machineLearningCourse: CourseContent = {
     eyebrow: "34 Modules • 95 Hours",
     heading: "4-Track Core [[Curriculum]]",
     intro:
-      "An industry-aligned, 4-certificate journey taking you from Python fundamentals and data visualization to statistical testing and Machine Learning.",
+      "An industry-aligned, 4-certificate path taking you from Python fundamentals and data visualization to statistical testing and Machine Learning.",
     modules: [
       {
         badge: "12 Modules • Completion Certificate",
@@ -433,7 +433,7 @@ export const machineLearningCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Learn from anywhere. Your journey to a Data Science career starts here.",
+    outro: "Learn from anywhere. Your Data Science career starts here.",
     ctas: [
       {
         label: "Get Personalized Roadmap",
@@ -563,13 +563,13 @@ export const machineLearningCourse: CourseContent = {
   audience: {
     heading: "Who Is This [[Course For]]",
     intro:
-      "Whether you’re starting out or leveling up, this program turns **Python**, **Data Science**, and **Machine Learning** skills into measurable career outcomes: portfolio projects, practical tooling, and interview-ready confidence.",
+      "For those starting out or leveling up, this program turns **Python**, **Data Science**, and **Machine Learning** skills into measurable career outcomes: portfolio projects, practical tooling, and interview-ready confidence.",
     items: [
       {
         icon: "userCheck",
         title: "Beginners & Non-Coders",
         description:
-          "Start your Data Science journey from zero: learn Python, statistics, and analytics step by step with hands-on practice.",
+          "Learn Data Science from zero: Python, statistics, and analytics step by step with hands-on practice.",
         points: ["No prior coding required", "Guided projects and mentor feedback"],
       },
       {

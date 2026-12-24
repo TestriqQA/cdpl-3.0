@@ -37,7 +37,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning and Data Science with Python - Hero Program",
     description:
-      "Master Machine Learning & Data Science with Python in our Hero Program! Hands-on projects, expert mentorship & job-ready skills.",
+      "Master Machine Learning & Data Science with Python in our Hero Program. Hands-on projects, expert mentorship & job-ready skills.",
     duration: "95 Hours",
     level: "Beginner",
     popular: true,
@@ -50,7 +50,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Deep Learning, NLP and Generative AI",
     description:
-      "Dive into Deep Learning, NLP & Generative AI! Master neural networks, text processing & AI creation with hands-on projects.",
+      "Learn Deep Learning, NLP & Generative AI. Master neural networks, text processing & AI creation with hands-on projects.",
     duration: "55 Hours",
     level: "Advanced",
     popular: true,
@@ -63,7 +63,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Advanced Data Science and Machine Learning Masterclass",
     description:
-      "Elevate your career with Advanced Data Science & Machine Learning Masterclass! Deep-dive into algorithms, big data & AI. Expert-led, project-based.",
+      "Grow your career with Advanced Data Science & Machine Learning Masterclass. Go deep into algorithms, big data & AI. Expert-led, project-based.",
     duration: "200 Hours",
     level: "Beginner to Advanced",
     popular: false,
@@ -76,7 +76,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Comprehensive Data Science and AI - Master Program",
     description:
-      "Unlock expertise in Comprehensive Data Science & AI Master Program! From ML to deep learning, big data & ethics. Hands-on, industry-aligned.",
+      "Build expertise in Comprehensive Data Science & AI Master Program. From ML to deep learning, big data & ethics. Hands-on, industry-aligned.",
     duration: "255 Hours",
     level: "Beginner to Advanced",
     popular: true,
@@ -89,7 +89,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning Algorithms using Python Programming",
     description:
-      "Master Machine Learning Algorithms using Python Programming! Implement regression, classification, clustering & more with scikit-learn. Hands-on code, real projects.",
+      "Master Machine Learning Algorithms using Python Programming. Implement regression, classification, clustering & more with scikit-learn. Hands-on code, real projects.",
     duration: "45 Hours",
     level: "Intermediate",
     popular: true,
@@ -102,7 +102,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Machine Learning and Data Visualization using R Programming",
     description:
-      "Master Machine Learning & Data Visualization using R Programming! Explore ggplot2, tidyverse, ML models & interactive dashboards. Hands-on projects.",
+      "Master Machine Learning & Data Visualization using R Programming. Explore ggplot2, tidyverse, ML models & interactive dashboards. Hands-on projects.",
     duration: "20 Hours",
     level: "Intermediate",
     popular: true,
@@ -116,7 +116,7 @@ const RAW_COURSES: RawCourse[] = [
   {
     title: "Python Programming",
     description:
-      "Master Python Programming from absolute basics all the way to advanced and professional-level concepts! Dive deep into Python syntax, data structures, object-oriented programming, functional programming, automation scripting, and real-world problem-solving through engaging, hands-on projects that reinforce every concept.",
+      "Master Python Programming from absolute basics all the way to advanced and professional-level concepts. Go deep into Python syntax, data structures, object-oriented programming, functional programming, automation scripting, and real-world problem-solving through engaging, hands-on projects that reinforce every concept.",
     duration: "30 Hours",
     level: "Beginner",
     popular: true,
@@ -161,7 +161,7 @@ export const dsMlHub: CategoryHubContent = {
   hero: {
     breadcrumb: "Data Science",
     badges: [
-      { icon: "sparkles", text: "India's comprehensive Data Science Training Institute" },
+      { icon: "sparkles", text: "Data Science Training Institute in India" },
       { icon: "users", text: "{studentsPlaced} Students Placed" },
       { icon: "star", text: "{rating} Student Rating" },
       { icon: "award", text: "Industry-Led Expert Mentors" },
@@ -264,7 +264,7 @@ export const dsMlHub: CategoryHubContent = {
         course: href("generative-ai-course"),
       },
     ],
-    outro: "Ready to level up? Start building production-ready ML systems today.",
+    outro: "Start building production-ready ML systems today.",
     ctas: [{ label: "Explore DS & ML Courses", kind: "scroll", href: "courses" }],
   },
 
@@ -272,7 +272,7 @@ export const dsMlHub: CategoryHubContent = {
     eyebrow: "Popular Courses",
     heading: "Explore Our [[Industry-Ready]] Courses",
     intro:
-      "Choose from our comprehensive range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
+      "Choose from our range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
     items: RAW_COURSES.map((c) => ({
       title: c.title,
       description: c.description,

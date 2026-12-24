@@ -88,8 +88,8 @@ export default function PlacementsSuccessStoriesCarousel({ contained = false }: 
                         <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full ring-2 ring-orange-200">
                           <Image
                             src={s.src}
-                            alt={`${s.name} — CDPL success story`}
-                            title={`${s.name} — CDPL success story`}
+                            alt={`${s.name} - CDPL success story`}
+                            title={`${s.name} - CDPL success story`}
                             fill
                             sizes="48px"
                             className="object-cover"

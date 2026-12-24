@@ -13,9 +13,9 @@ export const powerBiCourse: CourseContent = {
   sourceName: "Power BI Course Page",
 
   seo: {
-    title: "Comprehensive Power BI Course in Mumbai & Thane | Master Data Analytics with Placement",
+    title: "Power BI Course in Mumbai & Thane | Master Data Analytics with Placement",
     description:
-      "Power BI Course in Mumbai & Thane — master Power BI Desktop, DAX & Service in 20 hours. Job placement assistance and certification.",
+      "Power BI Course in Mumbai & Thane: master Power BI Desktop, DAX & Service in 20 hours. Job placement assistance and certification.",
     keywords: [
       "Power BI Course in Mumbai",
       "Power BI Course in Thane",
@@ -37,7 +37,7 @@ export const powerBiCourse: CourseContent = {
   schema: {
     name: "Master Data Analytics & Visualization with Power BI",
     description:
-      "Enroll in the comprehensive Power BI course. Master DAX, Data Modeling, and Visualization in 20 hours. Get job assistance and global certification.",
+      "Enroll in our Power BI course. Master DAX, Data Modeling, and Visualization in 20 hours. Get job assistance and global certification.",
     duration: "P1M",
     howTo: {
       name: "How to Enroll in CDPL Power BI Course",
@@ -65,7 +65,7 @@ export const powerBiCourse: CourseContent = {
     ],
     h1: "[[Power BI Course]] in Mumbai & Thane with [[Placement]]",
     subtitle:
-      "Is Power BI worth learning? Yes! Master the world's most in-demand business intelligence tool. Learn **how to create dashboards in Power BI** from scratch, master DAX, and use **Power BI Service** to launch your career as a high-paid **Power BI Developer** in Mumbai.",
+      "Is Power BI worth learning? Yes. Master the world's most in-demand business intelligence tool. Learn **how to create dashboards in Power BI** from scratch, master DAX, and use **Power BI Service** to launch your career as a high-paid **Power BI Developer** in Mumbai.",
     description:
       "**Key Skills:** Power BI Desktop, Power BI Service, DAX Calculations, Power Query (M), Data Modeling, and Advanced Visualization, Report Publishing, and Collaboration.",
     ctas: [
@@ -86,7 +86,7 @@ export const powerBiCourse: CourseContent = {
     eyebrow: "Career Potential",
     heading: "Is Power BI in Demand? Explore the Career Growth Stats",
     intro:
-      "The demand for skilled **Power BI Developers** is soaring across Mumbai's corporate landscape. Invest in comprehensive **Power BI training** that supports career growth and high returns.",
+      "The demand for skilled **Power BI Developers** is soaring across Mumbai's corporate landscape. Invest in **Power BI training** that supports career growth and high returns.",
     items: [
       { value: "101,000+", label: "Job Vacancies for BI/Data Analysts in India" },
       { value: "25%", label: "Projected Market Growth (2020-2030)" },
@@ -98,7 +98,7 @@ export const powerBiCourse: CourseContent = {
 
   why: {
     eyebrow: "Program Advantages",
-    heading: "Is Power BI worth learning? Discover the Top Reasons to Join!",
+    heading: "Is Power BI worth learning? Discover the Top Reasons to Join",
     intro:
       "As data-driven decision-making becomes critical, **Power BI is highly in demand** globally. Our **Power BI course** bridge the gap between academic learning and industry demands with a focus on practical, high-quality training in Mumbai & Thane.",
     cards: [
@@ -124,7 +124,7 @@ export const powerBiCourse: CourseContent = {
         icon: "briefcase",
         title: "100% Dedicated Job Assistance",
         description:
-          "Comprehensive career support including resume building, profile optimization (LinkedIn, Naukri), and tailored interview preparation.",
+          "Full career support including resume building, profile optimization (LinkedIn, Naukri), and interview preparation.",
       },
       {
         icon: "clock",
@@ -138,14 +138,14 @@ export const powerBiCourse: CourseContent = {
           "Benefit from a flexible CLASSROOM + ONLINE model with live-streamed sessions and access to all recorded lectures.",
       },
     ],
-    ctas: [{ label: "Start Your Journey Today", kind: "enroll" }],
+    ctas: [{ label: "Start Learning Today", kind: "enroll" }],
   },
 
   curriculum: {
-    eyebrow: "Comprehensive Learning Path",
+    eyebrow: "Full Learning Path",
     heading: "Latest Power BI Course Syllabus 2026-27: From Zero to Expert",
     intro:
-      "Our meticulously designed **Power BI syllabus** covers everything from **Power BI Desktop** setup to **Power BI Service** publishing. Master **Power BI visualizations** and DAX with industry-led modules.",
+      "Our **Power BI syllabus** covers everything from **Power BI Desktop** setup to **Power BI Service** publishing. Master **Power BI visualizations** and DAX with industry-led modules.",
     modules: [
       {
         title: "Introduction to BI Concepts and Power BI",
@@ -268,7 +268,7 @@ export const powerBiCourse: CourseContent = {
         name: "DAX (Data Analysis Expressions)",
         icon: "calculator",
         description:
-          "Deep dive into the formula language used to create custom calculations, measures, and columns for advanced analysis.",
+          "Learn the formula language used to create custom calculations, measures, and columns for advanced analysis.",
       },
       {
         name: "Power Query (M Language)",
@@ -280,7 +280,7 @@ export const powerBiCourse: CourseContent = {
         name: "Data Modeling",
         icon: "puzzle",
         description:
-          "Understand Star/Snowflake schemas, relationships, and cardinality to build robust and efficient data models.",
+          "Understand Star/Snowflake schemas, relationships, and cardinality to build reliable and efficient data models.",
       },
       {
         name: "Advanced Visuals",
@@ -301,7 +301,7 @@ export const powerBiCourse: CourseContent = {
         title: "You Enquire",
         icon: "userCheck",
         description:
-          "Start your journey by requesting the syllabus and a free consultation to understand the program details.",
+          "Start by requesting the syllabus and a free consultation to understand the program details.",
       },
       {
         title: "You Enroll",
@@ -319,7 +319,7 @@ export const powerBiCourse: CourseContent = {
         title: "Projects & Assignments",
         icon: "check",
         description:
-          "Apply your knowledge through real-time projects and assignments, building a robust, industry-ready portfolio.",
+          "Apply your knowledge through real-time projects and assignments, building a strong, industry-ready portfolio.",
       },
       {
         title: "Job Readiness & Placement",
@@ -382,7 +382,7 @@ export const powerBiCourse: CourseContent = {
         meta: "Finance Domain",
         title: "Financial Data Visualization Report",
         description:
-          "Develop a comprehensive financial dashboard to track key performance indicators (KPIs) like revenue, profit margins, and budget variance. Essential for strategic financial planning.",
+          "Develop a financial dashboard to track key performance indicators (KPIs) like revenue, profit margins, and budget variance. Essential for strategic financial planning.",
         tags: ["Financial Analysis", "Power BI", "DAX Measures", "Time Intelligence", "Finance Domain"],
       },
     ],
@@ -400,7 +400,7 @@ export const powerBiCourse: CourseContent = {
     eyebrow: "Target Audience",
     heading: "Who Should Enroll in Our Power BI Training in Mumbai?",
     intro:
-      "**Does Power BI require coding?** Not at all! This course is designed for both technical and non-technical learners across Mumbai & Thane who want to master **business intelligence**.",
+      "**Does Power BI require coding?** Not at all. This course is designed for both technical and non-technical learners across Mumbai & Thane who want to master **business intelligence**.",
     items: [
       {
         icon: "rocket",

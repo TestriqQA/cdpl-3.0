@@ -54,7 +54,7 @@ const REASONS: { title: string; Icon: LucideIcon; points: string[] }[] = [
         Icon: ShieldCheck,
         points: [
             'Regularly updated to reflect trends (Agile, DevOps, AI in Testing)',
-            'Keeps professionals ahead in the evolving testing landscape',
+            'Keeps professionals ahead in the changing testing field',
         ],
     },
 ];
@@ -70,7 +70,7 @@ export default function WhyIstqbSection() {
                     <p className="mt-4 text-lg leading-relaxed text-slate-600">
                         The ISTQB (International Software Testing Qualifications Board) certification is widely
                         recognized as the best in software testing due to its global recognition, structured learning
-                        path, and career-boosting benefits. Here&rsquo;s why it stands out:
+                        path, and career-boosting benefits. Here&rsquo;s why:
                     </p>
                 </header>
 

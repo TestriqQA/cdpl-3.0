@@ -12,9 +12,9 @@ type Step = {
 const steps: Step[] = [
     { icon: UserPlus, title: "Apply & Get Approved", sub: "Tell us about your audience niche. Most decisions within 2–3 business days." },
     { icon: LinkIcon, title: "Grab Your Link", sub: "Get unique referral links for training, events, and CDPL services." },
-    { icon: MousePointerClick, title: "Share Across Channels", sub: "Blog posts, emails, socials, or communities — your call." },
+    { icon: MousePointerClick, title: "Share Across Channels", sub: "Blog posts, emails, socials, or communities: your call." },
     { icon: Receipt, title: "Leads & Conversions", sub: "We nurture leads with high-performing, SEO-backed content." },
-    { icon: WalletMinimal, title: "Earn Recurring Commission", sub: "Get paid monthly. Hit milestones to unlock higher tiers." },
+    { icon: WalletMinimal, title: "Earn Recurring Commission", sub: "Get paid monthly. Hit milestones to reach higher tiers." },
     { icon: CheckCircle2, title: "Grow Together", sub: "Co-branded webinars, case studies, and premium content drops." },
 ];
 

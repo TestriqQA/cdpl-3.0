@@ -46,7 +46,7 @@ export const trainers: Trainer[] = [
         yearsExp: 8,
         skills: ["Python", "Pandas", "Scikit-learn", "EDA", "MLOps"],
         certifications: ["TensorFlow Developer"],
-        bio: "Guides learners to build job-ready ML portfolios with clean EDA, robust baselines, and clear storytelling.",
+        bio: "Guides learners to build job-ready ML portfolios with clean EDA, solid baselines, and clear storytelling.",
     },
     {
         id: "t5",

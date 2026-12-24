@@ -4,7 +4,7 @@ import { SITE_STATS } from "@/lib/site-stats";
 export const ML_PYTHON_FAQS: QA[] = [
     {
         question: "What is the duration of the course?",
-        answer: "Machine Learning Algorithms using Python Programming is a comprehensive 45-hour course. The training is structured across 7 modules with a mix of lectures, hands-on projects, and assessments.",
+        answer: "Machine Learning Algorithms using Python Programming is a 45-hour course. The training is structured across 7 modules with a mix of lectures, hands-on projects, and assessments.",
         category: "Course Details",
     },
     {
@@ -14,7 +14,7 @@ export const ML_PYTHON_FAQS: QA[] = [
     },
     {
         question: "What topics are covered in the curriculum?",
-        answer: "The curriculum covers 7 comprehensive modules: Introduction to Python & ML Foundations, Data Preprocessing, Supervised Learning (Regression), Supervised Learning (Classification), Model Evaluation & Validation, Unsupervised Learning, and Capstone Projects with real-world applications.",
+        answer: "The curriculum covers 7 modules: Introduction to Python & ML Foundations, Data Preprocessing, Supervised Learning (Regression), Supervised Learning (Classification), Model Evaluation & Validation, Unsupervised Learning, and Capstone Projects with real-world applications.",
         category: "Curriculum",
     },
     {
@@ -24,7 +24,7 @@ export const ML_PYTHON_FAQS: QA[] = [
     },
     {
         question: "Can I attend classes online?",
-        answer: "Yes, absolutely! We offer a hybrid learning model where you can attend live sessions either in-classroom or online. All sessions are live streamed, and recordings are available for students who cannot attend live.",
+        answer: "Yes, absolutely. We offer a hybrid learning model where you can attend live sessions either in-classroom or online. All sessions are live streamed, and recordings are available for students who cannot attend live.",
         category: "Learning Format",
     },
     {

@@ -14,7 +14,7 @@ export const aiBootcampCourse: CourseContent = {
   seo: {
     title: "AI-Powered Digital Marketing Bootcamp | CDPL",
     description:
-      "30-hour AI digital marketing bootcamp — ChatGPT for content, AI ad optimization, SEO, SEM & performance marketing with placement assistance. Online & classroom.",
+      "30-hour AI digital marketing bootcamp: ChatGPT for content, AI ad optimization, SEO, SEM & performance marketing with placement assistance. Online & classroom.",
     keywords: [
       "AI digital marketing bootcamp",
       "digital marketing course mumbai",
@@ -90,7 +90,7 @@ export const aiBootcampCourse: CourseContent = {
     extras: [
       {
         kind: "text",
-        title: "Digital Marketing & AI Are Exploding — Secure Your High-Income Career",
+        title: "Digital Marketing & AI Are Exploding: Secure Your High-Income Career",
         text: "Brands across **e-commerce**, **fintech**, **education**, **real estate**, **hospitality**, and **startups** are investing heavily in **performance marketing**, **social media ads**, **SEO**, and **AI-driven marketing automation**. Skilled **digital marketers** who understand funnels, analytics, and AI tools are landing **high-paying roles** as Digital Marketing Specialists, Performance Marketers, Growth Marketers, and Marketing Strategists.",
       },
       {
@@ -104,13 +104,13 @@ export const aiBootcampCourse: CourseContent = {
       },
     ],
     outro: "Ready to be part of this booming industry? Our bootcamp prepares you for high-paying roles in just 30 hours.",
-    ctas: [{ label: "Start Your Journey Today", kind: "enroll" }],
+    ctas: [{ label: "Start Today", kind: "enroll" }],
   },
 
   why: {
     heading: "Why This is the ONLY [[Digital Marketing Program You Need]]",
     intro:
-      "We don't just teach theory; we build **highly skilled Digital Marketers** through an industry-vetted, results-driven methodology that blends **AI-powered digital marketing**, **performance marketing**, **SEO, social media marketing, and PPC advertising** into one career-focused program.",
+      "Beyond teaching theory, we build **highly skilled Digital Marketers** through an industry-vetted, results-driven methodology that blends **AI-powered digital marketing**, **performance marketing**, **SEO, social media marketing, and PPC advertising** into one career-focused program.",
     cards: [
       {
         icon: "zap",
@@ -178,7 +178,7 @@ export const aiBootcampCourse: CourseContent = {
   curriculum: {
     heading: "The 20-Module [[Digital Marketing Curriculum]]",
     intro:
-      "The **20-module blueprint to becoming an AI-powered marketer**. From digital marketing fundamentals, **SEO**, **Google Ads**, **Meta (Facebook & Instagram) Ads**, **WhatsApp & email automation**, to **analytics, GA4, and full-funnel strategy**—this curriculum is designed to transform you into a job-ready **Digital Marketing Specialist** and **Performance Marketer**.",
+      "The **20-module blueprint to becoming an AI-powered marketer**. From digital marketing fundamentals, **SEO**, **Google Ads**, **Meta (Facebook & Instagram) Ads**, **WhatsApp & email automation**, to **analytics, GA4, and full-funnel strategy**, this curriculum is designed to transform you into a job-ready **Digital Marketing Specialist** and **Performance Marketer**.",
     modules: [
       {
         title: "Intro to Digital Marketing & Strategy Building",
@@ -357,7 +357,7 @@ export const aiBootcampCourse: CourseContent = {
         ],
       },
       {
-        title: "ORM – Online Reputation Management",
+        title: "ORM - Online Reputation Management",
         duration: "1.5 hours",
         topics: [
           "Monitoring Brand Mentions",
@@ -469,7 +469,7 @@ export const aiBootcampCourse: CourseContent = {
         logo: "/techstack_logos/grok-logo.svg",
         category: "AI & Content Tools",
         description:
-          "Leverage Grok for real-time insights, market trend analysis, and performance marketing ideas powered by AI.",
+          "Use Grok for real-time insights, market trend analysis, and performance marketing ideas powered by AI.",
       },
       {
         name: "DeepSeek",
@@ -574,7 +574,7 @@ export const aiBootcampCourse: CourseContent = {
     extras: [
       {
         kind: "steps",
-        title: "AI & Digital Marketing Tools Learning Journey",
+        title: "AI & Digital Marketing Tools Learning Path",
         items: [
           {
             title: "Tool Familiarization",
@@ -606,7 +606,7 @@ export const aiBootcampCourse: CourseContent = {
   roadmap: {
     heading: "8 Steps to Your [[Career Transformation]]",
     intro:
-      "From joining the program to landing your dream job – here is the step-by-step roadmap designed to take you from beginner to job-ready digital marketing professional.",
+      "From joining the program to getting hired, here is the step-by-step roadmap designed to take you from beginner to job-ready digital marketing professional.",
     steps: [
       {
         title: "Enrolment & Orientation",
@@ -618,7 +618,7 @@ export const aiBootcampCourse: CourseContent = {
       },
       {
         title: "Advanced Skill Building",
-        description: "Dive deep into SEO, Social Media, Paid Ads, and Email Marketing with hands-on exercises.",
+        description: "Study SEO, Social Media, Paid Ads, and Email Marketing with hands-on exercises.",
       },
       {
         title: "AI Tools Mastery",
@@ -634,7 +634,7 @@ export const aiBootcampCourse: CourseContent = {
           "Optimize your LinkedIn profile, build a resume, and prepare for behavioral and technical interviews.",
       },
       {
-        title: "Unlock Job Opportunities",
+        title: "Access Job Opportunities",
         description: "Get connected with our hiring partners and start attending interviews for relevant roles.",
       },
       {
@@ -643,13 +643,13 @@ export const aiBootcampCourse: CourseContent = {
       },
     ],
     outro: "Join the next cohort and start your transformation.",
-    ctas: [{ label: "Start Your 8-Step Journey Today", kind: "enroll" }],
+    ctas: [{ label: "Start Your 8-Step Path Today", kind: "enroll" }],
   },
 
   projects: {
-    heading: "Build a Portfolio That Gets You Hired — [[Real-World Projects]]",
+    heading: "Build a Portfolio That Gets You Hired: [[Real-World Projects]]",
     intro:
-      "Apply your knowledge to a comprehensive **Capstone Project** and a series of **real-time digital marketing case studies**, ensuring you have a demonstrable portfolio for interviews. These projects are designed to impress hiring managers for roles like **Digital Marketing Executive**, **Performance Marketer**, **SEO Specialist**, and **Social Media Strategist**.",
+      "Apply your knowledge to a **Capstone Project** and a series of **real-time digital marketing case studies**, ensuring you have a demonstrable portfolio for interviews. These projects are designed to impress hiring managers for roles like **Digital Marketing Executive**, **Performance Marketer**, **SEO Specialist**, and **Social Media Strategist**.",
     items: [
       {
         icon: "fileText",
@@ -688,7 +688,7 @@ export const aiBootcampCourse: CourseContent = {
       {
         kind: "text",
         title: "Domain Coverage for Real-World Digital Marketing",
-        text: "Our digital marketing projects span multiple industries, so you learn how to apply **SEO**, **Google Ads**, **Meta (Facebook & Instagram) Ads**, **content marketing**, and **online reputation management** in real business scenarios. This helps you stand out in **digital marketing job interviews** and makes your portfolio relevant to agencies, brands, and startups.",
+        text: "Our digital marketing projects span multiple industries, so you learn how to apply **SEO**, **Google Ads**, **Meta (Facebook & Instagram) Ads**, **content marketing**, and **online reputation management** in real business scenarios. This helps you get noticed in **digital marketing job interviews** and makes your portfolio relevant to agencies, brands, and startups.",
       },
       {
         kind: "list",
@@ -717,7 +717,7 @@ export const aiBootcampCourse: CourseContent = {
             icon: "users",
             title: "Interview-Ready Experience",
             description:
-              "Speak confidently about SEO, Google Ads, Meta Ads, ORM, and AI tools using real project outcomes, not just theory or templates.",
+              "Speak confidently about SEO, Google Ads, Meta Ads, ORM, and AI tools using real project outcomes rather than theory or templates alone.",
           },
           {
             icon: "zap",
@@ -730,7 +730,7 @@ export const aiBootcampCourse: CourseContent = {
       {
         kind: "text",
         title: "Capstone Project: Build a Full Multi-Channel Strategy",
-        text: "In Module 20, you'll bring everything together. Select a real brand or startup, create a comprehensive multi-channel digital marketing strategy, and present your findings to industry experts.",
+        text: "In Module 20, you'll bring everything together. Select a real brand or startup, create a multi-channel digital marketing strategy, and present your findings to industry experts.",
       },
       {
         kind: "list",
@@ -738,7 +738,7 @@ export const aiBootcampCourse: CourseContent = {
       },
       {
         kind: "text",
-        text: "This capstone becomes the centerpiece of your **digital marketing portfolio**, showcasing your ability to plan, execute, and report on **SEO, performance marketing, social media, and automation** in one unified strategy—exactly what recruiters look for when hiring for *digital marketing jobs in India and abroad*. Use this capstone project as a talking point in **interviews, client pitches, and freelance proposals** to win trust and opportunities faster.",
+        text: "This capstone becomes the centerpiece of your **digital marketing portfolio**, showcasing your ability to plan, execute, and report on **SEO, performance marketing, social media, and automation** in one unified strategy, exactly what recruiters look for when hiring for *digital marketing jobs in India and abroad*. Use this capstone project as a talking point in **interviews, client pitches, and freelance proposals** to win trust and opportunities faster.",
       },
     ],
   },
@@ -792,12 +792,12 @@ export const aiBootcampCourse: CourseContent = {
   career: {
     heading: "Your [[Digital Marketing Career Path]]",
     intro:
-      "Unlock high-demand careers in **digital marketing, SEO, performance marketing, social media marketing,** and **digital analytics**. The skills you gain are directly mapped to in-demand **digital marketing jobs in India and abroad**, including agency, in-house, and freelance roles.",
+      "Get into high-demand careers in **digital marketing, SEO, performance marketing, social media marketing,** and **digital analytics**. The skills you gain are directly mapped to in-demand **digital marketing jobs in India and abroad**, including agency, in-house, and freelance roles.",
     rolesTitle: "Job Roles",
     roles: [
       {
         title: "Digital Marketing Strategist",
-        description: "The architect of online success, designing comprehensive marketing strategies.",
+        description: "The architect of online success, designing full marketing strategies.",
       },
       { title: "SEO Specialist", description: "The master of organic traffic and search rankings." },
       { title: "PPC & Google Ads Specialist", description: "The expert in maximizing ROI from paid media campaigns." },
@@ -848,18 +848,18 @@ export const aiBootcampCourse: CourseContent = {
       },
       {
         kind: "text",
-        text: "With the right **digital marketing certification**, you can accelerate your growth into **leadership roles** and stand out in competitive job markets like Mumbai, Bengaluru, Delhi NCR, Pune, and international hubs.",
+        text: "With the right **digital marketing certification**, you can accelerate your growth into **leadership roles** and get noticed in competitive job markets like Mumbai, Bengaluru, Delhi NCR, Pune, and international hubs.",
       },
     ],
     outro:
       "Our **job assistance** helps you build a winning resume, optimize your LinkedIn profile, and prepare for **digital marketing interviews, SEO interviews, and performance marketing roles**.",
-    ctas: [{ label: "Start Your Digital Marketing Career Journey", kind: "enroll" }],
+    ctas: [{ label: "Start Your Digital Marketing Career", kind: "enroll" }],
   },
 
   audience: {
     heading: "Who is Ready to Accelerate [[Their Digital Marketing Career?]]",
     intro:
-      "This digital marketing and AI-powered growth program is meticulously crafted for students, working professionals, entrepreneurs, and freelancers who want to dominate the online space and become high-demand **digital marketing professionals, performance marketers, and growth strategists.**",
+      "This digital marketing and AI-powered growth program is designed for students, working professionals, entrepreneurs, and freelancers who want to dominate the online space and become high-demand **digital marketing professionals, performance marketers, and growth strategists.**",
     items: [
       {
         icon: "users",
@@ -919,7 +919,7 @@ export const aiBootcampCourse: CourseContent = {
             icon: "check",
             title: "Essential",
             points: [
-              "No coding or prior digital marketing experience required – we start from scratch",
+              "No coding or prior digital marketing experience required. We start from scratch",
               "Basic computer literacy and familiarity with using the internet and social media",
               "Laptop/PC with stable internet connection for live sessions and hands-on practice",
             ],
@@ -960,7 +960,7 @@ export const aiBootcampCourse: CourseContent = {
     eyebrow: "Limited Time Offer • Get 20% OFF when you enroll this week!",
     heading: "Ready to Become an [[AI-Powered Digital Marketing Leader?]]",
     intro:
-      "The future of marketing is here. Don't just adapt-lead. Secure your spot in the next cohort and unlock your high-income potential today with a **job-oriented AI digital marketing course** that covers **performance marketing, SEO, social media marketing, marketing automation, and analytics**.",
+      "The future of marketing is here. Adapt early and lead. Secure your spot in the next cohort and build your high-income potential today with a **job-oriented AI digital marketing course** that covers **performance marketing, SEO, social media marketing, marketing automation, and analytics**.",
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Free Curriculum", kind: "syllabus" },

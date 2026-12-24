@@ -16,7 +16,7 @@ export const aiCourse: CourseContent = {
     // the copy says "Master Program" and never "masters" / "post graduate".
     title: "Data Science & AI Master Program (255 Hours) | CDPL",
     description:
-      "255-hour Data Science & AI master program in Mumbai — Python, ML, deep learning, NLP, generative AI & cloud-deployed projects with placement assistance.",
+      "255-hour Data Science & AI master program in Mumbai: Python, ML, deep learning, NLP, generative AI & cloud-deployed projects with placement assistance.",
     keywords: [
       "data science and ai master program",
       "ai and ml master program",
@@ -37,11 +37,11 @@ export const aiCourse: CourseContent = {
       name: "How to Enroll in CDPL AI Master Program",
       description: "A step-by-step guide to enrolling in our 255 hours intensive AI and ML training program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive python, machine learning, and comprehensive AI modules." },
+        { name: "Review Curriculum", text: "Evaluate the python, machine learning, and AI modules." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles!",
+          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles.",
         },
       ],
     },
@@ -78,7 +78,7 @@ export const aiCourse: CourseContent = {
   stats: {
     heading: "Why [[Comprehensive Data Science & AI]]?",
     intro:
-      "Equip yourself for tomorrow’s roles with **Python**, **ML**, **DL**, and **data engineering** foundations—delivered via mentor-led, project-first learning.",
+      "Equip yourself for tomorrow’s roles with **Python**, **ML**, **DL**, and **data engineering** foundations, delivered via mentor-led, project-first learning.",
     items: [
       { value: "25%", label: "Market Growth (2020–2030)", note: "AI adoption accelerating" },
       { value: "1,01,000+", label: "Job Vacancies in India", note: "DA • DS • ML roles" },
@@ -89,14 +89,14 @@ export const aiCourse: CourseContent = {
     ],
     footnote: "*Figures are indicative and vary by location, skills, and industry.",
     outro:
-      "Build a **recruiter-ready portfolio** with dashboards, models, and pipelines—aimed at **Data Analyst**, **Data Scientist**, and **ML Engineer** roles.",
+      "Build a **recruiter-ready portfolio** with dashboards, models, and pipelines, aimed at **Data Analyst**, **Data Scientist**, and **ML Engineer** roles.",
     ctas: [{ label: "Download Syllabus (PDF)", kind: "syllabus" }],
   },
 
   why: {
-    heading: "[[AI and ML Master Program]] – Comprehensive Program Overview",
+    heading: "[[AI and ML Master Program]]: Program Overview",
     intro:
-      "Go end-to-end from **data processing** to **advanced AI deployment**. Build a **job-ready portfolio** in **Python**, **scikit-learn**, **TensorFlow**, **NLP/GenAI**, and **MLOps**—guided by industry experts. The **Data Science & AI Master Program** prepares you for Data Scientist, ML Engineer and Applied AI roles.",
+      "Go end-to-end from **data processing** to **advanced AI deployment**. Build a **job-ready portfolio** in **Python**, **scikit-learn**, **TensorFlow**, **NLP/GenAI**, and **MLOps**, guided by industry experts. The **Data Science & AI Master Program** prepares you for Data Scientist, ML Engineer and Applied AI roles.",
     cards: [
       {
         icon: "layers",
@@ -161,7 +161,7 @@ export const aiCourse: CourseContent = {
   curriculum: {
     heading: "12-Module [[Curriculum]]",
     intro:
-      "An industry-aligned path spanning SQL & BI to Python, Statistics, ML, R, and modern GenAI-with real projects that recruiters can run and trust.",
+      "An industry-aligned path spanning SQL & BI to Python, Statistics, ML, R, and modern GenAI, with real projects that recruiters can run and trust.",
     modules: [
       {
         title: "DBMS using MySQL",
@@ -304,7 +304,7 @@ export const aiCourse: CourseContent = {
           "Sales forecasting",
           "Fraud detection",
           "Hospital resource forecasting",
-          "HR attrition analytics—plus portfolio-ready deliverables.",
+          "HR attrition analytics, plus portfolio-ready deliverables.",
         ],
       },
     ],
@@ -318,7 +318,7 @@ export const aiCourse: CourseContent = {
   tools: {
     heading: "[[Tools]] & [[Technologies]] You’ll Master",
     intro:
-      "Build **production-grade pipelines**, dashboards, and **deployed ML systems** with industry-standard tools—from **Python/R/SQL** to **TensorFlow/PyTorch** and **AWS SageMaker**.",
+      "Build **production-grade pipelines**, dashboards, and **deployed ML systems** with industry-standard tools, from **Python/R/SQL** to **TensorFlow/PyTorch** and **AWS SageMaker**.",
     items: [
       {
         name: "Python",
@@ -390,7 +390,7 @@ export const aiCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Learn from anywhere. Your journey to a DS & AI career starts here.",
+    outro: "Learn from anywhere. Your DS & AI career starts here.",
     ctas: [
       { label: "Get Personalized Roadmap", kind: "careerSession", ariaLabel: "Get personalized DS & AI roadmap guidance" },
     ],
@@ -445,7 +445,7 @@ export const aiCourse: CourseContent = {
       },
     ],
     outro:
-      "These **industry-aligned projects** emphasize reproducibility, evaluation, and clean architecture—ideal for **Data Scientist**, **ML Engineer**, and **Applied AI** roles. Scope varies by dataset, domain, and pace.",
+      "These **industry-aligned projects** emphasize reproducibility, evaluation, and clean architecture, ideal for **Data Scientist**, **ML Engineer**, and **Applied AI** roles. Scope varies by dataset, domain, and pace.",
     ctas: [{ label: "Download Full Project List", kind: "syllabus" }],
   },
 
@@ -467,20 +467,20 @@ export const aiCourse: CourseContent = {
   },
 
   audience: {
-    heading: "Who Is This [[Course For]] – AI and ML Master Program",
+    heading: "Who Is This [[Course For]]: AI and ML Master Program",
     intro:
-      "Whether you're a **beginner**, **analyst**, or an experienced **professional**, this **AI and ML master program** helps you build a recruiter-ready portfolio in **Data Science** & **AI**.",
+      "For **beginners**, **analysts**, and experienced **professionals**, this **AI and ML master program** helps you build a recruiter-ready portfolio in **Data Science** & **AI**.",
     items: [
       {
         icon: "graduationCap",
         title: "Students & Fresh Graduates",
-        description: "Start strong with Python, statistics, ML/DL foundations, and portfolio projects to stand out in interviews.",
+        description: "Start strong with Python, statistics, ML/DL foundations, and portfolio projects to do well in interviews.",
         points: ["Zero-to-job-ready path", "Mentor feedback & reviews"],
       },
       {
         icon: "briefcase",
         title: "Working Professionals",
-        description: "Upskill to lead AI/ML initiatives—learn experimentation, MLOps, and stakeholder storytelling.",
+        description: "Upskill to lead AI/ML initiatives: learn experimentation, MLOps, and stakeholder storytelling.",
         points: ["Impact metrics & dashboards", "Deployment checklists"],
       },
       {
@@ -507,14 +507,14 @@ export const aiCourse: CourseContent = {
   faq: {
     heading: "Frequently Asked [[Questions]]",
     intro:
-      "Everything about our **Comprehensive Data Science & AI** program—curriculum, tools, projects, timelines, certification, and **career support**.",
+      "Everything about our **Comprehensive Data Science & AI** program: curriculum, tools, projects, timelines, certification, and **career support**.",
     items: AI_FAQS,
   },
 
   cta: {
     heading: "Ready to Master [[Data Science & AI]]?",
     intro:
-      "Enroll in our **Data Science & AI Master Program** for **global certification**, **job assistance**, and a **portfolio-first** curriculum in Python, ML, Deep Learning, NLP/GenAI, and MLOps. Start your journey today.",
+      "Enroll in our **Data Science & AI Master Program** for **global certification**, **job assistance**, and a **portfolio-first** curriculum in Python, ML, Deep Learning, NLP/GenAI, and MLOps. Start today.",
     actions: [
       { label: "Apply Now", kind: "enroll", ariaLabel: "Apply Now" },
       { label: "Download Syllabus", kind: "syllabus", ariaLabel: "Download the Data Science & AI syllabus" },
@@ -528,7 +528,7 @@ export const aiCourse: CourseContent = {
     footnotes: [
       { icon: "calendar", text: "Flexible schedules" },
       { icon: "users", text: "Mentor support" },
-      { icon: "clock", text: "Seats are limited—secure yours today." },
+      { icon: "clock", text: "Seats are limited. Secure yours today." },
     ],
   },
 };

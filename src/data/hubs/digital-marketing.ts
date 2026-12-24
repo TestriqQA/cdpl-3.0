@@ -44,14 +44,14 @@ const RAW_COURSES: RawCourse[] = [
         link: '/courses/digital-marketing-courses/digital-marketing-course',
         titleAttribute: 'Digital Marketing and Analytics Course',
         icon: 'Smartphone',
-        features: ['Holistic Strategy & Planning', 'Advanced Analytics & Attribution', 'Multi-Channel Campaigns', 'Portfolio & Freelance Readiness'],
+        features: ['Strategy & Planning', 'Advanced Analytics & Attribution', 'Multi-Channel Campaigns', 'Portfolio & Freelance Readiness'],
         syllabusLink: 'https://www.cinutedigital.com/downloads/ai-driven-digital-marketing-&-analytics.pdf',
     },
     {
         id: 25,
         title: 'Digital Marketing and AI (For Business Owners)',
         category: 'Digital Marketing',
-        description: 'Leverage AI to grow your business faster and cheaper – no agency needed. Perfect for founders, CEOs & solopreneurs.',
+        description: 'Use AI to grow your business faster and cheaper, with no agency needed. Perfect for founders, CEOs & solopreneurs.',
         duration: '50 Hours',
         students: '',
         level: 'Beginner',
@@ -98,7 +98,7 @@ export const digitalMarketingHub: CategoryHubContent = {
   hero: {
     breadcrumb: "Digital Marketing",
     badges: [
-      { icon: "sparkles", text: "India's comprehensive Digital Marketing Training Institute" },
+      { icon: "sparkles", text: "Digital Marketing Training Institute in India" },
       { icon: "users", text: "{studentsPlaced} Students Placed" },
       { icon: "star", text: "{rating} Student Rating" },
       { icon: "award", text: "Industry-Led Expert Mentors" },
@@ -192,7 +192,7 @@ export const digitalMarketingHub: CategoryHubContent = {
         course: "/courses/digital-marketing-courses/ai-in-digital-marketing",
       },
     ],
-    outro: "Ready to level up? Start running performance-driven marketing campaigns today.",
+    outro: "Start running performance-driven marketing campaigns today.",
     ctas: [{ label: "Explore Digital Marketing Courses", kind: "scroll", href: "courses" }],
   },
 
@@ -200,7 +200,7 @@ export const digitalMarketingHub: CategoryHubContent = {
     eyebrow: "Popular Courses",
     heading: "Explore Our [[Industry-Ready]] Courses",
     intro:
-      "Choose from our comprehensive range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
+      "Choose from our range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
     items: RAW_COURSES.map((c) => ({
       title: c.title,
       description: c.description,
@@ -338,7 +338,7 @@ export const digitalMarketingHub: CategoryHubContent = {
         salaryRange: "₹10-18 LPA",
         skills: ["Strategy", "Analytics", "Team Leadership", "Budgeting"],
         responsibilities: [
-          "Develop comprehensive digital marketing strategies",
+          "Develop full digital marketing strategies",
           "Lead and mentor digital marketing teams",
           "Manage marketing budgets and allocate resources",
           "Oversee all digital channels and performance metrics",
@@ -365,12 +365,12 @@ export const digitalMarketingHub: CategoryHubContent = {
       {
         question: "What is Digital Marketing and why should I learn it?",
         answer:
-          "Digital marketing is the practice of promoting products and brands through online channels — SEO, SEM (Google Ads), social media, email, content and analytics. Learning digital marketing equips you with in-demand skills to drive website traffic, generate leads, and grow revenue. With businesses prioritizing online customer acquisition, skilled marketers see strong career growth and freelance opportunities.",
+          "Digital marketing is the practice of promoting products and brands through online channels: SEO, SEM (Google Ads), social media, email, content and analytics. Learning digital marketing equips you with in-demand skills to drive website traffic, generate leads, and grow revenue. With businesses prioritizing online customer acquisition, skilled marketers see strong career growth and freelance opportunities.",
       },
       {
         question: "Do I need technical or coding experience to learn Digital Marketing?",
         answer:
-          "No — most digital marketing roles don't require deep coding. Our course teaches practical tools and workflows: keyword research, Google Ads setup, Meta Ads, GA4 tracking, marketing automation and content strategy. Basic comfort with spreadsheets and analytics is helpful; we cover any technical gaps with step-by-step labs.",
+          "No. Most digital marketing roles don't require deep coding. Our course teaches practical tools and workflows: keyword research, Google Ads setup, Meta Ads, GA4 tracking, marketing automation and content strategy. Basic comfort with spreadsheets and analytics is helpful; we cover any technical gaps with step-by-step labs.",
       },
       {
         question: "How long does the Digital Marketing course take to complete?",

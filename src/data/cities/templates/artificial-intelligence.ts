@@ -11,8 +11,8 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
   courseName: "Artificial Intelligence",
   heroImage: "/images/ai-hero-{{citySlug}}.jpg",
   metadata: {
-    title: "Artificial Intelligence Course in {{city}} | Comprehensive AI Training",
-    description: "Join the comprehensive Artificial Intelligence course in {{city}}. Learn Machine Learning, Deep Learning, NLP, and more from industry experts. placement assistance in {{city}}.",
+    title: "Artificial Intelligence Course in {{city}} | Complete AI Training",
+    description: "Join the complete Artificial Intelligence course in {{city}}. Learn Machine Learning, Deep Learning, NLP, and more from industry experts. placement assistance in {{city}}.",
     keywords: "artificial intelligence course {{citySlug}}, ai training {{citySlug}}, machine learning course {{citySlug}}, deep learning course, nlp course {{citySlug}}, ai certification {{citySlug}}",
   },
   specializations: [
@@ -30,8 +30,8 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
   ],
   heroContent: {
     title: "Become an AI Expert in {{city}}",
-    subtitle: "India's comprehensive AI Course for Tech Professionals",
-    description: "Unlock your potential with our comprehensive Artificial Intelligence course in {{city}}. Gain hands-on experience with real-world projects and become a certified AI engineer.",
+    subtitle: "India's complete AI Course for Tech Professionals",
+    description: "Build your skills with our Artificial Intelligence course in {{city}}. Gain hands-on experience with real-world projects and become a certified AI engineer.",
     certifications: [
       "Certified AI Professional",
       "IBM Certified AI Engineer",
@@ -54,7 +54,7 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
         icon: "Zap",
         trending: true,
         name: "Prompt Engineering with Generative AI",
-        description: "Master Prompt Engineering with Generative AI! Craft perfect prompts for ChatGPT, Gemini, Claude & LLMs. Boost output quality, automate tasks & build AI agents. Hands-on projects. Enroll now!",
+        description: "Master Prompt Engineering with Generative AI. Craft perfect prompts for ChatGPT, Gemini, Claude & LLMs. Boost output quality, automate tasks & build AI agents. Hands-on projects. Enroll now.",
         topics: ["Prompt Engineering Mastery", "Generative AI Prompts", "LLM Prompt Techniques"],
         link: "/courses/artificial-intelligence-courses/prompt-engineering-course",
       },
@@ -116,7 +116,7 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
   },
   whyChooseContent: {
     title: "Why Choose Our AI Course in {{city}}?",
-    subtitle: "The most comprehensive and career-focused AI training program.",
+    subtitle: "The most complete and career-focused AI training program.",
     reasons: [
       {
         icon: "GraduationCap",
@@ -225,9 +225,9 @@ export const artificialIntelligenceTemplate: CityCourseTemplate = {
     ],
   },
   ctaContent: {
-    title: "Ready to Start Your AI Journey in {location_name}?",
+    title: "Ready to Start Learning AI in {location_name}?",
     description: "Download the free brochure to learn more about the curriculum, fees, and schedule.",
-    subtitle: "Enroll now and get a 20% early bird discount!",
+    subtitle: "Enroll now and get a 20% early bird discount.",
     benefits: ["Free Demo Class", "EMI Options Available", "Dedicated Career Coach"],
     contactInfo: {
       phone: "+91 84889 88984",

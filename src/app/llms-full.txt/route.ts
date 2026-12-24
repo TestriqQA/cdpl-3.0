@@ -166,7 +166,7 @@ CDPL publishes a small set of local course pages for learners in Mumbai, Mira Ro
 ## AI / LLM Endpoints
 For AI agents and language models indexing CDPL:
 - **[/llms.txt](https://www.cinutedigital.com/llms.txt)** (this file): short curated index of CDPL pages, contact details, course catalog and key resources.
-- **[/llms-full.txt](https://www.cinutedigital.com/llms-full.txt)**: the full text — same curated frame plus rich service descriptions, featured event recaps, 25 per-course FAQ collections, an events FAQ, and every published blog post's body flattened to plain markdown. Cached for 1 hour at the edge. Use this when you need the complete CDPL knowledge base in a single fetch.
+- **[/llms-full.txt](https://www.cinutedigital.com/llms-full.txt)**: the full text, with the same curated frame plus rich service descriptions, featured event recaps, 25 per-course FAQ collections, an events FAQ, and every published blog post's body flattened to plain markdown. Cached for 1 hour at the edge. Use this when you need the complete CDPL knowledge base in a single fetch.
 
 ## Social Profiles
 - LinkedIn: https://www.linkedin.com/company/cinute-digital/
@@ -287,7 +287,7 @@ function renderCourseFaqsSection(): string {
             if (rendered) categoryBlocks.push(rendered)
         }
         if (categoryBlocks.length === 0) continue
-        sections.push(`## Course FAQs — ${category.name}`, ...categoryBlocks)
+        sections.push(`## Course FAQs: ${category.name}`, ...categoryBlocks)
     }
     return sections.length === 0 ? '' : `\n${sections.join('\n\n')}\n`
 }
@@ -406,7 +406,7 @@ async function renderEventsSection(): Promise<string> {
             lines.push('', '**Key Takeaways:**')
             for (const t of event.keyTakeaways) {
                 if (!t.title || !t.description) continue
-                lines.push(`- **${t.title.trim()}** — ${t.description.trim()}`)
+                lines.push(`- **${t.title.trim()}**: ${t.description.trim()}`)
             }
         }
 
@@ -423,7 +423,7 @@ async function renderEventsSection(): Promise<string> {
 // BLG-122 enhancement v2 — Events FAQ from PAST_EVENTS_FAQS.
 function renderEventsFaqSection(): string {
     if (PAST_EVENTS_FAQS.length === 0) return ''
-    const parts: string[] = ['', '## Events — FAQ', '']
+    const parts: string[] = ['', '## Events FAQ', '']
     for (const faq of PAST_EVENTS_FAQS) {
         const q = faq.question?.trim()
         const a = faq.answer?.trim()

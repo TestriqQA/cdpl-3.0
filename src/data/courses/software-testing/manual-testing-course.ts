@@ -15,7 +15,7 @@ export const manualTestingCourse: CourseContent = {
   seo: {
     title: "Manual Testing Course with Placement | QA Training Mumbai",
     description:
-      "Master Manual Testing in 12 weeks. ISTQB prep, live projects, Jira & Agile training. Online & classroom batches. Enroll now!",
+      "Master Manual Testing in 12 weeks. ISTQB prep, live projects, Jira & Agile training. Online & classroom batches. Enroll now.",
     keywords: [
       "manual testing course",
       "qa testing course",
@@ -40,7 +40,7 @@ export const manualTestingCourse: CourseContent = {
   schema: {
     name: "Manual Testing Course with Placement Support",
     description:
-      "Comprehensive 12-week Manual Testing and QA training program covering SDLC, STLC, test case design, Jira, Agile, API testing, and ISTQB preparation. Includes hands-on projects and placement assistance.",
+      "Full 12-week Manual Testing and QA training program covering SDLC, STLC, test case design, Jira, Agile, API testing, and ISTQB preparation. Includes hands-on projects and placement assistance.",
     duration: "P12W",
     howTo: {
       name: "How to Enroll in CDPL Manual Testing Course",
@@ -49,7 +49,7 @@ export const manualTestingCourse: CourseContent = {
         { name: "Browse Courses", text: "Select the Manual Testing specialized module." },
         { name: "Review Syllabus", text: "Check the ISTQB aligned syllabus, Jira, and Agile methodologies." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Attend live classes, perform bug hunting, and get certified!" },
+        { name: "Start Learning", text: "Attend live classes, perform bug hunting, and get certified." },
       ],
     },
   },
@@ -61,9 +61,9 @@ export const manualTestingCourse: CourseContent = {
       { icon: "shieldCheck", text: "ISTQB Foundation Aligned" },
       { icon: "briefcase", text: "Job-Oriented" },
     ],
-    h1: "[[Manual Testing Course]] with Placement – Launch Your QA Career in 12 Weeks",
+    h1: "[[Manual Testing Course]] with Placement: Launch Your QA Career in 12 Weeks",
     subtitle:
-      "Break into software quality assurance with Cinute Digital's comprehensive manual testing course—no coding background needed. Master test case design, defect tracking, **ISTQB preparation**, and real-world **QA workflows** to land your first testing role in Mumbai, Pune, or across India.",
+      "Break into software quality assurance with Cinute Digital's manual testing course, with no coding background needed. Master test case design, defect tracking, **ISTQB preparation**, and real-world **QA workflows** to land your first testing role in Mumbai, Pune, or across India.",
     description:
       "Join India's leading **Manual Testing Course** with a thriving alumni community. Master **test case design, defect tracking, Jira, Agile workflows**, and **ISTQB Foundation preparation**. Available in **online** and **classroom modes** (Mumbai, Thane) with **placement support**.",
     ctas: [
@@ -106,14 +106,14 @@ export const manualTestingCourse: CourseContent = {
       {
         icon: "trendingUp",
         title: "Consistent Hiring Across Industries",
-        description: "Every product—fintech, e-commerce, healthcare, SaaS—needs reliable QA to ship confidently.",
+        description: "Every product (fintech, e-commerce, healthcare, SaaS) needs reliable QA to ship confidently.",
         points: ["Work with web, mobile, and API layers", "Join Agile/Scrum teams from day one", "Real impact on release quality"],
       },
       {
         icon: "target",
         title: "No Coding Prerequisite",
         description:
-          "Manual testing builds analytical thinking, test design, and defect reporting—no prior programming needed.",
+          "Manual testing builds analytical thinking, test design, and defect reporting, with no prior programming needed.",
         points: ["Test case writing & boundary analysis", "Bug tracking (Jira) & reporting", "Collaboration with Dev & Product"],
       },
       {
@@ -126,21 +126,21 @@ export const manualTestingCourse: CourseContent = {
       {
         icon: "award",
         title: "ISTQB/Global Certification",
-        description: "Stand out with internationally recognized QA credentials and standardized testing knowledge.",
+        description: "Strengthen your profile with internationally recognized QA credentials and standardized testing knowledge.",
         points: ["Syllabus-aligned training", "Exam strategy & practice sets", "Credibility with recruiters"],
       },
       {
         icon: "book",
         title: "Gateway to Automation",
         description:
-          "Manual first, automation next—transition smoothly to Selenium, Cypress, and API test frameworks.",
+          "Manual first, automation next: transition smoothly to Selenium, Cypress, and API test frameworks.",
         points: ["Strong fundamentals = easier automation", "Data-driven testing mindset", "Bridges into SDET roles"],
       },
       {
         icon: "shield",
         title: "Recession-Resilient Skill",
         description:
-          "Quality is non-negotiable: companies prioritize user experience, security, and reliability—always.",
+          "Quality is non-negotiable: companies prioritize user experience, security, and reliability, always.",
         points: ["Critical for regulated domains", "Reduces production incidents", "Protects brand & retention"],
       },
     ],
@@ -149,7 +149,7 @@ export const manualTestingCourse: CourseContent = {
   curriculum: {
     heading: "What You'll Learn: [[Complete Manual Testing Curriculum]]",
     intro:
-      "Comprehensive **12-week program** covering **SDLC**, **STLC**, **test design**, **Jira**, **Agile**, **API testing**, and **real-world QA projects**.",
+      "A full **12-week program** covering **SDLC**, **STLC**, **test design**, **Jira**, **Agile**, **API testing**, and **real-world QA projects**.",
     modules: [
       {
         title: "Software Testing Fundamentals",
@@ -262,7 +262,7 @@ export const manualTestingCourse: CourseContent = {
   tools: {
     heading: "Tools You’ll Master in Our [[QA Certification Course]]",
     intro:
-      "Learn industry-standard **software testing tools** used by top product teams — from **agile test management** and **API testing** to **UI automation**, **performance testing**, and **continuous integration**.",
+      "Learn industry-standard **software testing tools** used by top product teams, from **agile test management** and **API testing** to **UI automation**, **performance testing**, and **continuous integration**.",
     items: [
       {
         name: "Jira",
@@ -298,7 +298,7 @@ export const manualTestingCourse: CourseContent = {
         name: "REST Assured",
         icon: "testTube",
         category: "API & Automation",
-        description: "Write robust API assertions in code for CI-ready test pipelines.",
+        description: "Write API assertions in code for CI-ready test pipelines.",
       },
       {
         name: "Selenium WebDriver",
@@ -445,7 +445,7 @@ export const manualTestingCourse: CourseContent = {
     ],
     outro: "Includes **300+ practice questions** and **10+ interview drills**.",
     ctas: [
-      { label: "Start Your QA Journey", kind: "enroll" },
+      { label: "Start Your QA Career", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus" },
     ],
   },
@@ -559,18 +559,18 @@ export const manualTestingCourse: CourseContent = {
         kind: "list",
         title: "City-Wise Salary Bands",
         items: [
-          "**Bengaluru** — ₹6–11 LPA",
-          "**Hyderabad** — ₹5.5–10 LPA",
-          "**Pune** — ₹5–9.5 LPA",
-          "**Gurugram** — ₹5–9 LPA",
-          "**Chennai** — ₹4.8–9 LPA",
-          "**Mumbai** — ₹5–9.5 LPA",
+          "**Bengaluru**: ₹6–11 LPA",
+          "**Hyderabad**: ₹5.5–10 LPA",
+          "**Pune**: ₹5–9.5 LPA",
+          "**Gurugram**: ₹5–9 LPA",
+          "**Chennai**: ₹4.8–9 LPA",
+          "**Mumbai**: ₹5–9.5 LPA",
         ],
       },
       {
         kind: "text",
         title: "Placement Support",
-        text: "Get end-to-end **career services** — resume building, mock interviews, job referrals, and continuous recruiter feedback to help you secure **high-paying software testing jobs**.",
+        text: "Get end-to-end **career services**: resume building, mock interviews, job referrals, and continuous recruiter feedback to help you secure **high-paying software testing jobs**.",
       },
       {
         kind: "cards",

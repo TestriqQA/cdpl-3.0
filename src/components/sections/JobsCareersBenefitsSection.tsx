@@ -30,7 +30,7 @@ export default function JobsCareersBenefitsSection() {
             { title: "Mentor ecosystem", desc: "Access to expert mentors & hiring partners across QA, Data, Full-Stack, and DevOps.", icon: Users, seoId: "mentor-ecosystem" },
             { title: "Hybrid flexibility", desc: "Collaborative in-office rhythms with remote-friendly space for deep work when it matters.", icon: Laptop, seoId: "hybrid-flexibility" },
             { title: "Learning budget", desc: "Courses, books, conferences, grow your craft with a dedicated L&D stipend and peer reviews.", icon: BookOpenCheck, seoId: "learning-budget" },
-            { title: "Competitive comp", desc: "We pay for impact and potential. ESOPs available for critical, high-leverage roles.", icon: Coins, seoId: "competitive-comp" },
+            { title: "Competitive comp", desc: "We pay for impact and potential. ESOPs available for critical, high-value roles.", icon: Coins, seoId: "competitive-comp" },
         ],
         []
     );

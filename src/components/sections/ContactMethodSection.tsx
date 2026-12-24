@@ -52,7 +52,7 @@ export function ContactMethodsSection() {
     },
     {
       title: "Corporate Training",
-      desc: "Upskill your team in Software Testing, Data Science, AI & Full-Stack. Tailored curriculum & labs.",
+      desc: "Upskill your team in Software Testing, Data Science, AI & Full-Stack. Custom curriculum & labs.",
       cta: "Enquire for Teams",
       href: "/services/corporate-training",
       target: "_blank",
@@ -72,7 +72,7 @@ export function ContactMethodsSection() {
     },
     {
       title: "Book 1:1 Counseling",
-      desc: "Personalized guidance on career paths, job roles, and the comprehensive course fit for your goals.",
+      desc: "Personalized guidance on career paths, job roles, and the course fit for your goals.",
       cta: "Book a Free Slot",
       href: "https://calendar.app.google/tvh9dsXZsX9BujRR8",
       target: "_blank",

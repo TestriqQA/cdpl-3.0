@@ -79,7 +79,7 @@ export async function generateMetadata(
     : `Join CDPL's ${service.title} training program. Industry-expert led courses with placement support. Master usage with real-world projects.`;
 
   return generateSEOMetadata({
-    title: `${service.title} — Training Programs & Solutions | CDPL`,
+    title: `${service.title}: Training Programs & Solutions | CDPL`,
     description: finalDescription,
     keywords,
     url: `/services/${slug}`,

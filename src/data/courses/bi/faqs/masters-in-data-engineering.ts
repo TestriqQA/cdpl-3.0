@@ -4,7 +4,7 @@ import { SITE_STATS } from "@/lib/site-stats";
 export const DATA_ENGINEERING_MASTERS_FAQS: QA[] = [
     {
         question: "Why is Cinute Digital the comprehensive institute for data analytics with placement?",
-        answer: "We offer India's only comprehensive Masters in Data Engineering that combines BI Data Analyst skills with core Big Data Engineering (Hadoop/Spark), ensuring you are ready for high-paying Software Engineer Jobs in Mumbai.",
+        answer: "We offer India's only full Masters in Data Engineering that combines BI Data Analyst skills with core Big Data Engineering (Hadoop/Spark), ensuring you are ready for high-paying Software Engineer Jobs in Mumbai.",
         category: "General",
     },
     {
@@ -19,7 +19,7 @@ export const DATA_ENGINEERING_MASTERS_FAQS: QA[] = [
     },
     {
         question: "Is this suitable for a SQL Data Analyst wanting to become a Data Engineer?",
-        answer: "Absolutely. This is the perfect upgrade path. You leverage your existing SQL Analytics skills and add Big Data (Spark/Databricks) and Cloud Engineering to your profile.",
+        answer: "Absolutely. This is the perfect upgrade path. You use your existing SQL Analytics skills and add Big Data (Spark/Databricks) and Cloud Engineering to your profile.",
         category: "Career",
     },
     {

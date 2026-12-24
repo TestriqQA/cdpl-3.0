@@ -19,7 +19,7 @@ import { ACTD_FAQS } from "@/data/faqs/actd-certification";
 export const metadata: Metadata = generateStaticPageMetadata({
   title: "ACTD Certification Training | Agile, Cloud & TDD | CDPL",
   description:
-    "Master Agile methodologies, cloud technologies & Test-Driven Development with CDPL's ACTD certification — hands-on projects, industry mentors & recognized credential.",
+    "Master Agile methodologies, cloud technologies & Test-Driven Development with CDPL's ACTD certification: hands-on projects, industry mentors & recognized credential.",
   keywords: [
     "ACTD certification",
     "agile certification",
@@ -47,7 +47,7 @@ export default function ACTDCertificationTrainingPage() {
   /* ---------- JSON-LD ---------- */
   const courseData = {
     name: "ACTD Certification Training - Agile, Cloud & Test-Driven Development",
-    description: "Comprehensive certification program covering Agile testing methodologies, cloud-based testing strategies, and test-driven development practices.",
+    description: "Certification program covering Agile testing methodologies, cloud-based testing strategies, and test-driven development practices.",
     slug: "actd-certification-training",
     url: "/actd-certification",
     image: "/og-images/actd-certification.webp",
@@ -72,7 +72,7 @@ export default function ACTDCertificationTrainingPage() {
     howToSteps: [
       { name: "Track Selection", text: "Choose your specialization in Agile, Cloud, or Test-Driven Development." },
       { name: "Hands-on Labs", text: "Complete the 10-week intensive curriculum with practical scenario tasks." },
-      { name: "Portfolio Building", text: "Develop a comprehensive project portfolio reviewed by industry mentors." },
+      { name: "Portfolio Building", text: "Develop a full project portfolio reviewed by industry mentors." },
       { name: "Milestone Assessment", text: "Pass the readiness metrics and assessment patterns." },
       { name: "Certification", text: "Successfully complete the proctored exam to earn your ACTD certification." }
     ],

@@ -11,7 +11,7 @@ export const CAREERS_FAQS: CareersFaq[] = [
   {
     category: "Working at CDPL",
     question: "What is it like to work at CDPL?",
-    answer: "CDPL offers a fast-paced, product-led environment where innovation and student success are our top priorities. We value ownership, transparency, and continuous learning.",
+    answer: "CDPL offers a fast-moving, product-led environment where innovation and student success are our top priorities. We value ownership, transparency, and continuous learning.",
   },
   {
     category: "Working at CDPL",

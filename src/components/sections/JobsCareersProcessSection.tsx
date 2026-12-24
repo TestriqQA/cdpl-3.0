@@ -18,7 +18,7 @@ const STEPS: { title: string; desc: string; icon: LucideIcon }[] = [
     { title: "Apply", desc: "Send your resume or portfolio. A short form is okay.", icon: FileText },
     { title: "Intro call", desc: "30 minutes on role fit, expectations and timelines.", icon: Video },
     { title: "Craft exercise", desc: "A practical task based on real CDPL work.", icon: PenTool },
-    { title: "Panel", desc: "A deep dive with the Engineering, Product or Success team.", icon: Users },
+    { title: "Panel", desc: "A detailed discussion with the Engineering, Product or Success team.", icon: Users },
     { title: "Offer", desc: "We move fast and keep every decision transparent.", icon: BadgeCheck },
 ];
 

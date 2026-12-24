@@ -24,7 +24,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
   ],
   metadata: {
     title: "Software Testing Course in {{city}} | CDPL",
-    description: "Comprehensive software testing course in {{city}}. Learn manual testing, automation, performance testing with industry experts. job placement support.",
+    description: "Complete software testing course in {{city}}. Learn manual testing, automation, performance testing with industry experts. job placement support.",
     keywords: "software testing course {{cityLower}}, qa testing training {{cityLower}}, automation testing course, manual testing course, testing certification {{cityLower}}, qa course maharashtra",
   },
   courseDetails: {
@@ -37,7 +37,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
   heroContent: {
     title: "Master Software Testing in {{city}}",
     subtitle: "Industry-Recognized QA Testing Course",
-    description: "Learn comprehensive software testing skills from industry experts in {{city}}. Master manual testing, automation, performance testing, and quality assurance to launch your career in tech.",
+    description: "Learn software testing skills from industry experts in {{city}}. Master manual testing, automation, performance testing, and quality assurance to launch your career in tech.",
     certifications: ["ISTQB Certification Ready", "Industry-Recognized", "Hands-on Projects"],
     stats: [
       { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
@@ -49,14 +49,14 @@ export const softwareTestingTemplate: CityCourseTemplate = {
   },
   courseOverviewContent: {
     title: "Course Modules",
-    description: "Comprehensive modules covering all aspects of software testing",
+    description: "Modules covering all aspects of software testing",
     subtitle: "Learn industry-relevant skills with hands-on projects and real-world scenarios.",
     modules: [
       {
         icon: "CheckCircle",
         trending: true,
         name: "Manual Software Testing",
-        description: "Master core testing fundamentals—techniques, plans, and defect workflows used in real projects.",
+        description: "Master core testing fundamentals: techniques, plans, and defect workflows used in real projects.",
         topics: [
           "Test Case & Scenario Design",
           "Functional vs. Non-Functional Testing",
@@ -82,7 +82,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
         icon: "BookOpen",
         trending: false,
         name: "Database Management System using MySQL",
-        description: "Query and validate data with SQL—ensure integrity, performance, and clean test datasets.",
+        description: "Query and validate data with SQL: ensure integrity, performance, and clean test datasets.",
         topics: [
           "SQL CRUD, Joins & Subqueries",
           "Constraints, Keys & Transactions",
@@ -95,7 +95,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
         icon: "Gauge",
         trending: false,
         name: "ETL Testing Course",
-        description: "Validate data pipelines—ensure accurate extraction, transformation, and loading across systems.",
+        description: "Validate data pipelines: ensure accurate extraction, transformation, and loading across systems.",
         topics: [
           "Source-to-Target Mapping",
           "Data Quality & Reconciliation",
@@ -108,7 +108,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
         icon: "Shield",
         trending: true,
         name: "Advanced Software Testing",
-        description: "Go beyond the basics—build strategies, manage risk, and measure quality with actionable metrics.",
+        description: "Go beyond the basics: build strategies, manage risk, and measure quality with actionable metrics.",
         topics: [
           "Test Strategy & Risk-Based Testing",
           "Traceability & Coverage Techniques",
@@ -121,7 +121,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
         icon: "Smartphone",
         trending: true,
         name: "Advanced Automation Testing",
-        description: "Engineer robust automation—framework design, CI/CD, parallel runs, and rock-solid reporting.",
+        description: "Build reliable automation: framework design, CI/CD, parallel runs, and solid reporting.",
         topics: [
           "Framework Design (POM/Modular)",
           "Selenium/WebDriver Best Practices",
@@ -133,7 +133,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
       {
         icon: "Gauge",
         trending: true,
-        name: "Advanced Manual & Automation Testing — Master Program",
+        name: "Advanced Manual & Automation Testing - Master Program",
         description: "End-to-end mastery: advanced test strategy and leadership combined with enterprise-grade automation and CI/CD.",
         topics: [
           "Risk-Based Strategy & Quality Metrics",
@@ -427,7 +427,7 @@ export const softwareTestingTemplate: CityCourseTemplate = {
       },
       {
         name: "Mobile App Testing Suite",
-        description: "Comprehensive testing of a mobile application across multiple devices.",
+        description: "Thorough testing of a mobile application across multiple devices.",
         skills: ["Mobile Testing", "Appium", "Cross-Platform Testing", "Device Testing"],
         difficulty: "Intermediate",
       },

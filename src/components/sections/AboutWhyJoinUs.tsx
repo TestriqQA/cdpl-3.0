@@ -26,7 +26,7 @@ const FEATURES = [
   { title: "Career Services", desc: "Placement assistance, portfolio reviews, mock interviews, and referrals to hiring partners and startups.", icon: Target, seo: ["placement assistance", "portfolio-first approach"], tile: "bg-teal-600" },
   { title: "Certifications & Tools", desc: "Get guidance on certifications and hands-on with Jira, Postman, Selenium, Playwright, and CI/CD basics.", icon: ShieldCheck, seo: ["software testing certifications", "Selenium", "Playwright"], tile: "bg-amber-500" },
   { title: "Collaborative Community", desc: "Join a 10k+ learner network, peer reviews, and alumni support for continuous growth and opportunities.", icon: Users, seo: ["peer learning", "alumni network"], tile: "bg-rose-600" },
-  { title: "Flexible Learning", desc: "Weekend/weekday cohorts, recorded sessions, and structured roadmaps tailored for job-ready outcomes.", icon: GraduationCap, seo: ["flexible cohorts", "job-ready outcomes"], tile: "bg-indigo-600" },
+  { title: "Flexible Learning", desc: "Weekend/weekday cohorts, recorded sessions, and structured roadmaps built for job-ready outcomes.", icon: GraduationCap, seo: ["flexible cohorts", "job-ready outcomes"], tile: "bg-indigo-600" },
 ] as const;
 
 export default function AboutWhyJoinUs() {
@@ -42,7 +42,7 @@ export default function AboutWhyJoinUs() {
           intro={
             <>
               Industry-aligned curriculum, <strong>mentor-led learning</strong>,{" "}
-              <strong>live projects</strong>, and <strong>placement assistance</strong>—everything
+              <strong>live projects</strong>, and <strong>placement assistance</strong>, everything
               designed to make you <strong>job-ready</strong> for{" "}
               <strong>Software Testing</strong>, <strong>Automation</strong>,{" "}
               <strong>Data Science</strong>, and <strong>AI/ML</strong>.

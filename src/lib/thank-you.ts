@@ -143,7 +143,7 @@ export const THANK_YOU_INTENTS = {
   /** SyllabusDownloadModal, DownloadForm, BrochureDownloadForm — all three
    *  send a syllabus link by email. */
   syllabus: {
-    heading: 'Thank You — Your Syllabus Has Been Sent',
+    heading: 'Thank You. Your Syllabus Has Been Sent',
     message:
       'The syllabus download link has been sent to the email address you provided. Should it not arrive within a few minutes, please check your spam folder.',
     steps: [
@@ -157,7 +157,7 @@ export const THANK_YOU_INTENTS = {
 
   /** home/BrochureDownloadModal. */
   brochure: {
-    heading: 'Thank You — Your Brochure Has Been Sent',
+    heading: 'Thank You. Your Brochure Has Been Sent',
     message:
       'The brochure download link has been sent to the email address you provided. Should it not arrive within a few minutes, please check your spam folder.',
     steps: [

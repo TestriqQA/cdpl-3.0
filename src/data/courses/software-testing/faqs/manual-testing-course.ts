@@ -5,7 +5,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "General",
         question: "Is coding required for manual testing?",
-        answer: "No. This manual testing course for freshers requires zero programming knowledge. You'll learn test case writing, Jira, and basic SQL—no complex coding involved.",
+        answer: "No. This manual testing course for freshers requires zero programming knowledge. You'll learn test case writing, Jira, and basic SQL, with no complex coding involved.",
     },
     {
         category: "General",
@@ -20,12 +20,12 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Career",
         question: "Do you provide placement guarantee?",
-        answer: "We provide placement support—interview calls, resume building, and referrals. Final selection depends on your interview performance. Our placement team works to help students secure offers soon after course completion.",
+        answer: "We provide placement support: interview calls, resume building, and referrals. Final selection depends on your interview performance. Our placement team works to help students secure offers soon after course completion.",
     },
     {
         category: "Admissions",
         question: "Can I attend from outside Mumbai? Is manual testing online course available?",
-        answer: "Yes. Our qa online training is live and interactive—attend from anywhere in India. Recorded sessions available for revision. Students from Pune, Bangalore, Delhi, and abroad have completed successfully.",
+        answer: "Yes. Our qa online training is live and interactive, so you can attend from anywhere in India. Recorded sessions available for revision. Students from Pune, Bangalore, Delhi, and abroad have completed successfully.",
     },
     {
         category: "Payments",
@@ -55,7 +55,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Curriculum",
         question: "Do you cover mobile app testing course content?",
-        answer: "Yes. Module 7 includes mobile app testing—Android/iOS installation testing, compatibility, interruptions (calls, SMS), and UI validation.",
+        answer: "Yes. Module 7 includes mobile app testing: Android/iOS installation testing, compatibility, interruptions (calls, SMS), and UI validation.",
     },
     {
         category: "General",
@@ -95,7 +95,7 @@ export const MANUAL_TESTING_FAQS: QA[] = [
     {
         category: "Admissions",
         question: "How do I enroll in the testing course with placement?",
-        answer: "Click 'Enroll Now', call +91 78883 83788, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date!",
+        answer: "Click 'Enroll Now', call +91 78883 83788, choose your batch (weekday/weekend, online/classroom), pay fees (EMI/full/Pay After Placement), receive login credentials for LMS and Zoom, and start learning on batch date.",
     },
     {
         category: "Certification",

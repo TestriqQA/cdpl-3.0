@@ -171,7 +171,7 @@ export default function AboutHeroSection() {
 
             {/* Organization schema is in layout.tsx - no need to duplicate here */}
             <span className="sr-only">
-                Cinute Digital — industry-ready courses, live projects, mentorship, and career support.
+                Cinute Digital: industry-ready courses, live projects, mentorship, and career support.
             </span>
 
             <AdvisorModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />

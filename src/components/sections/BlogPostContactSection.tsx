@@ -30,7 +30,7 @@ export const BlogPostContactSection: React.FC<BlogPostContactSectionProps> = ({ 
             Ready for Career Guidance?
           </h3>
           <p className="text-lg text-white/90 mb-8">
-            At CDPL Ed-tech Institute, we provide expert career advice and counselling in AI, ML, Software Testing, Software Development, and more. Apply this checklist to your content strategy and elevate your skills. For personalized guidance, book a session today.
+            At CDPL Ed-tech Institute, we provide expert career advice and counselling in AI, ML, Software Testing, Software Development, and more. Apply this checklist to your content strategy and improve your skills. For personalized guidance, book a session today.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button

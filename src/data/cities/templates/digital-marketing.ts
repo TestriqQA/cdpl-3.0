@@ -21,7 +21,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
   ],
   metadata: {
     title: "Digital Marketing Course in {{city}} | CDPL",
-    description: "Comprehensive digital marketing course in {{city}}. Learn SEO, social media, PPC, content marketing with industry experts. job placement support.",
+    description: "Complete digital marketing course in {{city}}. Learn SEO, social media, PPC, content marketing with industry experts. job placement support.",
     keywords: "digital marketing course {{cityLower}}, seo training {{cityLower}}, ppc course {{cityLower}}, social media marketing course, digital marketing certification {{cityLower}}, analytics course maharashtra",
   },
   courseDetails: {
@@ -34,7 +34,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
   heroContent: {
     title: "Master Digital Marketing in {{city}}",
     subtitle: "Industry-Recognized Digital Marketing Course",
-    description: "Learn comprehensive digital marketing skills from industry experts in {{city}}. Master SEO, social media, PPC, analytics, and growth strategies to launch your career in digital.",
+    description: "Learn digital marketing skills from industry experts in {{city}}. Master SEO, social media, PPC, analytics, and growth strategies to launch your career in digital.",
     certifications: ["Google Analytics Certified", "Industry-Recognized", "Hands-on Projects"],
     stats: [
       { number: "{studentsPlaced}", label: "Students Placed", description: "Placed in jobs after training with CDPL" },
@@ -46,7 +46,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
   },
   courseOverviewContent: {
     title: "Course Modules",
-    description: "Comprehensive modules covering all aspects of digital marketing",
+    description: "Modules covering all aspects of digital marketing",
     subtitle: "Learn industry-relevant skills with hands-on projects and real-world scenarios.",
     modules: [
       {
@@ -66,7 +66,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
         icon: "Sparkles",
         trending: true,
         name: "Digital Marketing and AI (For Business Owners)",
-        description: "Leverage AI to grow your business faster and cheaper – no agency needed. Perfect for founders, CEOs & solopreneurs.",
+        description: "Use AI to grow your business faster and cheaper, with no agency needed. Perfect for founders, CEOs & solopreneurs.",
         topics: [
           "AI-Powered Market Research & Customer Avatars",
           "Automated Content Creation at Scale",
@@ -164,7 +164,7 @@ export const digitalMarketingTemplate: CityCourseTemplate = {
           {
             number: "01-03",
             title: "Fundamentals of Digital Marketing, SEO, and Social Media Marketing",
-            description: "Gain a comprehensive understanding of digital marketing fundamentals, including setting objectives, market research, buyer personas, and channel selection. Master SEO basics with AI integration for keyword research and optimization, and develop social media strategies using AI for content creation and automation across platforms like YouTube, LinkedIn, Instagram, and Twitter.",
+            description: "Gain a thorough understanding of digital marketing fundamentals, including setting objectives, market research, buyer personas, and channel selection. Master SEO basics with AI integration for keyword research and optimization, and develop social media strategies using AI for content creation and automation across platforms like YouTube, LinkedIn, Instagram, and Twitter.",
             deliverables: [
               "Buyer Persona and Value Proposition Development",
               "Keyword Mapping Audit of a Website",

@@ -29,7 +29,7 @@ export const metadata: Metadata = generateStaticPageMetadata({
   // doubled the suffix here. An absolute title opts out of that append.
   title: { absolute: "Locations We Serve | CDPL Training Across India" },
   description:
-    "CDPL software testing, data science & programming courses across India — classroom training at our Mira Road campus plus live online batches for Mumbai, Thane and learners anywhere in India.",
+    "CDPL software testing, data science & programming courses across India: classroom training at our Mira Road campus plus live online batches for Mumbai, Thane and learners anywhere in India.",
   keywords: [
     "software testing courses locations India",
     "programming training centers Maharashtra",

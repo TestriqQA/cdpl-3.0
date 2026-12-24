@@ -41,11 +41,11 @@ export const dataScienceCourse: CourseContent = {
       name: "How to Enroll in CDPL Advanced Data Science Masterclass",
       description: "A step-by-step guide to enrolling in our 200 hours intensive Data Science training program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive python, machine learning, and MLOps modules." },
+        { name: "Review Curriculum", text: "Evaluate the python, machine learning, and MLOps modules." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles!",
+          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles.",
         },
       ],
     },
@@ -63,7 +63,7 @@ export const dataScienceCourse: CourseContent = {
     h1: "Advanced [[Data Science]] and [[Machine Learning]] Masterclass (200 Hours)",
     note: { text: "Not sure this is the right fit? Compare every", link: { label: "data science course", href: "/courses/ds-ml-courses" } },
     subtitle:
-      "Master the **data science full course** in Mumbai with 200 hours of intensive training. From **advanced data science** to cutting-edge **machine learning**, we prepare you for high-paying roles with **Interviews** and 10+ real-time projects.",
+      "Master the **data science full course** in Mumbai with 200 hours of intensive training. From **advanced data science** to modern **machine learning**, we prepare you for high-paying roles with **Interviews** and 10+ real-time projects.",
     description:
       "Become a **certified data scientist** with mastery in Python, SQL, Statistics, Deep Learning, and AI. Our **data science training** in Mumbai/Thane focuses on 80% practical labs and industry-ready Model Deployments.",
     ctas: [
@@ -82,7 +82,7 @@ export const dataScienceCourse: CourseContent = {
   stats: {
     heading: "Why Choose Our [[Advanced Data Science]] Masterclass?",
     intro:
-      "Join Mumbai's most intensive **data science training**. We don't just teach algorithms; we build careers. With a {rating} rating and a legacy of **strong placement outcomes**, we are the **comprehensive institute for data science** in Mumbai and Thane.",
+      "Join Mumbai's most intensive **data science training**. We teach algorithms and help you build careers. With a {rating} rating and a legacy of **strong placement outcomes**, we are the **institute for data science** in Mumbai and Thane.",
     items: [
       { value: "25%", label: "Market Growth (2020–2030)", note: "AI adoption accelerating" },
       { value: "101,000+", label: "Job Vacancies in India", note: "Across DA • DS • ML" },
@@ -92,7 +92,7 @@ export const dataScienceCourse: CourseContent = {
     ],
     footnote: "*Figures are indicative and vary by location, skills, and industry.",
     outro:
-      "Master **dashboards**, **experimentation**, and **ML pipelines**—target roles like **Data Analyst**, **Data Scientist**, and **ML Engineer**.",
+      "Master **dashboards**, **experimentation**, and **ML pipelines** to target roles like **Data Analyst**, **Data Scientist**, and **ML Engineer**.",
     ctas: [{ label: "Download Syllabus (PDF)", kind: "syllabus" }],
   },
 
@@ -123,7 +123,7 @@ export const dataScienceCourse: CourseContent = {
   curriculum: {
     heading: "6-Core Curriculum Modules: Your Data Science Roadmap",
     intro:
-      "A 200+ hour, industry-aligned journey from SQL and Excel to BI (Power BI/Tableau), Python foundations, Statistics, ML with Python, R, and domain projects.",
+      "A 200+ hour, industry-aligned path from SQL and Excel to BI (Power BI/Tableau), Python foundations, Statistics, ML with Python, R, and domain projects.",
     modules: [
       {
         title: "DBMS with MySQL",
@@ -164,7 +164,7 @@ export const dataScienceCourse: CourseContent = {
         projects: ["domain projects"],
       },
       {
-        title: "Power BI — Data Analytics & Visualization",
+        title: "Power BI - Data Analytics & Visualization",
         topics: [
           "BI concepts",
           "Desktop/Service/Mobile",
@@ -180,7 +180,7 @@ export const dataScienceCourse: CourseContent = {
         projects: ["end-to-end case studies"],
       },
       {
-        title: "Tableau — Data Analytics & Storytelling",
+        title: "Tableau - Data Analytics & Storytelling",
         topics: [
           "BI workflow",
           "data integration (relationships, joins, unions)",
@@ -211,7 +211,7 @@ export const dataScienceCourse: CourseContent = {
           "exceptions",
           "file I/O",
           "OOP (classes, inheritance, polymorphism, encapsulation)",
-          "modules & packages — foundations for data work",
+          "modules & packages: foundations for data work",
         ],
       },
       {
@@ -240,7 +240,7 @@ export const dataScienceCourse: CourseContent = {
         ],
       },
       {
-        title: "R Programming — Viz, Stats & ML",
+        title: "R Programming - Viz, Stats & ML",
         topics: [
           "RStudio workflow",
           "core objects (vectors, lists, factors, matrices, arrays, data frames)",
@@ -282,15 +282,15 @@ export const dataScienceCourse: CourseContent = {
       "Master the exact tech stack used by industry giants like Google, Meta, and Amazon. From **advanced data science** libraries to model tracking tools, we cover it all.",
     items: [],
     outro:
-      "Practice with **real datasets**, version control, reviews, and deploy checklists—the exact toolchain hiring managers expect.",
+      "Practice with **real datasets**, version control, reviews, and deploy checklists: the exact toolchain hiring managers expect.",
   },
 
   roadmap: {
     heading: "Your Roadmap to Becoming a Data Scientist in 4 Steps",
     intro:
-      "Our **data science full course** follows a proven 4-stage journey to transform you from a beginner to a job-ready professional in Mumbai.",
+      "Our **data science full course** follows a proven 4-stage path to take you from a beginner to a job-ready professional in Mumbai.",
     steps: [],
-    outro: "Learn from anywhere. Your journey to a Data Science career starts here.",
+    outro: "Learn from anywhere. Your Data Science career starts here.",
     ctas: [
       {
         label: "Get Personalized Roadmap",
@@ -322,7 +322,7 @@ export const dataScienceCourse: CourseContent = {
       {
         icon: "lineChart",
         title: "Stock Price Forecaster",
-        description: "Build robust time-series forecasts for equities with backtesting and risk-aware metrics.",
+        description: "Build reliable time-series forecasts for equities with backtesting and risk-aware metrics.",
         features: ["Cross-validation on rolling windows", "Feature lags & regimes", "Forecast accuracy vs. utility"],
         tags: ["pandas", "Prophet", "statsmodels", "Plotly"],
       },
@@ -349,14 +349,14 @@ export const dataScienceCourse: CourseContent = {
       },
     ],
     outro:
-      "These **industry-aligned projects** emphasize reproducible pipelines, evaluation, and clear communication—ideal for **Data Scientist**, **ML Engineer**, and **Analytics** roles. Scope may vary by dataset, domain, and pace.",
+      "These **industry-aligned projects** emphasize reproducible pipelines, evaluation, and clear communication, ideal for **Data Scientist**, **ML Engineer**, and **Analytics** roles. Scope may vary by dataset, domain, and pace.",
     ctas: [{ label: "Download Full Project List", kind: "syllabus" }],
   },
 
   testimonials: {
     heading: "What Our [[Students Say]]",
     intro:
-      "Authentic reviews from our **Advanced Data Science & Machine Learning** cohort—highlighting **MLOps**, **model deployment**, **drift monitoring**, and **job outcomes**.",
+      "Authentic reviews from our **Advanced Data Science & Machine Learning** cohort, highlighting **MLOps**, **model deployment**, **drift monitoring**, and **job outcomes**.",
     outro: "Ready to join them?",
     ctas: [{ label: "Apply Now", kind: "enroll" }],
   },
@@ -364,7 +364,7 @@ export const dataScienceCourse: CourseContent = {
   career: {
     heading: "Placement Partners & Career Opportunities in Mumbai",
     intro:
-      "The demand for skilled data professionals is skyrocketing. Our program prepares you for high-impact roles with top-tier companies, offering comprehensive placement support and portfolio building.",
+      "The demand for skilled data professionals is rising fast. Our program prepares you for high-impact roles with top-tier companies, offering placement support and portfolio building.",
     rolesTitle: "Top Job Roles You Can Target",
     roles: [
       "Data Scientist",
@@ -398,7 +398,7 @@ export const dataScienceCourse: CourseContent = {
             title: "High Growth",
             description: "Data Science roles are among the fastest-growing globally with competitive salaries.",
           },
-          { icon: "briefcase", title: "Diverse Roles", description: "From Analyst to ML Engineer, unlock a wide range of career paths." },
+          { icon: "briefcase", title: "Diverse Roles", description: "From Analyst to ML Engineer, open up a wide range of career paths." },
         ],
       },
       {
@@ -414,7 +414,7 @@ export const dataScienceCourse: CourseContent = {
   audience: {
     heading: "Is This Data Science Full Course Right for You?",
     intro:
-      "This program is meticulously designed to cater to learners from diverse backgrounds, ensuring a smooth transition into the world of Data Science and AI.",
+      "This program is designed for learners from diverse backgrounds and helps them move smoothly into the world of Data Science and AI.",
     items: [
       {
         icon: "graduationCap",
@@ -456,7 +456,7 @@ export const dataScienceCourse: CourseContent = {
       {
         kind: "text",
         title: "Ready to Transform Your Career?",
-        text: "Join hundreds of successful graduates who have transitioned into high-paying Data Science roles. Start your journey today.",
+        text: "Join hundreds of successful graduates who have transitioned into high-paying Data Science roles. Start today.",
       },
     ],
     ctas: [
@@ -468,7 +468,7 @@ export const dataScienceCourse: CourseContent = {
   faq: {
     heading: "Frequently Asked Questions About the Data Science Course",
     intro:
-      "Everything you need to know about our **Advanced Data Science & Machine Learning Masterclass**—admissions, curriculum, schedule, portfolio, and placement support.",
+      "Everything you need to know about our **Advanced Data Science & Machine Learning Masterclass**: admissions, curriculum, schedule, portfolio, and placement support.",
     items: DATA_SCIENCE_FAQS,
   },
 
@@ -489,7 +489,7 @@ export const dataScienceCourse: CourseContent = {
     ],
     footnotes: [
       { icon: "message", text: "Live Doubt Solving" },
-      { icon: "shield", text: "By contacting us, you agree to receive course updates. No spam—unsubscribe anytime." },
+      { icon: "shield", text: "By contacting us, you agree to receive course updates. No spam. Unsubscribe anytime." },
     ],
   },
 };
