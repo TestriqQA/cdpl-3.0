@@ -57,7 +57,7 @@ export const courseCategories: Category[] = [
             {
                 name: "API Testing using POSTMAN and RestAPIs",
                 slug: "courses/software-testing-course/api-testing",
-                description: "Master REST API testing with Postman — request chaining, validation, automation & CI/CD integration.",
+                description: "Master REST API testing with Postman: request chaining, validation, automation & CI/CD integration.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -75,7 +75,7 @@ export const courseCategories: Category[] = [
             {
                 name: "ETL Testing Course",
                 slug: "courses/software-testing-course/etl-testing",
-                description: "Master ETL Testing — data warehouse validation, SQL transformations & data quality checks for BI pipelines.",
+                description: "Master ETL Testing: data warehouse validation, SQL transformations & data quality checks for BI pipelines.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -84,7 +84,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Software Testing",
                 slug: "courses/software-testing-course/advance-software-testing",
-                description: "Master full-stack QA — manual, automation, API, performance & security testing with CI/CD integration.",
+                description: "Master full-stack QA: manual, automation, API, performance & security testing with CI/CD integration.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -102,7 +102,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Manual and Automation Testing - Master Program",
                 slug: "courses/software-testing-course/advance-manual-automation-testing",
-                description: "Comprehensive QA master program — manual fundamentals, Selenium automation, ISTQB prep & real-world projects.",
+                description: "QA master program: manual fundamentals, Selenium automation, ISTQB prep & real-world projects.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -111,7 +111,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Python Programming",
                 slug: "courses/software-testing-course/python-course",
-                description: "Job-ready Python — data structures, OOP, pandas, NumPy, automation scripting & test automation foundations.",
+                description: "Job-ready Python: data structures, OOP, pandas, NumPy, automation scripting & test automation foundations.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -120,7 +120,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Java Programming",
                 slug: "courses/software-testing-course/java-course",
-                description: "Job-ready Java — OOP, collections, exception handling, JUnit & Selenium automation foundations.",
+                description: "Job-ready Java: OOP, collections, exception handling, JUnit & Selenium automation foundations.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -159,7 +159,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Data Science and Machine Learning Masterclass",
                 slug: "courses/ds-ml-courses/data-science-course",
-                description: "Advanced data science masterclass — Python, EDA, ML algorithms, model deployment & end-to-end ML pipelines.",
+                description: "Advanced data science masterclass: Python, EDA, ML algorithms, model deployment & end-to-end ML pipelines.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -168,7 +168,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Comprehensive Data Science and AI - Master Program",
                 slug: "courses/ds-ml-courses/ai-course",
-                description: "Master program — Python, statistics, ML, deep learning, NLP, generative AI & cloud-deployed projects.",
+                description: "Master program: Python, statistics, ML, deep learning, NLP, generative AI & cloud-deployed projects.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -177,7 +177,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Python Programming",
                 slug: "courses/software-testing-course/python-course",
-                description: "Job-ready Python — data structures, OOP, pandas, NumPy, automation scripting & test automation foundations.",
+                description: "Job-ready Python: data structures, OOP, pandas, NumPy, automation scripting & test automation foundations.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -216,7 +216,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Data Analytics - Hero Program",
                 slug: "courses/bi-courses/data-analytics",
-                description: "Job-ready data analytics — multi-tool bootcamp covering Excel, SQL, Python, Power BI & business storytelling.",
+                description: "Job-ready data analytics: multi-tool bootcamp covering Excel, SQL, Python, Power BI & business storytelling.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -234,7 +234,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Data Analytics & Visualization with Advanced Excel",
                 slug: "courses/bi-courses/data-analytics-and-visualization",
-                description: "Master advanced Excel — Power Query, pivots, DAX, dashboards & data visualization for business analytics.",
+                description: "Master advanced Excel: Power Query, pivots, DAX, dashboards & data visualization for business analytics.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -243,7 +243,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Data Analytics & Visualization with Power BI",
                 slug: "courses/bi-courses/power-bi-course",
-                description: "Master Power BI — Power Query, DAX, data modeling, interactive dashboards & reports for business intelligence.",
+                description: "Master Power BI: Power Query, DAX, data modeling, interactive dashboards & reports for business intelligence.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -252,7 +252,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Data Analytics & Visualization with Tableau",
                 slug: "courses/bi-courses/data-analytics-with-tableau",
-                description: "Master Tableau — data connections, calculated fields, dashboards, stories & visual analytics best practices.",
+                description: "Master Tableau: data connections, calculated fields, dashboards, stories & visual analytics best practices.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -261,7 +261,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Data Analytics & Visualization with Python",
                 slug: "courses/bi-courses/data-analytics-python",
-                description: "Master Python for data analytics — pandas, NumPy, matplotlib, seaborn & end-to-end analytics pipelines.",
+                description: "Master Python for data analytics: pandas, NumPy, matplotlib, seaborn & end-to-end analytics pipelines.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -320,7 +320,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Digital Marketing and AI (For Business Owners)",
                 slug: "courses/digital-marketing-courses/ai-in-digital-marketing",
-                description: "Digital marketing & AI for entrepreneurs — leads, content, ad optimization & growth playbooks using AI tools.",
+                description: "Digital marketing & AI for entrepreneurs: leads, content, ad optimization & growth playbooks using AI tools.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -329,7 +329,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Digital Marketing With AI Bootcamp",
                 slug: "courses/digital-marketing-courses/ai-bootcamp",
-                description: "30-hour AI marketing bootcamp — ChatGPT for content, AI ad optimization, automation & analytics workflows.",
+                description: "30-hour AI marketing bootcamp: ChatGPT for content, AI ad optimization, automation & analytics workflows.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -370,7 +370,7 @@ export const courseCategories: Category[] = [
     {
         id: "aaa-accredited",
         name: "AAA Accredited Courses",
-        description: "AAA-accredited certification tracks — internationally recognized credentials across Testing, Data Science & BI.",
+        description: "AAA-accredited certification tracks: internationally recognized credentials across Testing, Data Science & BI.",
         rightColumnImages: [
             { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
             { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -378,7 +378,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Software Testing",
                 slug: "courses/software-testing-course/advance-software-testing",
-                description: "Master full-stack QA — manual, automation, API, performance & security testing with CI/CD integration.",
+                description: "Master full-stack QA: manual, automation, API, performance & security testing with CI/CD integration.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -396,7 +396,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Advanced Data Science and Machine Learning Masterclass",
                 slug: "courses/ds-ml-courses/data-science-course",
-                description: "Advanced data science masterclass — Python, EDA, ML algorithms, model deployment & end-to-end ML pipelines.",
+                description: "Advanced data science masterclass: Python, EDA, ML algorithms, model deployment & end-to-end ML pipelines.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },
@@ -405,7 +405,7 @@ export const courseCategories: Category[] = [
             {
                 name: "Data Analytics with BI & Big Data Engineering - Master Program",
                 slug: "courses/bi-courses/masters-in-data-engineering",
-                description: "Master program — BI tools, Power BI, Tableau, SQL, Python, big data & data engineering for senior analytics roles.",
+                description: "Master program: BI tools, Power BI, Tableau, SQL, Python, big data & data engineering for senior analytics roles.",
                 rightColumnImages: [
                     { name: "Advanced Software Testing", logo: "/cdpl-logo.png" },
                     { name: "Advanced Automation Testing", logo: "/aaa.png" },

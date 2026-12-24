@@ -161,7 +161,7 @@ export default function RegistrationForm({ onSuccess }: RegistrationFormProps) {
 
             <div className="mb-6">
                 <h2 className="text-2xl font-bold text-slate-900">ISTQB Registration</h2>
-                <p className="text-slate-600 mt-2">Start your certification journey with us.</p>
+                <p className="text-slate-600 mt-2">Start your certification with us.</p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-5 flex-grow flex flex-col">

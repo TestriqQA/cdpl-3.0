@@ -14,7 +14,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
   seo: {
     title: "AI Digital Marketing Course for Business Owners | CDPL",
     description:
-      "Digital marketing & AI for entrepreneurs — local business SEO, lead generation, marketing automation & AI growth playbooks. Built for business owners.",
+      "Digital marketing & AI for entrepreneurs: local business SEO, lead generation, marketing automation & AI growth playbooks. Built for business owners.",
     keywords: [
       "Digital Marketing for Business Owners",
       "Business Marketing Strategies",
@@ -59,9 +59,9 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       { icon: "trophy", text: "14+ Years Experience" },
     ],
     h1: "Master [[AI in Digital Marketing]]: 10X Your Business with [[Automation & SEO Strategies]]",
-    subtitle: "The comprehensive AI Digital Marketing Course for Business Owners in Mumbai & Thane to 10X Growth.",
+    subtitle: "The AI Digital Marketing Course for Business Owners in Mumbai & Thane to 10X Growth.",
     description:
-      "Stop relying on agencies. Learn **business marketing strategies**, **local business SEO**, and **marketing automation for business owners** in this 3-month comprehensive program. Master **AI digital marketing** tools to generate leads, automate sales, and build a profitable **online marketing business** system yourself.",
+      "Stop relying on agencies. Learn **business marketing strategies**, **local business SEO**, and **marketing automation for business owners** in this 3-month program. Master **AI digital marketing** tools to generate leads, automate sales, and build a profitable **online marketing business** system yourself.",
     ctas: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus" },
@@ -73,11 +73,11 @@ export const aiInDigitalMarketingCourse: CourseContent = {
   stats: {
     heading: "Why Choose This [[AI Digital Marketing Course]]?",
     intro:
-      "Unlock the power of **Digital Marketing with AI** to scale smarter, not harder. Our AI-powered digital marketing course helps **business owners, entrepreneurs, freelancers, and students** master **business marketing strategies**, **local business SEO**, and **marketing automation**. Learn to use **AI tools for business** to increase ROI, generate high-quality leads, and scale your **online marketing business**.",
+      "Use the power of **Digital Marketing with AI** to scale smarter, not harder. Our AI-powered digital marketing course helps **business owners, entrepreneurs, freelancers, and students** master **business marketing strategies**, **local business SEO**, and **marketing automation**. Learn to use **AI tools for business** to increase ROI, generate high-quality leads, and scale your **online marketing business**.",
     items: [
       { value: "10X", label: "Revenue Growth Potential", note: "Learn strategies to scale your business revenue." },
       { value: "100%", label: "Practical Business Application", note: "Apply concepts directly to your business model." },
-      { value: "3 Months", label: "Intensive Cohort", note: "Comprehensive fast-track learning program." },
+      { value: "3 Months", label: "Intensive Cohort", note: "Fast-track learning program." },
     ],
     extras: [
       {
@@ -88,8 +88,8 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       {
         kind: "list",
         items: [
-          "**Industry Recognized** — Receive internationally recognized certifications in Digital Marketing, Digital Analytics, and Social Media Specialist.",
-          "**Business Ready** — Become business-ready with hands-on experience, real-world projects, and the latest tools used by successful entrepreneurs.",
+          "**Industry Recognized**: Receive internationally recognized certifications in Digital Marketing, Digital Analytics, and Social Media Specialist.",
+          "**Business Ready**: Become business-ready with hands-on experience, real-world projects, and the latest tools used by successful entrepreneurs.",
         ],
       },
     ],
@@ -98,7 +98,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
   why: {
     heading: "Why [[Digital Marketing & AI]] is Critical for Business Growth?",
     intro:
-      "Focus on the 20% of **digital marketing sales** strategies that bring 80% of the results. No fluff, just actionable **business and marketing strategy**. Whether you want to learn **how to start digital marketing business** services or scale your existing company, this course bridges the gap between traditional methods and future-tech efficiency.",
+      "Focus on the 20% of **digital marketing sales** strategies that bring 80% of the results, using actionable **business and marketing strategy**. If you want to learn **how to start digital marketing business** services or scale your existing company, this course connects traditional methods with future-tech efficiency.",
     cards: [
       {
         icon: "settings",
@@ -138,24 +138,24 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       {
         kind: "text",
         title: "Transform Your Business & Career with AI-Driven Digital Marketing",
-        text: "This program blends cutting-edge **AI marketing tools**, strategic digital marketing frameworks, and real-world implementation. You don't just learn theory—you actively apply AI to plan campaigns, create content, optimize ads, analyze data, and build high-performing funnels that generate consistent leads and sales for any business or personal brand.",
+        text: "This program blends **AI marketing tools**, strategic digital marketing frameworks, and real-world implementation. Beyond learning theory, you actively apply AI to plan campaigns, create content, optimize ads, analyze data, and build high-performing funnels that generate consistent leads and sales for any business or personal brand.",
       },
       {
         kind: "list",
         items: [
-          "**Secret Strategies** — Access proprietary **digital marketing applications** and **business automation software** workflows that top agencies charge retained fees for.",
-          "**Expert Instructors** — Learn from successful entrepreneurs and **AI for business owners** experts who have scaled multiple 7-figure businesses using these exact methods.",
+          "**Secret Strategies**: Access proprietary **digital marketing applications** and **business automation software** workflows that top agencies charge retained fees for.",
+          "**Expert Instructors**: Learn from successful entrepreneurs and **AI for business owners** experts who have scaled multiple 7-figure businesses using these exact methods.",
         ],
       },
     ],
     outro: "Ready to transform your business with digital marketing and AI?",
-    ctas: [{ label: "Start Your Journey Today", kind: "enroll" }],
+    ctas: [{ label: "Start Today", kind: "enroll" }],
   },
 
   curriculum: {
-    heading: "Comprehensive [[AI Digital Marketing Course for Business Owners]]",
+    heading: "Complete [[AI Digital Marketing Course for Business Owners]]",
     intro:
-      "From **Local SEO for Businesses** to Advanced AI Automation—A Complete Roadmap. Master **AI in Digital Marketing** with modules designed for real-world impact. Learn **search engine optimization for local business**, **social media marketing business** tactics, and advanced AI integration to build **high-converting campaigns**.",
+      "From **Local SEO for Businesses** to Advanced AI Automation: A Complete Roadmap. Master **AI in Digital Marketing** with modules designed for real-world impact. Learn **search engine optimization for local business**, **social media marketing business** tactics, and advanced AI integration to build **high-converting campaigns**.",
     modules: [
       {
         title: "Fundamentals of Digital Marketing",
@@ -170,7 +170,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
           "Overview of digital marketing channels",
         ],
         outcome:
-          "Gain a comprehensive understanding of digital marketing fundamentals and develop essential skills to create an effective digital marketing plan and go-to-market framework.",
+          "Gain a full understanding of digital marketing fundamentals and develop essential skills to create an effective digital marketing plan and go-to-market framework.",
         projects: [
           "Create a content calendar for a real business and produce social media content using AI Tools",
           "Create social media progress report to senior marketing management",
@@ -208,7 +208,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
           "Marketing on YouTube, LinkedIn, Instagram, Twitter",
         ],
         outcome:
-          "Explore key social media platforms, develop effective content strategies, create engaging content, and leverage user-generated content for growth.",
+          "Explore key social media platforms, develop effective content strategies, create engaging content, and use user-generated content for growth.",
         projects: [
           "Create a content calendar for a real business and produce social media content using AI Tools",
           "Create social media progress report to senior marketing management",
@@ -407,7 +407,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       {
         kind: "text",
         title: "What You'll Master in This AI-Powered Digital Marketing Course",
-        text: "This **AI in Digital Marketing certification program** is built to help you plan, launch, and scale **profitable digital marketing campaigns** using **AI tools, automation, and performance analytics**. Whether you're a beginner or a working professional, you'll learn how to generate leads, increase conversions, and grow businesses systematically.",
+        text: "This **AI in Digital Marketing certification program** is built to help you plan, launch, and scale **profitable digital marketing campaigns** using **AI tools, automation, and performance analytics**. As a beginner or a working professional, you'll learn how to generate leads, increase conversions, and grow businesses systematically.",
       },
       {
         kind: "cards",
@@ -416,7 +416,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
             icon: "bot",
             title: "AI Marketing & Automation",
             description:
-              "Leverage AI tools like ChatGPT, automation workflows, and predictive analytics to optimize campaigns, funnels, and customer journeys.",
+              "Use AI tools like ChatGPT, automation workflows, and predictive analytics to optimize campaigns, funnels, and customer journeys.",
           },
           {
             icon: "trendingUp",
@@ -493,7 +493,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       },
       {
         kind: "steps",
-        title: "Your Learning Journey with These Tools",
+        title: "Your Learning Path with These Tools",
         items: [
           {
             title: "Tool Orientation",
@@ -502,7 +502,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
           },
           {
             title: "Hands-On Practice",
-            description: "Apply tools in live campaigns, tracking, reporting, and optimization—no theory-only sessions.",
+            description: "Apply tools in live campaigns, tracking, reporting, and optimization, no theory-only sessions.",
           },
           {
             title: "Integrated Workflows",
@@ -542,7 +542,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
   },
 
   roadmap: {
-    heading: "Your Learning [[Journey]]",
+    heading: "Your Learning [[Path]]",
     intro:
       "An 8-step structured learning path designed to transform you into a digital marketing expert and business leader.",
     steps: [
@@ -597,7 +597,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
         items: [
           {
             icon: "book",
-            title: "Comprehensive Learning",
+            title: "Complete Learning",
             description: "From fundamentals to advanced strategies, covering all aspects of digital marketing",
           },
           {
@@ -608,13 +608,13 @@ export const aiInDigitalMarketingCourse: CourseContent = {
           {
             icon: "rocket",
             title: "Career Ready",
-            description: "Complete the journey with certifications, portfolio, and the confidence to succeed",
+            description: "Finish with certifications, portfolio, and the confidence to succeed",
           },
         ],
       },
     ],
-    outro: "Ready to start your 8-step transformation journey?",
-    ctas: [{ label: "Begin Your Journey Now", kind: "enroll" }],
+    outro: "Ready to start your 8-step transformation?",
+    ctas: [{ label: "Begin Now", kind: "enroll" }],
   },
 
   projects: {
@@ -632,7 +632,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       },
       {
         icon: "trendingUp",
-        title: "Comprehensive SEO Audit & Keyword Mapping",
+        title: "Full SEO Audit & Keyword Mapping",
         meta: "Difficulty: Intermediate · 3 weeks",
         description:
           "Perform a detailed keyword mapping audit for a real website, focusing on content and technical SEO best practices.",
@@ -726,7 +726,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
             icon: "zap",
             title: "Skill Mastery",
             description:
-              "Apply AI tools, analytics, and performance marketing concepts to real campaigns—not just theory.",
+              "Apply AI tools, analytics, and performance marketing concepts to real campaigns instead of theory alone.",
           },
         ],
       },
@@ -740,7 +740,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       },
     ],
     outro:
-      "Your **AI in Digital Marketing portfolio** will showcase end-to-end projects that prove you can drive business growth—strategy, execution, tracking, and ROI. Perfect for *business owners, working professionals, and freelancers* who want solid proof of competence.",
+      "Your **AI in Digital Marketing portfolio** will showcase end-to-end projects that prove you can drive business growth: strategy, execution, tracking, and ROI. Perfect for *business owners, working professionals, and freelancers* who want solid proof of competence.",
   },
 
   testimonials: {
@@ -748,7 +748,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
     intro:
       "Real results from real students and business owners who have transformed their growth trajectory.",
     outro: "Ready to become our next business success story?",
-    ctas: [{ label: "Start Your Success Journey", kind: "enroll" }],
+    ctas: [{ label: "Start Your Success Story", kind: "enroll" }],
   },
 
   career: {
@@ -870,7 +870,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
       {
         kind: "text",
         title: "Industry-Specific Applications",
-        text: "The curriculum is mapped to real **industry-specific digital marketing use cases**. You'll see how **AI in digital marketing** drives impact in **e-commerce, education, healthcare, real estate, SaaS, B2B, local businesses** and more—so your skills translate directly into **job-ready, practical outcomes**. Whether you run a **clinic, real estate firm, coaching business, or e-commerce store**, you'll learn strategies that work for your niche.",
+        text: "The curriculum is mapped to real **industry-specific digital marketing use cases**. You'll see how **AI in digital marketing** drives impact in **e-commerce, education, healthcare, real estate, SaaS, B2B, local businesses** and more, so your skills translate directly into **job-ready, practical outcomes**. If you run a **clinic, real estate firm, coaching business, or e-commerce store**, you'll learn strategies that work for your niche.",
       },
       {
         kind: "cards",
@@ -879,7 +879,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
             icon: "shoppingCart",
             title: "Retail & E-commerce",
             description:
-              "**Application:** Run targeted ads, improve product SEO, leverage influencer marketing, and create seasonal campaigns.",
+              "**Application:** Run targeted ads, improve product SEO, use influencer marketing, and create seasonal campaigns.",
             points: [
               "**Benefit:** Drives traffic, increases sales, and improves product visibility on platforms like Google, Facebook, and Instagram.",
             ],
@@ -933,7 +933,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
             icon: "map",
             title: "Tourism & Travel Operators",
             description: "**Application:** Travel blogs, YouTube vlogs, paid ads during peak seasons, remarketing.",
-            points: ["**Benefit:** Helps secure tour bookings and stand out in a competitive space."],
+            points: ["**Benefit:** Helps secure tour bookings and get noticed in a competitive space."],
           },
           {
             icon: "calendar",
@@ -971,7 +971,7 @@ export const aiInDigitalMarketingCourse: CourseContent = {
             icon: "handshake",
             title: "Active Participation",
             description:
-              "Engage in live sessions, ask questions, and leverage doubt-solving support to clarify concepts faster.",
+              "Engage in live sessions, ask questions, and use doubt-solving support to clarify concepts faster.",
           },
           {
             icon: "target",
@@ -988,13 +988,13 @@ export const aiInDigitalMarketingCourse: CourseContent = {
         ],
       },
     ],
-    outro: "No matter your industry, this program can help you grow!",
+    outro: "No matter your industry, this program can help you grow.",
     ctas: [{ label: "Check Your Fit", kind: "enroll" }],
   },
 
   faq: {
     intro:
-      "Find answers to common questions about our **AI Digital Marketing for Business Owners program**, from *course fees, schedule, business applicability* to *ROI and support*. This FAQ helps you decide if this is the **comprehensive digital marketing course for your business growth**.",
+      "Find answers to common questions about our **AI Digital Marketing for Business Owners program**, from *course fees, schedule, business applicability* to *ROI and support*. This FAQ helps you decide if this is the **digital marketing course for your business growth**.",
     items: AI_IN_DIGITAL_MARKETING_FAQS,
     categories: ["Business", "Operations", "Tools", "Comparison", "Logistics", "Support"],
   },

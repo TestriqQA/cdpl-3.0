@@ -14,7 +14,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
   seo: {
     title: "Data Analytics with Python Course in Mumbai | CDPL",
     description:
-      "20-hour data analytics with Python course in Mumbai — pandas, NumPy, matplotlib, real projects & data-analyst job prep with placement assistance.",
+      "20-hour data analytics with Python course in Mumbai: pandas, NumPy, matplotlib, real projects & data-analyst job prep with placement assistance.",
     keywords: [
       "what is data analytics course",
       "what is data analyst course",
@@ -63,9 +63,9 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       { icon: "star", text: "{rating} Average Rating" },
       { icon: "users", text: "{studentsPlaced} Students Placed" },
     ],
-    h1: "[[Comprehensive Data Analytics Course]] with [[Python]] – 20 Hours to a Data Analyst Career",
+    h1: "[[Data Analytics Course]] with [[Python]]: 20 Hours to a Data Analyst Career",
     subtitle:
-      "Wondering **what is data analytics course** and **how to become a data analyst**? Our **python data analysis course** in Mumbai/Thane transforms beginners into job-ready professionals. Learn **how to analyse data using python** with Pandas, NumPy, Matplotlib, Seaborn, and Plotly—all in just 20 intensive hours with **placement support**.",
+      "Wondering **what is data analytics course** and **how to become a data analyst**? Our **python data analysis course** in Mumbai/Thane transforms beginners into job-ready professionals. Learn **how to analyse data using python** with Pandas, NumPy, Matplotlib, Seaborn, and Plotly, all in just 20 intensive hours with **placement support**.",
     description:
       "Topics: **what is data analysis in python**, **data analytics subjects**, EDA & visualization, dashboard design, real-world projects, business intelligence, KPI tracking, reporting automation. Ideal for those asking **how to use python in data analysis**.",
     ctas: [
@@ -97,7 +97,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       {
         kind: "text",
         title: "The Data Revolution is Here - Build a High-Growth Career",
-        text: "Companies across **finance**, **healthcare**, **retail**, **technology**, and **marketing** are hiring **Python Data Analysts** to transform raw data into business insights. Our **job-oriented training** bridges the gap between academics and industry demands with guided projects, interview prep, and portfolio support—so you can land **fresher data analyst jobs** in India with confidence.",
+        text: "Companies across **finance**, **healthcare**, **retail**, **technology**, and **marketing** are hiring **Python Data Analysts** to transform raw data into business insights. Our **job-oriented training** bridges the gap between academics and industry demands with guided projects, interview prep, and portfolio support, so you can land **fresher data analyst jobs** in India with confidence.",
       },
       {
         kind: "list",
@@ -144,7 +144,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       {
         icon: "clipboardCheck",
         title: "Career Support",
-        description: "Receive comprehensive resume-building and interview preparation assistance",
+        description: "Receive resume-building and interview preparation assistance",
       },
       {
         icon: "handshake",
@@ -161,13 +161,13 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       {
         kind: "text",
         title: "Transform Your Career with Confidence",
-        text: "Our unique blend of practical training, expert mentorship, and industry-aligned curriculum ensures you're not just learning Python libraries—you're becoming a market-ready data analyst. With our 80:20 approach, real-time projects, and personalized doubt-solving, you'll master **how to use python in data analysis** and gain the confidence needed for a successful **career in data analytics**.",
+        text: "Our unique blend of practical training, expert mentorship, and industry-aligned curriculum ensures you learn Python libraries and become a market-ready data analyst. With our 80:20 approach, real-time projects, and personalized doubt-solving, you'll master **how to use python in data analysis** and gain the confidence needed for a successful **career in data analytics**.",
       },
       {
         kind: "list",
         items: [
-          "**Industry-Aligned Curriculum** — Updated regularly with latest tools and trends",
-          "**Proven Success Rate** — successful graduates placed in top companies",
+          "**Industry-Aligned Curriculum**: Updated regularly with latest tools and trends",
+          "**Proven Success Rate**: successful graduates placed in top companies",
         ],
       },
       {
@@ -175,7 +175,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
         title: "What's Included",
         items: [
           "20 hours of intensive live training",
-          "7 comprehensive modules with hands-on projects",
+          "7 modules with hands-on projects",
           "Real-time projects from industry domains",
           "1:1 doubt-solving sessions",
           "Lifetime access to recorded sessions",
@@ -192,9 +192,9 @@ export const dataAnalyticsPythonCourse: CourseContent = {
   },
 
   curriculum: {
-    heading: "Complete [[Data Analytics]] Curriculum – What to Study to Become a Data Analyst",
+    heading: "Complete [[Data Analytics]] Curriculum: What to Study to Become a Data Analyst",
     intro:
-      "Our 20-hour curriculum answers **what is data analyst course** with 7 comprehensive modules. Learn **how to become a data analyst** from scratch with hands-on training.",
+      "Our 20-hour curriculum answers **what is data analyst course** with 7 modules. Learn **how to become a data analyst** from scratch with hands-on training.",
     modules: [
       {
         title: "Python Fundamentals",
@@ -337,42 +337,42 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       {
         name: "Python",
         logo: "/techstack_logos/python-logo.svg",
-        description: "**Programming Language** — Core programming language for data analytics and scripting",
+        description: "**Programming Language**: Core programming language for data analytics and scripting",
       },
       {
         name: "Pandas",
         logo: "/techstack_logos/pandas-logo.svg",
-        description: "**Data Manipulation** — Powerful library for data cleaning and transformation",
+        description: "**Data Manipulation**: Powerful library for data cleaning and transformation",
       },
       {
         name: "NumPy",
         logo: "/techstack_logos/numpy-logo.svg",
-        description: "**Scientific Computing** — Numerical computing library for array operations",
+        description: "**Scientific Computing**: Numerical computing library for array operations",
       },
       {
         name: "Matplotlib",
         logo: "/techstack_logos/matplotlib-logo.svg",
-        description: "**Data Visualization** — Comprehensive plotting and visualization library",
+        description: "**Data Visualization**: Plotting and visualization library",
       },
       {
         name: "Seaborn",
         logo: "/techstack_logos/seaborn-logo.png",
-        description: "**Statistical Visualization** — Statistical data visualization built on Matplotlib",
+        description: "**Statistical Visualization**: Statistical data visualization built on Matplotlib",
       },
       {
         name: "Jupyter Notebook",
         logo: "/techstack_logos/jupyter-logo.svg",
-        description: "**Development Environment** — Interactive computing environment for coding and visualization",
+        description: "**Development Environment**: Interactive computing environment for coding and visualization",
       },
       {
         name: "Scikit-learn",
         logo: "/techstack_logos/scikit-learn-logo.svg",
-        description: "**Machine Learning** — Machine learning library for modeling and prediction",
+        description: "**Machine Learning**: Machine learning library for modeling and prediction",
       },
       {
         name: "SciPy",
         logo: "/techstack_logos/scipy-logo.svg",
-        description: "**Scientific Computing** — Advanced scientific and statistical computing library",
+        description: "**Scientific Computing**: Advanced scientific and statistical computing library",
       },
     ],
     extras: [
@@ -387,7 +387,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
       },
       {
         kind: "steps",
-        title: "Your Learning Journey",
+        title: "Your Learning Path",
         items: [
           { title: "Python Basics", description: "Master Python fundamentals and syntax" },
           { title: "Data Processing", description: "Learn Pandas and NumPy for data manipulation" },
@@ -467,7 +467,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
   projects: {
     heading: "Build Your [[Portfolio]] with Real Data Analytics Projects",
     intro:
-      "Don't just learn **what is data analytics course** theory. Build real projects that showcase **how to analyse data using python** for actual business scenarios.",
+      "Learn **what is data analytics course** theory, then build real projects that showcase **how to analyse data using python** for actual business scenarios.",
     items: [
       {
         icon: "zap",
@@ -627,9 +627,9 @@ export const dataAnalyticsPythonCourse: CourseContent = {
   },
 
   audience: {
-    heading: "Who Should [[Enroll]]? – Data Analyst Course Eligibility",
+    heading: "Who Should [[Enroll]]? Data Analyst Course Eligibility",
     intro:
-      "Wondering **who can do data analyst course**? This course is designed for diverse learners asking **what to learn to become data analyst**. Whether you're a beginner or a professional seeking to advance your skills, we have the right program for you.",
+      "Wondering **who can do data analyst course**? This course is designed for diverse learners asking **what to learn to become data analyst**. We have the right program for beginners and for professionals seeking to advance their skills.",
     items: [
       {
         icon: "target",
@@ -657,7 +657,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
         icon: "briefcase",
         title: "Professionals Seeking Career Change",
         description:
-          "From finance, healthcare, retail, or marketing—learn **what skills are required for data analyst** roles and transition into a **career in data analytics**.",
+          "From finance, healthcare, retail, or marketing, learn **what skills are required for data analyst** roles and transition into a **career in data analytics**.",
         points: [
           "Basic Python knowledge (recommended)",
           "Domain expertise in your industry",
@@ -730,7 +730,7 @@ export const dataAnalyticsPythonCourse: CourseContent = {
   cta: {
     heading: "Ready to Transform Your [[Data Career]]?",
     intro:
-      "Join successful graduates who have mastered **python data analysis course** and secured high-paying jobs. Start your **career in data analytics** today—learn **how to become a data analyst** in just 20 hours with our **comprehensive data analytics courses** in Mumbai/Thane.",
+      "Join successful graduates who have mastered **python data analysis course** and secured high-paying jobs. Start your **career in data analytics** today and learn **how to become a data analyst** in just 20 hours with our **comprehensive data analytics courses** in Mumbai/Thane.",
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Schedule Free Demo", kind: "careerSession" },

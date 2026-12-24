@@ -13,7 +13,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   seo: {
     title: "Advanced Excel for Data Analytics & Visualization | CDPL",
     description:
-      "20-hour advanced Excel course — Power Query, Power Pivot, DAX, interactive dashboards & data visualization with placement assistance in Mumbai.",
+      "20-hour advanced Excel course: Power Query, Power Pivot, DAX, interactive dashboards & data visualization with placement assistance in Mumbai.",
     keywords: [
       "advanced excel course mumbai",
       "excel for data analytics",
@@ -29,7 +29,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   schema: {
     name: "Advanced Excel for Data Analytics & Visualization",
     description:
-      "Master Advanced Excel for Data Analytics & Visualization. 20-Hour comprehensive course with interactive dashboards, Power Query, and Power Pivot. job assistance.",
+      "Master Advanced Excel for Data Analytics & Visualization. 20-hour course with interactive dashboards, Power Query, Power Pivot and job assistance.",
     duration: "P1M",
     howTo: {
       name: "How to Enroll in CDPL Advanced Excel for Data Analytics & Visualization Course",
@@ -58,7 +58,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
     subtitle:
       "Transform raw business data into decision-ready dashboards with Excel’s advanced formulas, PivotTables, Power Query, and Power Pivot. Learn KPI tracking, interactive charts, reporting automation, and best practices for analytics in just 20 hours. Build job-ready dashboards, streamline weekly and monthly reports, and apply proven frameworks for **Excel data analysis**, **business intelligence**, and **interactive visualization**. Ideal for learners in **Mumbai, Maharashtra (India)** seeking a career upgrade in analytics, MIS, or reporting.",
     description:
-      "Looking for the **comprehensive Advanced Excel course in Mumbai**? Join our **Excel data analytics training** to learn **dashboard design**, **KPI tracking**, and **Power Query** workflows used by modern analytics teams across India.",
+      "Looking for an **Advanced Excel course in Mumbai**? Join our **Excel data analytics training** to learn **dashboard design**, **KPI tracking**, and **Power Query** workflows used by modern analytics teams across India.",
     ctas: [
       { label: "Enroll Now", kind: "enroll", ariaLabel: "Enroll now in Data Analytics program" },
       { label: "Download Syllabus", kind: "syllabus" },
@@ -80,7 +80,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   stats: {
     heading: "Why Invest in This [[Course]]?",
     intro:
-      "The data analytics industry is booming across India and globally. Mastering **Advanced Excel for Data Analytics**-from **PivotTables** and **Power Query** to **Power Pivot** and **interactive dashboards**-helps you analyze, visualize, and present business insights faster. Ideal for **freshers**, **working professionals**, and **career switchers**.",
+      "The data analytics industry is booming across India and globally. Mastering **Advanced Excel for Data Analytics**, from **PivotTables** and **Power Query** to **Power Pivot** and **interactive dashboards**, helps you analyze, visualize, and present business insights faster. Ideal for **freshers**, **working professionals**, and **career switchers**.",
     items: [
       { value: "25%", label: "Market Growth (2020-2030)", note: "Projected growth in data analytics roles" },
       { value: "101,000+", label: "Job Vacancies in India", note: "Excel expert positions available" },
@@ -92,7 +92,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
     extras: [
       {
         kind: "text",
-        title: "Advanced Excel for Data Analytics & Visualization — Skills You’ll Use Daily",
+        title: "Advanced Excel for Data Analytics & Visualization: Skills You’ll Use Daily",
         text: "Build job-ready skills with hands-on practice in **Excel dashboards**, **data cleaning**, **Power Query**, **Power Pivot**, **DAX basics**, and **visual storytelling**. This program is designed for **analysts**, **business managers**, and **students** aiming to improve decision-making and reporting. If you’re searching for an *Advanced Excel course in Mumbai* with *placement assistance*, or need *Excel training for data analytics* to boost your career, this course gives you a competitive edge.",
       },
     ],
@@ -109,7 +109,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
       { icon: "users", title: "Expert Instructors", description: "Learn from seasoned data analysts and industry veterans" },
       { icon: "award", title: "Global Certification", description: "Get internationally recognized certificates with unique QR code" },
       { icon: "rocket", title: "Career Support", description: "Resume building and interview preparation included" },
-      { icon: "target", title: "Job Assistance", description: "Comprehensive placement support and career guidance" },
+      { icon: "target", title: "Job Assistance", description: "Full placement support and career guidance" },
       { icon: "handshake", title: "Industry Partnerships", description: "Work with top global companies and hiring partners" },
     ],
     extras: [
@@ -124,7 +124,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
           {
             value: "1:1",
             label: "Personal Support",
-            note: "One-on-one doubt solving ensures every question is answered and you never feel lost. Get **mentorship**, **mock interviews**, and **resume feedback** tailored to your **analytics career path**.",
+            note: "One-on-one doubt solving ensures every question is answered and you never feel lost. Get **mentorship**, **mock interviews**, and **resume feedback** suited to your **analytics career path**.",
           },
           {
             value: "100%",
@@ -136,17 +136,17 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
       {
         kind: "text",
         title: "Ready to Transform Your Career?",
-        text: "Join thousands of successful students who have mastered Excel and landed their dream jobs. Enroll in our **Advanced Excel course with placement** to learn **Power Query**, **Power Pivot**, **PivotTables**, and **dashboarding**—perfect for **Data Analyst**, **MIS Executive**, and **Business Analyst** roles.",
+        text: "Join thousands of successful students who have mastered Excel and landed the jobs they wanted. Enroll in our **Advanced Excel course with placement** to learn **Power Query**, **Power Pivot**, **PivotTables**, and **dashboarding**, ideal for **Data Analyst**, **MIS Executive**, and **Business Analyst** roles.",
       },
     ],
     outro:
-      "Join the **Advanced Excel Training** and **Data Analytics Course** by Cinute Digital-built for **freshers** and **working professionals** seeking **placement assistance**, **live project experience**, and a **globally recognized Excel certification**. Master **PivotTables**, **Power Query**, **Power Pivot**, **dashboards**, and **data visualization** to accelerate your **analytics career in India** and beyond.",
-    ctas: [{ label: "Start Your Journey Today", kind: "enroll" }],
+      "Join the **Advanced Excel Training** and **Data Analytics Course** by Cinute Digital, built for **freshers** and **working professionals** seeking **placement assistance**, **live project experience**, and a **globally recognized Excel certification**. Master **PivotTables**, **Power Query**, **Power Pivot**, **dashboards**, and **data visualization** to accelerate your **analytics career in India** and beyond.",
+    ctas: [{ label: "Start Learning Today", kind: "enroll" }],
   },
 
   curriculum: {
-    heading: "Comprehensive [[Curriculum]]",
-    intro: "Master 13 comprehensive modules covering everything from Excel basics to advanced dashboards and real-world projects.",
+    heading: "Full [[Curriculum]]",
+    intro: "Master 13 modules covering everything from Excel basics to advanced dashboards and real-world projects.",
     modules: [
       {
         title: "Introduction to Excel",
@@ -330,7 +330,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
           {
             icon: "rocket",
             title: "Future-Proof Skills",
-            description: "These tools are continuously updated and remain relevant in the evolving data landscape.",
+            description: "These tools are continuously updated and remain relevant as the data field changes.",
           },
           {
             icon: "star",
@@ -343,12 +343,12 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   },
 
   roadmap: {
-    heading: "Your Learning [[Journey]]",
-    intro: "Follow our proven 6-step learning path to become a market-ready Excel expert and secure your dream job.",
+    heading: "Your Learning [[Path]]",
+    intro: "Follow our proven 6-step learning path to become a market-ready Excel expert and secure the job you want.",
     steps: [
       {
         title: "You Enquired",
-        description: "Start your journey with us",
+        description: "Get started with us",
         points: ["Connect with our counselors to understand your goals and course fit"],
       },
       {
@@ -382,12 +382,12 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
         kind: "list",
         title: "Why This Approach Works",
         items: [
-          "**Structured Learning** — Follow a proven path that takes you from beginner to expert",
-          "**Continuous Support** — Get guidance at every step from enrollment to placement",
-          "**Practical Experience** — Work on real projects that you can showcase to employers",
-          "**Career Acceleration** — Fast-track your career with industry-recognized certification",
-          "**Job Assistance** — job assistance ensures you land the right opportunity",
-          "**Lifetime Support** — Access to resources and alumni network even after completion",
+          "**Structured Learning**: Follow a proven path that takes you from beginner to expert",
+          "**Continuous Support**: Get guidance at every step from enrollment to placement",
+          "**Practical Experience**: Work on real projects that you can showcase to employers",
+          "**Career Acceleration**: Fast-track your career with industry-recognized certification",
+          "**Job Assistance**: job assistance ensures you land the right opportunity",
+          "**Lifetime Support**: Access to resources and alumni network even after completion",
         ],
       },
       {
@@ -401,7 +401,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Ready to start your transformation journey?",
+    outro: "Ready to make the change?",
     ctas: [{ label: "Begin Your Learning Path Now", kind: "enroll" }],
   },
 
@@ -431,7 +431,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
         title: "Customer Insights Dashboard",
         meta: "Domain: Marketing",
         description:
-          "Creating comprehensive dashboards to analyze customer behavior, preferences, and engagement metrics. Drive data-informed marketing strategies and improve customer retention.",
+          "Creating dashboards to analyze customer behavior, preferences, and engagement metrics. Drive data-informed marketing strategies and improve customer retention.",
         features: ["Dashboard Creation", "Data Analysis", "Visualization", "Marketing Analytics"],
       },
     ],
@@ -524,7 +524,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
   audience: {
     heading: "Who Should [[Enroll]]?",
     intro:
-      "This course is designed for anyone looking to master data analytics. Whether you're a beginner or professional, there's something for you.",
+      "This course is designed for anyone looking to master data analytics. It suits both beginners and professionals.",
     items: [
       {
         icon: "users",
@@ -539,7 +539,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
       {
         icon: "briefcase",
         title: "Business Professionals",
-        description: "Managers and executives who want to leverage data for better decision-making",
+        description: "Managers and executives who want to use data for better decision-making",
       },
       {
         icon: "trendingUp",
@@ -562,24 +562,24 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
         kind: "list",
         title: "Prerequisites",
         items: [
-          "**Basic Excel Knowledge** — Simple formulas and basic charts (recommended but not mandatory)",
-          "**Computer Access** — Windows or Mac with Microsoft Excel installed",
-          "**Commitment** — 20 hours of training over the course duration",
-          "**Learning Mindset** — Willingness to learn and practice hands-on",
+          "**Basic Excel Knowledge**: Simple formulas and basic charts (recommended but not mandatory)",
+          "**Computer Access**: Windows or Mac with Microsoft Excel installed",
+          "**Commitment**: 20 hours of training over the course duration",
+          "**Learning Mindset**: Willingness to learn and practice hands-on",
         ],
       },
       {
         kind: "list",
         title: "What You'll Get",
         items: [
-          "**Expert Training** — Learn from industry veterans with extensive experience",
-          "**Real Projects** — Work on industry-relevant projects with real datasets",
-          "**Global Certification** — Internationally recognized certificate with QR code validation",
-          "**Placement Support** — Resume building, interview prep, and job assistance",
+          "**Expert Training**: Learn from industry veterans with extensive experience",
+          "**Real Projects**: Work on industry-relevant projects with real datasets",
+          "**Global Certification**: Internationally recognized certificate with QR code validation",
+          "**Placement Support**: Resume building, interview prep, and job assistance",
         ],
       },
     ],
-    outro: "Ready to start your Excel mastery journey?",
+    outro: "Ready to master Excel?",
     ctas: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Syllabus", kind: "syllabus" },
@@ -595,7 +595,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
     eyebrow: "Free Career Consultation",
     heading: "Ready to [[Master]] Excel?",
     intro:
-      "Join thousands of successful professionals who have transformed their careers with our comprehensive Excel training program.",
+      "Join thousands of successful professionals who have transformed their careers with our full Excel training program.",
     actions: [
       { label: "Enroll Now", kind: "enroll" },
       { label: "Download Brochure", kind: "syllabus" },
@@ -610,7 +610,7 @@ export const dataAnalyticsAndVisualizationCourse: CourseContent = {
     ],
     footnotes: [
       { icon: "clock", text: "**20** Hours · Intensive training program" },
-      { icon: "book", text: "**13** Modules · Comprehensive curriculum" },
+      { icon: "book", text: "**13** Modules · Full curriculum" },
       { icon: "briefcase", text: "**3** Projects · Real-world applications" },
       { icon: "handshake", text: "**100%** Support · Job assistance included" },
     ],

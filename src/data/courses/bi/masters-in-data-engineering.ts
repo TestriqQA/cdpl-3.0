@@ -13,7 +13,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
   seo: {
     title: "Data Engineering & BI Master Program in Mumbai | CDPL",
     description:
-      "Master program in BI & big data engineering — SQL, Spark, Power BI, Tableau, Python & data pipelines with hands-on projects and placement assistance.",
+      "Master program in BI & big data engineering: SQL, Spark, Power BI, Tableau, Python & data pipelines with hands-on projects and placement assistance.",
     keywords: [
       "comprehensive institute for data analytics",
       "sql data analyst",
@@ -114,7 +114,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
       {
         kind: "text",
         title: "BI & Big Data Engineering: Build a Future-Proof Career in the Data Economy",
-        text: "Modern enterprises in banking, healthcare, and e-commerce rely on Data Engineers and SQL Data Analysts to design scalable data pipelines. This BI and Big Data Engineering master program bridges the skills gap with real-world projects—so you can confidently target Data Engineer, BI Developer, and Analytics Engineer roles.",
+        text: "Modern enterprises in banking, healthcare, and e-commerce rely on Data Engineers and SQL Data Analysts to design scalable data pipelines. This BI and Big Data Engineering master program bridges the skills gap with real-world projects, so you can confidently target Data Engineer, BI Developer, and Analytics Engineer roles.",
       },
       {
         kind: "list",
@@ -133,7 +133,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
     eyebrow: "Why We Are The Comprehensive Institute for Data Analytics",
     heading: "Master [[BI and Big Data Engineering]] for 2026",
     intro:
-      "We bridge the gap between analysis and engineering. This Data Analytics Program Mumbai is ideal for those planning how to become a data analyst in India or a Big Data Engineer. Whether you want IIT data analytics depth or practical data engineering certifications skills, our program covers it all. Perfect for aspiring SQL Data Analysts and BI Data Analysts.",
+      "We bridge the gap between analysis and engineering. This Data Analytics Program Mumbai is ideal for those planning how to become a data analyst in India or a Big Data Engineer. Our program covers both IIT data analytics depth and practical data engineering certifications skills. Perfect for aspiring SQL Data Analysts and BI Data Analysts.",
     cards: [
       {
         icon: "zap",
@@ -162,17 +162,17 @@ export const mastersInDataEngineeringCourse: CourseContent = {
       {
         kind: "text",
         title: "Become a Full-Stack Data Professional in BI & Big Data",
-        text: "Most courses focus only on one aspect. This BI and Big Data Engineering program combines SQL for data analytics with ETL workflows. You don't just learn tools—you learn to design solutions.",
+        text: "Most courses focus only on one aspect. This BI and Big Data Engineering program combines SQL for data analytics with ETL workflows. You learn the tools and how to design solutions.",
       },
       {
         kind: "list",
         items: [
-          "**Full Career Stack: Analyst to Engineer** — Build capabilities for SQL Data Analyst and Data Engineer roles with one integrated master program.",
-          "**Real Projects & Hiring-Focused Training** — Work on 10+ hands-on projects, including end-to-end pipelines, matching the rigor of Data Analytics IIT courses.",
+          "**Full Career Stack: Analyst to Engineer**: Build capabilities for SQL Data Analyst and Data Engineer roles with one integrated master program.",
+          "**Real Projects & Hiring-Focused Training**: Work on 10+ hands-on projects, including end-to-end pipelines, matching the rigor of Data Analytics IIT courses.",
         ],
       },
     ],
-    ctas: [{ label: "Start Your Journey", kind: "enroll" }],
+    ctas: [{ label: "Start Learning", kind: "enroll" }],
   },
 
   curriculum: {
@@ -228,7 +228,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
         kind: "list",
         title: "What's Included in This Master Program",
         items: [
-          "Comprehensive training in Data Analytics, BI, and Big Data Engineering tools.",
+          "Full training in Data Analytics, BI, and Big Data Engineering tools.",
           "Practical exposure to SQL, Python, Tableau, Power BI, Hadoop, Spark, and Databricks.",
           "Real-world projects across BI dashboards, ETL pipelines, and predictive analytics.",
           "Career-focused support: resume building, mock interviews, and portfolio review.",
@@ -268,7 +268,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
         name: "MySQL",
         logo: "/techstack_logos/mysql-logo.svg",
         category: "Databases",
-        description: "Master SQL for data analytics. Design schemas and query robust databases.",
+        description: "Master SQL for data analytics. Design schemas and query reliable databases.",
       },
       {
         name: "Python",
@@ -298,7 +298,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
     extras: [
       {
         kind: "steps",
-        title: "Your Learning Journey with the Data Stack",
+        title: "Your Learning Path with the Data Stack",
         items: [
           {
             title: "BI & Analytics Foundations",
@@ -310,7 +310,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
           },
           {
             title: "Python for Data Engineering",
-            description: "Leverage Python for automation, ETL scripts, data transformation, and integration.",
+            description: "Use Python for automation, ETL scripts, data transformation, and integration.",
           },
           {
             title: "Big Data & Cloud Workloads",
@@ -326,20 +326,20 @@ export const mastersInDataEngineeringCourse: CourseContent = {
   roadmap: {
     heading: "Your 5-Step Career Roadmap to Becoming a [[Big Data Engineer]]",
     intro:
-      "This master program is the launchpad for a decade-long career progression in the high-growth data domain. Follow a proven path from **Data Analyst** roles into **Big Data Engineer**. This roadmap is tailored for a **high-demand Data Analytics Program Mumbai**.",
+      "This master program is the launchpad for a decade-long career progression in the high-growth data domain. Follow a proven path from **Data Analyst** roles into **Big Data Engineer**. This roadmap is designed for a **high-demand Data Analytics Program Mumbai**.",
     steps: [
       {
         title: "Foundation & Analysis",
         badge: "Data Analyst / Junior BI Analyst",
         icon: "users",
-        description: "Master SQL in data analytics and Excel. Start your journey as a SQL Data Analyst.",
+        description: "Master SQL in data analytics and Excel. Start out as a SQL Data Analyst.",
       },
       {
         title: "BI Specialization",
         badge: "Business Intelligence Specialist",
         icon: "globe",
         description:
-          "Deep dive into Tableau and Power BI for advanced reporting, dashboard creation, and strategic data storytelling.",
+          "Study Tableau and Power BI in depth for advanced reporting, dashboard creation, and strategic data storytelling.",
       },
       {
         title: "Data Engineering Associate",
@@ -362,7 +362,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
       },
     ],
     outro:
-      "This Big Data Engineer career roadmap is ideal for graduates, working professionals, and career switchers who want a clear **end-to-end path in Data Analytics, Business Intelligence, and Data Engineering**. From mastering *SQL, Excel, Python, Tableau, Power BI, Hadoop, Spark, Databricks* to leading *data teams on AWS, Azure, and GCP*, this roadmap helps you plan your journey toward high-paying Big Data Engineer and Data Architect roles in India and global markets.",
+      "This Big Data Engineer career roadmap is ideal for graduates, working professionals, and career switchers who want a clear **end-to-end path in Data Analytics, Business Intelligence, and Data Engineering**. From mastering *SQL, Excel, Python, Tableau, Power BI, Hadoop, Spark, Databricks* to leading *data teams on AWS, Azure, and GCP*, this roadmap helps you plan your path toward high-paying Big Data Engineer and Data Architect roles in India and global markets.",
     ctas: [{ label: "Start Your Roadmap", kind: "enroll" }],
   },
 
@@ -370,7 +370,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
     eyebrow: "Hands-on Experience",
     heading: "Build a [[Data Engineer Certification]] Portfolio",
     intro:
-      "Don't just watch. Build. Our 10+ projects rival data analytics iit casework. Solve real problems in BI Data Analyst dashboards and SQL Analytics. Perfect for demonstrating skills for Software Engineer Jobs in Mumbai.",
+      "Build as you learn. Our 10+ projects rival data analytics iit casework. Solve real problems in BI Data Analyst dashboards and SQL Analytics. Perfect for demonstrating skills for Software Engineer Jobs in Mumbai.",
     items: [
       {
         icon: "database",
@@ -511,7 +511,7 @@ export const mastersInDataEngineeringCourse: CourseContent = {
     eyebrow: "Eligibility & Prerequisites",
     heading: "Who Needs This [[Data Engineer Certification]]?",
     intro:
-      "Wondering how to become a data analyst in India or transition to Big Data? This is your path. Whether you're an **IT professional**, **recent graduate**, **BI / Data Analyst**, or **career changer**, this **Data Analytics with BI and Big Data Engineering Master Program** gives you a structured path toward *high-paying data analytics, BI, and data engineering jobs*.",
+      "Wondering how to become a data analyst in India or transition to Big Data? This is your path. If you're an **IT professional**, **recent graduate**, **BI / Data Analyst**, or **career changer**, this **Data Analytics with BI and Big Data Engineering Master Program** gives you a structured path toward *high-paying data analytics, BI, and data engineering jobs*.",
     items: [
       {
         icon: "briefcase",

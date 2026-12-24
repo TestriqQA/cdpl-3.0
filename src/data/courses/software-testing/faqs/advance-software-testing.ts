@@ -3,13 +3,13 @@ import { SITE_STATS } from "@/lib/site-stats";
 
 export const ADVANCED_TESTING_FAQS: QA[] = [
     {
-        question: "What makes this the comprehensive selenium course near me in Mumbai/Thane?",
+        question: "What makes this a complete selenium course near me in Mumbai/Thane?",
         answer: "Our Advanced Software Testing course in Mumbai/Thane offers 80% practical training, ISTQB certification prep, and placement support, unlike a basic selenium course free online.",
         category: "General",
     },
     {
         question: "Is this a selenium java course or python?",
-        answer: "This is a comprehensive Selenium Java course. We focus on Java as it remains the industry standard for large-scale enterprise automation frameworks.",
+        answer: "This is a full Selenium Java course. We focus on Java as it remains the industry standard for large-scale enterprise automation frameworks.",
         category: "Curriculum",
     },
     {
@@ -39,7 +39,7 @@ export const ADVANCED_TESTING_FAQS: QA[] = [
     },
     {
         question: "What is the fee for this advanced software testing course?",
-        answer: "Please contact our admissions team for the latest fee structure and scholarship offers for our comprehensive SDET training.",
+        answer: "Please contact our admissions team for the latest fee structure and scholarship offers for our full SDET training.",
         category: "General",
     },
 ];

@@ -467,7 +467,7 @@ export async function POST(request: Request) {
       userMailOptions = {
         from: SMTP_FROM_EMAIL,
         to: email,
-        subject: 'Your CDPL Brochure is Ready for Download!',
+        subject: 'Your CDPL Brochure is Ready for Download',
         html: userHtml,
       };
     } else if (isSyllabusRequest) {
@@ -486,7 +486,7 @@ export async function POST(request: Request) {
       userMailOptions = {
         from: SMTP_FROM_EMAIL,
         to: email,
-        subject: `Your ${courseName || 'Course'} Syllabus is Ready!`,
+        subject: `Your ${courseName || 'Course'} Syllabus is Ready`,
         html: userHtml,
       };
     } else if (isFreeDemoRequest) {
@@ -608,7 +608,7 @@ export async function POST(request: Request) {
       userMailOptions = {
         from: SMTP_FROM_EMAIL,
         to: email,
-        subject: 'Thank You for Contacting CDPL!',
+        subject: 'Thank You for Contacting CDPL',
         html: userHtml,
       };
     }

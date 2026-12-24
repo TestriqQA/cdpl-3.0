@@ -14,7 +14,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
   seo: {
     title: "Machine Learning & Data Visualization with R | CDPL",
     description:
-      "20-hour course in R programming — ML algorithms, ggplot2 visualization & statistical modeling with hands-on projects and placement assistance.",
+      "20-hour course in R programming: ML algorithms, ggplot2 visualization & statistical modeling with hands-on projects and placement assistance.",
     keywords: [
       "Machine Learning with R",
       "Data Visualization R",
@@ -43,7 +43,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master R and RStudio, build publication-ready ggplot2 visualizations, and implement core machine learning algorithms in R!",
+          text: "Master R and RStudio, build publication-ready ggplot2 visualizations, and implement core machine learning algorithms in R.",
         },
       ],
     },
@@ -60,9 +60,9 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
     h1: "Master [[Machine Learning]] and [[Data Visualization using R]]",
     note: { text: "Not sure this is the right fit? Compare every", link: { label: "data science course", href: "/courses/ds-ml-courses" } },
     subtitle:
-      "Transform raw data into powerful, insight-driven visualizations and deploy robust Machine Learning models. Learn from industry experts and master R libraries for data science, statistical analysis, and interactive dashboards in this intensive 20-hour course.",
+      "Transform raw data into powerful, insight-driven visualizations and deploy reliable Machine Learning models. Learn from industry experts and master R libraries for data science, statistical analysis, and interactive dashboards in this intensive 20-hour course.",
     description:
-      "Learn R for data visualization, statistics, predictive modeling, dashboards, and real-world analytics projects tailored for business decision-making.",
+      "Learn R for data visualization, statistics, predictive modeling, dashboards, and real-world analytics projects for business decision-making.",
     ctas: [
       { label: "Enroll Now", kind: "enroll", ariaLabel: "Enroll now in R Programming Course" },
       { label: "Download Syllabus", kind: "syllabus" },
@@ -93,7 +93,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
           "**Core tools:** R, RStudio, ggplot2, dplyr, tidyr, readr, shiny dashboards",
           "**Hands-on projects** in business analytics, marketing analytics, and performance reporting",
           "**Career support** with resume building, LinkedIn optimization, and interview preparation for data roles",
-          "**Flexible learning modes** – weekend, evening, online and classroom batches for students & working professionals",
+          "**Flexible learning modes**: weekend, evening, online and classroom batches for students & working professionals",
         ],
       },
     ],
@@ -126,7 +126,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
       {
         icon: "briefcase",
         title: "Job Assistance",
-        description: "Comprehensive career support including resume building, interview preparation, and placement drives.",
+        description: "Career support including resume building, interview preparation, and placement drives.",
       },
       {
         icon: "message",
@@ -162,7 +162,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
   },
 
   curriculum: {
-    heading: "Comprehensive Course [[Curriculum]]",
+    heading: "Full Course [[Curriculum]]",
     intro:
       "Master the R Process Model: Foundations of R Programming, Data Preprocessing, Algorithm Implementation, Model Evaluation and Tuning, and Deployment and Practical Applications. This curriculum is designed to make you a proficient R Data Scientist.",
     modules: [
@@ -279,7 +279,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
       {
         name: "Caret",
         icon: "cpu",
-        description: "A comprehensive package that streamlines the process of creating predictive models.",
+        description: "A package that streamlines the process of creating predictive models.",
       },
       {
         name: "MySQL",
@@ -304,7 +304,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
       },
       {
         kind: "steps",
-        title: "Your Learning Journey with R for Data Visualization & BI",
+        title: "Your Learning Path with R for Data Visualization & BI",
         items: [
           {
             title: "R Programming Foundations",
@@ -337,7 +337,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
       {
         title: "You Enquired",
         icon: "userCheck",
-        description: "Start your journey by requesting the detailed syllabus and a free consultation with our career advisors.",
+        description: "Start by requesting the detailed syllabus and a free consultation with our career advisors.",
       },
       {
         title: "You Enroll",
@@ -347,7 +347,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
       {
         title: "Extensive Training in R Tools & Technologies",
         icon: "zap",
-        description: "Deep dive into R, RStudio, ggplot2, and core ML algorithms through live, interactive sessions.",
+        description: "Study R, RStudio, ggplot2, and core ML algorithms in depth through live, interactive sessions.",
       },
       {
         title: "Projects and Assignments",
@@ -364,7 +364,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
         title: "Become a Market-Ready Machine Learning Engineer",
         icon: "rocket",
         description:
-          "Launch your career with job assistance, securing your dream role in the high-growth field of Data Science.",
+          "Launch your career with job assistance, securing the role you want in the high-growth field of Data Science.",
       },
     ],
     extras: [
@@ -474,7 +474,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
   career: {
     heading: "Launch Your Career in [[Data Science and Machine Learning]]",
     intro:
-      "Unlock **high-demand data science, analytics, and machine learning careers** with industry-focused **R programming, statistics, and data visualization skills**. Prepare for job-ready roles such as Data Analyst, Business Analyst, and ML Engineer in top companies across India and abroad.",
+      "Build **high-demand data science, analytics, and machine learning careers** with industry-focused **R programming, statistics, and data visualization skills**. Prepare for job-ready roles such as Data Analyst, Business Analyst, and ML Engineer in top companies across India and abroad.",
     rolesTitle: "Job Roles",
     roles: [
       {
@@ -511,7 +511,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
         title: "Data Engineer",
         salary: "4–10 LPA+",
         description:
-          "Leverage R programming, data visualization, and analytics to solve real business problems and support data-driven decision-making.",
+          "Use R programming, data visualization, and analytics to solve real business problems and support data-driven decision-making.",
       },
       { title: "AI/ML Associate", salary: "4–10 LPA+" },
       { title: "Decision Scientist", salary: "4–10 LPA+" },
@@ -572,7 +572,7 @@ export const dataVisualizationInRProgrammingCourse: CourseContent = {
   audience: {
     heading: "Who Should Enroll in This Program? [[for R Data Visualization]]",
     intro:
-      "This program is tailored for individuals ready to specialize in Machine Learning and Data Visualization using R. Ideal for students, fresh graduates, working professionals, and career switchers who want to build job-ready skills in **R programming**, **data analytics**, **business intelligence (BI)**, and **data science**.",
+      "This program is for individuals ready to specialize in Machine Learning and Data Visualization using R. Ideal for students, fresh graduates, working professionals, and career switchers who want to build job-ready skills in **R programming**, **data analytics**, **business intelligence (BI)**, and **data science**.",
     items: [
       {
         icon: "graduationCap",

@@ -43,7 +43,7 @@ export const generativeAiCourse: CourseContent = {
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles!",
+          text: "Master modern large language models, prompt engineering, and deep learning for advanced tech roles.",
         },
       ],
     },
@@ -101,7 +101,7 @@ export const generativeAiCourse: CourseContent = {
   why: {
     heading: "[[Deep Learning]], [[NLP]] & [[Generative AI]] with [[Python]]",
     intro:
-      "An advanced, practical program to **design, train, fine-tune, and deploy** modern AI models—including **Transformers, LLMs, and generative pipelines**. Get industry-ready with hands-on projects, portfolio artifacts, and **real deployment workflows**.",
+      "An advanced, practical program to **design, train, fine-tune, and deploy** modern AI models, including **Transformers, LLMs, and generative pipelines**. Get industry-ready with hands-on projects, portfolio artifacts, and **real deployment workflows**.",
     cards: [
       {
         icon: "brain",
@@ -141,7 +141,7 @@ export const generativeAiCourse: CourseContent = {
       {
         kind: "text",
         title: "What you’ll learn (and build)",
-        text: "From **neural network fundamentals** to **state-of-the-art NLP** and **generative AI**, this course ensures you can ship *working* AI systems. You will implement tokenization & embeddings, construct and fine-tune Transformer/LLM architectures, and wire up **RAG pipelines** with vector databases. You’ll package models with **FastAPI**, containerize with Docker, and deploy to cloud with CI/CD while tracking experiments and **monitoring performance**.",
+        text: "From **neural network fundamentals** to **modern NLP** and **generative AI**, this course ensures you can ship *working* AI systems. You will implement tokenization & embeddings, construct and fine-tune Transformer/LLM architectures, and wire up **RAG pipelines** with vector databases. You’ll package models with **FastAPI**, containerize with Docker, and deploy to cloud with CI/CD while tracking experiments and **monitoring performance**.",
       },
       {
         kind: "list",
@@ -239,7 +239,7 @@ export const generativeAiCourse: CourseContent = {
     ],
     itemNote: "*Tooling may vary by project and track.",
     outro:
-      "Master the **Python data science toolkit** end-to-end—from **data wrangling** and **feature engineering** to **deep learning**, **LLMs**, and **deployment**.",
+      "Master the **Python data science toolkit** end-to-end, from **data wrangling** and **feature engineering** to **deep learning**, **LLMs**, and **deployment**.",
   },
 
   roadmap: {
@@ -282,7 +282,7 @@ export const generativeAiCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Learn from anywhere. Your journey to a Generative AI career starts here.",
+    outro: "Learn from anywhere. Your Generative AI career starts here.",
     ctas: [{ label: "Get Personalized Roadmap", kind: "careerSession", ariaLabel: "Get personalized AI roadmap guidance" }],
   },
 
@@ -319,7 +319,7 @@ export const generativeAiCourse: CourseContent = {
         icon: "lineChart",
         title: "Time-Series Forecasting (Sales)",
         description:
-          "Forecast weekly sales; compare classical and ML approaches with robust backtesting and error analysis.",
+          "Forecast weekly sales; compare classical and ML approaches with careful backtesting and error analysis.",
         features: ["Feature engineering (lags, holidays)", "ARIMA/Prophet vs. XGBoost", "Backtests & confidence bands"],
         tags: ["Pandas", "Prophet", "XGBoost", "Matplotlib"],
       },
@@ -340,7 +340,7 @@ export const generativeAiCourse: CourseContent = {
       },
     ],
     outro:
-      "These **industry-aligned projects** demonstrate real metrics, clean engineering, and clear communication—exactly what **hiring managers** want for **Data Analyst**, **ML Engineer**, and **Data Scientist** roles. Project scope may vary by dataset, domain, and pace.",
+      "These **industry-aligned projects** demonstrate real metrics, clean engineering, and clear communication, exactly what **hiring managers** want for **Data Analyst**, **ML Engineer**, and **Data Scientist** roles. Project scope may vary by dataset, domain, and pace.",
   },
 
   testimonials: {
@@ -353,7 +353,7 @@ export const generativeAiCourse: CourseContent = {
     eyebrow: "50K+ Open Roles in India",
     heading: "Top Companies Hiring [[AI Professionals]]",
     intro:
-      "Careers across **Artificial Intelligence**, **Data Science**, **Machine Learning**, **NLP**, and **Generative AI**—from **Data Analyst** to **ML Engineer** and **Applied Scientist**.",
+      "Careers across **Artificial Intelligence**, **Data Science**, **Machine Learning**, **NLP**, and **Generative AI**, from **Data Analyst** to **ML Engineer** and **Applied Scientist**.",
     rolesTitle: "Popular AI Job Titles",
     roles: ["Data Analyst", "Machine Learning Engineer", "Data Scientist", "MLOps Engineer", "NLP Engineer", "GenAI Engineer"],
     companiesTitle: "Companies Hiring AI & Data Professionals",
@@ -383,7 +383,7 @@ export const generativeAiCourse: CourseContent = {
       {
         icon: "lightbulb",
         title: "Builders exploring innovative AI applications",
-        description: "Design and ship cutting-edge apps using Transformers, prompt engineering, and RAG with vector DBs.",
+        description: "Design and ship modern apps using Transformers, prompt engineering, and RAG with vector DBs.",
       },
     ],
     ctas: [
@@ -395,7 +395,7 @@ export const generativeAiCourse: CourseContent = {
   faq: {
     heading: "Frequently Asked [[Questions]]",
     intro:
-      "All the essentials about our Deep Learning, NLP & Generative AI program—entry requirements, duration, tools, certification, and placements.",
+      "All the essentials about our Deep Learning, NLP & Generative AI program: entry requirements, duration, tools, certification, and placements.",
     items: GENERATIVE_AI_FAQS,
   },
 

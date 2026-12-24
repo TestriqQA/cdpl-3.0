@@ -40,7 +40,7 @@ export const automationTestingCourse: CourseContent = {
       steps: [
         { name: "Review Curriculum", text: "Evaluate Playwright, Cypress, Selenium, and AI automation test execution pipelines." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Master modern full-stack automated operations testing and obtain placement!" },
+        { name: "Start Learning", text: "Master modern full-stack automated operations testing and obtain placement." },
       ],
     },
   },
@@ -91,13 +91,13 @@ export const automationTestingCourse: CourseContent = {
       { value: "85 Hours", label: "Program Duration" },
     ],
     outro:
-      "Upskill with **framework design**, **CI/CD pipelines**, and **AI-assisted testing** to stand out for roles like **SDET**, **Automation Engineer**, and **QA Lead**. Master popular tools such as **Selenium**, **Cypress**, **Playwright**, **REST Assured**, and **Jenkins**.",
+      "Upskill with **framework design**, **CI/CD pipelines**, and **AI-assisted testing** to prepare for roles like **SDET**, **Automation Engineer**, and **QA Lead**. Master popular tools such as **Selenium**, **Cypress**, **Playwright**, **REST Assured**, and **Jenkins**.",
   },
 
   why: {
     heading: "Why Master [[Automation]] in 2025?",
     intro:
-      "Automation Testing and **SDET** skills accelerate delivery, improve reliability, and unlock higher salaries. Learn modern tooling, *AI-assisted testing*, and CI/CD to become **industry-ready**.",
+      "Automation Testing and **SDET** skills accelerate delivery, improve reliability, and lead to higher salaries. Learn modern tooling, *AI-assisted testing*, and CI/CD to become **industry-ready**.",
     cards: [
       { icon: "zap", title: "95% Faster Releases", description: "CI/CD pipelines, parallel test execution, rapid feedback loops." },
       { icon: "cpu", title: "AI Self-Healing Tests", description: "Reduce flakiness with locator healing & smart retries." },
@@ -113,7 +113,7 @@ export const automationTestingCourse: CourseContent = {
   curriculum: {
     heading: "Advanced [[Automation Testing]] Curriculum",
     intro:
-      "Master **Java/Python**, **Selenium WebDriver**, synchronization & interactions, **TestNG/PyTest**, and build a production-ready *Hybrid Framework (E2E)* with reporting, logging, and data-driven tests-plus **Git** and the web automation process model.",
+      "Master **Java/Python**, **Selenium WebDriver**, synchronization & interactions, **TestNG/PyTest**, and build a production-ready *Hybrid Framework (E2E)* with reporting, logging, and data-driven tests, plus **Git** and the web automation process model.",
     modules: [
       {
         title: "Programming Foundations (Java / Python)",
@@ -205,7 +205,7 @@ export const automationTestingCourse: CourseContent = {
   projects: {
     heading: "Build Elite [[SDET Projects]]",
     intro:
-      "Ship **production-grade automation frameworks** with *AI self-healing*, **visual testing**, **secure mobile E2E**, and **reliability engineering-**the exact portfolio hiring managers search for.",
+      "Ship **production-grade automation frameworks** with *AI self-healing*, **visual testing**, **secure mobile E2E**, and **reliability engineering**, the exact portfolio hiring managers search for.",
     items: [
       {
         icon: "globe",
@@ -228,13 +228,13 @@ export const automationTestingCourse: CourseContent = {
     ],
     extras: [{ kind: "text", text: "Includes CI/CD setup, evidence reporting, and scalability patterns used in modern product teams." }],
     outro:
-      "These **SDET portfolio projects** highlight *test design strategy*, **framework architecture**, **observability**, and **developer-friendly pipelines**—helping you stand out in interviews and code reviews.",
+      "These **SDET portfolio projects** highlight *test design strategy*, **framework architecture**, **observability**, and **developer-friendly pipelines**, helping you do well in interviews and code reviews.",
   },
 
   testimonials: {
     heading: "[[SDET]] Success Stories",
     outro:
-      "Our alumni showcase **Playwright/Cypress**, **Appium**, **REST Assured**, and **Docker + Jenkins** projects with clean, reviewed code and *measurable impact*-a winning combo for SDET interviews.",
+      "Our alumni showcase **Playwright/Cypress**, **Appium**, **REST Assured**, and **Docker + Jenkins** projects with clean, reviewed code and *measurable impact*, a winning combo for SDET interviews.",
   },
 
   career: {
@@ -270,15 +270,15 @@ export const automationTestingCourse: CourseContent = {
     eyebrow: "Beginner Friendly • Mentor-Led Cohort • Portfolio Projects • Job Assistance",
     heading: "Who Should [[Join]]?",
     intro:
-      "Perfect for **manual testers**, **freshers**, **developers**, and **QA leads** who want industry-ready *Automation Testing* & *SDET* skills-framework design, CI/CD integration, API automation, and real projects.",
+      "Perfect for **manual testers**, **freshers**, **developers**, and **QA leads** who want industry-ready *Automation Testing* & *SDET* skills: framework design, CI/CD integration, API automation, and real projects.",
     items: [
       { icon: "users", title: "Manual Testers", description: "Upgrade to SDET (UI • API • Mobile)" },
-      { icon: "graduationCap", title: "Freshers", description: "BTech • MCA • BCA — job-ready skills" },
+      { icon: "graduationCap", title: "Freshers", description: "BTech • MCA • BCA: job-ready skills" },
       { icon: "briefcase", title: "Developers", description: "Add automation & CI/CD to your stack" },
       { icon: "target", title: "QA Leads", description: "Level-up teams with SDET practices" },
     ],
     outro:
-      "Get hands-on with **Selenium/Appium**, **REST Assured**, **Playwright/Cypress**, version control, and **CI/CD** to stand out as an industry-ready **SDET**. Learn test design, data-driven automation, contract testing, and best practices used by top tech teams.",
+      "Get hands-on with **Selenium/Appium**, **REST Assured**, **Playwright/Cypress**, version control, and **CI/CD** to become an industry-ready **SDET**. Learn test design, data-driven automation, contract testing, and best practices used by top tech teams.",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
@@ -290,7 +290,7 @@ export const automationTestingCourse: CourseContent = {
   cta: {
     heading: "Become a [[Next-Gen SDET]]",
     intro:
-      "Cohort starts in **1 day** — only **15 seats** left. Live, mentor-led classes, ISTQB + AI automation, and **placement assistance**.",
+      "Cohort starts in **1 day**, only **15 seats** left. Live, mentor-led classes, ISTQB + AI automation, and **placement assistance**.",
     actions: [
       { label: "Call Admissions: +91 78883 83788", kind: "tel", ariaLabel: "Call admissions for enrollment" },
       { label: "Email Your Questions", kind: "mailto", ariaLabel: "Email us your questions" },

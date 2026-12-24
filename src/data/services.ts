@@ -53,9 +53,9 @@ export const trainingServices: TrainingService[] = [
     slug: "expert-talks",
     icon: Presentation,
     title: "Expert Talks / Sessions",
-    tagline: "Live insights from industry titans to spark your team's next breakthrough",
+    tagline: "Live insights from industry leaders to spark your team's next breakthrough",
     shortDescription: "Bring domain experts to your organization. These interactive talks deliver fresh ideas, real-world lessons, and Q&A that transform thinking.",
-    fullDescription: "Our Expert Talk sessions bring industry leaders and domain experts directly to your organization. These aren't just presentations—they're interactive knowledge-sharing experiences designed to inspire, educate, and transform the way your team thinks about technology, business, and innovation. Each session is customized to address your organization's specific challenges and goals, ensuring maximum relevance and impact.",
+    fullDescription: "Our Expert Talk sessions bring industry leaders and domain experts directly to your organization. These are interactive knowledge-sharing experiences designed to inspire, educate, and transform the way your team thinks about technology, business, and innovation. Each session is customized to address your organization's specific challenges and goals, ensuring maximum relevance and impact.",
     color: "from-purple-500 to-blue-600",
     features: [
       "Industry leaders and domain experts",
@@ -66,7 +66,7 @@ export const trainingServices: TrainingService[] = [
       "Virtual or in-person delivery"
     ],
     benefits: [
-      "Gain cutting-edge industry insights",
+      "Gain current industry insights",
       "Learn from real-world success stories",
       "Network with industry leaders",
       "Inspire innovation in your team",
@@ -99,7 +99,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "Masterclass",
         duration: "2-3 hours",
-        description: "Deep-dive session with hands-on elements"
+        description: "In-depth session with hands-on elements"
       }
     ],
     outcomes: [
@@ -123,8 +123,8 @@ export const trainingServices: TrainingService[] = [
     slug: "workshops",
     icon: Wrench,
     title: "Workshops",
-    tagline: "Hands-on learning to master skills, not just talk about them",
-    shortDescription: "Tailored sessions (half-day, full-day, 2-5 day, multi-day) to teach new tools, techniques, frameworks—participants leave doing, not just listening.",
+    tagline: "Hands-on learning to master skills by practising them",
+    shortDescription: "Custom sessions (half-day, full-day, 2-5 day, multi-day) to teach new tools, techniques, frameworks. Participants leave able to use them.",
     fullDescription: "Our workshops are intensive, hands-on learning experiences designed to build practical skills that participants can immediately apply. Unlike traditional training, our workshops emphasize learning by doing. Participants work on real projects, solve actual problems, and build tangible deliverables. We offer flexible formats from half-day sessions to week-long intensive bootcamps, all customized to your organization's technology stack and business needs.",
     color: "from-blue-500 to-cyan-600",
     features: [
@@ -160,12 +160,12 @@ export const trainingServices: TrainingService[] = [
       {
         format: "Full-Day Workshop",
         duration: "8 hours",
-        description: "Comprehensive coverage with hands-on labs"
+        description: "Full coverage with hands-on labs"
       },
       {
         format: "2-Day Intensive",
         duration: "16 hours",
-        description: "Deep-dive with project completion"
+        description: "In-depth work with project completion"
       },
       {
         format: "5-Day Bootcamp",
@@ -231,7 +231,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "6-Month Program",
         duration: "24 weeks",
-        description: "Comprehensive skill development"
+        description: "Full skill development"
       },
       {
         format: "1-Year Program",
@@ -264,8 +264,8 @@ export const trainingServices: TrainingService[] = [
     icon: GraduationCap,
     title: "Faculty Development Program",
     tagline: "Equip your faculty with latest pedagogy, tools, and industry perspective",
-    shortDescription: "Workshops and modules tailored for teachers: new teaching methods, curriculum design, digital tools, student engagement strategies.",
-    fullDescription: "Our Faculty Development Programs are designed to transform educators into modern, effective teachers who can prepare students for industry demands. We cover the latest pedagogical approaches, technology integration, curriculum design aligned with industry needs, and student engagement strategies. Faculty members learn not just what to teach, but how to teach effectively in today's digital, fast-paced learning environment.",
+    shortDescription: "Workshops and modules designed for teachers: new teaching methods, curriculum design, digital tools, student engagement strategies.",
+    fullDescription: "Our Faculty Development Programs are designed to transform educators into modern, effective teachers who can prepare students for industry demands. We cover the latest pedagogical approaches, technology integration, curriculum design aligned with industry needs, and student engagement strategies. Faculty members learn what to teach and how to teach effectively in a digital learning environment.",
     color: "from-orange-500 to-red-600",
     features: [
       "Modern teaching methodologies",
@@ -301,7 +301,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "5-Day Program",
         duration: "40 hours",
-        description: "Comprehensive FDP with certification"
+        description: "Full FDP with certification"
       },
       {
         format: "Semester-Long Program",
@@ -333,7 +333,7 @@ export const trainingServices: TrainingService[] = [
     icon: Users,
     title: "Train-the-Trainer Program",
     tagline: "Build a cadre of trainers who teach others to teach",
-    shortDescription: "Train your in-house or external trainers in delivery, instructional design, feedback, assessment—so they replicate excellence.",
+    shortDescription: "Train your in-house or external trainers in delivery, instructional design, feedback, assessment, so they replicate excellence.",
     fullDescription: "Our Train-the-Trainer (TTT) program creates skilled internal trainers who can effectively deliver technical and soft skills training within your organization. Participants learn instructional design, delivery techniques, engagement strategies, assessment methods, and how to handle diverse learning styles. This program enables organizations to build sustainable internal training capabilities, reducing dependency on external trainers and ensuring consistent quality.",
     color: "from-pink-500 to-rose-600",
     features: [
@@ -369,7 +369,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "5-Day Intensive",
         duration: "40 hours",
-        description: "Comprehensive TTT with certification"
+        description: "Full TTT with certification"
       },
       {
         format: "Modular Program",
@@ -406,14 +406,14 @@ export const trainingServices: TrainingService[] = [
     // over six months, and "sttp" another 1,977 for 4 clicks — people are asking
     // what the acronym means and the page never said it in either place. The
     // expansion now leads both.
-    tagline: "STTP stands for Short Term Training Programme — a 1 to 5 day intensive course on a single trending skill.",
+    tagline: "STTP stands for Short Term Training Programme, a 1 to 5 day intensive course on a single trending skill.",
     // Second half of the meta description. Kept short and free of brackets: the
     // old copy ended mid-parenthesis as "(AI, data analytics, IoT etc. )" once
     // generateMetaDescription truncated it at 160 characters.
     shortDescription: "AICTE-approved and university-recognised, for faculty, students and working professionals.",
     // Both spellings appear deliberately. Searches split between "program" and
     // "programme", and "Programme" previously appeared nowhere on the site.
-    fullDescription: "STTP stands for Short Term Training Programme. It is a 1 to 5 day intensive course that covers a single skill in depth rather than a broad syllabus — the format Indian universities and AICTE use for faculty development and rapid upskilling. CDPL runs STTPs on trending technologies including AI, data analytics, software testing and IoT. Each programme is approved by AICTE and recognised by universities, and combines theory with extensive hands-on lab practice so participants leave with skills they can apply immediately. Faculty members can use an STTP towards their professional development requirements; students and working professionals use them to add a specific, current skill without committing to a full course.",
+    fullDescription: "STTP stands for Short Term Training Programme. It is a 1 to 5 day intensive course that covers a single skill in depth rather than a broad syllabus. This is the format Indian universities and AICTE use for faculty development and rapid upskilling. CDPL runs STTPs on trending technologies including AI, data analytics, software testing and IoT. Each programme is approved by AICTE and recognised by universities, and combines theory with extensive hands-on lab practice so participants leave with skills they can apply immediately. Faculty members can use an STTP towards their professional development requirements; students and working professionals use them to add a specific, current skill without committing to a full course.",
     color: "from-indigo-500 to-purple-600",
     features: [
       "1-5 day intensive modules",
@@ -448,12 +448,12 @@ export const trainingServices: TrainingService[] = [
       {
         format: "3-Day STTP",
         duration: "24 hours",
-        description: "Comprehensive skill building"
+        description: "Full skill building"
       },
       {
         format: "5-Day STTP",
         duration: "40 hours",
-        description: "Deep dive with project work"
+        description: "In-depth study with project work"
       }
     ],
     outcomes: [
@@ -494,7 +494,7 @@ export const trainingServices: TrainingService[] = [
     slug: "industrial-visits",
     icon: Factory,
     title: "Industrial Visits",
-    tagline: "On-site exposure to real operations—theory meets factory floor",
+    tagline: "On-site exposure to real operations: theory meets factory floor",
     shortDescription: "Take learners to companies, factories, labs. Observe processes, interact with professionals, and get inspiration and context beyond textbooks.",
     fullDescription: "Our Industrial Visit programs provide invaluable real-world exposure by taking students and professionals to leading companies, manufacturing facilities, research labs, and tech centers. These visits bridge the gap between theoretical knowledge and practical application, allowing participants to see how concepts learned in classrooms are implemented in real industries. Participants observe live processes, interact with industry professionals, and gain insights that textbooks simply cannot provide.",
     color: "from-teal-500 to-cyan-600",
@@ -532,7 +532,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "Full-Day Visit",
         duration: "8 hours",
-        description: "Comprehensive tour with workshops"
+        description: "Full tour with workshops"
       },
       {
         format: "Multi-Day Program",
@@ -563,9 +563,9 @@ export const trainingServices: TrainingService[] = [
     slug: "custom-training",
     icon: Settings,
     title: "Custom Training Solution",
-    tagline: "Tailored training programs designed specifically for your organization's unique needs",
-    shortDescription: "We design bespoke training programs aligned with your organization's specific goals, technology stack, and business objectives.",
-    fullDescription: "Every organization has unique training needs. Our Custom Training Solutions are designed from scratch to address your specific challenges, technology stack, business goals, and team composition. We work closely with your leadership to understand your requirements, assess skill gaps, and design comprehensive training programs that deliver measurable results. Whether you need technical upskilling, process training, or leadership development, we create solutions that fit perfectly.",
+    tagline: "Training programs designed specifically for your organization's unique needs",
+    shortDescription: "We design custom training programs aligned with your organization's specific goals, technology stack, and business objectives.",
+    fullDescription: "Every organization has unique training needs. Our Custom Training Solutions are designed from scratch to address your specific challenges, technology stack, business goals, and team composition. We work closely with your leadership to understand your requirements, assess skill gaps, and design training programs that deliver measurable results. We create solutions for technical upskilling, process training and leadership development.",
     color: "from-violet-500 to-purple-600",
     features: [
       "Fully customized curriculum",
@@ -632,7 +632,7 @@ export const trainingServices: TrainingService[] = [
     icon: Rocket,
     title: "Internship Program",
     tagline: "Transform students into job-ready professionals through structured internships",
-    shortDescription: "Comprehensive internship programs that provide students with real-world experience, mentorship, and industry exposure.",
+    shortDescription: "Internship programs that provide students with real-world experience, mentorship, and industry exposure.",
     fullDescription: "Our Internship Programs are designed to bridge the gap between academic learning and industry requirements. We place students in real work environments where they contribute to actual projects while receiving structured mentorship and training. Interns gain hands-on experience with industry-standard tools, work in professional teams, and build portfolios that make them attractive to employers. The program includes technical training, soft skills development, and career guidance.",
     color: "from-blue-500 to-indigo-600",
     features: [
@@ -672,7 +672,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "Full-Time Internship",
         duration: "6 months",
-        description: "Comprehensive professional experience"
+        description: "Full professional experience"
       }
     ],
     outcomes: [
@@ -699,12 +699,12 @@ export const trainingServices: TrainingService[] = [
     slug: "campus-to-corporate",
     icon: TrendingUp,
     title: "Campus to Corporate Program",
-    tagline: "Comprehensive skill-integrated training to transform students into corporate-ready professionals",
+    tagline: "Skill-integrated training to transform students into corporate-ready professionals",
     shortDescription: "End-to-end program that prepares students for corporate careers through technical training, soft skills, and placement support.",
-    fullDescription: "The Campus to Corporate Program is a holistic transformation journey that takes students from academic environments to successful corporate careers. This comprehensive program integrates technical skill development, soft skills training, industry exposure, and placement assistance. Students learn in-demand technologies, develop professional communication skills, understand corporate culture, and receive dedicated placement support. The program has a proven track record of high placement rates in top companies.",
+    fullDescription: "The Campus to Corporate Program takes students from academic environments to successful corporate careers. It integrates technical skill development, soft skills training, industry exposure, and placement assistance. Students learn in-demand technologies, develop professional communication skills, understand corporate culture, and receive dedicated placement support. The program has a proven track record of high placement rates in top companies.",
     color: "from-green-500 to-teal-600",
     features: [
-      "Comprehensive technical training",
+      "Full technical training",
       "Soft skills development",
       "Industry projects",
       "Mock interviews and resume building",
@@ -735,7 +735,7 @@ export const trainingServices: TrainingService[] = [
       {
         format: "6-Month Program",
         duration: "24 weeks",
-        description: "Comprehensive with multiple technologies"
+        description: "Broad training with multiple technologies"
       },
       {
         format: "College Partnership",
@@ -771,7 +771,7 @@ export const trainingServices: TrainingService[] = [
     icon: Building2,
     title: "Corporate Training",
     tagline: "Customized corporate training solutions to upskill teams and drive business outcomes",
-    shortDescription: "Role-based, project-driven upskilling programs for engineering, data, QA, product, and leadership teams—aligned to your tech stack and KPIs.",
+    shortDescription: "Role-based, project-driven upskilling programs for engineering, data, QA, product, and leadership teams, aligned to your tech stack and KPIs.",
     fullDescription: "Our Corporate Training programs help organizations accelerate capability building across product engineering, QA automation, data & analytics, DevOps, cloud, and leadership. We design role-based learning paths mapped to business objectives and your technology stack. Cohorts learn through expert-led sessions, hands-on labs, code reviews, and capstone projects that translate directly to on-the-job performance. Programs are delivered on-site or virtually, with flexible schedules for distributed teams.",
     color: "from-blue-600 to-cyan-600",
     features: [
@@ -845,8 +845,8 @@ export const trainingServices: TrainingService[] = [
     icon: Building2,
     title: "Government & Public Sector Training (BMC)",
     tagline: "Digital transformation, e-governance, data security, and citizen-first service delivery for public institutions",
-    shortDescription: "Specialized upskilling for municipalities (including BMC), departments, and public sector units—covering e-governance systems, digital literacy, data management, and cybersecurity.",
-    fullDescription: "Our Government & Public Sector Training programs are tailored for municipal corporations, state departments, and public agencies. This includes dedicated offerings for the Brihanmumbai Municipal Corporation (BMC). We design practical, job-relevant curricula that improve adoption of e-governance systems, strengthen digital literacy, enhance data management and cybersecurity, and streamline citizen service delivery. Content respects government processes, multilingual needs, accessibility, and audit/compliance requirements, ensuring sustainable transformation.",
+    shortDescription: "Specialized upskilling for municipalities (including BMC), departments, and public sector units, covering e-governance systems, digital literacy, data management, and cybersecurity.",
+    fullDescription: "Our Government & Public Sector Training programs are designed for municipal corporations, state departments, and public agencies. This includes dedicated offerings for the Brihanmumbai Municipal Corporation (BMC). We design practical, job-relevant curricula that improve adoption of e-governance systems, strengthen digital literacy, enhance data management and cybersecurity, and streamline citizen service delivery. Content respects government processes, multilingual needs, accessibility, and audit/compliance requirements, ensuring sustainable transformation.",
     color: "from-amber-500 to-brand",
     features: [
       "Government-focused curriculum & use-cases",

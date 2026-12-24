@@ -37,7 +37,7 @@ export default function ServicesCtaSection() {
               Ready to transform your teams with job-ready skills?
             </h2>
             <p className="mt-3 text-white/90">
-              Tailored programs in Software Testing, Automation, Data Science, and AI/ML. We handle content, labs,
+              Custom programs in Software Testing, Automation, Data Science, and AI/ML. We handle content, labs,
               assessments, and outcomes, so you get <span className="font-semibold text-white">measurable impact</span>.
             </p>
             <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-medium text-white/95 lg:justify-start">
@@ -74,7 +74,7 @@ export default function ServicesCtaSection() {
         onClose={() => setIsModalOpen(false)}
         source="Services Page - CTA Section"
         title="Schedule a Consultation"
-        subtitle="Tailored guidance for your organization"
+        subtitle="Custom guidance for your organization"
       />
     </section>
   );

@@ -26,7 +26,7 @@ export const softwareTestingVariants: CourseVariants = {
           icon: "CheckCircle",
           trending: true,
           name: "Manual Software Testing",
-          description: "Master core testing fundamentals—techniques, plans, and defect workflows used in real projects.",
+          description: "Master core testing fundamentals: techniques, plans, and defect workflows used in real projects.",
           topics: [
             "Test Case & Scenario Design",
             "Functional vs. Non-Functional Testing",
@@ -52,7 +52,7 @@ export const softwareTestingVariants: CourseVariants = {
           icon: "BookOpen",
           trending: false,
           name: "Database Management System using MySQL",
-          description: "Query and validate data with SQL—ensure integrity, performance, and clean test datasets.",
+          description: "Query and validate data with SQL: ensure integrity, performance, and clean test datasets.",
           topics: [
             "SQL CRUD, Joins & Subqueries",
             "Constraints, Keys & Transactions",
@@ -65,7 +65,7 @@ export const softwareTestingVariants: CourseVariants = {
           icon: "Gauge",
           trending: false,
           name: "ETL Testing Course",
-          description: "Validate data pipelines—ensure accurate extraction, transformation, and loading across systems.",
+          description: "Validate data pipelines: ensure accurate extraction, transformation, and loading across systems.",
           topics: [
             "Source-to-Target Mapping",
             "Data Quality & Reconciliation",
@@ -78,7 +78,7 @@ export const softwareTestingVariants: CourseVariants = {
           icon: "Shield",
           trending: true,
           name: "Advanced Software Testing",
-          description: "Go beyond the basics—build strategies, manage risk, and measure quality with actionable metrics.",
+          description: "Go beyond the basics: build strategies, manage risk, and measure quality with actionable metrics.",
           topics: [
             "Test Strategy & Risk-Based Testing",
             "Traceability & Coverage Techniques",
@@ -91,7 +91,7 @@ export const softwareTestingVariants: CourseVariants = {
           icon: "Smartphone",
           trending: true,
           name: "Advanced Automation Testing",
-          description: "Engineer robust automation—framework design, CI/CD, parallel runs, and rock-solid reporting.",
+          description: "Build reliable automation: framework design, CI/CD, parallel runs, and solid reporting.",
           topics: [
             "Framework Design (POM/Modular)",
             "Selenium/WebDriver Best Practices",
@@ -103,7 +103,7 @@ export const softwareTestingVariants: CourseVariants = {
         {
           icon: "Gauge",
           trending: true,
-          name: "Advanced Manual & Automation Testing — Master Program",
+          name: "Advanced Manual & Automation Testing - Master Program",
           description: "End-to-end mastery: advanced test strategy and leadership combined with enterprise-grade automation and CI/CD.",
           topics: [
             "Risk-Based Strategy & Quality Metrics",
@@ -173,7 +173,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "03",
               title: "Environments, Variables & Data Files",
-              description: "Create environments and variables, understand benefits of env variables, set up a server and .json data file, execute test cases for various HTTP requests, and add validation scripts for robust coverage.",
+              description: "Create environments and variables, understand benefits of env variables, set up a server and .json data file, execute test cases for various HTTP requests, and add validation scripts for solid coverage.",
               deliverables: ["Env & globals files", "employee.json data file", "Newman/Runner report"],
             },
             {
@@ -235,7 +235,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "02",
               title: "SQL for ETL Testing & Manual Validation",
-              description: "Core and advanced SQL for validation (filters, joins, aggregates), writing queries to verify extract/transform/load accuracy, debugging SQL-based jobs. Manual ETL testing: create test plans, design comprehensive test cases for completeness/accuracy, and manage defects.",
+              description: "Core and advanced SQL for validation (filters, joins, aggregates), writing queries to verify extract/transform/load accuracy, debugging SQL-based jobs. Manual ETL testing: create test plans, design thorough test cases for completeness/accuracy, and manage defects.",
               deliverables: ["Validation queries pack", "ETL test plan & test cases", "Defect log with severity/priority"],
             },
             {
@@ -251,7 +251,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "04",
               title: "Modern Platforms, Reporting & Capstone Projects",
-              description: "Overview of Snowflake, SnapLogic, and Power BI in ETL workflows. Capstone: Retail Sales ETL testing project and E-Commerce ETL pipeline build + validation—covering test plans, automated scripts, end-to-end execution, and BI reporting.",
+              description: "Overview of Snowflake, SnapLogic, and Power BI in ETL workflows. Capstone: Retail Sales ETL testing project and E-Commerce ETL pipeline build + validation, covering test plans, automated scripts, end-to-end execution, and BI reporting.",
               deliverables: ["Capstone ETL pipeline & test assets", "Power BI dashboards", "Final test summary & results"],
             },
           ],
@@ -437,7 +437,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "03",
               title: "Environments, Variables & Data Files",
-              description: "Create environments and variables, understand benefits of env variables, set up a server and .json data file, execute test cases for various HTTP requests, and add validation scripts for robust coverage.",
+              description: "Create environments and variables, understand benefits of env variables, set up a server and .json data file, execute test cases for various HTTP requests, and add validation scripts for solid coverage.",
               deliverables: ["Env & globals files", "employee.json data file", "Newman/Runner report"],
             },
             {
@@ -499,7 +499,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "02",
               title: "SQL for ETL Testing & Manual Validation",
-              description: "Core and advanced SQL for validation (filters, joins, aggregates), writing queries to verify extract/transform/load accuracy, debugging SQL-based jobs. Manual ETL testing: create test plans, design comprehensive test cases for completeness/accuracy, and manage defects.",
+              description: "Core and advanced SQL for validation (filters, joins, aggregates), writing queries to verify extract/transform/load accuracy, debugging SQL-based jobs. Manual ETL testing: create test plans, design thorough test cases for completeness/accuracy, and manage defects.",
               deliverables: ["Validation queries pack", "ETL test plan & test cases", "Defect log with severity/priority"],
             },
             {
@@ -515,7 +515,7 @@ export const softwareTestingVariants: CourseVariants = {
             {
               number: "04",
               title: "Modern Platforms, Reporting & Capstone Projects",
-              description: "Overview of Snowflake, SnapLogic, and Power BI in ETL workflows. Capstone: Retail Sales ETL testing project and E-Commerce ETL pipeline build + validation—covering test plans, automated scripts, end-to-end execution, and BI reporting.",
+              description: "Overview of Snowflake, SnapLogic, and Power BI in ETL workflows. Capstone: Retail Sales ETL testing project and E-Commerce ETL pipeline build + validation, covering test plans, automated scripts, end-to-end execution, and BI reporting.",
               deliverables: ["Capstone ETL pipeline & test assets", "Power BI dashboards", "Final test summary & results"],
             },
           ],

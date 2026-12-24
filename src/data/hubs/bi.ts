@@ -10,7 +10,7 @@ const RAW_COURSES = [
         id: 17,
         title: 'Advanced Data Analytics - Hero Program',
         category: 'Business Intelligence',
-        description: 'Elevate to pro with Advanced Data Analytics Hero Program! Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused.',
+        description: 'Move up to pro with Advanced Data Analytics Hero Program. Master SQL, Python, Tableau, predictive modeling & big data. Hands-on, job-focused.',
         duration: '90 Hours',
         students: '',
         level: 'Beginner',
@@ -25,7 +25,7 @@ const RAW_COURSES = [
         id: 18,
         title: 'Advanced Data Analytics with Python Libraries',
         category: 'Business Intelligence',
-        description: 'Master Advanced Data Analytics with Python Libraries! Harness Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn for insights & predictions. Hands-on projects.',
+        description: 'Master Advanced Data Analytics with Python Libraries. Use Pandas, NumPy, Matplotlib, Seaborn & Scikit-learn for insights & predictions. Hands-on projects.',
         duration: '20 Hours',
         students: '',
         level: 'Beginner',
@@ -40,7 +40,7 @@ const RAW_COURSES = [
         id: 19,
         title: 'Advanced Excel for Data Analytics & Visualization',
         category: 'Business Intelligence',
-        description: 'Master Excel for Data Analytics & Visualization! Unlock PivotTables, Power Query, charts, dashboards & advanced formulas. Hands-on, real-world projects.',
+        description: 'Master Excel for Data Analytics & Visualization. Learn PivotTables, Power Query, charts, dashboards & advanced formulas. Hands-on, real-world projects.',
         duration: '20 Hours',
         students: '',
         level: 'Beginner',
@@ -55,7 +55,7 @@ const RAW_COURSES = [
         id: 20,
         title: 'Data Analytics & Visualization with Tableau',
         category: 'Business Intelligence',
-        description: 'Master Data Analytics & Visualization with Tableau! Build interactive dashboards, explore data with drag-and-drop, uncover insights & tell stories. Hands-on projects.',
+        description: 'Master Data Analytics & Visualization with Tableau. Build interactive dashboards, explore data with drag-and-drop, uncover insights & tell stories. Hands-on projects.',
         duration: '20 Hours',
         students: '',
         level: 'Beginner',
@@ -70,7 +70,7 @@ const RAW_COURSES = [
         id: 21,
         title: 'Data Analytics & Visualization with Power BI',
         category: 'Business Intelligence',
-        description: 'Master Data Analytics & Visualization with Power BI! Create stunning dashboards, DAX formulas, data modeling & insights. Hands-on projects for business intelligence.',
+        description: 'Master Data Analytics & Visualization with Power BI. Create stunning dashboards, DAX formulas, data modeling & insights. Hands-on projects for business intelligence.',
         duration: '20 Hours',
         students: '',
         level: 'Beginner',
@@ -85,7 +85,7 @@ const RAW_COURSES = [
         id: 22,
         title: 'Data Analytics With BI And Big Data Engineering Master Program',
         category: 'Business Intelligence',
-        description: 'Master Data Analytics with BI & Big Data Engineering Master Program! Harness Power BI, Tableau, Spark, Hadoop & ETL pipelines for scalable insights. Hands-on, industry-ready.',
+        description: 'Master Data Analytics with BI & Big Data Engineering Master Program. Use Power BI, Tableau, Spark, Hadoop & ETL pipelines for scalable insights. Hands-on, industry-ready.',
         duration: '155 Hours',
         students: '',
         level: 'Beginner',
@@ -162,7 +162,7 @@ const RAW_FAQS = [
     },
     {
         id: 2,        q: "Do I need coding experience to learn Business Intelligence?",
-        a: "No prior coding experience is required! Our BI course starts from the basics and gradually builds your skills. You'll learn SQL for data querying, basic Python for analytics, and powerful visualization tools like Power BI and Tableau through hands-on projects. We focus on practical skills that directly apply to real-world business scenarios."
+        a: "No prior coding experience is required. Our BI course starts from the basics and gradually builds your skills. You'll learn SQL for data querying, basic Python for analytics, and powerful visualization tools like Power BI and Tableau through hands-on projects. We focus on practical skills that directly apply to real-world business scenarios."
     },
     {
         id: 3,        q: "How long does it take to complete the BI course?",
@@ -178,7 +178,7 @@ const RAW_FAQS = [
     },
     {
         id: 6,        q: "What kind of job support do you provide after course completion?",
-        a: "We offer comprehensive career support including resume building, portfolio creation, mock interviews with industry experts, and direct referrals to our hiring partner network. Our placement team helps you prepare and apply. Results depend on your projects and interviews."
+        a: "We offer career support including resume building, portfolio creation, mock interviews with industry experts, and direct referrals to our hiring partner network. Our placement team helps you prepare and apply. Results depend on your projects and interviews."
     },
     {
         id: 7,        q: "What is the batch size and learning format?",
@@ -209,7 +209,7 @@ export const biHub: CategoryHubContent = {
   hero: {
     breadcrumb: "Business Intelligence",
     badges: [
-      { icon: "sparkles", text: "India's comprehensive Business Intelligence Training Institute" },
+      { icon: "sparkles", text: "Business Intelligence Training Institute in India" },
       { icon: "users", text: "{studentsPlaced} Students Placed" },
       { icon: "star", text: "{rating} Student Rating" },
       { icon: "award", text: "Industry-Led Expert Mentors" },
@@ -303,7 +303,7 @@ export const biHub: CategoryHubContent = {
         course: "/courses/bi-courses/masters-in-data-engineering",
       },
     ],
-    outro: "Ready to start your BI career journey?",
+    outro: "Ready to start your BI career?",
     ctas: [{ label: "Explore BI Courses", kind: "scroll", href: "courses" }],
   },
 
@@ -311,7 +311,7 @@ export const biHub: CategoryHubContent = {
     eyebrow: "Popular Courses",
     heading: "Explore Our [[Industry-Ready]] Courses",
     intro:
-      "Choose from our comprehensive range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
+      "Choose from our range of courses designed to make you job-ready with hands-on projects and expert mentorship.",
     items: RAW_COURSES.map((c) => ({
       title: c.title,
       description: c.description,

@@ -54,7 +54,7 @@ export const DEFAULT_VIDEOS: VideoTestimonial[] = [
     tags: ["Live Jobs", "Manual Testing", "Automation"],
     rating: 5,
     transcript:
-      "From fundamentals to frameworks—built test suites and automation scripts that impressed interviewers.",
+      "From fundamentals to frameworks, built test suites and automation scripts that impressed interviewers.",
   },
   /* 
   {
@@ -152,8 +152,8 @@ function ShortsCard({
         >
           <Image
             src={v.poster}
-            alt={`${v.person} — ${v.title}`}
-            title={`${v.person} — ${v.title}`}
+            alt={`${v.person}: ${v.title}`}
+            title={`${v.person}: ${v.title}`}
             fill
             sizes="280px"
             className="object-cover pointer-events-none"

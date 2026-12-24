@@ -19,7 +19,7 @@ import { AAA_FAQS } from "@/data/faqs/aaa-certification";
 export const metadata: Metadata = generateStaticPageMetadata({
   title: "AAA Certification Course | Automation Architecture",
   description:
-    "Master Advanced Automation Architecture (AAA) with CDPL — test automation frameworks, CI/CD, cloud testing & API automation with hands-on labs and a capstone project.",
+    "Master Advanced Automation Architecture (AAA) with CDPL: test automation frameworks, CI/CD, cloud testing & API automation with hands-on labs and a capstone project.",
   keywords: [
     "AAA certification",
     "advanced automation architecture",
@@ -47,7 +47,7 @@ export default function AAACertificationCoursePage() {
   /* ---------- JSON-LD ---------- */
   const courseData = {
     name: "AAA Certification Course - Advanced Automation Architecture",
-    description: "Comprehensive certification program covering advanced test automation architecture, frameworks, CI/CD integration, and cloud-based testing.",
+    description: "Certification program covering advanced test automation architecture, frameworks, CI/CD integration, and cloud-based testing.",
     slug: "aaa-certification-course",
     url: "/aaa-certification",
     image: "/og-images/aaa-certification-og.webp",

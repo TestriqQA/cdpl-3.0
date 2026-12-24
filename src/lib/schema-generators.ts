@@ -496,7 +496,7 @@ export function generateCourseSchema(
   const courseDescription =
     course.description && course.description.trim() !== ""
       ? course.description
-      : `Comprehensive training program: ${course.name}`;
+      : `Training program: ${course.name}`;
 
   // Default CourseInstance.
   // BLG-078: instructor is only emitted when a real name is supplied — the
@@ -1230,7 +1230,7 @@ export function generateHomePageSchema(
   const videoSchema = generateVideoSchema({
     name: "Transform Your Career with CDPL",
     description:
-      "Discover how CDPL helps you master Software Testing, Data Science, and AI/ML with comprehensive placement support.",
+      "Discover how CDPL helps you master Software Testing, Data Science, and AI/ML with placement support.",
     thumbnailUrl: "/images/video-thumbnail.jpg",
     uploadDate: "2024-01-01T08:00:00+08:00",
     embedUrl: "https://www.youtube.com/embed/8kB2wESj1n8",
@@ -1241,7 +1241,7 @@ export function generateHomePageSchema(
   const webPageSchema = generateWebPageSchema({
     name: "Software Testing & Data Science Course Mumbai | CDPL",
     description:
-      "Launch your tech career with CDPL's industry-led courses in Software Testing, Data Science, and AI/ML. Placement Support, Live Projects & Expert Mentors. Book a Free Demo!",
+      "Launch your tech career with CDPL's industry-led courses in Software Testing, Data Science, and AI/ML. Placement Support, Live Projects & Expert Mentors. Book a Free Demo.",
     url: "/",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -1251,7 +1251,7 @@ export function generateHomePageSchema(
   const howToSchema = generateHowToSchema({
     name: "Our 5-Step Placement Process",
     description:
-      "A structured 5-step process designed to make you industry-ready and land your dream job.",
+      "A structured 5-step process designed to make you industry-ready and land the job you want.",
     steps: [
       {
         name: "Skill Building",
@@ -1259,7 +1259,7 @@ export function generateHomePageSchema(
       },
       {
         name: "Resume Preparation",
-        text: "Get resume polishing with expert reviews tailored for HRs.",
+        text: "Get resume polishing with expert reviews aimed at HRs.",
       },
       {
         name: "Mock Interviews",
@@ -1271,7 +1271,7 @@ export function generateHomePageSchema(
       },
       {
         name: "Placement",
-        text: "Receive the final offer letter and embark on your tech career.",
+        text: "Receive the final offer letter and start your tech career.",
       },
     ],
   });
@@ -1595,7 +1595,7 @@ export function generateContactPageAllSchemas(): WithContext<
     {
       name: "Software Testing Course",
       url: "/courses/software-testing-courses",
-      description: "Comprehensive manual & automation testing training.",
+      description: "Manual & automation testing training.",
       type: "Course",
     },
     {
@@ -1714,7 +1714,7 @@ export function generateAboutPageAllSchemas(
   const webPageSchema = generateWebPageSchema({
     name: "About CDPL - Leading EdTech for Tech Training",
     description:
-      "CDPL (Cinute Digital) is an EdTech institute delivering industry-ready training in Software Testing, Automation, Data Science, and AI/ML. Founded in 2018, we deliver live projects, expert mentorship, and comprehensive placement support.",
+      "CDPL (Cinute Digital) is an EdTech institute delivering industry-ready training in Software Testing, Automation, Data Science, and AI/ML. Founded in 2018, we deliver live projects, expert mentorship, and placement support.",
     url: "/about-us",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -1723,7 +1723,7 @@ export function generateAboutPageAllSchemas(
   const aboutPageSchema = generateAboutPageSchema({
     name: "About CDPL - Cinute Digital",
     description:
-      "Learn about CDPL's mission to empower professionals with industry-ready skills through hands-on training in Software Testing, Automation, Data Science, and AI/ML.",
+      "Learn about CDPL's mission to give professionals industry-ready skills through hands-on training in Software Testing, Automation, Data Science, and AI/ML.",
     url: "/about-us",
   });
 
@@ -1736,7 +1736,7 @@ export function generateAboutPageAllSchemas(
       url: "/courses/software-testing-courses",
       slug: "software-testing-courses",
       description:
-        "Comprehensive manual & automation testing training with ISTQB preparation.",
+        "Manual & automation testing training with ISTQB preparation.",
       type: "Course",
     },
     {
@@ -1804,7 +1804,7 @@ export function generateAboutPageAllSchemas(
   const howToSchema = generateHowToSchema({
     name: "How to Enroll in a CDPL Training Program",
     description:
-      "A simple guide to getting started with CDPL (Cinute Digital) and joining a career-transforming training program.",
+      "A simple guide to getting started with CDPL (Cinute Digital) and joining a training program.",
     steps: [
       {
         name: "Explore Programs",
@@ -1816,7 +1816,7 @@ export function generateAboutPageAllSchemas(
       },
       {
         name: "Enroll & Start Learning",
-        text: "Complete enrollment, join live online or classroom sessions, work on real projects, and get comprehensive placement support.",
+        text: "Complete enrollment, join live online or classroom sessions, work on real projects, and get placement support.",
       },
     ],
   });
@@ -1854,9 +1854,9 @@ export function generateServicesPageAllSchemas(
   }[],
 ): WithContext<Record<string, unknown>>[] {
   const webPageSchema = generateWebPageSchema({
-    name: "Our Services | Training, Consulting & Custom Solutions – CDPL",
+    name: "Our Services | Training, Consulting & Custom Solutions - CDPL",
     description:
-      "CDPL offers comprehensive corporate training, software testing consulting, custom automation solutions, and technical workshops for enterprises.",
+      "CDPL offers corporate training, software testing consulting, custom automation solutions, and technical workshops for enterprises.",
     url: "/services",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -1866,7 +1866,7 @@ export function generateServicesPageAllSchemas(
   const collectionPageSchema = generateCollectionPageSchema({
     name: "Our Services",
     description:
-      "Comprehensive corporate training, consulting, and custom solutions.",
+      "Corporate training, consulting, and custom solutions.",
     url: "/services",
     hasPart: services.map((service, i) => ({
       "@type": "ListItem",
@@ -1893,7 +1893,7 @@ export function generateServicesPageAllSchemas(
       question:
         "Can CDPL design a custom training program for our organization?",
       answer:
-        "Yes. CDPL specializes in creating bespoke training solutions aligned to your specific technology stack, business goals, and team composition. We conduct a needs assessment and design a program delivering measurable results.",
+        "Yes. CDPL specializes in creating custom training solutions aligned to your specific technology stack, business goals, and team composition. We conduct a needs assessment and design a program delivering measurable results.",
     },
     {
       question:
@@ -1946,7 +1946,7 @@ export function generateServicesPageAllSchemas(
     steps: [
       {
         name: "Identify Your Need",
-        text: "Browse the CDPL services catalog and identify which training or consulting service fits your organization — from workshops and STTP to corporate learning paths.",
+        text: "Browse the CDPL services catalog and identify which training or consulting service fits your organization, from workshops and STTP to corporate learning paths.",
       },
       {
         name: "Request a Consultation",
@@ -1954,7 +1954,7 @@ export function generateServicesPageAllSchemas(
       },
       {
         name: "Get a Custom Proposal",
-        text: "Our team will conduct a needs assessment and deliver a tailored training proposal aligned to your goals and technology stack.",
+        text: "Our team will conduct a needs assessment and deliver a training proposal aligned to your goals and technology stack.",
       },
     ],
   });
@@ -2111,7 +2111,7 @@ export function generateServiceDetailPageAllSchemas(service: {
     {
       name: "Custom Training Solution",
       slug: "custom-training",
-      desc: "Bespoke programs for your organization.",
+      desc: "Custom programs for your organization.",
     },
     {
       name: "Internship Program",
@@ -2177,7 +2177,7 @@ export function generateServiceDetailPageAllSchemas(service: {
             },
             {
               name: "Custom Plan",
-              text: "Receive a tailored training proposal aligned to your organization.",
+              text: "Receive a training proposal aligned to your organization.",
             },
             {
               name: "Delivery",
@@ -2409,7 +2409,7 @@ export function generateEventDetailPageAllSchemas(
       ratingValue: STATISTICS.rating,
       bestRating: 5,
     },
-    reviewBody: `Great experience at ${event.title}, very insightful!`,
+    reviewBody: `Great experience at ${event.title}, very insightful.`,
   };
 
   // Dynamic FAQPage based on event properties
@@ -2595,7 +2595,7 @@ export function generateOurTeamPageAllSchemas(
       },
       {
         name: "Enroll in a Program",
-        text: "Sign up for any of our professional training programs to unlock access to dedicated mentorship sessions.",
+        text: "Sign up for any of our professional training programs to get access to dedicated mentorship sessions.",
       },
       {
         name: "Schedule a Session",
@@ -2659,7 +2659,7 @@ export function generateMentorsPageAllSchemas(
     {
       question: "How can CDPL mentors help me in my career?",
       answer:
-        "Our mentors provide 1-on-1 guidance, resume reviews, mock interviews, and technical deep-dives into QA, Data Science, and Engineering based on their real-world experience at top firms.",
+        "Our mentors provide 1-on-1 guidance, resume reviews, mock interviews, and technical sessions on QA, Data Science, and Engineering based on their real-world experience at top firms.",
     },
     {
       question: "Are the mentors actually from top tech companies?",
@@ -2692,7 +2692,7 @@ export function generateMentorsPageAllSchemas(
   const howToSchema = generateHowToSchema({
     name: "How to Book a Mentorship Session with CDPL Experts",
     description:
-      "Simple steps to start your mentorship journey with industry leaders.",
+      "Simple steps to start mentorship with industry leaders.",
     steps: [
       {
         name: "Join a CDPL Program",
@@ -2958,7 +2958,7 @@ export function generateCareersPageAllSchemas(
   // HowTo — "how to apply to CDPL"
   const howToSchema = generateHowToSchema({
     name: "How to Join the CDPL Core Team",
-    description: "Follow these steps to start your career journey with CDPL.",
+    description: "Follow these steps to start your career with CDPL.",
     steps: [
       {
         name: "Browse Open Roles",
@@ -3182,7 +3182,7 @@ export function generateIstqbRegistrationPageAllSchemas(data: {
   const webPageSchema = generateWebPageSchema({
     name: "ISTQB Certification Registration | Testriq",
     description:
-      "Register for ISTQB Certification exams with Testriq. Comprehensive training and exam booking for Foundation, Advanced, and Agile levels.",
+      "Register for ISTQB Certification exams with Testriq. Full training and exam booking for Foundation, Advanced, and Agile levels.",
     url: "/istqb-registration",
     isPartOf: { "@id": getWebsiteId() },
     about: { "@id": getOrganizationId() },
@@ -3468,7 +3468,7 @@ export function generateActdCertificationPageAllSchemas(data: {
   const howToSchema = generateHowToSchema({
     name: "How to achieve ACTD Certification",
     description:
-      "Your comprehensive roadmap from track selection to portfolio building and professional certification.",
+      "Your full roadmap from track selection to portfolio building and professional certification.",
     steps: data.howToSteps,
   });
 
@@ -4143,7 +4143,7 @@ export function generateReviewsPageAllSchemas(): WithContext<Record<string, unkn
   const howToSchema = generateHowToSchema({
     name: "How to Share Your CDPL Success Story",
     description:
-      "Follow these simple steps to inspire others with your learning journey.",
+      "Follow these simple steps to inspire others with your learning story.",
     steps: [
       {
         name: "Complete Your Course",
@@ -4197,7 +4197,7 @@ export function generateCityLocalBusinessSchema(
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": `${fullUrl}#localbusiness`,
-    name: `Cinute Digital (CDPL) — Training for ${city}`,
+    name: `Cinute Digital (CDPL) - Training for ${city}`,
     url: fullUrl,
     image: getImageUrl(SITE_CONFIG.defaultOgImage),
     telephone: BUSINESS_INFO.phone,
@@ -4339,7 +4339,7 @@ export function generateLocationsPageAllSchemas(
     {
       question: "Where is CDPL's main headquarters located?",
       answer:
-        "CDPL’s campus is in Mira Road East, Mira Bhayandar, Maharashtra, India. Courses for other cities are delivered live-online by the same trainers — CDPL does not operate separate centres in those cities.",
+        "CDPL’s campus is in Mira Road East, Mira Bhayandar, Maharashtra, India. Courses for other cities are delivered live-online by the same trainers. CDPL does not operate separate centres in those cities.",
     },
     {
       question:

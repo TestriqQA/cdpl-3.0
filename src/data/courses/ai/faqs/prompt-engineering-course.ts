@@ -35,7 +35,7 @@ export const PROMPT_ENGINEERING_FAQS: PromptEngineeringFaq[] = [
     },
     {
         question: "Do you offer placement support?",
-        answer: "Yes—resume/ATS keywords, mock interviews, and portfolio reviews. Target roles include Prompt Engineer, AI Automations Specialist, and Applied AI.",
+        answer: "Yes, with resume/ATS keywords, mock interviews, and portfolio reviews. Target roles include Prompt Engineer, AI Automations Specialist, and Applied AI.",
         accent: { bar: "bg-rose-500", border: "border-rose-200", text: "text-rose-700", ring: "focus:ring-rose-300", chip: "bg-rose-50" },
     },
 ];

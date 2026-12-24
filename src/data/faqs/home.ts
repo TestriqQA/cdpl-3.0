@@ -4,11 +4,11 @@ import type { FAQItem } from "@/components/ui/FaqSection";
 export const HOME_FAQS: FAQItem[] = [
   {
     question: 'What courses does CDPL offer?',
-    answer: 'We offer comprehensive training in Software Testing (Manual & Automation), Data Science & AI/ML, API Testing, Performance Testing, Mobile Testing, and Full Stack Development. All courses include hands-on projects, industry certifications, and placement support.',
+    answer: 'We offer training in Software Testing (Manual & Automation), Data Science & AI/ML, API Testing, Performance Testing, Mobile Testing, and Full Stack Development. All courses include hands-on projects, industry certifications, and placement support.',
   },
   {
     question: 'Do you provide placement assistance?',
-    answer: 'Yes! We provide placement support including resume building, mock interviews, interview preparation, and interview opportunities with our hiring partner network. Our placement team guides you through your job search.',
+    answer: 'Yes. We provide placement support including resume building, mock interviews, interview preparation, and interview opportunities with our hiring partner network. Our placement team guides you through your job search.',
   },
   {
     question: 'What is the duration of the courses?',
@@ -36,7 +36,7 @@ export const HOME_FAQS: FAQItem[] = [
   },
   {
     question: 'What certifications will I receive?',
-    answer: 'You will receive a course completion certificate from CDPL. Additionally, we prepare you for globally recognized certifications like ISTQB (for testing courses), AWS (for cloud courses), and other industry-standard certifications relevant to your course.',
+    answer: 'You will receive a course completion certificate from CDPL. We also prepare you for globally recognized certifications like ISTQB (for testing courses), AWS (for cloud courses), and other industry-standard certifications relevant to your course.',
   },
   {
     question: 'How experienced are the trainers?',

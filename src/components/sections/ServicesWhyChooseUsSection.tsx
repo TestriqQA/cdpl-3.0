@@ -21,7 +21,7 @@ const ITEMS: WhyItem[] = [
     },
     {
         title: "Customized Content",
-        desc: "Tailored to your stack, schedule, and business goals.",
+        desc: "Built around your stack, schedule, and business goals.",
         icon: SlidersHorizontal,
         bar: "bg-emerald-500",
         tile: "bg-emerald-50 text-emerald-600 ring-emerald-100",

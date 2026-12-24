@@ -4,7 +4,7 @@ export const CDPL_ORG = {
   name: "Cinute Digital Pvt. Ltd. (CDPL)",
   logo: "/cdpl-logo.png",
   description:
-    "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
 } as const;
 
 // Optional: a small base object you can spread into every event
@@ -87,7 +87,7 @@ export const pastEvents: PastEvent[] = [
     id: "business-analytics-course-aim",
     ...CDPL_BASE,
     slug: "business-analytics-course-at-aldel-institute-of-management",
-    title: "Business Analytics Course at Aldel Institute of Management – Cinute Digital Pvt. Ltd",
+    title: "Business Analytics Course at Aldel Institute of Management - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "01-01-2025 to 08-02-2025",
     location: "Aldel Institute of Management, Palghar",
@@ -121,7 +121,7 @@ export const pastEvents: PastEvent[] = [
     ],
     keyTakeaways: [
       {
-        title: "Comprehensive understanding of quality assurance in software development",
+        title: "Full understanding of quality assurance in software development",
         description: "Students gained hands-on experience in using industry-leading data visualization tools.",
       },
       {
@@ -153,7 +153,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 10, // Placeholder
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Aldel Institute of Management.",
     venueAddress: "Palghar, Maharashtra",
@@ -164,7 +164,7 @@ export const pastEvents: PastEvent[] = [
     id: "mou-signing-st-francis-testriq",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "mou-signing-between-st-francis-institute-of-technology-and-testriq-qa-lab",
-    title: "MoU Signing Between St. Francis Institute of Technology and Testriq QA Lab – Cinute Digital Pvt. Ltd",
+    title: "MoU Signing Between St. Francis Institute of Technology and Testriq QA Lab - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-03-27 to 2024-03-27",
     location: "St. Francis Institute of Technology, Mumbai",
@@ -172,7 +172,7 @@ export const pastEvents: PastEvent[] = [
     category: "MoU Signing",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
-    purpose: "Testriq QA Lab has proudly signed a Memorandum of Understanding (MoU) with St. Francis Institute of Technology (SFIT) to strengthen industry-academia collaboration in the field of software testing and quality assurance. This strategic partnership aims to bridge the gap between theoretical education and practical industry demands by providing students with hands-on experience, expert guidance, and career-building opportunities. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play a crucial role in delivering specialized training programs, workshops, and live projects to ensure students acquire industry-relevant skills.",
+    purpose: "Testriq QA Lab has proudly signed a Memorandum of Understanding (MoU) with St. Francis Institute of Technology (SFIT) to strengthen industry-academia collaboration in the field of software testing and quality assurance. This strategic partnership aims to bridge the gap between theoretical education and practical industry demands by providing students with hands-on experience, expert guidance, and career-building opportunities. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play an important role in delivering specialized training programs, workshops, and live projects to ensure students acquire industry-relevant skills.",
     trainingDuration: "The MoU signing ceremony was attended by distinguished representatives from both institutions",
     sessionHighlights: [
       {
@@ -211,7 +211,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Commitment to Excellence",
-        description: "This partnership reflects Testriq QA Lab and CDPL’s dedication to fostering innovation, skill development, and career excellence in the software testing domain.",
+        description: "This partnership reflects Testriq QA Lab and CDPL’s dedication to encouraging innovation, skill development, and career excellence in the software testing domain.",
       }
     ],
     highlights: [
@@ -222,7 +222,7 @@ export const pastEvents: PastEvent[] = [
       "Internship & Career Guidance"
     ],
     heroImageUrl: "/events/mou-signing-between-st-francis-institute-of-technology-and-testriq-qa-lab/St.-Francis-MOU.png",
-    success: "With this MoU, Testriq QA Lab, Cinute Digital Pvt. Ltd., and St. Francis Institute of Technology reaffirm their shared vision of empowering future engineers with cutting-edge industry knowledge and hands-on expertise.",
+    success: "With this MoU, Testriq QA Lab, Cinute Digital Pvt. Ltd., and St. Francis Institute of Technology reaffirm their shared vision of equipping future engineers with current industry knowledge and hands-on expertise.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -231,7 +231,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "St. Francis Institute of Technology",
     venueAddress: "Mumbai, Maharashtra",
@@ -242,7 +242,7 @@ export const pastEvents: PastEvent[] = [
     id: "mou-signing-between-st-john-testriq",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "institutional-mou-signing-between-st-john-college-of-engineering-and-management-and-testriq-qa-lab",
-    title: "Institutional MoU Signing Between St. John College of Engineering and Management and Testriq QA Lab – Cinute Digital Pvt. Ltd",
+    title: "Institutional MoU Signing Between St. John College of Engineering and Management and Testriq QA Lab - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-03-05 to 2024-03-05",
     location: "St. John Institute of Management and Research, Mumbai",
@@ -250,7 +250,7 @@ export const pastEvents: PastEvent[] = [
     category: "MoU Signing",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
-    purpose: "Testriq QA Lab has officially signed an Institutional Memorandum of Understanding (MoU) with St. John College of Engineering and Management (SJCEM) to foster industry-academic collaboration in the field of software testing, quality assurance, and business intelligence applications. This partnership aims to provide students with hands-on training, industry exposure, and career development opportunities, bridging the gap between academic learning and industry demands. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play a vital role in delivering specialized training programs, workshops, and live projects, ensuring students gain practical, job-ready skills in the rapidly evolving IT industry.",
+    purpose: "Testriq QA Lab has officially signed an Institutional Memorandum of Understanding (MoU) with St. John College of Engineering and Management (SJCEM) to build industry-academic collaboration in the field of software testing, quality assurance, and business intelligence applications. This partnership aims to provide students with hands-on training, industry exposure, and career development opportunities, bridging the gap between academic learning and industry demands. Cinute Digital Pvt. Ltd. (CDPL), the learning and development unit of Testriq QA Lab, will play an important role in delivering specialized training programs, workshops, and live projects, ensuring students gain practical, job-ready skills in the rapidly evolving IT industry.",
     trainingDuration: "The MoU signing ceremony was attended by",
     sessionHighlights: [
       {
@@ -281,7 +281,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Commitment to Excellence",
-        description: "This partnership highlights Testriq QA Lab and CDPL’s dedication to empowering students with cutting-edge industry knowledge and hands-on expertise.",
+        description: "This partnership highlights Testriq QA Lab and CDPL’s dedication to equipping students with current industry knowledge and hands-on expertise.",
       }
     ],
     highlights: [
@@ -301,18 +301,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "St. John Institute of Management and Research",
     venueAddress: "Mumbai, Maharashtra",
-    venueDescription: "St. John Institute of Management and Research (SJIMR), established in 2007, is located in Palghar, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate and postgraduate programs, including BE and MMS. The college provides modern infrastructure, skilled faculty, and focuses on practical skills and industry readiness. SJIMR emphasizes holistic development and has a strong placement record, making it a great choice for students aiming to excel in their careers.",
+    venueDescription: "St. John Institute of Management and Research (SJIMR), established in 2007, is located in Palghar, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate and postgraduate programs, including BE and MMS. The college provides modern infrastructure, skilled faculty, and focuses on practical skills and industry readiness. SJIMR emphasizes all-round development and has a strong placement record, making it a great choice for students aiming to excel in their careers.",
     venueImageUrl: "/events/institutional-mou-signing-between-st-john-college-of-engineering-and-management-and-testriq-qa-lab/ST-John-College.png"
   },
   {
     id: "mou-signing-between-vidyavardhini-testriq",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "mou-signing-between-vidyavardhini-college-of-engineering-and-testriq-qa-lab",
-    title: "MoU Signing Between Vidyavardhini College of Engineering and Testriq QA Lab – Cinute Digital Pvt. Ltd",
+    title: "MoU Signing Between Vidyavardhini College of Engineering and Testriq QA Lab - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2025-02-11 to 2025-02-11",
     location: "Vidyavardhini College of Engineering, Vasai West, Vasai-Virar, Maharashtra 401202",
@@ -342,16 +342,16 @@ export const pastEvents: PastEvent[] = [
     ],
     keyTakeaways: [
       {
-        title: "Empowering Future Engineers",
+        title: "Preparing Future Engineers",
         description: "Students will gain practical exposure to software testing, preparing them for rewarding careers in the IT industry.",
       },
       {
         title: "Strengthening Industry-Academic Collaboration",
-        description: "The MoU fosters synergy between academia and industry, ensuring engineering students acquire job-ready skills.",
+        description: "The MoU builds synergy between academia and industry, ensuring engineering students acquire job-ready skills.",
       },
       {
         title: "Enhanced Learning Opportunities",
-        description: "Access to expert training, live projects, and career guidance through CDPL, ensuring a comprehensive learning experience.",
+        description: "Access to expert training, live projects, and career guidance through CDPL, ensuring a complete learning experience.",
       },
       {
         title: "Commitment to Excellence",
@@ -366,7 +366,7 @@ export const pastEvents: PastEvent[] = [
       "Placement Support & Career Guidance"
     ],
     heroImageUrl: "/events/mou-signing-between-vidyavardhini-college-of-engineering-and-testriq-qa-lab/MoU-Vartak-MOU.png",
-    success: "With this MoU, Testriq QA Lab, Cinute Digital Pvt. Ltd., and Vidyavardhini College of Engineering reaffirm their commitment to fostering innovation, skill development, and career excellence in the field of software testing.",
+    success: "With this MoU, Testriq QA Lab, Cinute Digital Pvt. Ltd., and Vidyavardhini College of Engineering reaffirm their commitment to encouraging innovation, skill development, and career excellence in the field of software testing.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -375,9 +375,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Vidyavardhini's College of Engineering and Technology – Cinute Digital Pvt. Ltd",
+    venueTitle: "Vidyavardhini's College of Engineering and Technology - Cinute Digital Pvt. Ltd",
     venueAddress: "Vasai West, Vasai-Virar, Maharashtra 401202",
     venueDescription: "Vidyavardhini’s College of Engineering and Technology (VCET) in Vasai, Maharashtra, is a well-regarded engineering institution affiliated with the University of Mumbai. Established in 1994, VCET offers undergraduate programs in fields like Computer Science, Mechanical, Civil, and Electronics Engineering. Known for its quality education and modern facilities, the college provides a supportive learning environment with advanced labs and experienced faculty. Its active placement cell helps students secure roles in leading companies, making VCET a solid choice for engineering education in the Mumbai region.",
     venueImageUrl: "/events/mou-signing-between-vidyavardhini-college-of-engineering-and-testriq-qa-lab/Vidyavardhini-college.png"
@@ -386,7 +386,7 @@ export const pastEvents: PastEvent[] = [
     id: "ismail-yusuf-college-site-visit-seminar",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "ismail-yusuf-college-site-visit-seminar-careers-in-software-testing-and-data-science",
-    title: "Ismail Yusuf College Site Visit & Seminar: Careers in Software Testing and Data Science – Cinute Digital Pvt. Ltd",
+    title: "Ismail Yusuf College Site Visit & Seminar: Careers in Software Testing and Data Science - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2025-02-18 to 2025-02-18",
     location: "Ismail Yusuf College Arts, Science and Commerce",
@@ -394,8 +394,8 @@ export const pastEvents: PastEvent[] = [
     category: "MoU Signing",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Partnership",
-    purpose: "Cinute Digital Pvt. Ltd. (CDPL) had the privilege of hosting students from the Department of Statistics, B.Sc., Government of Maharashtra’s Ismail Yusuf College, for a site visit and an insightful seminar on Careers in Software Testing and Data Science. The visit aimed to bridge the gap between academic learning and industry expectations, offering students a deeper understanding of career opportunities in the IT sector. Guided by their faculty, students explored the dynamic world of software testing and data science, gaining valuable industry insights.",
-    trainingDuration: "The seminar was structured to provide a comprehensive overview of software testing and data science, covering",
+    purpose: "Cinute Digital Pvt. Ltd. (CDPL) had the privilege of hosting students from the Department of Statistics, B.Sc., Government of Maharashtra’s Ismail Yusuf College, for a site visit and an insightful seminar on Careers in Software Testing and Data Science. The visit aimed to bridge the gap between academic learning and industry expectations, offering students a deeper understanding of career opportunities in the IT sector. Guided by their faculty, students explored the world of software testing and data science, gaining valuable industry insights.",
+    trainingDuration: "The seminar was structured to provide a full overview of software testing and data science, covering",
     sessionHighlights: [
       {
         title: "Introduction to Software Testing",
@@ -433,14 +433,14 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Networking Opportunity",
-        description: "Students interacted with industry experts, broadening their perspective on the evolving tech landscape.",
+        description: "Students interacted with industry experts, broadening their perspective on the evolving tech industry.",
       }
     ],
     highlights: [
       "The interactive session allowed students to engage with industry experts, ask questions, and explore how software testing and data science are shaping the future of technology.",
     ],
     heroImageUrl: "/events/ismail-yusuf-college-site-visit-seminar-careers-in-software-testing-and-data-science/Ismil-Yusuf-Bsc.png",
-    success: "This event reinforced Cinute Digital Pvt. Ltd.'s commitment to empowering future professionals with the knowledge and skills required to excel in the IT industry.",
+    success: "This event reinforced Cinute Digital Pvt. Ltd.'s commitment to equipping future professionals with the knowledge and skills required to excel in the IT industry.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -449,9 +449,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Ismail Yusuf College Arts, Science and Commerce – Cinute Digital Pvt. Ltd",
+    venueTitle: "Ismail Yusuf College Arts, Science and Commerce - Cinute Digital Pvt. Ltd",
     venueAddress: "Jogeshwari, Maharashtra",
     venueDescription: "Ismail Yusuf College, is the fourth oldest college of Mumbai, India. “I Y college”, as it is popularly known, is managed by the Government of Maharashtra. It is the oldest college in North Mumbai. It was established in 1930 with a large donation from Sir Mohammed Yusuf Ismail, K.T. on Jogeshwari Hill. The foundation stone was laid by Sir Leslie Orme Wilson, Governor of Bombay in 1924.",
     venueImageUrl: "/events/ismail-yusuf-college-site-visit-seminar-careers-in-software-testing-and-data-science/ismail-yusuf-college.png"
@@ -460,7 +460,7 @@ export const pastEvents: PastEvent[] = [
     id: "future-ready-careers-bhavans-college-andheri",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "faculty-development-program-fdp-on-power-bi-tableau-unlocking-future-ready-careers-bhavans-college-andheri",
-    title: "Faculty Development Program (FDP) on Power BI & Tableau – Unlocking Future-Ready Careers: Bhavan’s College Andheri – Cinute Digital Pvt. Ltd",
+    title: "Faculty Development Program (FDP) on Power BI & Tableau - Unlocking Future-Ready Careers: Bhavan’s College Andheri - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2025-02-24 to 2025-02-24",
     location: "Bhavan’s College Andheri",
@@ -468,7 +468,7 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance Seminar",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Business Intelligence",
-    purpose: "In the evolving digital landscape, data analytics and visualization are no longer just technical skills-they are essential competencies for professionals across industries. The Faculty Development Program (FDP) on Power BI & Tableau, organized by Bhavan’s College, Andheri (West), Department of Computer Science in collaboration with IQAC and CDPL, aimed to equip educators and professionals with cutting-edge knowledge of Business Intelligence (BI) tools to enhance their teaching and research capabilities.",
+    purpose: "Data analytics and visualization are now essential competencies for professionals across industries. The Faculty Development Program (FDP) on Power BI & Tableau, organized by Bhavan’s College, Andheri (West), Department of Computer Science in collaboration with IQAC and CDPL, aimed to equip educators and professionals with current knowledge of Business Intelligence (BI) tools to enhance their teaching and research capabilities.",
     trainingDuration: "The FDP provided an interactive and hands-on learning experience, covering",
     sessionHighlights: [
       {
@@ -500,7 +500,7 @@ export const pastEvents: PastEvent[] = [
       },
     ],
     highlights: [
-      "Empowering faculty members with practical BI skills to integrate into academic curriculum",
+      "Equipping faculty members with practical BI skills to integrate into academic curriculum",
       "Introducing Power BI & Tableau as essential tools for data-driven decision-making",
       "Exploring career opportunities in data analytics and how educators can prepare students for the future job market"
     ],
@@ -514,9 +514,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Bhavans College Andheri – Cinute Digital Pvt. Ltd",
+    venueTitle: "Bhavans College Andheri - Cinute Digital Pvt. Ltd",
     venueAddress: "Andheri, Maharashtra",
     venueDescription: "Bhavan’s College is a college located nearby Azad Nagar Metro Station in Andheri West, a neighborhood in western Mumbai, India. It primarily offers higher secondary (junior college) and undergraduate (bachelor’s) courses. There a few postgraduate and PhD programs too. It also include various types of fest, games, curricular activity etc.",
     venueImageUrl: "/events/faculty-development-program-fdp-on-power-bi-tableau-unlocking-future-ready-careers-bhavans-college-andheri/bhavan-college-logo.webp"
@@ -525,7 +525,7 @@ export const pastEvents: PastEvent[] = [
     id: "national-conference-mkes-trust-nagindas-khandwala-college",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "national-conference-on-applications-of-ai-promises-perils-and-sustainability-mkes-trust-nagindas-khandwala-college",
-    title: "National Conference on Applications of AI: Promises, Perils, and Sustainability: MKES Trust Nagindas Khandwala College – Cinute Digital Pvt. Ltd",
+    title: "National Conference on Applications of AI: Promises, Perils, and Sustainability: MKES Trust Nagindas Khandwala College - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2025-02-14 to 2025-02-14",
     location: "MKES Trust Nagindas Khandwala College",
@@ -533,8 +533,8 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance Seminar",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Artificial Intelligence and Machine Learning (AI-ML)",
-    purpose: "Artificial Intelligence (AI) is no longer just a futuristic concept—it is transforming industries, businesses, and human interactions in real time. However, with rapid advancements in AI, new challenges arise, including ethical concerns, bias, and governance issues.",
-    trainingDuration: "The session covered a comprehensive overview of AI and its industrial impact",
+    purpose: "Artificial Intelligence (AI) is no longer a futuristic concept. It is transforming industries, businesses, and human interactions in real time. However, with rapid advancements in AI, new challenges arise, including ethical concerns, bias, and governance issues.",
+    trainingDuration: "The session covered a broad overview of AI and its industrial impact",
     sessionHighlights: [
       {
         title: "Introduction to Generative AI and Large Language Models (LLMs)",
@@ -542,7 +542,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Applications of AI-Driven Business Intelligence (BI) for Decision-Making",
-        points: ["AI-powered predictive analytics for market trends and customer behavior", "AI in fraud detection and cybersecurity", "Real-world case studies of companies leveraging AI for competitive advantage"]
+        points: ["AI-powered predictive analytics for market trends and customer behavior", "AI in fraud detection and cybersecurity", "Real-world case studies of companies using AI for competitive advantage"]
       },
       {
         title: "The Ethical and Governance Challenges in AI Adoption",
@@ -587,9 +587,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Nagindas Khandwala College – Cinute Digital Pvt. Ltd",
+    venueTitle: "Nagindas Khandwala College - Cinute Digital Pvt. Ltd",
     venueAddress: "Mumbai, Maharashtra",
     venueDescription: "Nagindas Khandwala College is conferred with autonomous status by the UGC from the year 2016-17. To its credit the college has secured A grade by NAAC(4th Cycle) and recieved Empowered Autonomous Status and is the first state Cluster Universuty approved. The college is fourth under Arts, Science and Commerce Colleges to be autonomous under the University of Mumbai. The college has 27 UG, 15 PG and 4 Ph.D. programmes. 40 % of the faculty members are Ph.D. of which 25% are Research Guides.",
     venueImageUrl: "/events/national-conference-on-applications-of-ai-promises-perils-and-sustainability-mkes-trust-nagindas-khandwala-college/mkes-nagindas.png"
@@ -598,7 +598,7 @@ export const pastEvents: PastEvent[] = [
     id: "5-days-faculty-development-program-software-of-civil-engineering",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "5-days-faculty-development-program-on-management-software-of-civil-engineering",
-    title: "5-Day Faculty Development Program on Management Software of Civil Engineering – Cinute Digital Pvt. Ltd",
+    title: "5-Day Faculty Development Program on Management Software of Civil Engineering - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2025-02-11 to 2025-02-15",
     location: "Online Event",
@@ -623,7 +623,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Discussion on Integrating BI with IoT, GIS, and AI for Smarter Infrastructure Management",
-        points: ["How smart sensors (IoT) can feed real-time construction data into BI tools", "Using GIS (Geographic Information Systems) to analyze site conditions", "Leveraging AI-powered analytics for predictive maintenance of infrastructure"]
+        points: ["How smart sensors (IoT) can feed real-time construction data into BI tools", "Using GIS (Geographic Information Systems) to analyze site conditions", "Using AI-powered analytics for predictive maintenance of infrastructure"]
       },
       {
         title: "Q&A and Industry-Academia Collaboration",
@@ -656,7 +656,7 @@ export const pastEvents: PastEvent[] = [
       "By integrating BI tools with civil engineering, professionals can improve accuracy, efficiency, and sustainability in their projects."
     ],
     heroImageUrl: "/events/5-days-faculty-development-program-on-management-software-of-civil-engineering/National-Conference-PRP-2025.jpg",
-    success: "The future of civil engineering is digital, and data analytics is at its core. BI tools will play a crucial role in shaping the next generation of smart infrastructure and more efficient project management.",
+    success: "The future of civil engineering is digital, and data analytics is at its core. BI tools will play an important role in shaping the next generation of smart infrastructure and more efficient project management.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -665,9 +665,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Pravin Patil College of Diploma Engineering and Technology – Cinute Digital Pvt. Ltd",
+    venueTitle: "Pravin Patil College of Diploma Engineering and Technology - Cinute Digital Pvt. Ltd",
     venueAddress: "Bhayandar, Maharashtra",
     venueDescription: "The Pravin Patil Polytechnic is affiliated to the Maharashtra State Board of Technical Education, Recognised by DTE Maharashtra State and approved by A.I.C.T.E. New Delhi, provides Diploma Courses in Information Technology, Computer Engineering, Electronics & Tele-Communication, Civil Engineering, Electrical Engineering, Mechanical Engineering leading to certificate in Diploma by the Maharashtra State Board of Technical Education Mumbai.",
     venueImageUrl: "/events/5-days-faculty-development-program-on-management-software-of-civil-engineering/logo-prp-college.webp"
@@ -676,7 +676,7 @@ export const pastEvents: PastEvent[] = [
     id: "navigating-the-world-of-data-science",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "navigating-the-world-of-data-science-and-emerging-career-paths",
-    title: "Navigating the World of Data Science and Emerging Career Paths – Cinute Digital Pvt. Ltd",
+    title: "Navigating the World of Data Science and Emerging Career Paths - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-08-25",
     location: "Lords Universal College - Goregaon, Mumbai",
@@ -684,16 +684,16 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance Seminar",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Data Science",
-    purpose: "The Navigating the World of Data Science session provided a comprehensive overview of the rapidly growing field of data science and its potential for transformative career opportunities. This one-day event aimed to demystify data science concepts, showcase emerging trends, and guide participants in building a robust career roadmap in this exciting domain.",
+    purpose: "The Navigating the World of Data Science session provided a full overview of the rapidly growing field of data science and its potential for major career opportunities. This one-day event aimed to demystify data science concepts, showcase emerging trends, and guide participants in building a strong career roadmap in this exciting domain.",
     trainingDuration: "The event featured an engaging mix of expert-led discussions, interactive activities, and real-world case studies",
     sessionHighlights: [
       {
         title: "Introduction to Data Science",
-        points: ["A deep dive into the fundamentals of data science, its impact across industries, and the growing demand for skilled professionals."]
+        points: ["A detailed look at the fundamentals of data science, its impact across industries, and the growing demand for skilled professionals."]
       },
       {
         title: "Emerging Trends",
-        points: ["Insights into cutting-edge technologies, including machine learning, AI, big data analytics, and their applications in fields like healthcare, finance, and retail."]
+        points: ["Insights into the latest technologies, including machine learning, AI, big data analytics, and their applications in fields like healthcare, finance, and retail."]
       },
       {
         title: "Skill-Building Workshop",
@@ -709,7 +709,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Networking and Q&A",
-        points: ["An open forum for participants to interact with experts, resolve doubts, and seek advice tailored to their career goals."]
+        points: ["An open forum for participants to interact with experts, resolve doubts, and seek advice suited to their career goals."]
       },
     ],
     keyTakeaways: [
@@ -727,16 +727,16 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Networking Opportunities",
-        description: "Connections with industry professionals and like-minded peers to foster collaboration and mentorship.",
+        description: "Connections with industry professionals and like-minded peers to encourage collaboration and mentorship.",
       },
       {
         title: "Career Path Awareness",
-        description: "The 65 participants left inspired and ready to embark on their data science journey with confidence and determination.",
+        description: "The 65 participants left inspired and ready to start their data science careers with confidence and determination.",
       },
     ],
     highlights: [],
     heroImageUrl: "/events/navigating-the-world-of-data-science-and-emerging-career-paths/Navigating-the-World-of-Data-Universal-College.png",
-    success: "Step into the World of Data Science with Cinute Digital Pvt. Ltd.! Enroll in our certification courses for in-demand skills like Python programming, machine learning, and big data analytics. Attend our workshops and training programs to gain practical expertise and industry exposure. Visit Cinute Digital Pvt. Ltd. to explore how we empower individuals to excel in the data-driven world. Your data science career begins here—unlock endless possibilities with us!",
+    success: "Step into the World of Data Science with Cinute Digital Pvt. Ltd. Enroll in our certification courses for in-demand skills like Python programming, machine learning, and big data analytics. Attend our workshops and training programs to gain practical expertise and industry exposure. Visit Cinute Digital Pvt. Ltd. to explore how we help individuals excel in the data-driven world. Your data science career begins here. Explore what is possible with us.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -745,18 +745,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Lords Universal College – Cinute Digital Pvt. Ltd",
+    venueTitle: "Lords Universal College - Cinute Digital Pvt. Ltd",
     venueAddress: "Goregaon, Mumbai",
-    venueDescription: "Lords Universal College, established in 2004 in Goregaon (West), Mumbai, is a Gujarati Linguistic Minority Institution affiliated with the University of Mumbai. It offers undergraduate programs in commerce, management, IT, microbiology, and mass communication, focusing on quality education and holistic development.",
+    venueDescription: "Lords Universal College, established in 2004 in Goregaon (West), Mumbai, is a Gujarati Linguistic Minority Institution affiliated with the University of Mumbai. It offers undergraduate programs in commerce, management, IT, microbiology, and mass communication, focusing on quality education and all-round development.",
     venueImageUrl: "/events/navigating-the-world-of-data-science-and-emerging-career-paths/Universal-college-logo.jpg"
   },
   {
     id: "navigating-the-world-of-data-science",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "internship-program-dj-sanghvi-college",
-    title: "Internship Program - DJ Sanghvi College – Cinute Digital Pvt. Ltd",
+    title: "Internship Program - DJ Sanghvi College - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-04-15",
     location: "SVKM’s Dwarkadas J. Sanghvi College of Engineering (DJSCE) - Vile Parle, Mumbai",
@@ -764,7 +764,7 @@ export const pastEvents: PastEvent[] = [
     category: "Internship Program",
     categoryColor: "bg-green-700",  // Green for partnership/collaboration theme
     serviceType: "Data Science",
-    purpose: "The Internship Program at DJ Sanghvi College of Engineering was designed to bridge the gap between theoretical education and real-world industry practices. With 105 participants, this initiative aimed to equip students with the skills, knowledge, and confidence required to excel in the dynamic IT and engineering sectors. The program provided a comprehensive overview of industry demands while fostering hands-on learning experiences to prepare students for future careers.",
+    purpose: "The Internship Program at DJ Sanghvi College of Engineering was designed to bridge the gap between theoretical education and real-world industry practices. With 105 participants, this initiative aimed to equip students with the skills, knowledge, and confidence required to excel in the dynamic IT and engineering sectors. The program provided a full overview of industry demands while supporting hands-on learning experiences to prepare students for future careers.",
     trainingDuration: "The program was crafted to ensure a balance of technical knowledge, practical exposure, and career readiness",
     sessionHighlights: [
       {
@@ -789,7 +789,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Q&A and Networking",
-        points: ["Open forums where students engaged directly with industry experts, clearing doubts and gaining insights into their professional journey."]
+        points: ["Open forums where students engaged directly with industry experts, clearing doubts and gaining insights into their professional paths."]
       },
     ],
     keyTakeaways: [
@@ -811,12 +811,12 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Career Path Awareness",
-        description: "The 65 participants left inspired and ready to embark on their data science journey with confidence and determination.",
+        description: "The 65 participants left inspired and ready to start their data science careers with confidence and determination.",
       },
     ],
-    highlights: ["The enthusiastic involvement of 105 students and the active participation of industry professionals marked the program as a significant step toward fostering career readiness and innovation among budding engineers."],
+    highlights: ["The enthusiastic involvement of 105 students and the active participation of industry professionals marked the program as a significant step toward building career readiness and innovation among budding engineers."],
     heroImageUrl: "/events/internship-program-dj-sanghvi-college/Internship-Program-DJ-Sanghvi-College.png",
-    success: "Get industry-ready with Cinute Digital Pvt. Ltd.! Enroll in our certification programs to master tools like Selenium, Postman, and more. Participate in our workshops and webinars to stay updated with the latest industry trends and technologies. Visit Cinute Digital Pvt. Ltd. to learn more about our initiatives and how we can help you succeed. Your future starts here—prepare to lead the IT and engineering world with confidence!",
+    success: "Get industry-ready with Cinute Digital Pvt. Ltd. Enroll in our certification programs to master tools like Selenium, Postman, and more. Participate in our workshops and webinars to stay updated with the latest industry trends and technologies. Visit Cinute Digital Pvt. Ltd. to learn more about our initiatives and how we can help you succeed. Your future starts here. Prepare to lead the IT and engineering world with confidence.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -825,18 +825,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "SVKM's Dwarkadas J. Sanghvi College of Engineering – Cinute Digital Pvt. Ltd",
+    venueTitle: "SVKM's Dwarkadas J. Sanghvi College of Engineering - Cinute Digital Pvt. Ltd",
     venueAddress: "Vile Parle, Mumbai",
-    venueDescription: "SVKM’s Dwarkadas J. Sanghvi College of Engineering (DJSCE) in Vile Parle, Mumbai, is a leading institution offering undergraduate and postgraduate engineering programs. Established in 1994 and affiliated with the University of Mumbai, the college is known for its excellent infrastructure, experienced faculty, and strong focus on research. DJSCE has been granted autonomy and maintains a top-tier placement record with collaborations from leading companies. With a focus on holistic development, the college prepares students for successful careers in the engineering field.",
+    venueDescription: "SVKM’s Dwarkadas J. Sanghvi College of Engineering (DJSCE) in Vile Parle, Mumbai, is a leading institution offering undergraduate and postgraduate engineering programs. Established in 1994 and affiliated with the University of Mumbai, the college is known for its excellent infrastructure, experienced faculty, and strong focus on research. DJSCE has been granted autonomy and maintains a top-tier placement record with collaborations from leading companies. With a focus on all-round development, the college prepares students for successful careers in the engineering field.",
     venueImageUrl: "/events/internship-program-dj-sanghvi-college/DJ-Sanghvi-logo.png"
   },
   {
     id: "job-fair",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "job-fair",
-    title: "Job Fair – Cinute Digital Pvt. Ltd",
+    title: "Job Fair - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-03-18",
     location: "Nirmala Memorial Foundation College of Commerce and Science (NMFC) - Kandivali (East), Mumbai",
@@ -844,8 +844,8 @@ export const pastEvents: PastEvent[] = [
     category: "Placement Drive",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
-    purpose: "The Job Fair at Nirmala College was a remarkable initiative to connect B.Sc. students with potential employers, bridging the gap between academia and industry. With 150 participants, the event aimed to provide a platform for graduates to explore exciting career opportunities, understand industry requirements, and secure their first step toward a successful professional journey.",
-    trainingDuration: "The job fair was meticulously organized to provide students with valuable insights, direct interactions with employers, and hands-on learning opportunities",
+    purpose: "The Job Fair at Nirmala College was a remarkable initiative to connect B.Sc. students with potential employers, bridging the gap between academia and industry. With 150 participants, the event aimed to provide a platform for graduates to explore exciting career opportunities, understand industry requirements, and secure their first step toward a successful professional career.",
+    trainingDuration: "The job fair was carefully organized to provide students with valuable insights, direct interactions with employers, and hands-on learning opportunities",
     sessionHighlights: [
       {
         title: "Inaugural Session",
@@ -857,7 +857,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Resume Building Workshop",
-        points: ["A dedicated session on crafting a professional resume that stands out, with practical tips from industry experts."]
+        points: ["A dedicated session on crafting a strong professional resume, with practical tips from industry experts."]
       },
       {
         title: "Mock Interviews",
@@ -875,7 +875,7 @@ export const pastEvents: PastEvent[] = [
     keyTakeaways: [
       {
         title: "Clarity on Career Opportunities",
-        description: "A comprehensive understanding of roles available for B.Sc. graduates across various industries.",
+        description: "A full understanding of roles available for B.Sc. graduates across various industries.",
       },
       {
         title: "Enhanced Employability Skills",
@@ -891,12 +891,12 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Career Path Awareness",
-        description: "The 65 participants left inspired and ready to embark on their data science journey with confidence and determination.",
+        description: "The 65 participants left inspired and ready to start their data science careers with confidence and determination.",
       },
     ],
     highlights: ["The overwhelming participation of 150 students and the active involvement of recruiters highlighted the event's success, setting a benchmark for future job fairs."],
     heroImageUrl: "/events/job-fair/Job-Fair-nirmala-college.png",
-    success: "Empower your career with Cinute Digital Pvt. Ltd.! Explore our certification programs designed to prepare you for industry demands in software testing, data analytics, and more. Join our workshops and webinars to gain insights into emerging trends and in-demand skills. Visit Cinute Digital Pvt. Ltd. to discover how we help graduates transform their aspirations into reality. Take charge of your career today—success starts with the right opportunities!",
+    success: "Build your career with Cinute Digital Pvt. Ltd. Explore our certification programs designed to prepare you for industry demands in software testing, data analytics, and more. Join our workshops and webinars to gain insights into emerging trends and in-demand skills. Visit Cinute Digital Pvt. Ltd. to discover how we help graduates transform their aspirations into reality. Take charge of your career today. Success starts with the right opportunities.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -905,11 +905,11 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Nirmala Memorial Foundation College of Commerce and Science - Cinute Digital Pvt. Ltd",
     venueAddress: "Kandivali (East), Mumbai",
-    venueDescription: "Nirmala Memorial Foundation College of Commerce and Science (NMFC), located in Kandivali (East), Mumbai, is affiliated with the University of Mumbai. Established in 2003, it offers undergraduate programs in commerce, management, IT, and mass communication, fostering quality education and holistic development.",
+    venueDescription: "Nirmala Memorial Foundation College of Commerce and Science (NMFC), located in Kandivali (East), Mumbai, is affiliated with the University of Mumbai. Established in 2003, it offers undergraduate programs in commerce, management, IT, and mass communication, supporting quality education and all-round development.",
     venueImageUrl: "/events/job-fair/nirmala-college-logo.png"
   },
   {
@@ -924,8 +924,8 @@ export const pastEvents: PastEvent[] = [
     category: "Placement Drive",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Placement",
-    purpose: "TechoUtsav, the highly anticipated technical fest of Nirmala College, brought together a diverse group of students and tech enthusiasts to celebrate the spirit of innovation and technology. The event aimed to ignite curiosity, foster creativity, and provide participants with opportunities to explore the latest trends in technology. With 717 participants, the fest served as a platform for knowledge sharing, hands-on learning, and showcasing talent in the evolving tech landscape.",
-    trainingDuration: "TechoUtsav was packed with engaging activities, expert sessions, and interactive experiences tailored to fuel the technological aspirations of students",
+    purpose: "TechoUtsav, the highly anticipated technical fest of Nirmala College, brought together a diverse group of students and tech enthusiasts to celebrate the spirit of innovation and technology. The event aimed to ignite curiosity, encourage creativity, and provide participants with opportunities to explore the latest trends in technology. With 717 participants, the fest served as a platform for knowledge sharing, hands-on learning, and showcasing talent in the evolving tech industry.",
+    trainingDuration: "TechoUtsav was packed with engaging activities, expert sessions, and interactive experiences designed to fuel the technological aspirations of students",
     sessionHighlights: [
       {
         title: "Keynote Sessions by Industry Experts",
@@ -945,7 +945,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Panel Discussion",
-        points: ["Industry leaders and educators discussed career prospects in the IT sector, offering insights on the skills and mindset required to excel in the fast-paced tech industry."]
+        points: ["Industry leaders and educators discussed career prospects in the IT sector, offering insights on the skills and mindset required to excel in the fast-changing tech industry."]
       },
       {
         title: "Interactive Q&A and Networking",
@@ -971,12 +971,12 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Connections",
-        description: "Connections with like-minded peers and industry experts, fostering a community of tech enthusiasts.",
+        description: "Connections with like-minded peers and industry experts, building a community of tech enthusiasts.",
       },
     ],
-    highlights: ["The event’s success was evident from the enthusiastic participation and positive feedback from the 717 attendees, making it a milestone in Nirmala College’s journey to promote technical excellence."],
+    highlights: ["The event’s success was evident from the enthusiastic participation and positive feedback from the 717 attendees, making it a milestone in Nirmala College’s efforts to promote technical excellence."],
     heroImageUrl: "/events/techoutsav/webinar-2-Nirmala-college.png",
-    success: "Ready to embrace the future of technology? Stay ahead by attending workshops, webinars, and tech events organized by Cinute Digital Pvt. Ltd. Gain industry-ready skills through our certification programs in software testing, automation, and more. Visit Cinute Digital Pvt. Ltd. to explore opportunities to shape your career in the IT sector. Be part of a revolution that’s driving innovation and shaping the future—start your journey today!",
+    success: "Ready to embrace the future of technology? Stay ahead by attending workshops, webinars, and tech events organized by Cinute Digital Pvt. Ltd. Gain industry-ready skills through our certification programs in software testing, automation, and more. Visit Cinute Digital Pvt. Ltd. to explore opportunities to shape your career in the IT sector. Be part of a revolution that’s driving innovation and shaping the future. Start today.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -985,18 +985,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Nirmala Memorial Foundation College of Commerce and Science - Cinute Digital Pvt. Ltd",
     venueAddress: "Kandivali (East), Mumbai",
-    venueDescription: "Nirmala Memorial Foundation College of Commerce and Science (NMFC), located in Kandivali (East), Mumbai, is affiliated with the University of Mumbai. Established in 2003, it offers undergraduate programs in commerce, management, IT, and mass communication, fostering quality education and holistic development.",
+    venueDescription: "Nirmala Memorial Foundation College of Commerce and Science (NMFC), located in Kandivali (East), Mumbai, is affiliated with the University of Mumbai. Established in 2003, it offers undergraduate programs in commerce, management, IT, and mass communication, supporting quality education and all-round development.",
     venueImageUrl: "/events/techoutsav/nirmala-college-logo.png"
   },
   {
     id: "career-guidance-session-sn-college",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "career-guidance-session-addressing-post-graduates-to-secure-opportunities-in-it",
-    title: "Career Guidance Session – Addressing Postgraduates to Secure Opportunities in IT – Cinute Digital Pvt. Ltd",
+    title: "Career Guidance Session - Addressing Postgraduates to Secure Opportunities in IT - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-09-10",
     location: "Shankar Narayan College of Arts and Commerce - Bhayandar (East), Mumbai",
@@ -1004,8 +1004,8 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
-    purpose: "The leap from postgraduate education to a thriving career in IT can be challenging without the right guidance and resources. Cinute Digital Pvt. Ltd. conducted a Career Guidance Session at S N College, Bhayander East, to equip postgraduates with actionable insights and strategies to secure rewarding opportunities in the ever-evolving IT industry. This session aimed to demystify the transition from academia to industry by providing personalized career advice and introducing participants to the skills most in demand today.",
-    trainingDuration: "The session was tailored to address the unique needs of postgraduate students, offering a mix of insights, strategies, and practical takeaways",
+    purpose: "The leap from postgraduate education to a thriving career in IT can be challenging without the right guidance and resources. Cinute Digital Pvt. Ltd. conducted a Career Guidance Session at S N College, Bhayander East, to equip postgraduates with actionable insights and strategies to secure rewarding opportunities in the fast-changing IT industry. This session aimed to demystify the transition from academia to industry by providing personalized career advice and introducing participants to the skills most in demand today.",
+    trainingDuration: "The session was designed to address the unique needs of postgraduate students, offering a mix of insights, strategies, and practical takeaways",
     sessionHighlights: [
       {
         title: "Industry Overview & Trends",
@@ -1017,7 +1017,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Resume & Interview Preparation",
-        points: ["Strategies to craft standout resumes and ace interviews with confidence."]
+        points: ["Strategies to craft strong resumes and ace interviews with confidence."]
       },
       {
         title: "Opportunities for Postgraduates",
@@ -1056,7 +1056,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["This dynamic and interactive session resonated with participants, helping them align their academic achievements with real-world IT opportunities."],
     heroImageUrl: "/events/career-guidance-session-sn-college/webinar-1-sn-college.png",
-    success: "Ready to jumpstart your career in IT? Join our certification programs in software testing, automation, and other cutting-edge technologies. Attend our webinars and workshops to learn from industry experts and gain hands-on experience. Explore exclusive training opportunities designed for postgraduate students on our website at Cinute Digital Pvt. Ltd. Start building your future today! Visit Cinute Digital Pvt. Ltd. for more details and updates on upcoming sessions.",
+    success: "Ready to jumpstart your career in IT? Join our certification programs in software testing, automation, and other current technologies. Attend our webinars and workshops to learn from industry experts and gain hands-on experience. Explore exclusive training opportunities designed for postgraduate students on our website at Cinute Digital Pvt. Ltd. Start building your future today. Visit Cinute Digital Pvt. Ltd. for more details and updates on upcoming sessions.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1065,7 +1065,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "S N College - Cinute Digital Pvt. Ltd",
     venueAddress: "Bhayandar (East), Mumbai",
@@ -1076,7 +1076,7 @@ export const pastEvents: PastEvent[] = [
     id: "online-career-guidance-session",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "online-career-guidance-session",
-    title: "Online Career Guidance Session – Cinute Digital Pvt. Ltd",
+    title: "Online Career Guidance Session - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-08-20",
     location: "Online event",
@@ -1084,8 +1084,8 @@ export const pastEvents: PastEvent[] = [
     category: "Seminar",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "",
-    purpose: "Navigating career choices in today’s fast-paced world can be daunting, especially with the evolving demands of the IT industry. To address this, Cinute Digital Pvt. Ltd. organized an Online Career Guidance Session to help participants explore their career options, identify strengths, and chart a successful professional roadmap. This webinar aimed to provide clarity, actionable advice, and valuable resources for career planning, empowering individuals to take confident steps toward achieving their goals.",
-    trainingDuration: "The session was carefully curated to offer participants a comprehensive career-planning experience, focusing on",
+    purpose: "Navigating career choices can be daunting, especially with the evolving demands of the IT industry. To address this, Cinute Digital Pvt. Ltd. organized an Online Career Guidance Session to help participants explore their career options, identify strengths, and chart a successful professional roadmap. This webinar aimed to provide clarity, actionable advice, and valuable resources for career planning, helping individuals take confident steps toward achieving their goals.",
+    trainingDuration: "The session was carefully curated to offer participants a full career-planning experience, focusing on",
     sessionHighlights: [
       {
         title: "Understanding Industry Trends",
@@ -1105,7 +1105,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Live Q&A with Industry Experts",
-        points: ["An engaging interaction where participants could address their career concerns and receive tailored advice."]
+        points: ["An engaging interaction where participants could address their career concerns and receive personal advice."]
       },
     ],
     keyTakeaways: [
@@ -1144,7 +1144,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["Interactive sessions, case studies, and real-world examples kept the audience motivated and engaged throughout the webinar."],
     heroImageUrl: "/events/online-career-guidance-session/webinar-cdpl.png",
-    success: "Looking for more career guidance and skill-building opportunities? Explore our certification programs in software testing, QA, and other IT domains. Join our expert-led webinars and workshops to stay ahead in the competitive job market. Visit the CDPL website to discover upcoming sessions and exclusive training programs. Start your career journey today! Sign up for our webinars and training programs at Cinute Digital Pvt. Ltd.",
+    success: "Looking for more career guidance and skill-building opportunities? Explore our certification programs in software testing, QA, and other IT domains. Join our expert-led webinars and workshops to stay ahead in the competitive job market. Visit the CDPL website to discover upcoming sessions and exclusive training programs. Start your career today. Sign up for our webinars and training programs at Cinute Digital Pvt. Ltd.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1153,7 +1153,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Online Webinar",
     venueAddress: "",
@@ -1164,7 +1164,7 @@ export const pastEvents: PastEvent[] = [
     id: "unlocking-it-trends-and-opportunities-a-one-day-strategy-session",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "unlocking-it-trends-and-opportunities-a-one-day-strategy-session",
-    title: "Unlocking IT Trends and Opportunities: A One-Day Strategy Session – Cinute Digital Pvt. Ltd",
+    title: "Unlocking IT Trends and Opportunities: A One-Day Strategy Session - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-08-22",
     location: "Universal MSG-SGKM College of Arts, Science & Commerce - Naigaon East",
@@ -1172,12 +1172,12 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
-    purpose: "This One-Day Strategy Session aimed to enlighten participants about the ever-evolving IT landscape and equip them with actionable strategies to navigate and excel in the industry. The session focused on identifying key trends, exploring career opportunities, and understanding the skills required to thrive in today’s competitive IT sector. Through an engaging and interactive agenda, the program empowered 65 participants to envision a future aligned with industry demands and emerging technologies.",
+    purpose: "This One-Day Strategy Session aimed to enlighten participants about the fast-changing IT field and equip them with actionable strategies to navigate and excel in the industry. The session focused on identifying key trends, exploring career opportunities, and understanding the skills required to thrive in today’s competitive IT sector. Through an engaging and interactive agenda, the program helped 65 participants envision a future aligned with industry demands and emerging technologies.",
     trainingDuration: "The strategy session featured dynamic discussions, expert insights, and hands-on learning experiences",
     sessionHighlights: [
       {
         title: "Welcome Note",
-        points: ["The event kicked off with an inspiring introduction emphasising the critical role of IT in shaping industries and individual careers."]
+        points: ["The event kicked off with an inspiring introduction emphasising the important role of IT in shaping industries and individual careers."]
       },
       {
         title: "Keynote Address",
@@ -1185,7 +1185,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Exploring Career Pathways",
-        points: ["A deep dive into lucrative roles in IT, including data science, cybersecurity, software testing, and full-stack development, with real-life examples of success stories."]
+        points: ["A detailed look at lucrative roles in IT, including data science, cybersecurity, software testing, and full-stack development, with real-life examples of success stories."]
       },
       {
         title: "Skill Mapping Workshop",
@@ -1193,7 +1193,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Industry Case Studies",
-        points: ["A showcase of practical applications and innovative IT projects that have revolutionised various sectors."]
+        points: ["A showcase of practical applications and innovative IT projects that have changed various sectors."]
       },
       {
         title: "Q&A and Networking",
@@ -1203,7 +1203,7 @@ export const pastEvents: PastEvent[] = [
     keyTakeaways: [
       {
         title: "Knowledge of IT Trends",
-        description: "A comprehensive understanding of how technology advancements are shaping industries and creating new opportunities.",
+        description: "A full understanding of how technology advancements are shaping industries and creating new opportunities.",
       },
       {
         title: "Career Insights",
@@ -1211,7 +1211,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Actionable Strategies",
-        description: "A personalised roadmap to align their skills with emerging trends and stand out in the competitive job market.",
+        description: "A personalised roadmap to align their skills with emerging trends and get noticed in the competitive job market.",
       },
       {
         title: "Networking Benefits",
@@ -1236,7 +1236,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The active participation of 65 students and the dynamic agenda ensured the session’s success, leaving attendees motivated and prepared to capitalise on IT opportunities."],
     heroImageUrl: "/events/unlocking-it-trends-and-opportunities-a-one-day-strategy-session/Universal-college-webinar.jpg",
-    success: "Empower Your IT Career with Cinute Digital Pvt. Ltd.! Join our certification programs to master in-demand IT skills like data analytics, automation testing, and more. Participate in webinars, workshops, and training programs tailored to emerging industry trends. Visit Cinute Digital Pvt. Ltd. to explore how we help individuals and institutions unlock their potential in the ever-evolving IT world. Stay ahead of the curve—your IT career starts here!",
+    success: "Build Your IT Career with Cinute Digital Pvt. Ltd. Join our certification programs to master in-demand IT skills like data analytics, automation testing, and more. Participate in webinars, workshops, and training programs suited to emerging industry trends. Visit Cinute Digital Pvt. Ltd. to explore how we help individuals and institutions reach their potential in the fast-changing IT world. Stay ahead of the curve. Your IT career starts here.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1245,9 +1245,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Universal MSG-SGKM College of Arts, Science & Commerce – Cinute Digital Pvt. Ltd",
+    venueTitle: "Universal MSG-SGKM College of Arts, Science & Commerce - Cinute Digital Pvt. Ltd",
     venueAddress: "Naigaon East",
     venueDescription: "Universal College of Engineering is approved by the All India Council for Technical Education (AICTE), New Delhi; recognized by the Directorate of Technical Education (DTE), Government of Maharashtra; affiliated to Mumbai University. The college is also associated with professional bodies like IEEE, IETE, ISA and CSI to update the revolutionary technological advancements. It offers 4 years full-time Bachelor of Technology in Computer Engineering, Civil Engineering, Information Technology Engineering, Data Science, and Artificial Intelligence & Machine Learning.",
     venueImageUrl: "/events/unlocking-it-trends-and-opportunities-a-one-day-strategy-session/Universal-college-logo.jpg"
@@ -1256,7 +1256,7 @@ export const pastEvents: PastEvent[] = [
     id: "corporate-institute-meet-andhra-loyola",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "corporate-institute-meet-andhra-loyola-institute-of-engineering-and-technology-aliet-nirmala-memorial-foundation-college-of-commerce-science",
-    title: "Corporate & Institute Meet – Andhra Loyola Institute of Engineering and Technology (ALIET) & Nirmala Memorial Foundation College of Commerce & Science – Cinute Digital Pvt. Ltd",
+    title: "Corporate & Institute Meet - Andhra Loyola Institute of Engineering and Technology (ALIET) & Nirmala Memorial Foundation College of Commerce & Science - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-04-29",
     location: "MiraRoad East",
@@ -1264,16 +1264,16 @@ export const pastEvents: PastEvent[] = [
     category: "Corporate Workshop",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "",
-    purpose: "The Corporate & Institute Meet brought together representatives from Andhra Loyola Institute of Engineering and Technology (ALIET) and Nirmala Memorial Foundation College of Commerce & Science to foster collaboration between academia and the corporate world. The event aimed to explore avenues for mutual growth, enhance student employability, and discuss strategies to align academic curricula with industry standards. By creating a platform for dialogue and exchange, the meet set the stage for meaningful partnerships that empower students and strengthen institutional networks.",
+    purpose: "The Corporate & Institute Meet brought together representatives from Andhra Loyola Institute of Engineering and Technology (ALIET) and Nirmala Memorial Foundation College of Commerce & Science to build collaboration between academia and the corporate world. The event aimed to explore avenues for mutual growth, enhance student employability, and discuss strategies to align academic curricula with industry standards. By creating a platform for dialogue and exchange, the meet set the stage for meaningful partnerships that support students and strengthen institutional networks.",
     trainingDuration: "The meet featured engaging discussions, presentations, and activities to achieve its objectives",
     sessionHighlights: [
       {
         title: "Welcome & Inauguration",
-        points: ["A warm welcome by Nirmala College, emphasizing the importance of collaboration between academia and industry in today’s dynamic job market."]
+        points: ["A warm welcome by Nirmala College, emphasizing the importance of collaboration between academia and industry in today’s job market."]
       },
       {
         title: "Panel Discussion",
-        points: ["An insightful dialogue on current IT industry trends, skill gaps, and strategies to bridge them through tailored educational initiatives."]
+        points: ["An insightful dialogue on current IT industry trends, skill gaps, and strategies to bridge them through targeted educational initiatives."]
       },
       {
         title: "Presentation on Internship Programs",
@@ -1285,7 +1285,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Industry Case Studies",
-        points: ["A showcase of successful collaborations between institutes and corporates, highlighting the transformative impact on student careers."]
+        points: ["A showcase of successful collaborations between institutes and corporates, highlighting the major impact on student careers."]
       },
       {
         title: "Q&A and Networking",
@@ -1307,12 +1307,12 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Student-Centric Focus",
-        description: "Actionable strategies to empower students with the skills and experiences required to excel in their careers.",
+        description: "Actionable strategies to equip students with the skills and experiences required to excel in their careers.",
       },
     ],
-    highlights: ["The event successfully brought together 40 participants, fostering relationships that promise to benefit students, educators, and the corporate world alike."],
+    highlights: ["The event successfully brought together 40 participants, building relationships that promise to benefit students, educators, and the corporate world alike."],
     heroImageUrl: "/events/corporate-institute-meet-andhra-loyola-institute-of-engineering-and-technology-aliet-nirmala-memorial-foundation-college-of-commerce-science/cdpl-andhra-loyla.jpg",
-    success: "Transform education with Cinute Digital Pvt. Ltd.! Partner with us to deliver cutting-edge training programs, industry-relevant certifications, and career guidance seminars for your students. Explore our corporate and institutional collaboration opportunities to build a workforce ready for the future. Visit Cinute Digital Pvt. Ltd. to learn more about how we empower institutions and students alike. Together, let’s shape the future of education and careers—start your journey with us today!",
+    success: "Transform education with Cinute Digital Pvt. Ltd. Partner with us to deliver up-to-date training programs, industry-relevant certifications, and career guidance seminars for your students. Explore our corporate and institutional collaboration opportunities to build a workforce ready for the future. Visit Cinute Digital Pvt. Ltd. to learn more about how we support institutions and students alike. Together, let’s shape the future of education and careers. Start with us today.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1321,7 +1321,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Cinute Digital Pvt. Ltd",
     venueAddress: "",
@@ -1332,7 +1332,7 @@ export const pastEvents: PastEvent[] = [
     id: "one-day-program-mastering-automation",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "one-day-program-mastering-automation-testing-and-crafting-your-path-to-proficiency",
-    title: "One-Day Program: Mastering Automation Testing and Crafting Your Path to Proficiency – Cinute Digital Pvt. Ltd",
+    title: "One-Day Program: Mastering Automation Testing and Crafting Your Path to Proficiency - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-02-16",
     location: "MiraRoad East",
@@ -1341,7 +1341,7 @@ export const pastEvents: PastEvent[] = [
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Automation Testing",
     purpose: "The One-Day Program on Mastering Automation Testing was designed to equip participants with the knowledge and practical skills needed to excel in the rapidly growing field of automation testing. With 25 participants from Royal College, this focused program provided an in-depth understanding of automation tools, industry practices, and career opportunities in the QA domain. The session aimed to bridge the gap between theoretical knowledge and real-world application, enabling attendees to craft a strong path toward proficiency in software testing.",
-    trainingDuration: "The program was meticulously structured to deliver both conceptual clarity and hands-on experience",
+    trainingDuration: "The program was carefully structured to deliver both conceptual clarity and hands-on experience",
     sessionHighlights: [
       {
         title: "Introduction to Automation Testing",
@@ -1349,7 +1349,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Panel Discussion",
-        points: ["An insightful dialogue on current IT industry trends, skill gaps, and strategies to bridge them through tailored educational initiatives."]
+        points: ["An insightful dialogue on current IT industry trends, skill gaps, and strategies to bridge them through targeted educational initiatives."]
       },
       {
         title: "Hands-on with Selenium WebDriver",
@@ -1392,7 +1392,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The session's success was reflected in the enthusiastic participation and positive feedback from the 25 attendees, who left the event equipped with actionable skills and knowledge."],
     heroImageUrl: "/events/one-day-program-mastering-automation-testing-and-crafting-your-path-to-proficiency/Royal-college-program.jpg",
-    success: "Unlock your potential in automation testing with Cinute Digital Pvt. Ltd.! Enroll in our certification courses to gain expertise in software testing and automation tools. Stay updated with our workshops, webinars, and career guidance programs to stay ahead in the IT industry. Visit Cinute Digital Pvt. Ltd. to explore training programs that bridge the gap between academics and industry demands. Take the first step toward mastering automation testing—your career in IT starts here!",
+    success: "Reach your potential in automation testing with Cinute Digital Pvt. Ltd. Enroll in our certification courses to gain expertise in software testing and automation tools. Stay updated with our workshops, webinars, and career guidance programs to stay ahead in the IT industry. Visit Cinute Digital Pvt. Ltd. to explore training programs that bridge the gap between academics and industry demands. Take the first step toward mastering automation testing. Your career in IT starts here.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1401,11 +1401,11 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Royal College",
     venueAddress: "Mira Road, Mumbai",
-    venueDescription: "Royal College of Arts, Science, and Commerce, located in Mira Road, Mumbai, is a prestigious institution dedicated to academic excellence and holistic development. Offering a wide range of undergraduate and postgraduate programs, the college emphasizes quality education, ethical values, and skill development. With modern facilities, experienced faculty, and a student-centric approach, Royal College nurtures individuals to excel in their chosen fields and contribute positively to society.",
+    venueDescription: "Royal College of Arts, Science, and Commerce, located in Mira Road, Mumbai, is a prestigious institution dedicated to academic excellence and all-round development. Offering a wide range of undergraduate and postgraduate programs, the college emphasizes quality education, ethical values, and skill development. With modern facilities, experienced faculty, and a student-centric approach, Royal College nurtures individuals to excel in their chosen fields and contribute positively to society.",
     venueImageUrl: "/events/one-day-program-mastering-automation-testing-and-crafting-your-path-to-proficiency/Royal-college-logo.png"
   },
   {
@@ -1420,7 +1420,7 @@ export const pastEvents: PastEvent[] = [
     category: "Corporate Workshop",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
-    purpose: "Industrial visits bridge the gap between theoretical knowledge and practical experience. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP hosted an industrial visit for 52 students from VIVA Institute of Technology, aiming to provide a real-world understanding of software testing, quality assurance, and their significance in the IT industry. This visit was designed to inspire innovation, enhance career readiness, and empower students with insights into the ever-evolving IT landscape.",
+    purpose: "Industrial visits bridge the gap between theoretical knowledge and practical experience. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP hosted an industrial visit for 52 students from VIVA Institute of Technology, aiming to provide a real-world understanding of software testing, quality assurance, and their significance in the IT industry. This visit was designed to inspire innovation, enhance career readiness, and give students insights into the fast-changing IT field.",
     trainingDuration: "The visit featured a blend of knowledge-sharing and interactive experiences, offering students an immersive learning opportunity",
     sessionHighlights: [
       {
@@ -1433,7 +1433,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Live Demonstrations",
-        points: ["Hands-on sessions with industry tools like Selenium WebDriver, JIRA, Postman, and other cutting-edge platforms used in real-world QA workflows."]
+        points: ["Hands-on sessions with industry tools like Selenium WebDriver, JIRA, Postman, and other modern platforms used in real-world QA workflows."]
       },
       {
         title: "Career Guidance in IT",
@@ -1468,7 +1468,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The visit was a resounding success, with all 52 participants leaving inspired and equipped with knowledge to shape their future in the IT sector."],
     heroImageUrl: "/events/industrial-visit-viva-institute-of-technology/viva-program.jpg",
-    success: "Empower your career in IT with Cinute Digital Pvt. Ltd.! Enroll in our certification courses for in-depth learning in software testing and automation tools. Join our industry workshops and career-oriented webinars to stay ahead in the tech world. Discover how you can bridge the gap between academics and industry by visiting Cinute Digital Pvt. Ltd. Step into the world of IT with confidence. Let’s build your future together!",
+    success: "Build your career in IT with Cinute Digital Pvt. Ltd. Enroll in our certification courses for in-depth learning in software testing and automation tools. Join our industry workshops and career-oriented webinars to stay ahead in the tech world. Discover how you can bridge the gap between academics and industry by visiting Cinute Digital Pvt. Ltd. Step into the world of IT with confidence. Let’s build your future together.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1477,18 +1477,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira Road, Mumbai",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/industrial-visit-viva-institute-of-technology/Testriq-event.png"
   },
   {
     id: "industrial-visit-thakur-college-of-science-commerce",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "industrial-visit-thakur-college-of-science-commerce",
-    title: "Industrial Visit – Thakur College of Science & Commerce – Cinute Digital Pvt. Ltd",
+    title: "Industrial Visit - Thakur College of Science & Commerce - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2023-01-20",
     location: "MiraRoad East",
@@ -1497,11 +1497,11 @@ export const pastEvents: PastEvent[] = [
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "Industrial visits offer students a unique opportunity to connect classroom theories with industry practices. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP hosted an industrial visit for 40 students from Thakur College of Science & Commerce to provide them with a firsthand understanding of the IT sector, specifically focusing on software testing and quality assurance processes. This visit aimed to ignite curiosity, encourage innovation, and help students explore career opportunities in the thriving IT industry.",
-    trainingDuration: "The visit was structured to combine education and engagement, allowing students to gain a holistic view of the IT and QA industries",
+    trainingDuration: "The visit was structured to combine education and engagement, allowing students to gain a complete view of the IT and QA industries",
     sessionHighlights: [
       {
         title: "Welcome & Introduction",
-        points: ["A warm welcome followed by an engaging session on the journey, achievements, and core services of Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP."]
+        points: ["A warm welcome followed by an engaging session on the history, achievements, and core services of Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP."]
       },
       {
         title: "Introduction to Software Testing",
@@ -1525,13 +1525,13 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Office Tour",
-        points: ["A guided exploration of our workplace, offering students a glimpse into the professional environment and cutting-edge technologies in action."]
+        points: ["A guided exploration of our workplace, offering students a glimpse into the professional environment and current technologies in action."]
       }
     ],
     keyTakeaways: [
       {
         title: "",
-        description: "A comprehensive understanding of how quality assurance plays a pivotal role in software development.",
+        description: "A full understanding of how quality assurance plays a key role in software development.",
       },
       {
         title: "",
@@ -1548,7 +1548,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The students left motivated and equipped with the knowledge to pursue careers in the fast-growing IT sector. The event’s success was evident in the feedback and engagement of all 40 participants."],
     heroImageUrl: "/events/industrial-visit-thakur-college-of-science-commerce/thakur-college-program.jpg",
-    success: "Discover the world of IT and software testing with Cinute Digital Pvt. Ltd.! Explore our training programs in software testing, automation, and industry-standard certifications. Join our interactive workshops and career-focused webinars to gain hands-on expertise. Stay updated on our upcoming events and career guidance sessions by visiting Cinute Digital Pvt. Ltd. Take the first step towards an exciting IT career today!",
+    success: "Discover the world of IT and software testing with Cinute Digital Pvt. Ltd. Explore our training programs in software testing, automation, and industry-standard certifications. Join our interactive workshops and career-focused webinars to gain hands-on expertise. Stay updated on our upcoming events and career guidance sessions by visiting Cinute Digital Pvt. Ltd. Take the first step towards an exciting IT career today.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1557,18 +1557,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira Road, Mumbai",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/industrial-visit-viva-institute-of-technology/Testriq-event.png"
   },
   {
     id: "industrial-visit-sdsm-college-palghar",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "industrial-visit-sdsm-college-palghar",
-    title: "Industrial Visit - SDSM College, Palghar – Cinute Digital Pvt. Ltd",
+    title: "Industrial Visit - SDSM College, Palghar - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-09-24",
     location: "MiraRoad East",
@@ -1577,7 +1577,7 @@ export const pastEvents: PastEvent[] = [
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
     purpose: "An industrial visit provides students with valuable exposure to real-world operations, bridging the gap between academic learning and industry practices. Cinute Digital Pvt. Ltd. and Testriq QA Lab, LLP were delighted to host 40 students from SDSM College, Palghar at our office in Miraroad East. The visit aimed to offer students firsthand insights into software testing and quality assurance processes, along with an overview of the daily operations and career opportunities in the tech and IT industries.",
-    trainingDuration: "The visit was a blend of informative sessions and live demonstrations, offering a comprehensive look at our operations and services",
+    trainingDuration: "The visit was a blend of informative sessions and live demonstrations, offering a full look at our operations and services",
     sessionHighlights: [
       {
         title: "Introduction to CDPL and Testriq QA Lab, LLP",
@@ -1624,7 +1624,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The visit was a great success, with all 40 participants gaining valuable insights that will help them make informed career decisions and shape their future in the IT and testing sectors."],
     heroImageUrl: "/events/industrial-visit-sdsm-college-palghar/sdsm-IV.jpg",
-    success: "Are you ready to explore a career in software testing and quality assurance? Join our certification programs in software testing and automation to enhance your skills. Attend our workshops and training sessions to gain hands-on experience with industry-standard tools. Keep up with the latest trends and opportunities in software testing by visiting Cinute Digital Pvt. Ltd. Don’t miss out on your chance to start a successful career in IT and testing!",
+    success: "Are you ready to explore a career in software testing and quality assurance? Join our certification programs in software testing and automation to enhance your skills. Attend our workshops and training sessions to gain hands-on experience with industry-standard tools. Keep up with the latest trends and opportunities in software testing by visiting Cinute Digital Pvt. Ltd. Don’t miss out on your chance to start a successful career in IT and testing.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1633,18 +1633,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira Road, Mumbai",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/industrial-visit-viva-institute-of-technology/Testriq-event.png"
   },
   {
     id: "engineering-day-guiding-the-next-generation",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "engineering-day-guiding-the-next-generation-of-engineers-with-insights-into-the-it-world",
-    title: "Engineering Day: Guiding the Next Generation of Engineers with Insights into the IT World – Cinute Digital Pvt. Ltd",
+    title: "Engineering Day: Guiding the Next Generation of Engineers with Insights into the IT World - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-09-15",
     location: "Malad West",
@@ -1652,16 +1652,16 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
-    purpose: "Celebrating the spirit of innovation and technical excellence, Cinute Digital Pvt. Ltd. organized a special Engineering Day event at Atharva College of Engineering. This initiative aimed to inspire the next generation of engineers by providing a comprehensive understanding of the IT industry, emerging trends, and actionable career guidance. The session encouraged students to embrace innovation, build industry-relevant skills, and seize opportunities in the dynamic world of information technology.",
-    trainingDuration: "The event was carefully structured to enlighten and empower participants through engaging discussions and activities, including",
+    purpose: "Celebrating the spirit of innovation and technical excellence, Cinute Digital Pvt. Ltd. organized a special Engineering Day event at Atharva College of Engineering. This initiative aimed to inspire the next generation of engineers by providing a broad understanding of the IT industry, emerging trends, and actionable career guidance. The session encouraged students to embrace innovation, build industry-relevant skills, and seize opportunities in the dynamic field of information technology.",
+    trainingDuration: "The event was carefully structured to enlighten and support participants through engaging discussions and activities, including",
     sessionHighlights: [
       {
         title: "Emerging IT Trends",
-        points: ["Exploring how Artificial Intelligence (AI), Blockchain, Automation Testing, and IoT are reshaping the global IT landscape."]
+        points: ["Exploring how Artificial Intelligence (AI), Blockchain, Automation Testing, and IoT are reshaping the global IT industry."]
       },
       {
         title: "Opportunities in Software Testing",
-        points: ["A deep dive into manual and automation testing, including tools like Selenium WebDriver and the growing demand for QA engineers."]
+        points: ["A detailed look at manual and automation testing, including tools like Selenium WebDriver and the growing demand for QA engineers."]
       },
       {
         title: "Engineering and IT Synergy",
@@ -1695,11 +1695,11 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "",
-        description: "Confidence and inspiration to contribute meaningfully to the ever-evolving IT industry as future-ready engineers.",
+        description: "Confidence and inspiration to contribute meaningfully to the fast-changing IT industry as future-ready engineers.",
       },
 
     ],
-    highlights: ["The event concluded with a vibrant Q&A session where participants engaged in meaningful conversations with the experts."],
+    highlights: ["The event concluded with a lively Q&A session where participants engaged in meaningful conversations with the experts."],
     heroImageUrl: "/events/engineering-day-guiding-the-next-generation-of-engineers-with-insights-into-the-it-world/engineering-day-guide.jpg",
     success: "The event’s success was evident in the enthusiasm and feedback from all 127 participants, who gained valuable knowledge to help shape their careers in IT.",
     featured: true,  // Assumed prominent as a partnership milestone
@@ -1710,18 +1710,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Atharva College of Engineering",
     venueAddress: "Mumbai",
-    venueDescription: "Atharva College of Engineering, located in Mumbai, India, is a premier institution offering state-of-the-art facilities and a dynamic academic environment. Known for its emphasis on innovation and excellence, the college provides undergraduate engineering programs in various disciplines, fostering technical expertise and holistic development. It is dedicated to shaping future-ready professionals through a blend of quality education, industry exposure, and co-curricular activities.",
+    venueDescription: "Atharva College of Engineering, located in Mumbai, India, is a premier institution offering modern facilities and a dynamic academic environment. Known for its emphasis on innovation and excellence, the college provides undergraduate engineering programs in various disciplines, building technical expertise and all-round development. It is dedicated to shaping future-ready professionals through a blend of quality education, industry exposure, and co-curricular activities.",
     venueImageUrl: "/events/engineering-day-guiding-the-next-generation-of-engineers-with-insights-into-the-it-world/atharva-logo.png"
   },
   {
     id: "one-day-seminar-on-it-industry-trends",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "one-day-seminar-on-it-industry-trends-and-capitalizing-on-new-opportunities",
-    title: "One-Day Seminar on IT Industry Trends and Capitalizing on New Opportunities – Cinute Digital Pvt. Ltd",
+    title: "One-Day Seminar on IT Industry Trends and Capitalizing on New Opportunities - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-09-14",
     location: "Virar East",
@@ -1729,12 +1729,12 @@ export const pastEvents: PastEvent[] = [
     category: "Seminar",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "",
-    purpose: "In today’s dynamic IT landscape, staying updated on emerging trends is essential for professionals and students alike. Cinute Digital Pvt. Ltd. hosted a One-Day Seminar at VIVA College of Engineering to provide an in-depth understanding of current IT industry trends and strategies to seize new opportunities. The seminar aimed to bridge the knowledge gap between academic learning and industry requirements, empowering participants to make informed career decisions and stay ahead in the competitive IT sector.",
+    purpose: "In today’s fast-changing IT field, staying updated on emerging trends is essential for professionals and students alike. Cinute Digital Pvt. Ltd. hosted a One-Day Seminar at VIVA College of Engineering to provide an in-depth understanding of current IT industry trends and strategies to seize new opportunities. The seminar aimed to bridge the knowledge gap between academic learning and industry requirements, helping participants make informed career decisions and stay ahead in the competitive IT sector.",
     trainingDuration: "This immersive seminar covered a range of topics, offering a perfect blend of knowledge-sharing, skill-building, and actionable insights, including",
     sessionHighlights: [
       {
         title: "IT Industry Trends",
-        points: ["Detailed discussions on cutting-edge technologies like Artificial Intelligence (AI), Machine Learning (ML), Blockchain, and Cybersecurity reshaping the IT industry."]
+        points: ["Detailed discussions on the latest technologies like Artificial Intelligence (AI), Machine Learning (ML), Blockchain, and Cybersecurity reshaping the IT industry."]
       },
       {
         title: "Opportunities in Software Testing",
@@ -1760,7 +1760,7 @@ export const pastEvents: PastEvent[] = [
     keyTakeaways: [
       {
         title: "",
-        description: "A comprehensive understanding of the latest IT trends and their impact on various industries.",
+        description: "A full understanding of the latest IT trends and their impact on various industries.",
       },
       {
         title: "",
@@ -1782,7 +1782,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["Real-world examples, case studies, and interactive activities kept participants engaged throughout the day."],
     heroImageUrl: "/events/one-day-seminar-on-it-industry-trends-and-capitalizing-on-new-opportunities/one-day-seminar-viva.jpg",
-    success: "Shape your career with Cinute Digital Pvt. Ltd.! Explore our training programs in trending IT domains like software testing, automation, and cybersecurity. Join our hands-on workshops and certification courses to stay job-ready in a competitive market. Visit the Cinute Digital Pvt. Ltd. website for updates on upcoming seminars and training opportunities tailored to your needs. Don’t wait to secure your future. Start your journey with us today!",
+    success: "Shape your career with Cinute Digital Pvt. Ltd. Explore our training programs in trending IT domains like software testing, automation, and cybersecurity. Join our hands-on workshops and certification courses to stay job-ready in a competitive market. Visit the Cinute Digital Pvt. Ltd. website for updates on upcoming seminars and training opportunities suited to your needs. Don’t wait to secure your future. Start with us today.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1791,7 +1791,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "VIVA Institute of Technology",
     venueAddress: "Virar, Maharashtra",
@@ -1802,7 +1802,7 @@ export const pastEvents: PastEvent[] = [
     id: "exploring-career-opportunities-as-a-software-test-engineer",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "exploring-career-opportunities-as-a-software-test-engineer-a-roadmap-for-success",
-    title: "Exploring Career Opportunities as a Software Test Engineer: A Roadmap for Success – Cinute Digital Pvt. Ltd",
+    title: "Exploring Career Opportunities as a Software Test Engineer: A Roadmap for Success - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-08-25",
     location: "Malad West",
@@ -1810,8 +1810,8 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance Seminar",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "Software Testing",
-    purpose: "With software quality assurance becoming an indispensable part of the IT industry, the demand for skilled software test engineers has skyrocketed. Cinute Digital Pvt. Ltd. conducted a transformative session, 'Exploring Career Opportunities as a Software Test Engineer: A Roadmap for Success,' at Atharva College of Engineering. The session aimed to guide students toward building a successful career in software testing by providing them with the tools, knowledge, and insights needed to thrive in this rewarding field.",
-    trainingDuration: "The session was meticulously designed to give participants a 360-degree view of the software testing profession, covering",
+    purpose: "With software quality assurance becoming an indispensable part of the IT industry, the demand for skilled software test engineers has risen sharply. Cinute Digital Pvt. Ltd. conducted a session, 'Exploring Career Opportunities as a Software Test Engineer: A Roadmap for Success,' at Atharva College of Engineering. The session aimed to guide students toward building a successful career in software testing by providing them with the tools, knowledge, and insights needed to thrive in this rewarding field.",
+    trainingDuration: "The session was carefully designed to give participants a 360-degree view of the software testing profession, covering",
     sessionHighlights: [
       {
         title: "Role of a Software Test Engineer",
@@ -1823,7 +1823,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Emerging Trends in Testing",
-        points: ["Insights into AI-driven testing, IoT testing, and mobile app testing as future game-changers."]
+        points: ["Insights into AI-driven testing, IoT testing, and mobile app testing as future major developments."]
       },
       {
         title: "Career Pathways & Certifications",
@@ -1837,7 +1837,7 @@ export const pastEvents: PastEvent[] = [
     keyTakeaways: [
       {
         title: "",
-        description: "A comprehensive understanding of the software testing domain and its lucrative career potential.",
+        description: "A full understanding of the software testing domain and its lucrative career potential.",
       },
       {
         title: "",
@@ -1855,7 +1855,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: ["The interactive Q&A session at the end allowed participants to clear doubts and gain personalized advice from industry experts."],
     heroImageUrl: "/events/exploring-career-opportunities-as-a-software-test-engineer-a-roadmap-for-success/exploring-career-opportunities-roadmap.jpg",
-    success: "Explore our certification programs designed to make you job-ready. Join our career-oriented training sessions for real-world insights into testing tools like Selenium, JIRA, and Postman. Stay ahead of the curve with Cinute Digital Pvt. Ltd.'s cutting-edge courses in software testing and quality assurance.",
+    success: "Explore our certification programs designed to make you job-ready. Join our career-oriented training sessions for real-world insights into testing tools like Selenium, JIRA, and Postman. Stay ahead of the curve with Cinute Digital Pvt. Ltd.'s up-to-date courses in software testing and quality assurance.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1864,18 +1864,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Atharva College of Engineering",
     venueAddress: "Mumbai",
-    venueDescription: "Atharva College of Engineering, located in Mumbai, India, is a premier institution offering state-of-the-art facilities and a dynamic academic environment. Known for its emphasis on innovation and excellence, the college provides undergraduate engineering programs in various disciplines, fostering technical expertise and holistic development. It is dedicated to shaping future-ready professionals through a blend of quality education, industry exposure, and co-curricular activities.",
+    venueDescription: "Atharva College of Engineering, located in Mumbai, India, is a premier institution offering modern facilities and a dynamic academic environment. Known for its emphasis on innovation and excellence, the college provides undergraduate engineering programs in various disciplines, building technical expertise and all-round development. It is dedicated to shaping future-ready professionals through a blend of quality education, industry exposure, and co-curricular activities.",
     venueImageUrl: "/events/exploring-career-opportunities-as-a-software-test-engineer-a-roadmap-for-success/atharva-logo.png"
   },
   {
     id: "1-day-program-at-universal-college",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "1-day-program-at-universal-college-of-engineering-on-it-trends-and-opportunities",
-    title: "1-Day Program at Universal College of Engineering on IT Trends and Opportunities – Cinute Digital Pvt. Ltd",
+    title: "1-Day Program at Universal College of Engineering on IT Trends and Opportunities - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2022-08-01",
     location: "Naigaon East",
@@ -1883,12 +1883,12 @@ export const pastEvents: PastEvent[] = [
     category: "Career Guidance Seminar",
     categoryColor: "bg-green-600",  // Green for partnership/collaboration theme
     serviceType: "",
-    purpose: "The IT industry evolves at lightning speed, making it crucial for students to stay updated on emerging trends and opportunities. Cinute Digital Pvt. Ltd. organized an insightful session on 'IT Trends and Opportunities' to equip the next generation of professionals with the knowledge and skills required to excel in this dynamic domain. This event aimed to bridge the gap between academic learning and real-world industry demands, ensuring students are prepared to seize opportunities in the ever-changing IT landscape.",
+    purpose: "The IT industry evolves at lightning speed, making it important for students to stay updated on emerging trends and opportunities. Cinute Digital Pvt. Ltd. organized an insightful session on 'IT Trends and Opportunities' to equip the next generation of professionals with the knowledge and skills required to excel in this dynamic domain. This event aimed to bridge the gap between academic learning and real-world industry demands, ensuring students are prepared to seize opportunities in the ever-changing IT industry.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
     sessionHighlights: [
       {
         title: "Artificial Intelligence (AI) & Machine Learning (ML)",
-        points: ["An overview of AI's transformative potential and ML's application in automation and predictive analytics."]
+        points: ["An overview of AI's potential to change industries and ML's application in automation and predictive analytics."]
       },
       {
         title: "Cloud Computing & Cybersecurity",
@@ -1900,7 +1900,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "IoT and Edge Computing",
-        points: ["Exploring the future of connected devices and their role in revolutionizing industries."]
+        points: ["Exploring the future of connected devices and their role in changing industries."]
       },
       {
         title: "Career Pathways",
@@ -1923,13 +1923,13 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "",
-        description: "Renewed motivation to leverage industry trends for personal and professional growth.",
+        description: "Renewed motivation to use industry trends for personal and professional growth.",
       },
 
     ],
     highlights: ["Interactive activities, real-world examples, and success stories were woven into the presentation to keep participants engaged and inspired."],
     heroImageUrl: "/events/1-day-program-at-universal-college-of-engineering-on-it-trends-and-opportunities/1-day-program-universal-college.jpg",
-    success: "This session served as a springboard for students at Universal College of Engineering to align their aspirations with industry expectations and prepare for a thriving career in the IT world. Ready to kickstart your career in software testing? Explore our certification programs designed to make you job-ready. Join our career-oriented training sessions for real-world insights into testing tools like Selenium, JIRA, and Postman. Stay ahead of the curve with Cinute Digital Pvt. Ltd.'s cutting-edge courses in software testing and quality assurance.",
+    success: "This session served as a springboard for students at Universal College of Engineering to align their aspirations with industry expectations and prepare for a thriving career in the IT world. Ready to kickstart your career in software testing? Explore our certification programs designed to make you job-ready. Join our career-oriented training sessions for real-world insights into testing tools like Selenium, JIRA, and Postman. Stay ahead of the curve with Cinute Digital Pvt. Ltd.'s up-to-date courses in software testing and quality assurance.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1938,9 +1938,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Universal MSG-SGKM College of Arts, Science & Commerce – Cinute Digital Pvt. Ltd",
+    venueTitle: "Universal MSG-SGKM College of Arts, Science & Commerce - Cinute Digital Pvt. Ltd",
     venueAddress: "Mumbai",
     venueDescription: "Universal College of Engineering is approved by the All India Council for Technical Education (AICTE), New Delhi; recognized by the Directorate of Technical Education (DTE), Government of Maharashtra; affiliated to Mumbai University. The college is also associated with professional bodies like IEEE, IETE, ISA and CSI to update the revolutionary technological advancements. It offers 4 years full-time Bachelor of Technology in Computer Engineering, Civil Engineering, Information Technology Engineering, Data Science, and Artificial Intelligence & Machine Learning.",
     venueImageUrl: "/events/1-day-program-at-universal-college-of-engineering-on-it-trends-and-opportunities/Universal-college-logo.jpg"
@@ -1949,7 +1949,7 @@ export const pastEvents: PastEvent[] = [
     id: "placement-drive-at-cinute-digital",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "placement-drive-at-cinute-digital-pvt-ltd-for-tech-mahindra-and-transunion-cibil",
-    title: "Tech Mahindra and TransUnion CIBIL Placement Drive at Cinute Digital Pvt. Ltd – Cinute Digital Pvt. Ltd",
+    title: "Tech Mahindra and TransUnion CIBIL Placement Drive at Cinute Digital Pvt. Ltd - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-06-13 @ 10:00 AM",
     location: "MiraRoad East",
@@ -1962,7 +1962,7 @@ export const pastEvents: PastEvent[] = [
     sessionHighlights: [
       {
         title: "Overview of the Placement Drive",
-        points: ["The placement drive attracted an impressive turnout, with over 250 candidates vying for opportunities with Tech Mahindra and TransUnion Cibil.", "The event was meticulously organized to ensure a smooth and efficient process, allowing candidates to showcase their skills and potential to two of the industry's most respected companies."]
+        points: ["The placement drive attracted an impressive turnout, with over 250 candidates vying for opportunities with Tech Mahindra and TransUnion Cibil.", "The event was carefully organized to ensure a smooth and efficient process, allowing candidates to showcase their skills and potential to two of the industry's most respected companies."]
       },
       {
         title: "Selection Process and Criteria",
@@ -1974,18 +1974,18 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Insights from Recruiters",
-        points: ["Recruiters from both Tech Mahindra and TransUnion Cibil shared positive feedback about the quality of candidates and the seamless organization of the event.", "They appreciated the opportunity to interact with a diverse pool of talent and were impressed by the readiness and professionalism of the candidates."]
+        points: ["Recruiters from both Tech Mahindra and TransUnion Cibil shared positive feedback about the quality of candidates and the smooth organization of the event.", "They appreciated the opportunity to interact with a diverse pool of talent and were impressed by the readiness and professionalism of the candidates."]
       },
       {
         title: "Future Placement Drives and Opportunities",
-        points: ["Building on the success of this event, Cinute Digital Pvt. Ltd. is committed to organizing more placement drives in the future.", "We aim to continue facilitating connections between talented professionals and top-tier companies, fostering growth and development for all parties involved."]
+        points: ["Building on the success of this event, Cinute Digital Pvt. Ltd. is committed to organizing more placement drives in the future.", "We aim to continue facilitating connections between talented professionals and top-tier companies, supporting growth and development for all parties involved."]
       },
 
     ],
     keyTakeaways: [],
     highlights: [],
     heroImageUrl: "/events/placement-drive-at-cinute-digital-pvt-ltd-for-tech-mahindra-and-transunion-cibil/Tech-Mahindra-and-TransUnion-CIBIL-scaled.jpg",
-    success: "The placement drive was a resounding success, and we are proud to have played a pivotal role in advancing the careers of 16 promising candidates. Cinute Digital Pvt. Ltd. looks forward to sustaining our partnerships with Tech Mahindra and TransUnion Cibil and to hosting more such impactful events in the near future.",
+    success: "The placement drive was a resounding success, and we are proud to have played a key role in advancing the careers of 16 promising candidates. Cinute Digital Pvt. Ltd. looks forward to sustaining our partnerships with Tech Mahindra and TransUnion Cibil and to hosting more such impactful events in the near future.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -1994,7 +1994,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Cinute Digital Pvt. Ltd",
     venueAddress: "",
@@ -2018,7 +2018,7 @@ export const pastEvents: PastEvent[] = [
     sessionHighlights: [
       {
         title: "Introduction to Software Testing",
-        points: ["The event kicked off with an introduction to the fundamentals of software testing, highlighting its importance in the software development lifecycle. Students learned about various testing methodologies and the role of a quality assurance team in ensuring the delivery of robust and reliable software products."]
+        points: ["The event kicked off with an introduction to the fundamentals of software testing, highlighting its importance in the software development lifecycle. Students learned about various testing methodologies and the role of a quality assurance team in ensuring the delivery of strong and reliable software products."]
       },
       {
         title: "Hands-On Experience with Testing Tools",
@@ -2046,18 +2046,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira Road, Mumbai",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/industrial-visit-by-viva-institute-of-technology-virar/Testriq-event.png"
   },
   {
     id: "6-days-workshop-on-machine-learning-1",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "6-days-workshop-on-machine-learning-with-hands-on-training-on-industry-projects",
-    title: "6-Days Workshop on Machine Learning with Hands-on Training on Industry Projects – Cinute Digital Pvt. Ltd",
+    title: "6-Days Workshop on Machine Learning with Hands-on Training on Industry Projects - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-12-02 @ 10:00 AM to 2024-12-07 @ 04:00 PM",
     location: "St. John Institute of Management and Research",
@@ -2110,18 +2110,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "St. John Institute of Management and Research",
     venueAddress: "Palghar, Maharashtra",
-    venueDescription: "St. John Institute of Management and Research (SJIMR), established in 2007, is located in Palghar, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate and postgraduate programs, including BE and MMS. The college provides modern infrastructure, skilled faculty, and focuses on practical skills and industry readiness. SJIMR emphasizes holistic development and has a strong placement record, making it a great choice for students aiming to excel in their careers.",
+    venueDescription: "St. John Institute of Management and Research (SJIMR), established in 2007, is located in Palghar, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate and postgraduate programs, including BE and MMS. The college provides modern infrastructure, skilled faculty, and focuses on practical skills and industry readiness. SJIMR emphasizes all-round development and has a strong placement record, making it a great choice for students aiming to excel in their careers.",
     venueImageUrl: "/events/6-days-workshop-on-machine-learning/ST-John-College.png"
   },
   {
     id: "power-load-forecasting-using-machine-learning",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "power-load-forecasting-using-machine-learning-short-term-training-program",
-    title: "Power Load Forecasting Using Machine Learning (STTP) – Cinute Digital Pvt. Ltd",
+    title: "Power Load Forecasting Using Machine Learning (STTP) - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-11-07 @ 10:00 AM to 2024-11-08 @ 03:00 PM",
     location: "VIVA Institute of Technology",
@@ -2177,7 +2177,7 @@ export const pastEvents: PastEvent[] = [
     ],
     highlights: [],
     heroImageUrl: "/events/power-load-forecasting-using-machine-learning-short-term-training-program/power-load-forecasting.jpeg",
-    success: "Faculty members successfully gained hands-on expertise in building, evaluating, and deploying machine learning models for accurate power load demand forecasting, empowering them to drive greater efficiency and reliability in the power sector.",
+    success: "Faculty members successfully gained hands-on expertise in building, evaluating, and deploying machine learning models for accurate power load demand forecasting, helping them drive greater efficiency and reliability in the power sector.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -2186,7 +2186,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "VIVA Institute of Technology",
     venueAddress: "Virar, Maharashtra",
@@ -2197,7 +2197,7 @@ export const pastEvents: PastEvent[] = [
     id: "machine-learning-algorithm-in-civil-engineering",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "seminar-on-application-of-machine-learning-algorithm-in-civil-engineering",
-    title: "Seminar on Application of Machine Learning Algorithm in Civil Engineering – Cinute Digital Pvt. Ltd",
+    title: "Seminar on Application of Machine Learning Algorithm in Civil Engineering - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-10-01 @ 10:00 AM",
     location: "Thane",
@@ -2243,18 +2243,18 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "A. P. Shah College of Engineering, Thane",
     venueAddress: "Thane, Maharashtra",
-    venueDescription: "A. P. Shah Institute of Technology (APSIT), established in 2014, is located in Thane, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate programs in various engineering disciplines like Computer Science, Mechanical, and Civil Engineering. The college is known for its modern infrastructure, experienced faculty, and a strong emphasis on research. APSIT maintains a robust placement record, with students securing positions in top companies. The college also encourages extracurricular activities to foster holistic development. Its location in Thane provides excellent industry exposure for students.",
+    venueDescription: "A. P. Shah Institute of Technology (APSIT), established in 2014, is located in Thane, Maharashtra. Affiliated with the University of Mumbai, it offers undergraduate programs in various engineering disciplines like Computer Science, Mechanical, and Civil Engineering. The college is known for its modern infrastructure, experienced faculty, and a strong emphasis on research. APSIT maintains a solid placement record, with students securing positions in top companies. The college also encourages extracurricular activities to support all-round development. Its location in Thane provides excellent industry exposure for students.",
     venueImageUrl: "/events/seminar-on-application-of-machine-learning-algorithm-in-civil-engineering/AP-Shah-college.png"
   },
   {
     id: "seminar-on-data-visualization-by-powerbi",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "seminar-on-data-visualization-by-powerbi",
-    title: "Seminar on Data Visualization by PowerBI – Cinute Digital Pvt. Ltd",
+    title: "Seminar on Data Visualization by PowerBI - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-09-18 @ 10:00 AM",
     location: "Bhayandar East",
@@ -2267,7 +2267,7 @@ export const pastEvents: PastEvent[] = [
     sessionHighlights: [
       {
         title: "",
-        points: ["Session tailored specifically for accounting and finance students."]
+        points: ["Session designed specifically for accounting and finance students."]
       },
       {
         title: "Dataset used",
@@ -2300,7 +2300,7 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "S N College",
     venueAddress: "Bhayandar East, Thane, Maharashtra",
@@ -2311,7 +2311,7 @@ export const pastEvents: PastEvent[] = [
     id: "placement-drive-at-msg-sgkm-college",
     ...CDPL_BASE,  // Assuming this spreads shared base properties from the original template
     slug: "placement-drive-at-msg-sgkm-college-of-arts-science-and-commerce",
-    title: "Placement Drive at MSG-SGKM College of Arts, Science and Commerce – Cinute Digital Pvt. Ltd",
+    title: "Placement Drive at MSG-SGKM College of Arts, Science and Commerce - Cinute Digital Pvt. Ltd",
     subtitle: "by Cinute Digital Pvt. Ltd",
     date: "2024-03-23 @ 10:00 AM",
     location: "Ghatkophar",
@@ -2328,7 +2328,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Resume Building and Interview Preparation Workshop",
-        points: ["Our team conducted a dedicated workshop on resume building and interview preparation, tailored specifically for aspiring software testers.", "Participants received tips on crafting a standout resume and learned key strategies for acing technical and HR interviews, ensuring they were well-prepared to showcase their skills and knowledge to potential employers."]
+        points: ["Our team conducted a dedicated workshop on resume building and interview preparation, designed specifically for aspiring software testers.", "Participants received tips on crafting a strong resume and learned key strategies for acing technical and HR interviews, ensuring they were well-prepared to showcase their skills and knowledge to potential employers."]
       },
       {
         title: "Mock Interviews and Skill Assessments",
@@ -2336,14 +2336,14 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Networking and Future Collaborations",
-        points: ["The event concluded with a networking session, where students had the opportunity to interact with industry professionals and recruiters.", "This session not only fostered connections but also laid the groundwork for future collaborations between Cinute Digital Pvt. Ltd., Testriq QA Lab, and MSG-SGKM College."]
+        points: ["The event concluded with a networking session, where students had the opportunity to interact with industry professionals and recruiters.", "This session built connections and laid the groundwork for future collaborations between Cinute Digital Pvt. Ltd., Testriq QA Lab, and MSG-SGKM College."]
       },
 
     ],
     keyTakeaways: [],
     highlights: ["We are thrilled to have been a part of this placement drive and to have witnessed so many talented individuals finding their perfect fit.", "The event was a resounding success, and we look forward to nurturing these new relationships and collaborating on future initiatives that support the growth and development of emerging professionals."],
     heroImageUrl: "/events/placement-drive-at-msg-sgkm-college-of-arts-science-and-commerce/placement-drive-at-msg-sgkm-college.jpg",
-    success: "Cinute Digital Pvt. Ltd., in association with Testriq QA Lab, successfully conducted a high-impact placement drive at MSG-SGKM College, empowering students with in-depth insights into software testing careers, expert resume-building and interview preparation guidance, real-time mock interviews, and valuable industry connections that paved the way for their professional journeys.",
+    success: "Cinute Digital Pvt. Ltd., in association with Testriq QA Lab, successfully conducted a high-impact placement drive at MSG-SGKM College, giving students in-depth insights into software testing careers, expert resume-building and interview preparation guidance, real-time mock interviews, and valuable industry connections that paved the way for their careers.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -2352,11 +2352,11 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "Universal MSG-SGKM College of Arts, Science & Commerce",
     venueAddress: "Ghatkopar East, Maharashtra",
-    venueDescription: "Universal MSG-SGKM College of Arts, Science & Commerce, located in Ghatkopar East, Mumbai, is a distinguished institution offering undergraduate programs in Management Studies (BMS), Accounting & Finance (BAF), Information Technology (B.Sc. IT), and Computer Science (B.Sc. CS). Established in 2009, the college has evolved into a hub for academic excellence, emphasizing a curriculum that balances theoretical knowledge with practical application. The institution boasts air-conditioned lecture rooms, well-equipped laboratories, and a gymkhana, providing a conducive learning environment. Collaborations with industry leaders like IBM and TCS offer students access to over 8,000 certification courses and opportunities to participate in digital job fairs, enhancing their employability. With a strong focus on holistic development, Universal MSG-SGKM College prepares students to excel in their chosen fields and contribute meaningfully to society.",
+    venueDescription: "Universal MSG-SGKM College of Arts, Science & Commerce, located in Ghatkopar East, Mumbai, is a distinguished institution offering undergraduate programs in Management Studies (BMS), Accounting & Finance (BAF), Information Technology (B.Sc. IT), and Computer Science (B.Sc. CS). Established in 2009, the college has evolved into a hub for academic excellence, emphasizing a curriculum that balances theoretical knowledge with practical application. The institution boasts air-conditioned lecture rooms, well-equipped laboratories, and a gymkhana, providing a conducive learning environment. Collaborations with industry leaders like IBM and TCS offer students access to over 8,000 certification courses and opportunities to participate in digital job fairs, enhancing their employability. With a strong focus on all-round development, Universal MSG-SGKM College prepares students to excel in their chosen fields and contribute meaningfully to society.",
     venueImageUrl: "/events/placement-drive-at-msg-sgkm-college-of-arts-science-and-commerce/Universal-college-logo.jpg"
   },
   {
@@ -2376,7 +2376,7 @@ export const pastEvents: PastEvent[] = [
     sessionHighlights: [
       {
         title: "Introduction to Power BI",
-        points: ["The session began with an introduction to Power BI, covering its importance in the data analytics landscape.", "Esha Prakash, our esteemed Head of Data Science Domain, guided students through the core functionalities of Power BI, emphasizing its role in transforming raw data into meaningful insights."]
+        points: ["The session began with an introduction to Power BI, covering its importance in the data analytics field.", "Esha Prakash, our esteemed Head of Data Science Domain, guided students through the core functionalities of Power BI, emphasizing its role in transforming raw data into meaningful insights."]
       },
       {
         title: "Data Visualization Techniques",
@@ -2388,7 +2388,7 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Interactive Q&A and Hands-On Practice",
-        points: ["The session was designed to be highly interactive, with students actively participating in discussions and practical exercises.", "They had the opportunity to work on sample datasets, create their own visualizations, and receive immediate feedback from Esha.", "This approach ensured that students not only learned the concepts but also gained confidence in using Power BI."]
+        points: ["The session was designed to be highly interactive, with students actively participating in discussions and practical exercises.", "They had the opportunity to work on sample datasets, create their own visualizations, and receive immediate feedback from Esha.", "This approach ensured that students learned the concepts and also gained confidence in using Power BI."]
       },
       {
         title: "Collaboration and Networking",
@@ -2397,9 +2397,9 @@ export const pastEvents: PastEvent[] = [
 
     ],
     keyTakeaways: [],
-    highlights: ["This guest session is a testament to Testriq QA Lab's commitment to nurturing future-ready skills and empowering students with the knowledge required to excel in the ever-evolving field of data science. We look forward to continuing our collaboration with Vidyavardhini's College of Engineering and Technology and inspiring future generations to harness the power of data."],
+    highlights: ["This guest session is a testament to Testriq QA Lab's commitment to nurturing future-ready skills and equipping students with the knowledge required to excel in the fast-changing field of data science. We look forward to continuing our collaboration with Vidyavardhini's College of Engineering and Technology and inspiring future generations to use the power of data."],
     heroImageUrl: "/events/the-application-of-power-bi-at-vidyavardhinis-college-of-engineering-and-technology/the-application-of-power-bi-at-vidyavardhinis.jpg",
-    success: "Let's keep the momentum going, sharing knowledge, and shaping the leaders of tomorrow!",
+    success: "Let's keep the momentum going, sharing knowledge, and shaping the leaders of tomorrow.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -2408,9 +2408,9 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
-    venueTitle: "Vidyavardhini's College of Engineering and Technology – Cinute Digital Pvt. Ltd",
+    venueTitle: "Vidyavardhini's College of Engineering and Technology - Cinute Digital Pvt. Ltd",
     venueAddress: "Vasai, Maharashtra",
     venueDescription: "Vidyavardhini’s College of Engineering and Technology (VCET) in Vasai, Maharashtra, is a well-regarded engineering institution affiliated with the University of Mumbai. Established in 1994, VCET offers undergraduate programs in fields like Computer Science, Mechanical, Civil, and Electronics Engineering. Known for its quality education and modern facilities, the college provides a supportive learning environment with advanced labs and experienced faculty. Its active placement cell helps students secure roles in leading companies, making VCET a solid choice for engineering education in the Mumbai region.",
     venueImageUrl: "/events/the-application-of-power-bi-at-vidyavardhinis-college-of-engineering-and-technology/Vidyavardhini-college.png"
@@ -2436,19 +2436,19 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Showcasing Testriq’s Expertise",
-        points: ["At our booth, we showcased Testriq QA Lab's expertise in software testing and quality assurance.", "We highlighted our latest projects, cutting-edge solutions, and the value we bring to our clients.", "This presentation was aimed at positioning Testriq as a leader in the QA industry and attracting potential collaborators interested in our services."]
+        points: ["At our booth, we showcased Testriq QA Lab's expertise in software testing and quality assurance.", "We highlighted our latest projects, modern solutions, and the value we bring to our clients.", "This presentation was aimed at positioning Testriq as a leader in the QA industry and attracting potential collaborators interested in our services."]
       },
       {
         title: "Exploring Collaboration Opportunities",
-        points: ["Throughout the event, we focused on identifying and exploring new collaboration opportunities.", "Whether it was joint ventures, technology partnerships, or expanding our service offerings, the expo was a fertile ground for discussing how we can work together with other industry players to push the boundaries of what’s possible in the world of technology."]
+        points: ["Throughout the event, we focused on identifying and exploring new collaboration opportunities.", "The expo was a fertile ground for discussing joint ventures, technology partnerships, expanded service offerings and how we can work together with other industry players to push the boundaries of what’s possible in the world of technology."]
       },
       {
         title: "Discovering Emerging Trends and Innovations",
-        points: ["The expo also served as a hub for discovering the latest trends and innovations in the tech industry.", "Our team attended various sessions and presentations, gaining insights into emerging technologies and strategies that could be leveraged to enhance our offerings and stay ahead in the competitive landscape."]
+        points: ["The expo also served as a hub for discovering the latest trends and innovations in the tech industry.", "Our team attended various sessions and presentations, gaining insights into emerging technologies and strategies that could be used to enhance our offerings and stay ahead in a competitive market."]
       },
       {
         title: "Building Long-Term Relationships",
-        points: ["Beyond the immediate business discussions, the event was about building long-term relationships with potential partners.", "We believe that these connections will not only lead to fruitful collaborations but also contribute to the overall growth of the tech ecosystem."]
+        points: ["Beyond the immediate business discussions, the event was about building long-term relationships with potential partners.", "We believe that these connections will lead to fruitful collaborations and contribute to the overall growth of the tech ecosystem."]
       },
 
     ],
@@ -2464,11 +2464,11 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira road, mumbai, Maharashtra",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/cmpl-expo-at-bkc-for-collaborations/Testriq-event.png"
   },
   {
@@ -2483,12 +2483,12 @@ export const pastEvents: PastEvent[] = [
     category: "Career Counselling",
     categoryColor: "bg-blue-600",  // Green for partnership/collaboration theme
     serviceType: "Seminar",
-    purpose: "Testriq QA Lab recently had the pleasure of participating in a vibrant job fair at DJ Sanghavi College of Engineering. The event was an incredible opportunity for us to connect with the talented and ambitious students from one of the premier engineering institutions in the country.",
+    purpose: "Testriq QA Lab recently had the pleasure of participating in a lively job fair at DJ Sanghavi College of Engineering. The event was an incredible opportunity for us to connect with the talented and ambitious students from one of the premier engineering institutions in the country.",
     trainingDuration: "The session brought together industry experts to share their invaluable insights on the latest IT trends, including",
     sessionHighlights: [
       {
         title: "Overview of Career Opportunities at Testriq QA Lab",
-        points: ["The event began with a presentation on the various career opportunities available at Testriq QA Lab.", "We provided students with insights into our work culture, the roles we are recruiting for, and how they can grow their careers within our organization.", "The session was aimed at helping students understand what it’s like to be part of a cutting-edge QA and software testing company."]
+        points: ["The event began with a presentation on the various career opportunities available at Testriq QA Lab.", "We provided students with insights into our work culture, the roles we are recruiting for, and how they can grow their careers within our organization.", "The session was aimed at helping students understand what it’s like to be part of a modern QA and software testing company."]
       },
       {
         title: "Interactive Booth and Networking",
@@ -2504,14 +2504,14 @@ export const pastEvents: PastEvent[] = [
       },
       {
         title: "Future Collaborations and Opportunities",
-        points: ["The event concluded with a commitment to continue fostering strong ties with DJ Sanghavi College of Engineering.", "We are excited about the possibilities of future collaborations, including internships, guest lectures, and further recruitment drives, to keep nurturing the next generation of tech professionals."]
+        points: ["The event concluded with a commitment to continue building strong ties with DJ Sanghavi College of Engineering.", "We are excited about the possibilities of future collaborations, including internships, guest lectures, and further recruitment drives, to keep nurturing the next generation of tech professionals."]
       },
 
     ],
     keyTakeaways: [],
     highlights: [],
     heroImageUrl: "/events/job-fair-at-dj-sanghavi-college-of-engineering/job-fair-dj-sanghavi.jpg",
-    success: "The job fair was an exhilarating experience, and we are thrilled with the connections we made. Testriq QA Lab looks forward to welcoming fresh talent into our team and helping them embark on successful careers in the dynamic field of software testing and quality assurance.",
+    success: "The job fair was an exhilarating experience, and we are thrilled with the connections we made. Testriq QA Lab looks forward to welcoming fresh talent into our team and helping them start successful careers in the dynamic field of software testing and quality assurance.",
     featured: true,  // Assumed prominent as a partnership milestone
     organizationImage: "/cdpl-logo.png",
     organizationWebsite: "https://cinutedigital.com",
@@ -2520,11 +2520,11 @@ export const pastEvents: PastEvent[] = [
     organizationTwitter: "https://x.com/cinutedigital",
     organizationYoutube: "https://www.youtube.com/@cinutedigital",
     galleryCount: 5,  // Placeholder estimate for ceremony photos
-    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their state-of-the-art training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on empowering students and fostering a collaborative learning environment, CDPL stands out as a leader in IT training and certification.",
+    organizerDetails: "Cinute Digital Pvt. Ltd. (CDPL) is a premier software training institute based in Mira Road, Mumbai. Specializing in Manual and Automation Software Testing, Data Science, and Digital Marketing, CDPL offers both online and on-premise courses designed to bridge the gap between academic education and industry demands. Their curriculum is crafted by industry experts, ensuring students acquire practical skills applicable across various sectors. CDPL’s commitment to quality education is evident through their modern training center, which provides hands-on experience with live projects. The institute also offers dedicated placement assistance, helping students secure positions in multinational corporations. With a focus on supporting students and building a collaborative learning environment, CDPL is a leader in IT training and certification.",
     organizationAbout: "https://cinutedigital.com/about-us",
     venueTitle: "TESTRIQ QA LAB LLP",
     venueAddress: "Mira road, mumbai, Maharashtra",
-    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a comprehensive suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their state-of-the-art testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a pivotal role in the success of numerous award-winning applications across diverse industries.",
+    venueDescription: "Testriq QA Lab LLP is a leading software testing and quality assurance company based in Mumbai, India. With over a decade of experience, Testriq offers a full suite of services, including LaunchFast QA, exploratory testing, web and mobile application testing, API testing, IoT device testing, AI application testing, robotics testing, smart device testing, ETL testing, data analysis, security testing, manual testing, regression testing, performance testing, QA documentation, and automation testing. Their team of ISTQB-certified experts collaborates with clients ranging from startups to established industry leaders, ensuring the delivery of high-quality, reliable software products. Testriq’s commitment to excellence is evident in their modern testing infrastructure and up-to-date environments, which adhere to international standards. By focusing on minimizing risks and maximizing quality, Testriq has played a key role in the success of numerous award-winning applications across diverse industries.",
     venueImageUrl: "/events/cmpl-expo-at-bkc-for-collaborations/Testriq-event.png"
   },
 ];

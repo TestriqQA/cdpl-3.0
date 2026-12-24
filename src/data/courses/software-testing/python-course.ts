@@ -14,7 +14,7 @@ export const pythonCourse: CourseContent = {
   seo: {
     title: "Python Programming Course in Mumbai | CDPL",
     description:
-      "Job-ready Python course in Mumbai — data structures, OOP, pandas, NumPy, automation scripting & live projects with placement assistance.",
+      "Job-ready Python course in Mumbai: data structures, OOP, pandas, NumPy, automation scripting & live projects with placement assistance.",
     keywords: [
       "python course mumbai",
       "python training",
@@ -31,17 +31,17 @@ export const pythonCourse: CourseContent = {
   schema: {
     name: "Python Programming Master Course",
     description:
-      "Comprehensive Python course in Mumbai with Django, Data Science, ML, Automation. placement. Live projects, global certificate.",
+      "Full Python course in Mumbai with Django, Data Science, ML, Automation. placement. Live projects, global certificate.",
     duration: "PT30H",
     howTo: {
       name: "How to Enroll in CDPL Python Master Course",
       description: "A step-by-step guide to enrolling in our specialized Python framework and Automation master program.",
       steps: [
-        { name: "Review Curriculum", text: "Evaluate the comprehensive Python, Django, Data Science, and Machine Learning modules." },
+        { name: "Review Curriculum", text: "Evaluate the Python, Django, Data Science, and Machine Learning modules." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
         {
           name: "Start Learning",
-          text: "Master modern full-stack backend development and automated scripting methodologies with strong placement support!",
+          text: "Master modern full-stack backend development and automated scripting methodologies with strong placement support.",
         },
       ],
     },
@@ -81,7 +81,7 @@ export const pythonCourse: CourseContent = {
   },
 
   stats: {
-    heading: "Python Stats – [[Clear & Impactful]]",
+    heading: "Python Stats: [[Clear & Impactful]]",
     intro: "Snapshot of the market and careers pulled from the program brochure.",
     items: [
       { value: "25%", label: "Market Growth (2020–2030)", note: "Expanding opportunities over the decade" },
@@ -91,7 +91,7 @@ export const pythonCourse: CourseContent = {
       { value: "32%", label: "India’s Global Share", note: "Share in the global market" },
     ],
     outro:
-      "From **automation & APIs** to **data science & AI**, Python’s ecosystem unlocks multiple high-growth career paths with strong hiring demand.",
+      "From **automation & APIs** to **data science & AI**, Python’s ecosystem opens multiple high-growth career paths with strong hiring demand.",
   },
 
   why: {
@@ -118,7 +118,7 @@ export const pythonCourse: CourseContent = {
   curriculum: {
     heading: "15-Module [[Python Curriculum]] + Capstone",
     intro:
-      "Carefully sequenced, **project-driven** roadmap from setup to deployment — built for **job-ready outcomes**.",
+      "Carefully sequenced, **project-driven** roadmap from setup to deployment, built for **job-ready outcomes**.",
     modules: [
       {
         title: "Introduction to Python Programming",
@@ -212,7 +212,7 @@ export const pythonCourse: CourseContent = {
     eyebrow: "Production Ready • Portfolio Projects • Recruiter Friendly",
     heading: "[[Tools]] You’ll Master",
     intro:
-      "Learn a **modern developer & data stack** used in real teams — from notebooks and frameworks to version control and cloud.",
+      "Learn a **modern developer & data stack** used in real teams, from notebooks and frameworks to version control and cloud.",
     items: [
       { name: "Python", logo: "/techstack_logos/python-logo.svg" },
       { name: "VS Code", logo: "/techstack_logos/vscode-logo.svg" },
@@ -268,7 +268,7 @@ export const pythonCourse: CourseContent = {
         ],
       },
     ],
-    outro: "Learn from anywhere. **Your journey to a Python career starts here.**",
+    outro: "Learn from anywhere. **Your Python career starts here.**",
     ctas: [{ label: "Get Personalized Roadmap", kind: "careerSession", ariaLabel: "Get personalized roadmap guidance" }],
   },
 
@@ -280,7 +280,7 @@ export const pythonCourse: CourseContent = {
       {
         icon: "shoppingCart",
         title: "E-commerce Website with Django",
-        description: "Payments, carts, auth, admin—deployed & scalable.",
+        description: "Payments, carts, auth, admin. Deployed & scalable.",
         tags: ["Django", "PostgreSQL", "Tailwind"],
       },
       {
@@ -298,7 +298,7 @@ export const pythonCourse: CourseContent = {
       {
         icon: "search",
         title: "Web Scraper for Job Listings",
-        description: "Robust scraping with rate-limit & dedupe guards.",
+        description: "Scraping with rate-limit & dedupe guards.",
         tags: ["Requests", "BeautifulSoup", "CSV/DB"],
       },
       {
@@ -381,7 +381,7 @@ export const pythonCourse: CourseContent = {
     eyebrow: "Beginner-Friendly • Mentor-Guided • Portfolio Projects",
     heading: "Who is this [[Python course]] for?",
     intro:
-      "A perfect fit whether you’re starting from scratch or upskilling for **Backend**, **Data**, **Automation**, and **DevOps** roles. Learn clean code, testing, Git, and deployment best practices.",
+      "A perfect fit for starting from scratch or upskilling for **Backend**, **Data**, **Automation**, and **DevOps** roles. Learn clean code, testing, Git, and deployment best practices.",
     items: [
       {
         icon: "graduationCap",
@@ -406,18 +406,18 @@ export const pythonCourse: CourseContent = {
     ],
     extras: [{ kind: "text", text: "Includes guided pathways, quizzes, and review on your mini-projects." }],
     outro:
-      "From writing your **first Python script** to deploying **production-ready apps**, this program helps you develop real skills that companies hire for-clean code, testing, **Git/GitHub**, and cloud deployment. Your next step could be our [cyber security courses](/courses/cyber-security-courses).",
+      "From writing your **first Python script** to deploying **production-ready apps**, this program helps you develop real skills that companies hire for: clean code, testing, **Git/GitHub**, and cloud deployment. Your next step could be our [cyber security courses](/courses/cyber-security-courses).",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
   faq: {
-    intro: "Everything you need to know about the program — **live classes, certification, portfolio, and placements**.",
+    intro: "Everything you need to know about the program: **live classes, certification, portfolio, and placements**.",
     items: PYTHON_FAQS,
   },
 
   cta: {
     eyebrow: "Live Online + Classroom • 40+ Projects • Job Assistance",
-    heading: "Start Your [[Python Journey]] Today",
+    heading: "Start [[Learning Python]] Today",
     intro:
       "Enroll now in the **30-hour, mentor-led** program with **placement assistance**, portfolio projects, and a **QR-verified certificate**.",
     actions: [

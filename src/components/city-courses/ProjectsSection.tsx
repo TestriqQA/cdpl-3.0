@@ -32,7 +32,7 @@ const BENEFITS = [
   {
     Icon: Briefcase,
     title: "Portfolio Ready",
-    description: "Build high-quality, deployable projects that will impress employers and make your portfolio stand out.",
+    description: "Build high-quality, deployable projects that will impress employers and make your portfolio stronger.",
   },
   {
     Icon: Award,

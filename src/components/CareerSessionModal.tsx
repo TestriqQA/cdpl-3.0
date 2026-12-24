@@ -79,7 +79,7 @@ export default function CareerSessionModal({
                                 variant="default"
                                 className="shadow-2xl border-0"
                                 title={title}
-                                subtitle={subtitle || `Speak with our career counselors to plan your ${courseName} journey.`}
+                                subtitle={subtitle || `Speak with our career counselors to plan your ${courseName} learning path.`}
                                 source={source}
                             />
                         </div>

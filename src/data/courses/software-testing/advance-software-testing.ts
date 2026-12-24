@@ -46,7 +46,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
       steps: [
         { name: "Review Curriculum", text: "Analyze the Selenium, Cypress, Appium, and performance testing architecture." },
         { name: "Contact Admissions", text: "Reach out to our admissions team for counseling and batch details." },
-        { name: "Start Learning", text: "Master modern full-stack web automation architectures and get certified!" },
+        { name: "Start Learning", text: "Master modern full-stack web automation architectures and get certified." },
       ],
     },
   },
@@ -91,12 +91,12 @@ export const advanceSoftwareTestingCourse: CourseContent = {
       { value: "25%", label: "Market Growth (2020–2030)", note: "Growth outlook for software testing in India" },
       { value: "101,000+", label: "Job Vacancies in India", note: "Open roles for Selenium & SDET professionals" },
       { value: "4-8 LPA", label: "Fresher Average Salary", note: "Typical starting package after SDET training" },
-      { value: "95 Hours", label: "Total Training Duration", note: "Comprehensive selenium online course with projects" },
+      { value: "95 Hours", label: "Total Training Duration", note: "Full selenium online course with projects" },
       { value: "75%", label: "Job Satisfaction", note: "Satisfaction level reported for Automation Testers" },
       { value: "100%", label: "Placement Assistance", note: "Dedicated support until you get hired" },
     ],
     outro:
-      "Build strength in **Manual Testing**, **API Testing (Postman)**, **DBMS (MySQL)**, and **Selenium Java** with our comprehensive curriculum designed for **freshers and manual testers**.",
+      "Build strength in **Manual Testing**, **API Testing (Postman)**, **DBMS (MySQL)**, and **Selenium Java** with our full curriculum designed for **freshers and manual testers**.",
   },
 
   why: {
@@ -137,7 +137,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
   },
 
   curriculum: {
-    heading: "Comprehensive [[Selenium & SDET Training]] Curriculum",
+    heading: "Full [[Selenium & SDET Training]] Curriculum",
     intro: "Framework design & best practices • Portfolio-ready real-time projects • 95 hours • 3.5 months • mentor-led",
     modules: [
       {
@@ -196,7 +196,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
       },
     ],
     moduleNote:
-      "Outcomes: Build a robust **hybrid framework**, perform **cross-browser testing**, and execute **mobile automation** on real devices.",
+      "Outcomes: Build a **hybrid framework**, perform **cross-browser testing**, and execute **mobile automation** on real devices.",
     ctas: [
       { label: "Book a Free Demo", kind: "careerSession" },
       { label: "Download Syllabus PDF", kind: "syllabus" },
@@ -206,7 +206,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
   tools: {
     heading: "[[Tools]] in this Selenium Java Course",
     intro:
-      "Master an industry-proven **SDET toolchain** — build stable frameworks, integrate with **CI/CD**, and automate **UI / API / Performance** testing to ship quality at speed.",
+      "Master an industry-proven **SDET toolchain**: build stable frameworks, integrate with **CI/CD**, and automate **UI / API / Performance** testing to ship quality at speed.",
     items: [
       { name: "Selenium", logo: "/techstack_logos/selenium-logo.svg" },
       { name: "Appium", logo: "/techstack_logos/appium-logo.svg" },
@@ -219,7 +219,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
     ],
     itemNote: "Widely used in automation pipelines for scalable, maintainable testing.",
     outro:
-      "This curated toolset helps you implement **Page Object Models**, **API contract testing**, **load testing**, and **continuous integration**—increasing reliability and reducing release risk.",
+      "This curated toolset helps you implement **Page Object Models**, **API contract testing**, **load testing**, and **continuous integration**, increasing reliability and reducing release risk.",
   },
 
   projects: {
@@ -248,17 +248,17 @@ export const advanceSoftwareTestingCourse: CourseContent = {
     ],
     extras: [{ kind: "text", text: "Deliverables: test plans, evidence-rich reports, CI results, and a public repo link." }],
     outro:
-      "These projects validate **framework design**, **data-driven testing**, **parallel execution**, **API/DB assertions**, and **CI/CD quality gates**-the exact capabilities hiring managers expect from modern **SDETs**.",
+      "These projects validate **framework design**, **data-driven testing**, **parallel execution**, **API/DB assertions**, and **CI/CD quality gates**, the exact capabilities hiring managers expect from modern **SDETs**.",
   },
 
   testimonials: {
     heading: "[[Success Stories]]",
     outro:
-      "Alumni highlight **CI/CD automation**, **Appium & Selenium mastery**, and **framework design** as key differentiators in interviews-backed by portfolio projects and evidence-rich reports.",
+      "Alumni highlight **CI/CD automation**, **Appium & Selenium mastery**, and **framework design** as key differentiators in interviews, backed by portfolio projects and evidence-rich reports.",
   },
 
   career: {
-    heading: "Unlock High-Paying [[SDET & Automation]] Careers",
+    heading: "High-Paying [[SDET & Automation]] Careers",
     intro:
       "**SDET training** opens doors to premium roles. With expertise in **selenium**, **API**, and **mobile testing**, you can demand higher salaries. Average fresher package: **₹4–8 LPA**.",
     rolesTitle: "Job Roles",
@@ -293,7 +293,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
         title: "Manual Testers",
         description: "Upgrade to automation (UI + API + Mobile). Learn selenium to advance your career.",
       },
-      { icon: "graduationCap", title: "Fresh Graduates", description: "BTech • BCA • MCA — job-ready with selenium training in weeks." },
+      { icon: "graduationCap", title: "Fresh Graduates", description: "BTech • BCA • MCA: job-ready with selenium training in weeks." },
       {
         icon: "briefcase",
         title: "Career Switchers",
@@ -302,7 +302,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
       { icon: "target", title: "Developers", description: "Add reliable testing to your skillset. Selenium java course integration." },
     ],
     outro:
-      "Whether you’re transitioning from manual QA or enhancing your dev toolkit, this program covers **Selenium/Appium**, **REST Assured**, **Playwright/Cypress**, version control, and **CI/CD**-everything required to stand out as an industry-ready **SDET**.",
+      "For those moving from manual QA or adding to a dev toolkit, this program covers **Selenium/Appium**, **REST Assured**, **Playwright/Cypress**, version control, and **CI/CD**: everything required to become an industry-ready **SDET**.",
     ctas: [{ label: "Enroll Now", kind: "enroll" }],
   },
 
@@ -313,7 +313,7 @@ export const advanceSoftwareTestingCourse: CourseContent = {
   cta: {
     heading: "Enroll in Our [[Selenium Course Near Me]]",
     intro:
-      "Master **Selenium**, **Appium**, and **Cypress** in our comprehensive **SDET training**. Next batch starts soon. Enroll now for **placement support**.",
+      "Master **Selenium**, **Appium**, and **Cypress** in our **SDET training**. Next batch starts soon. Enroll now for **placement support**.",
     actions: [
       { label: "Call: +91 78883 83788", kind: "tel", ariaLabel: "Call admission helpdesk" },
       { label: "Email Us", kind: "mailto", ariaLabel: "Email admission team" },

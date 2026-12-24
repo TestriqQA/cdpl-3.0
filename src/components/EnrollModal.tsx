@@ -233,7 +233,7 @@ const EnrollModal: React.FC<EnrollModalProps> = ({
                                     </div>
                                     <div>
                                         <h2 className="text-xl font-bold text-white">Enroll Now</h2>
-                                        <p className="text-sm text-white/90 mt-0.5">Start your journey in {courseName}</p>
+                                        <p className="text-sm text-white/90 mt-0.5">Get started with {courseName}</p>
                                     </div>
                                 </div>
                             </div>
