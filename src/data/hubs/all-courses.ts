@@ -203,8 +203,8 @@ export const allCoursesPage = {
   sourceName: "All Courses Page",
   hero,
   heroImage: {
-    src: "/events/industrial-visit-sdsm-college-palghar/sdsm-IV.jpg",
-    alt: "College students with the CDPL team during a visit to the CDPL office",
+    src: "/images/hubs/hub-hero-all-courses.webp",
+    alt: "Laptop with code on a white desk",
   },
   courses: {
     heading: "Explore [[All Courses]]",

@@ -155,8 +155,8 @@ export const dsMlHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/power-load-forecasting-using-machine-learning-short-term-training-program/power-load-forecasting.jpeg",
-    alt: "Participants at computers during a CDPL machine learning training program",
+    src: "/images/hubs/hub-hero-data-science.webp",
+    alt: "Colourful 3D bar charts, pie charts and graphs",
   },
   hero: {
     breadcrumb: "Data Science",

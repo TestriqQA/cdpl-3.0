@@ -203,8 +203,8 @@ export const biHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/the-application-of-power-bi-at-vidyavardhinis-college-of-engineering-and-technology/the-application-of-power-bi-at-vidyavardhinis.jpg",
-    alt: "CDPL session on Power BI at Vidyavardhini’s College of Engineering and Technology",
+    src: "/images/hubs/hub-hero-business-intelligence.webp",
+    alt: "Laptop showing a dashboard with charts and a map",
   },
   hero: {
     breadcrumb: "Business Intelligence",

@@ -187,8 +187,8 @@ export const softwareTestingHub: CategoryHubContent = {
   },
 
   heroImage: {
-    src: "/events/exploring-career-opportunities-as-a-software-test-engineer-a-roadmap-for-success/exploring-career-opportunities-roadmap.jpg",
-    alt: "CDPL speaker presenting to students at a session on software testing careers",
+    src: "/images/hubs/hub-hero-software-testing.webp",
+    alt: "Hands using a phone app next to an open laptop",
   },
   hero: {
     breadcrumb: "Software Testing",
